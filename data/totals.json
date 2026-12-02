@@ -1,18 +1,18 @@
 {
  "achiupr01": {
-  "fga": 120,
-  "fta": 34,
-  "g": 16,
+  "fga": 133,
+  "fta": 42,
+  "g": 17,
   "name": "Precious Achiuwa",
-  "pts": 157,
+  "pts": 171,
   "team": "SAC"
  },
  "acuffda01": {
-  "fga": 426,
-  "fta": 86,
-  "g": 19,
+  "fga": 451,
+  "fta": 88,
+  "g": 20,
   "name": "Darius Acuff Jr.",
-  "pts": 471,
+  "pts": 503,
   "team": "SAC"
  },
  "adamsst01": {
@@ -48,11 +48,11 @@
   "team": "NYK"
  },
  "aldamsa01": {
-  "fga": 48,
-  "fta": 10,
-  "g": 10,
+  "fga": 56,
+  "fta": 16,
+  "g": 11,
   "name": "Santi Aldama",
-  "pts": 58,
+  "pts": 75,
   "team": "DAL"
  },
  "alexani01": {
@@ -64,11 +64,11 @@
   "team": "ATL"
  },
  "allengr01": {
-  "fga": 132,
-  "fta": 45,
-  "g": 14,
+  "fga": 141,
+  "fta": 47,
+  "g": 15,
   "name": "Grayson Allen",
-  "pts": 210,
+  "pts": 221,
   "team": "CHO"
  },
  "allenja01": {
@@ -88,19 +88,19 @@
   "team": "NYK"
  },
  "amentna01": {
-  "fga": 111,
+  "fga": 112,
   "fta": 32,
-  "g": 19,
+  "g": 20,
   "name": "Nate Ament",
   "pts": 132,
   "team": "MIL"
  },
  "anderch02": {
-  "fga": 98,
+  "fga": 103,
   "fta": 10,
-  "g": 17,
+  "g": 18,
   "name": "Christian Anderson Jr.",
-  "pts": 117,
+  "pts": 124,
   "team": "CHO"
  },
  "anderky01": {
@@ -144,19 +144,19 @@
   "team": "CHI"
  },
  "aytonde01": {
-  "fga": 51,
+  "fga": 53,
   "fta": 8,
-  "g": 20,
+  "g": 21,
   "name": "Deandre Ayton",
-  "pts": 69,
+  "pts": 73,
   "team": "WAS"
  },
  "baglema01": {
-  "fga": 80,
-  "fta": 30,
-  "g": 18,
+  "fga": 84,
+  "fta": 32,
+  "g": 19,
   "name": "Marvin Bagley III",
-  "pts": 107,
+  "pts": 112,
   "team": "DEN"
  },
  "baileac01": {
@@ -208,11 +208,11 @@
   "team": "PHI"
  },
  "barneha02": {
-  "fga": 79,
-  "fta": 19,
-  "g": 19,
+  "fga": 80,
+  "fta": 23,
+  "g": 20,
   "name": "Harrison Barnes",
-  "pts": 98,
+  "pts": 102,
   "team": "SAS"
  },
  "barnesc01": {
@@ -224,9 +224,9 @@
   "team": "TOR"
  },
  "barnhbr01": {
-  "fga": 12,
+  "fga": 13,
   "fta": 14,
-  "g": 12,
+  "g": 13,
   "name": "Brooks Barnhizer",
   "pts": 25,
   "team": "OKC"
@@ -272,11 +272,11 @@
   "team": "MIN"
  },
  "beysa01": {
-  "fga": 267,
-  "fta": 73,
-  "g": 21,
+  "fga": 279,
+  "fta": 77,
+  "g": 22,
   "name": "Saddiq Bey",
-  "pts": 322,
+  "pts": 334,
   "team": "NOP"
  },
  "bitadgo01": {
@@ -296,11 +296,11 @@
   "team": "ORL"
  },
  "blackle01": {
-  "fga": 53,
+  "fga": 56,
   "fta": 2,
-  "g": 15,
+  "g": 16,
   "name": "Leaky Black",
-  "pts": 58,
+  "pts": 60,
   "team": "SAC"
  },
  "bogdabo01": {
@@ -368,11 +368,11 @@
   "team": "DEN"
  },
  "brazitr01": {
-  "fga": 70,
+  "fga": 78,
   "fta": 15,
-  "g": 18,
+  "g": 19,
   "name": "Trevon Brazile",
-  "pts": 99,
+  "pts": 106,
   "team": "DEN"
  },
  "bridgmi01": {
@@ -432,11 +432,11 @@
   "team": "SAS"
  },
  "brownmi02": {
-  "fga": 159,
+  "fga": 172,
   "fta": 44,
-  "g": 15,
+  "g": 16,
   "name": "Mikel Brown Jr.",
-  "pts": 185,
+  "pts": 194,
   "team": "BRK"
  },
  "brunsja01": {
@@ -448,11 +448,11 @@
   "team": "NYK"
  },
  "bryanca01": {
-  "fga": 74,
-  "fta": 4,
-  "g": 20,
+  "fga": 81,
+  "fta": 6,
+  "g": 21,
   "name": "Carter Bryant",
-  "pts": 74,
+  "pts": 86,
   "team": "SAS"
  },
  "bryanth01": {
@@ -472,11 +472,11 @@
   "team": "UTA"
  },
  "burribr01": {
-  "fga": 194,
-  "fta": 72,
-  "g": 21,
+  "fga": 199,
+  "fta": 74,
+  "g": 22,
   "name": "Brayden Burries",
-  "pts": 252,
+  "pts": 259,
   "team": "MIL"
  },
  "buzelma01": {
@@ -512,19 +512,19 @@
   "team": "POR"
  },
  "capelca01": {
-  "fga": 15,
-  "fta": 2,
-  "g": 7,
+  "fga": 16,
+  "fta": 3,
+  "g": 8,
   "name": "Clint Capela",
-  "pts": 21,
+  "pts": 23,
   "team": "HOU"
  },
  "cardwdy01": {
-  "fga": 32,
-  "fta": 17,
-  "g": 12,
+  "fga": 37,
+  "fta": 18,
+  "g": 13,
   "name": "Dylan Cardwell",
-  "pts": 42,
+  "pts": 52,
   "team": "SAC"
  },
  "carlsbr01": {
@@ -576,11 +576,11 @@
   "team": "ORL"
  },
  "carusal01": {
-  "fga": 79,
-  "fta": 20,
-  "g": 14,
+  "fga": 87,
+  "fta": 24,
+  "g": 15,
   "name": "Alex Caruso",
-  "pts": 113,
+  "pts": 129,
   "team": "OKC"
  },
  "castlco01": {
@@ -592,11 +592,11 @@
   "team": "ORL"
  },
  "castlst01": {
-  "fga": 296,
-  "fta": 59,
-  "g": 21,
+  "fga": 318,
+  "fta": 62,
+  "g": 22,
   "name": "Stephon Castle",
-  "pts": 361,
+  "pts": 388,
   "team": "SAS"
  },
  "cenacch01": {
@@ -616,11 +616,11 @@
   "team": "WAS"
  },
  "champju02": {
-  "fga": 175,
-  "fta": 22,
-  "g": 21,
+  "fga": 189,
+  "fta": 26,
+  "g": 22,
   "name": "Julian Champagnie",
-  "pts": 231,
+  "pts": 258,
   "team": "SAS"
  },
  "chrisca02": {
@@ -632,17 +632,17 @@
   "team": "LAC"
  },
  "chrisma02": {
-  "fga": 85,
-  "fta": 10,
-  "g": 16,
+  "fga": 92,
+  "fta": 12,
+  "g": 17,
   "name": "Max Christie",
-  "pts": 97,
+  "pts": 114,
   "team": "DAL"
  },
  "cissemo01": {
   "fga": 6,
   "fta": 8,
-  "g": 11,
+  "g": 12,
   "name": "Moussa Cissé",
   "pts": 13,
   "team": "DAL"
@@ -680,19 +680,19 @@
   "team": "CHI"
  },
  "claytwa01": {
-  "fga": 109,
+  "fga": 113,
   "fta": 25,
-  "g": 18,
+  "g": 19,
   "name": "Walter Clayton",
-  "pts": 139,
+  "pts": 141,
   "team": "DAL"
  },
  "cliffni01": {
-  "fga": 62,
+  "fga": 65,
   "fta": 8,
-  "g": 18,
+  "g": 19,
   "name": "Nique Clifford",
-  "pts": 62,
+  "pts": 64,
   "team": "OKC"
  },
  "clingdo01": {
@@ -704,11 +704,11 @@
   "team": "POR"
  },
  "clownno01": {
-  "fga": 111,
-  "fta": 29,
-  "g": 19,
+  "fga": 119,
+  "fta": 31,
+  "g": 20,
   "name": "Noah Clowney",
-  "pts": 141,
+  "pts": 156,
   "team": "BRK"
  },
  "colliis01": {
@@ -720,11 +720,11 @@
   "team": "UTA"
  },
  "collijo01": {
-  "fga": 158,
-  "fta": 36,
-  "g": 19,
+  "fga": 175,
+  "fta": 41,
+  "g": 20,
   "name": "John Collins",
-  "pts": 206,
+  "pts": 239,
   "team": "DET"
  },
  "colliza01": {
@@ -736,11 +736,11 @@
   "team": "CHI"
  },
  "conlemi01": {
-  "fga": 20,
+  "fga": 24,
   "fta": 3,
-  "g": 7,
+  "g": 8,
   "name": "Mike Conley",
-  "pts": 43,
+  "pts": 48,
   "team": "BOS"
  },
  "conwery01": {
@@ -760,9 +760,9 @@
   "team": "LAL"
  },
  "coulibi01": {
-  "fga": 114,
+  "fga": 116,
   "fta": 31,
-  "g": 19,
+  "g": 20,
   "name": "Bilal Coulibaly",
   "pts": 143,
   "team": "WAS"
@@ -832,11 +832,11 @@
   "team": "ORL"
  },
  "davisan02": {
-  "fga": 310,
-  "fta": 109,
-  "g": 17,
+  "fga": 326,
+  "fta": 115,
+  "g": 18,
   "name": "Anthony Davis",
-  "pts": 435,
+  "pts": 455,
   "team": "WAS"
  },
  "delarse01": {
@@ -848,11 +848,11 @@
   "team": "DAL"
  },
  "demineg01": {
-  "fga": 126,
-  "fta": 41,
-  "g": 13,
+  "fga": 134,
+  "fta": 43,
+  "g": 14,
   "name": "Egor Dëmin",
-  "pts": 149,
+  "pts": 158,
   "team": "BRK"
  },
  "dennira01": {
@@ -872,19 +872,19 @@
   "team": "DEN"
  },
  "diabamo01": {
-  "fga": 95,
-  "fta": 38,
-  "g": 15,
+  "fga": 99,
+  "fta": 39,
+  "g": 16,
   "name": "Moussa Diabaté",
-  "pts": 149,
+  "pts": 156,
   "team": "CHO"
  },
  "diallal01": {
-  "fga": 7,
+  "fga": 11,
   "fta": 0,
-  "g": 5,
+  "g": 6,
   "name": "Alpha Diallo",
-  "pts": 6,
+  "pts": 8,
   "team": "DEN"
  },
  "diama01": {
@@ -912,11 +912,11 @@
   "team": "LAC"
  },
  "diengou01": {
-  "fga": 41,
-  "fta": 6,
-  "g": 11,
+  "fga": 51,
+  "fta": 10,
+  "g": 12,
   "name": "Ousmane Dieng",
-  "pts": 52,
+  "pts": 69,
   "team": "MIL"
  },
  "dixjo01": {
@@ -936,11 +936,11 @@
   "team": "MIA"
  },
  "doncilu01": {
-  "fga": 458,
-  "fta": 172,
-  "g": 18,
+  "fga": 484,
+  "fta": 178,
+  "g": 19,
   "name": "Luka Dončić",
-  "pts": 655,
+  "pts": 681,
   "team": "LAL"
  },
  "dortlu01": {
@@ -984,11 +984,11 @@
   "team": "PHO"
  },
  "duranke01": {
-  "fga": 269,
-  "fta": 135,
-  "g": 20,
+  "fga": 275,
+  "fta": 138,
+  "g": 21,
   "name": "Kevin Durant",
-  "pts": 425,
+  "pts": 440,
   "team": "HOU"
  },
  "durenja01": {
@@ -1000,19 +1000,19 @@
   "team": "DET"
  },
  "dybanaj01": {
-  "fga": 235,
-  "fta": 77,
-  "g": 16,
+  "fga": 249,
+  "fta": 83,
+  "g": 17,
   "name": "AJ Dybantsa",
-  "pts": 267,
+  "pts": 284,
   "team": "WAS"
  },
  "easonta01": {
-  "fga": 176,
+  "fga": 180,
   "fta": 28,
-  "g": 20,
+  "g": 21,
   "name": "Tari Eason",
-  "pts": 208,
+  "pts": 210,
   "team": "HOU"
  },
  "edeyza01": {
@@ -1056,11 +1056,11 @@
   "team": "ATL"
  },
  "elliske01": {
-  "fga": 71,
-  "fta": 10,
-  "g": 18,
+  "fga": 76,
+  "fta": 12,
+  "g": 19,
   "name": "Keon Ellis",
-  "pts": 80,
+  "pts": 84,
   "team": "BRK"
  },
  "embiijo01": {
@@ -1104,11 +1104,11 @@
   "team": "PHI"
  },
  "fearsje01": {
-  "fga": 297,
-  "fta": 71,
-  "g": 21,
+  "fga": 314,
+  "fta": 83,
+  "g": 22,
   "name": "Jeremiah Fears",
-  "pts": 329,
+  "pts": 350,
   "team": "NOP"
  },
  "filipky01": {
@@ -1128,11 +1128,11 @@
   "team": "ATL"
  },
  "flaggco01": {
-  "fga": 318,
-  "fta": 135,
-  "g": 18,
+  "fga": 331,
+  "fta": 140,
+  "g": 19,
   "name": "Cooper Flagg",
-  "pts": 447,
+  "pts": 464,
   "team": "DAL"
  },
  "flemiki01": {
@@ -1160,19 +1160,19 @@
   "team": "MIA"
  },
  "foxde01": {
-  "fga": 150,
-  "fta": 70,
-  "g": 18,
+  "fga": 171,
+  "fta": 72,
+  "g": 19,
   "name": "De'Aaron Fox",
-  "pts": 212,
+  "pts": 229,
   "team": "SAS"
  },
  "gaffoda01": {
-  "fga": 100,
-  "fta": 45,
-  "g": 19,
+  "fga": 102,
+  "fta": 46,
+  "g": 20,
   "name": "Daniel Gafford",
-  "pts": 169,
+  "pts": 171,
   "team": "DAL"
  },
  "gardnmy01": {
@@ -1192,11 +1192,11 @@
   "team": "LAC"
  },
  "garzalu01": {
-  "fga": 87,
+  "fga": 90,
   "fta": 29,
-  "g": 20,
+  "g": 21,
   "name": "Luka Garza",
-  "pts": 114,
+  "pts": 116,
   "team": "BOS"
  },
  "georgke01": {
@@ -1208,11 +1208,11 @@
   "team": "UTA"
  },
  "georgky01": {
-  "fga": 278,
+  "fga": 290,
   "fta": 59,
-  "g": 20,
+  "g": 21,
   "name": "Kyshawn George",
-  "pts": 357,
+  "pts": 370,
   "team": "WAS"
  },
  "georgpa01": {
@@ -1232,17 +1232,17 @@
   "team": "CHI"
  },
  "gilgesh01": {
-  "fga": 456,
-  "fta": 151,
-  "g": 19,
+  "fga": 483,
+  "fta": 154,
+  "g": 20,
   "name": "Shai Gilgeous-Alexander",
-  "pts": 608,
+  "pts": 639,
   "team": "OKC"
  },
  "gillan01": {
   "fga": 6,
   "fta": 5,
-  "g": 7,
+  "g": 8,
   "name": "Anthony Gill",
   "pts": 8,
   "team": "WAS"
@@ -1256,9 +1256,9 @@
   "team": "PHO"
  },
  "gilleja02": {
-  "fga": 9,
+  "fga": 10,
   "fta": 0,
-  "g": 4,
+  "g": 5,
   "name": "Ja'Kobi Gillespie",
   "pts": 8,
   "team": "SAS"
@@ -1272,11 +1272,11 @@
   "team": "MIN"
  },
  "gonzahu01": {
-  "fga": 71,
-  "fta": 15,
-  "g": 20,
+  "fga": 74,
+  "fta": 17,
+  "g": 21,
   "name": "Hugo González",
-  "pts": 79,
+  "pts": 85,
   "team": "BOS"
  },
  "goodwjo01": {
@@ -1312,11 +1312,11 @@
   "team": "TOR"
  },
  "greenaj01": {
-  "fga": 83,
+  "fga": 93,
   "fta": 5,
-  "g": 20,
+  "g": 21,
   "name": "A.J. Green",
-  "pts": 103,
+  "pts": 120,
   "team": "MIL"
  },
  "greendr01": {
@@ -1328,11 +1328,11 @@
   "team": "GSW"
  },
  "greenja02": {
-  "fga": 104,
+  "fga": 117,
   "fta": 30,
-  "g": 19,
+  "g": 20,
   "name": "Javonte Green",
-  "pts": 139,
+  "pts": 153,
   "team": "DET"
  },
  "greenja05": {
@@ -1352,11 +1352,11 @@
   "team": "UTA"
  },
  "grimequ01": {
-  "fga": 147,
-  "fta": 61,
-  "g": 18,
+  "fga": 154,
+  "fta": 65,
+  "g": 19,
   "name": "Quentin Grimes",
-  "pts": 215,
+  "pts": 221,
   "team": "LAL"
  },
  "hachiru01": {
@@ -1408,11 +1408,11 @@
   "team": "LAL"
  },
  "harklej01": {
-  "fga": 24,
+  "fga": 27,
   "fta": 12,
-  "g": 7,
+  "g": 8,
   "name": "Elijah Harkless",
-  "pts": 29,
+  "pts": 32,
   "team": "DET"
  },
  "harpedy01": {
@@ -1424,19 +1424,19 @@
   "team": "SAS"
  },
  "harpero02": {
-  "fga": 32,
+  "fga": 34,
   "fta": 3,
-  "g": 12,
+  "g": 13,
   "name": "Ron Harper Jr.",
-  "pts": 33,
+  "pts": 35,
   "team": "BOS"
  },
  "harteis01": {
-  "fga": 133,
+  "fga": 138,
   "fta": 31,
-  "g": 20,
+  "g": 21,
   "name": "Isaiah Hartenstein",
-  "pts": 161,
+  "pts": 167,
   "team": "OKC"
  },
  "hartjo01": {
@@ -1448,11 +1448,11 @@
   "team": "NYK"
  },
  "hausesa01": {
-  "fga": 130,
+  "fga": 134,
   "fta": 4,
-  "g": 20,
+  "g": 21,
   "name": "Sam Hauser",
-  "pts": 163,
+  "pts": 169,
   "team": "BOS"
  },
  "hawkijo01": {
@@ -1488,11 +1488,11 @@
   "team": "MEM"
  },
  "herroty01": {
-  "fga": 311,
-  "fta": 92,
-  "g": 19,
+  "fga": 324,
+  "fta": 95,
+  "g": 20,
   "name": "Tyler Herro",
-  "pts": 421,
+  "pts": 440,
   "team": "MIL"
  },
  "hezonma01": {
@@ -1520,17 +1520,17 @@
   "team": "POR"
  },
  "hollaro01": {
-  "fga": 95,
-  "fta": 25,
-  "g": 16,
+  "fga": 100,
+  "fta": 27,
+  "g": 17,
   "name": "Ron Holland",
-  "pts": 97,
+  "pts": 100,
   "team": "DET"
  },
  "holmeda01": {
-  "fga": 4,
+  "fga": 5,
   "fta": 0,
-  "g": 5,
+  "g": 6,
   "name": "DaRon Holmes",
   "pts": 3,
   "team": "DEN"
@@ -1544,11 +1544,11 @@
   "team": "OKC"
  },
  "hopkibr01": {
-  "fga": 24,
+  "fga": 29,
   "fta": 11,
-  "g": 8,
+  "g": 9,
   "name": "Bryce Hopkins",
-  "pts": 38,
+  "pts": 40,
   "team": "DEN"
  },
  "horfoal01": {
@@ -1562,7 +1562,7 @@
  "howarje01": {
   "fga": 12,
   "fta": 2,
-  "g": 7,
+  "g": 8,
   "name": "Jett Howard",
   "pts": 15,
   "team": "DAL"
@@ -1584,11 +1584,11 @@
   "team": "IND"
  },
  "huntede01": {
-  "fga": 192,
-  "fta": 57,
-  "g": 17,
+  "fga": 201,
+  "fta": 63,
+  "g": 18,
   "name": "De'Andre Hunter",
-  "pts": 248,
+  "pts": 255,
   "team": "SAC"
  },
  "hylanbo01": {
@@ -1632,11 +1632,11 @@
   "team": "UTA"
  },
  "irvinky01": {
-  "fga": 261,
-  "fta": 45,
-  "g": 15,
+  "fga": 272,
+  "fta": 54,
+  "g": 16,
   "name": "Kyrie Irving",
-  "pts": 319,
+  "pts": 334,
   "team": "DAL"
  },
  "jacksgg01": {
@@ -1704,11 +1704,11 @@
   "team": "PHI"
  },
  "jamessi01": {
-  "fga": 106,
-  "fta": 14,
-  "g": 18,
+  "fga": 108,
+  "fta": 16,
+  "g": 19,
   "name": "Sion James",
-  "pts": 99,
+  "pts": 100,
   "team": "CHO"
  },
  "jaqueja01": {
@@ -1728,11 +1728,11 @@
   "team": "BRK"
  },
  "jenkida01": {
-  "fga": 218,
+  "fga": 225,
   "fta": 38,
-  "g": 19,
+  "g": 20,
   "name": "Daniss Jenkins",
-  "pts": 262,
+  "pts": 266,
   "team": "DET"
  },
  "jeromty01": {
@@ -1744,11 +1744,11 @@
   "team": "MEM"
  },
  "joeis01": {
-  "fga": 89,
-  "fta": 26,
-  "g": 9,
+  "fga": 102,
+  "fta": 28,
+  "g": 10,
   "name": "Isaiah Joe",
-  "pts": 127,
+  "pts": 145,
   "team": "DET"
  },
  "johnsaj01": {
@@ -1760,11 +1760,11 @@
   "team": "NOP"
  },
  "johnsca02": {
-  "fga": 153,
-  "fta": 27,
-  "g": 15,
+  "fga": 169,
+  "fta": 33,
+  "g": 16,
   "name": "Cameron Johnson",
-  "pts": 190,
+  "pts": 208,
   "team": "DEN"
  },
  "johnsch06": {
@@ -1784,11 +1784,11 @@
   "team": "ATL"
  },
  "johnske04": {
-  "fga": 144,
-  "fta": 53,
-  "g": 21,
+  "fga": 155,
+  "fta": 57,
+  "g": 22,
   "name": "Keldon Johnson",
-  "pts": 176,
+  "pts": 192,
   "team": "SAS"
  },
  "johnske10": {
@@ -1800,27 +1800,27 @@
   "team": "MIA"
  },
  "johnsmo01": {
-  "fga": 103,
+  "fga": 109,
   "fta": 29,
-  "g": 18,
+  "g": 19,
   "name": "Morez Johnson Jr.",
-  "pts": 114,
+  "pts": 122,
   "team": "DAL"
  },
  "johnstr03": {
-  "fga": 146,
-  "fta": 17,
-  "g": 18,
+  "fga": 151,
+  "fta": 20,
+  "g": 19,
   "name": "Tre Johnson",
-  "pts": 145,
+  "pts": 151,
   "team": "WAS"
  },
  "jokicni01": {
-  "fga": 320,
-  "fta": 85,
-  "g": 18,
+  "fga": 338,
+  "fta": 90,
+  "g": 19,
   "name": "Nikola Jokić",
-  "pts": 435,
+  "pts": 463,
   "team": "DEN"
  },
  "jonesda06": {
@@ -1872,19 +1872,19 @@
   "team": "CHI"
  },
  "jonesty01": {
-  "fga": 38,
+  "fga": 40,
   "fta": 6,
-  "g": 16,
+  "g": 17,
   "name": "Tyus Jones",
-  "pts": 34,
+  "pts": 36,
   "team": "DEN"
  },
  "jordade01": {
-  "fga": 10,
-  "fta": 13,
-  "g": 6,
+  "fga": 11,
+  "fta": 15,
+  "g": 7,
   "name": "DeAndre Jordan",
-  "pts": 26,
+  "pts": 29,
   "team": "NOP"
  },
  "jovicni01": {
@@ -1896,11 +1896,11 @@
   "team": "MIA"
  },
  "kalkbry01": {
-  "fga": 44,
+  "fga": 49,
   "fta": 22,
-  "g": 17,
+  "g": 18,
   "name": "Ryan Kalkbrenner",
-  "pts": 80,
+  "pts": 86,
   "team": "CHO"
  },
  "karabal01": {
@@ -1928,11 +1928,11 @@
   "team": "POR"
  },
  "kesslwa01": {
-  "fga": 162,
+  "fga": 170,
   "fta": 73,
-  "g": 19,
+  "g": 20,
   "name": "Walker Kessler",
-  "pts": 259,
+  "pts": 269,
   "team": "LAL"
  },
  "kispeco01": {
@@ -1976,11 +1976,11 @@
   "team": "LAC"
  },
  "kornelu01": {
-  "fga": 54,
-  "fta": 25,
-  "g": 21,
+  "fga": 57,
+  "fta": 27,
+  "g": 22,
   "name": "Luke Kornet",
-  "pts": 81,
+  "pts": 86,
   "team": "SAS"
  },
  "krejcvi01": {
@@ -2000,11 +2000,11 @@
   "team": "MIN"
  },
  "kuzmaky01": {
-  "fga": 200,
-  "fta": 50,
-  "g": 19,
+  "fga": 216,
+  "fta": 52,
+  "g": 20,
   "name": "Kyle Kuzma",
-  "pts": 238,
+  "pts": 256,
   "team": "MIL"
  },
  "landajo01": {
@@ -2016,19 +2016,19 @@
   "team": "ATL"
  },
  "laniech01": {
-  "fga": 22,
+  "fga": 30,
   "fta": 0,
-  "g": 9,
+  "g": 10,
   "name": "Chaz Lanier",
-  "pts": 30,
+  "pts": 41,
   "team": "DET"
  },
  "laravja01": {
-  "fga": 97,
+  "fga": 103,
   "fta": 23,
-  "g": 19,
+  "g": 20,
   "name": "Jake LaRavia",
-  "pts": 123,
+  "pts": 128,
   "team": "LAL"
  },
  "larsspe01": {
@@ -2080,11 +2080,11 @@
   "team": "GSW"
  },
  "leverca01": {
-  "fga": 14,
+  "fga": 17,
   "fta": 2,
-  "g": 6,
+  "g": 7,
   "name": "Caris LeVert",
-  "pts": 15,
+  "pts": 21,
   "team": "MIL"
  },
  "lillada01": {
@@ -2152,11 +2152,11 @@
   "team": "PHO"
  },
  "mamuksa01": {
-  "fga": 148,
+  "fga": 156,
   "fta": 31,
-  "g": 20,
+  "g": 21,
   "name": "Sandro Mamukelashvili",
-  "pts": 169,
+  "pts": 186,
   "team": "LAL"
  },
  "mannte01": {
@@ -2170,7 +2170,7 @@
  "manntr01": {
   "fga": 13,
   "fta": 4,
-  "g": 10,
+  "g": 11,
   "name": "Tre Mann",
   "pts": 12,
   "team": "WAS"
@@ -2208,11 +2208,11 @@
   "team": "MIL"
  },
  "marshna01": {
-  "fga": 152,
-  "fta": 36,
-  "g": 16,
+  "fga": 159,
+  "fta": 38,
+  "g": 17,
   "name": "Naji Marshall",
-  "pts": 177,
+  "pts": 186,
   "team": "DAL"
  },
  "martial01": {
@@ -2248,19 +2248,19 @@
   "team": "MEM"
  },
  "mathube01": {
-  "fga": 64,
+  "fga": 65,
   "fta": 16,
-  "g": 12,
+  "g": 13,
   "name": "Bennedict Mathurin",
   "pts": 66,
   "team": "NOP"
  },
  "matkoka01": {
-  "fga": 85,
-  "fta": 13,
-  "g": 19,
+  "fga": 87,
+  "fta": 15,
+  "g": 20,
   "name": "Karlo Matković",
-  "pts": 111,
+  "pts": 112,
   "team": "NOP"
  },
  "maxeyty01": {
@@ -2280,11 +2280,11 @@
   "team": "NYK"
  },
  "mccaija01": {
-  "fga": 252,
+  "fga": 267,
   "fta": 41,
-  "g": 20,
+  "g": 21,
   "name": "Jared McCain",
-  "pts": 274,
+  "pts": 294,
   "team": "OKC"
  },
  "mccolcj01": {
@@ -2312,17 +2312,17 @@
   "team": "MIN"
  },
  "mcgowbr01": {
-  "fga": 19,
+  "fga": 30,
   "fta": 17,
-  "g": 9,
+  "g": 10,
   "name": "Bryce McGowens",
-  "pts": 31,
+  "pts": 49,
   "team": "NOP"
  },
  "mclaujo01": {
-  "fga": 39,
+  "fga": 41,
   "fta": 4,
-  "g": 14,
+  "g": 15,
   "name": "Jordan McLaughlin",
   "pts": 37,
   "team": "SAS"
@@ -2352,11 +2352,11 @@
   "team": "CLE"
  },
  "middlkh01": {
-  "fga": 37,
+  "fga": 40,
   "fta": 11,
-  "g": 12,
+  "g": 13,
   "name": "Khris Middleton",
-  "pts": 48,
+  "pts": 54,
   "team": "WAS"
  },
  "milleba01": {
@@ -2368,11 +2368,11 @@
   "team": "LAC"
  },
  "millebr02": {
-  "fga": 310,
-  "fta": 55,
-  "g": 16,
+  "fga": 330,
+  "fta": 63,
+  "g": 17,
   "name": "Brandon Miller",
-  "pts": 317,
+  "pts": 341,
   "team": "CHO"
  },
  "millele01": {
@@ -2408,11 +2408,11 @@
   "team": "NOP"
  },
  "mitchaj01": {
-  "fga": 256,
-  "fta": 59,
-  "g": 18,
+  "fga": 270,
+  "fta": 60,
+  "g": 19,
   "name": "Ajay Mitchell",
-  "pts": 316,
+  "pts": 332,
   "team": "OKC"
  },
  "mitchda01": {
@@ -2512,11 +2512,11 @@
   "team": "DEN"
  },
  "murrake02": {
-  "fga": 127,
-  "fta": 18,
-  "g": 12,
+  "fga": 139,
+  "fta": 22,
+  "g": 13,
   "name": "Keegan Murray",
-  "pts": 131,
+  "pts": 145,
   "team": "SAC"
  },
  "murrakr01": {
@@ -2544,19 +2544,19 @@
   "team": "IND"
  },
  "nancepe01": {
-  "fga": 17,
-  "fta": 4,
-  "g": 4,
+  "fga": 22,
+  "fta": 6,
+  "g": 5,
   "name": "Pete Nance",
-  "pts": 19,
+  "pts": 26,
   "team": "MIL"
  },
  "nelsogr02": {
-  "fga": 7,
-  "fta": 4,
-  "g": 4,
+  "fga": 9,
+  "fta": 6,
+  "g": 5,
   "name": "Grant Nelson",
-  "pts": 9,
+  "pts": 11,
   "team": "BRK"
  },
  "nembhan01": {
@@ -2568,11 +2568,11 @@
   "team": "IND"
  },
  "nembhry01": {
-  "fga": 10,
-  "fta": 2,
-  "g": 5,
+  "fga": 22,
+  "fta": 3,
+  "g": 6,
   "name": "Ryan Nembhard",
-  "pts": 13,
+  "pts": 22,
   "team": "DEN"
  },
  "nesmiaa01": {
@@ -2610,7 +2610,7 @@
  "nnajize01": {
   "fga": 4,
   "fta": 6,
-  "g": 3,
+  "g": 4,
   "name": "Zeke Nnaji",
   "pts": 8,
   "team": "DEN"
@@ -2704,9 +2704,9 @@
   "team": "PHO"
  },
  "peavymi01": {
-  "fga": 62,
+  "fga": 65,
   "fta": 10,
-  "g": 14,
+  "g": 15,
   "name": "Micah Peavy",
   "pts": 57,
   "team": "OKC"
@@ -2752,11 +2752,11 @@
   "team": "MEM"
  },
  "plowdda01": {
-  "fga": 28,
+  "fga": 33,
   "fta": 8,
-  "g": 12,
+  "g": 13,
   "name": "Daeqwon Plowden",
-  "pts": 38,
+  "pts": 40,
   "team": "SAC"
  },
  "plumlma01": {
@@ -2784,11 +2784,11 @@
   "team": "TOR"
  },
  "poolejo01": {
-  "fga": 121,
-  "fta": 78,
-  "g": 15,
+  "fga": 129,
+  "fta": 80,
+  "g": 16,
   "name": "Jordan Poole",
-  "pts": 203,
+  "pts": 213,
   "team": "NOP"
  },
  "portecr01": {
@@ -2800,11 +2800,11 @@
   "team": "CLE"
  },
  "portemi01": {
-  "fga": 248,
+  "fga": 266,
   "fta": 90,
-  "g": 18,
+  "g": 19,
   "name": "Michael Porter Jr.",
-  "pts": 346,
+  "pts": 370,
   "team": "BRK"
  },
  "portibo01": {
@@ -2856,11 +2856,11 @@
   "team": "DET"
  },
  "pritcpa01": {
-  "fga": 225,
-  "fta": 40,
-  "g": 20,
+  "fga": 235,
+  "fta": 42,
+  "g": 21,
   "name": "Payton Pritchard",
-  "pts": 253,
+  "pts": 270,
   "team": "BOS"
  },
  "proctty01": {
@@ -2888,19 +2888,19 @@
   "team": "MIN"
  },
  "queende01": {
-  "fga": 185,
-  "fta": 87,
-  "g": 21,
+  "fga": 189,
+  "fta": 90,
+  "g": 22,
   "name": "Derik Queen",
-  "pts": 262,
+  "pts": 269,
   "team": "NOP"
  },
  "quetane01": {
-  "fga": 128,
-  "fta": 64,
-  "g": 19,
+  "fga": 136,
+  "fta": 67,
+  "g": 20,
   "name": "Neemias Queta",
-  "pts": 200,
+  "pts": 212,
   "team": "BOS"
  },
  "quickim01": {
@@ -2912,11 +2912,11 @@
   "team": "TOR"
  },
  "randlju01": {
-  "fga": 292,
-  "fta": 128,
-  "g": 19,
+  "fga": 307,
+  "fta": 134,
+  "g": 20,
   "name": "Julius Randle",
-  "pts": 422,
+  "pts": 442,
   "team": "BRK"
  },
  "reathdu01": {
@@ -2928,17 +2928,17 @@
   "team": "PHO"
  },
  "reaveau01": {
-  "fga": 217,
-  "fta": 98,
-  "g": 14,
+  "fga": 236,
+  "fta": 101,
+  "g": 15,
   "name": "Austin Reaves",
-  "pts": 344,
+  "pts": 362,
   "team": "LAL"
  },
  "reedjta01": {
   "fga": 17,
   "fta": 10,
-  "g": 12,
+  "g": 13,
   "name": "Tarris Reed Jr.",
   "pts": 25,
   "team": "SAS"
@@ -2960,11 +2960,11 @@
   "team": "NOP"
  },
  "reidna01": {
-  "fga": 315,
-  "fta": 59,
-  "g": 18,
+  "fga": 326,
+  "fta": 66,
+  "g": 19,
   "name": "Naz Reid",
-  "pts": 328,
+  "pts": 344,
   "team": "CHO"
  },
  "richaja02": {
@@ -2992,43 +2992,43 @@
   "team": "GSW"
  },
  "rileywi01": {
-  "fga": 41,
-  "fta": 11,
-  "g": 17,
+  "fga": 43,
+  "fta": 13,
+  "g": 18,
   "name": "Will Riley",
-  "pts": 50,
+  "pts": 52,
   "team": "WAS"
  },
  "risacza01": {
-  "fga": 153,
+  "fga": 159,
   "fta": 23,
-  "g": 19,
+  "g": 20,
   "name": "Zaccharie Risacher",
-  "pts": 174,
+  "pts": 177,
   "team": "DAL"
  },
  "robindu01": {
-  "fga": 140,
+  "fga": 148,
   "fta": 43,
-  "g": 12,
+  "g": 13,
   "name": "Duncan Robinson",
-  "pts": 209,
+  "pts": 215,
   "team": "DET"
  },
  "robinmi01": {
-  "fga": 49,
-  "fta": 22,
-  "g": 14,
+  "fga": 51,
+  "fta": 28,
+  "g": 15,
   "name": "Mitchell Robinson",
-  "pts": 72,
+  "pts": 77,
   "team": "BOS"
  },
  "rolliry01": {
-  "fga": 196,
+  "fga": 214,
   "fta": 32,
-  "g": 19,
+  "g": 20,
   "name": "Ryan Rollins",
-  "pts": 208,
+  "pts": 229,
   "team": "MIL"
  },
  "ruperra01": {
@@ -3040,19 +3040,19 @@
   "team": "PHI"
  },
  "sabondo01": {
-  "fga": 168,
-  "fta": 77,
-  "g": 18,
+  "fga": 172,
+  "fta": 79,
+  "g": 19,
   "name": "Domantas Sabonis",
-  "pts": 273,
+  "pts": 279,
   "team": "SAC"
  },
  "salauti01": {
-  "fga": 64,
+  "fga": 66,
   "fta": 15,
-  "g": 16,
+  "g": 17,
   "name": "Tidjane Salaün",
-  "pts": 79,
+  "pts": 81,
   "team": "CHO"
  },
  "sandeko01": {
@@ -3080,27 +3080,27 @@
   "team": "BRK"
  },
  "sarral01": {
-  "fga": 154,
+  "fga": 159,
   "fta": 38,
-  "g": 19,
+  "g": 20,
   "name": "Alex Sarr",
-  "pts": 207,
+  "pts": 216,
   "team": "WAS"
  },
  "sassema01": {
-  "fga": 54,
+  "fga": 55,
   "fta": 6,
-  "g": 12,
+  "g": 13,
   "name": "Marcus Sasser",
   "pts": 61,
   "team": "DAL"
  },
  "scheiba01": {
-  "fga": 100,
-  "fta": 10,
-  "g": 20,
+  "fga": 110,
+  "fta": 14,
+  "g": 21,
   "name": "Baylor Scheierman",
-  "pts": 113,
+  "pts": 132,
   "team": "BOS"
  },
  "schrode01": {
@@ -3120,11 +3120,11 @@
   "team": "CHI"
  },
  "sengual01": {
-  "fga": 268,
-  "fta": 111,
-  "g": 18,
+  "fga": 282,
+  "fta": 119,
+  "g": 19,
   "name": "Alperen Şengün",
-  "pts": 395,
+  "pts": 422,
   "team": "HOU"
  },
  "sensabr01": {
@@ -3136,11 +3136,11 @@
   "team": "UTA"
  },
  "sextoco01": {
-  "fga": 164,
+  "fga": 168,
   "fta": 56,
-  "g": 19,
+  "g": 20,
   "name": "Collin Sexton",
-  "pts": 201,
+  "pts": 203,
   "team": "LAL"
  },
  "shamela01": {
@@ -3160,19 +3160,19 @@
   "team": "MIN"
  },
  "sharpda01": {
-  "fga": 123,
-  "fta": 45,
-  "g": 19,
+  "fga": 132,
+  "fta": 46,
+  "g": 20,
   "name": "Day'Ron Sharpe",
-  "pts": 178,
+  "pts": 193,
   "team": "BRK"
  },
  "sharpem01": {
-  "fga": 94,
+  "fga": 97,
   "fta": 7,
-  "g": 19,
+  "g": 20,
   "name": "Emanuel Sharp",
-  "pts": 94,
+  "pts": 100,
   "team": "SAC"
  },
  "sheadja01": {
@@ -3192,11 +3192,11 @@
   "team": "IND"
  },
  "sheppre01": {
-  "fga": 140,
-  "fta": 6,
-  "g": 17,
+  "fga": 149,
+  "fta": 8,
+  "g": 18,
   "name": "Reed Sheppard",
-  "pts": 148,
+  "pts": 161,
   "team": "HOU"
  },
  "siakapa01": {
@@ -3240,11 +3240,11 @@
   "team": "MEM"
  },
  "smartma01": {
-  "fga": 82,
+  "fga": 92,
   "fta": 13,
-  "g": 14,
+  "g": 15,
   "name": "Marcus Smart",
-  "pts": 96,
+  "pts": 98,
   "team": "HOU"
  },
  "smithbr01": {
@@ -3272,11 +3272,11 @@
   "team": "CHI"
  },
  "smithja05": {
-  "fga": 229,
-  "fta": 50,
-  "g": 20,
+  "fga": 239,
+  "fta": 54,
+  "g": 21,
   "name": "Jabari Smith Jr.",
-  "pts": 309,
+  "pts": 327,
   "team": "HOU"
  },
  "smithma02": {
@@ -3288,11 +3288,11 @@
   "team": "TOR"
  },
  "smithto05": {
-  "fga": 8,
-  "fta": 11,
-  "g": 10,
+  "fga": 15,
+  "fta": 15,
+  "g": 11,
   "name": "Tolu Smith",
-  "pts": 12,
+  "pts": 22,
   "team": "DET"
  },
  "spencca01": {
@@ -3328,19 +3328,19 @@
   "team": "MEM"
  },
  "stirtbe01": {
-  "fga": 119,
+  "fga": 125,
   "fta": 16,
-  "g": 20,
+  "g": 21,
   "name": "Bennett Stirtz",
-  "pts": 162,
+  "pts": 171,
   "team": "OKC"
  },
  "strawju01": {
-  "fga": 13,
-  "fta": 7,
-  "g": 2,
+  "fga": 23,
+  "fta": 11,
+  "g": 3,
   "name": "Julian Strawther",
-  "pts": 17,
+  "pts": 33,
   "team": "DEN"
  },
  "strusma01": {
@@ -3376,11 +3376,11 @@
   "team": "HOU"
  },
  "tatumja01": {
-  "fga": 361,
-  "fta": 143,
-  "g": 18,
+  "fga": 380,
+  "fta": 153,
+  "g": 19,
   "name": "Jayson Tatum",
-  "pts": 480,
+  "pts": 502,
   "team": "BOS"
  },
  "terryda01": {
@@ -3408,19 +3408,19 @@
   "team": "CLE"
  },
  "thompam01": {
-  "fga": 217,
-  "fta": 88,
-  "g": 19,
+  "fga": 230,
+  "fta": 91,
+  "g": 20,
   "name": "Amen Thompson",
-  "pts": 316,
+  "pts": 338,
   "team": "HOU"
  },
  "thompau01": {
-  "fga": 156,
-  "fta": 36,
-  "g": 18,
+  "fga": 162,
+  "fta": 40,
+  "g": 19,
   "name": "Ausar Thompson",
-  "pts": 195,
+  "pts": 205,
   "team": "DET"
  },
  "thompkl01": {
@@ -3440,11 +3440,11 @@
   "team": "HOU"
  },
  "thybuma01": {
-  "fga": 115,
+  "fga": 123,
   "fta": 13,
-  "g": 20,
+  "g": 21,
   "name": "Matisse Thybulle",
-  "pts": 144,
+  "pts": 158,
   "team": "LAL"
  },
  "tonjejo01": {
@@ -3522,33 +3522,33 @@
  "vandeja01": {
   "fga": 17,
   "fta": 9,
-  "g": 15,
+  "g": 16,
   "name": "Jarred Vanderbilt",
   "pts": 27,
   "team": "LAL"
  },
  "vanvlfr01": {
-  "fga": 190,
-  "fta": 27,
-  "g": 17,
+  "fga": 198,
+  "fta": 29,
+  "g": 18,
   "name": "Fred VanVleet",
-  "pts": 234,
+  "pts": 243,
   "team": "HOU"
  },
  "vassede01": {
-  "fga": 188,
-  "fta": 44,
-  "g": 19,
+  "fga": 199,
+  "fta": 46,
+  "g": 20,
   "name": "Devin Vassell",
-  "pts": 216,
+  "pts": 233,
   "team": "SAS"
  },
  "vincega01": {
-  "fga": 7,
-  "fta": 0,
-  "g": 2,
+  "fga": 15,
+  "fta": 1,
+  "g": 3,
   "name": "Gabe Vincent",
-  "pts": 3,
+  "pts": 15,
   "team": "SAC"
  },
  "vucevni01": {
@@ -3616,11 +3616,11 @@
   "team": "OKC"
  },
  "walshjo01": {
-  "fga": 72,
-  "fta": 8,
-  "g": 18,
+  "fga": 79,
+  "fta": 10,
+  "g": 19,
   "name": "Jordan Walsh",
-  "pts": 74,
+  "pts": 91,
   "team": "BOS"
  },
  "walteja01": {
@@ -3632,27 +3632,27 @@
   "team": "TOR"
  },
  "wareke01": {
-  "fga": 170,
-  "fta": 39,
-  "g": 21,
+  "fga": 183,
+  "fta": 43,
+  "g": 22,
   "name": "Kel'el Ware",
-  "pts": 207,
+  "pts": 227,
   "team": "MIL"
  },
  "washipj01": {
-  "fga": 185,
+  "fga": 195,
   "fta": 53,
-  "g": 17,
+  "g": 18,
   "name": "P.J. Washington",
-  "pts": 231,
+  "pts": 242,
   "team": "DAL"
  },
  "watfotr01": {
-  "fga": 28,
-  "fta": 25,
-  "g": 8,
+  "fga": 33,
+  "fta": 29,
+  "g": 9,
   "name": "Trendon Watford",
-  "pts": 53,
+  "pts": 60,
   "team": "NOP"
  },
  "watsope01": {
@@ -3688,27 +3688,27 @@
   "team": "LAC"
  },
  "whiteco01": {
-  "fga": 145,
-  "fta": 41,
-  "g": 11,
+  "fga": 165,
+  "fta": 45,
+  "g": 12,
   "name": "Coby White",
-  "pts": 169,
+  "pts": 201,
   "team": "CHO"
  },
  "whitede01": {
-  "fga": 215,
+  "fga": 227,
   "fta": 29,
-  "g": 19,
+  "g": 20,
   "name": "Derrick White",
-  "pts": 237,
+  "pts": 249,
   "team": "BOS"
  },
  "whitmca01": {
-  "fga": 7,
-  "fta": 1,
-  "g": 2,
+  "fga": 10,
+  "fta": 7,
+  "g": 3,
   "name": "Cam Whitmore",
-  "pts": 8,
+  "pts": 18,
   "team": "DEN"
  },
  "wiggiaa01": {
@@ -3744,11 +3744,11 @@
   "team": "MIN"
  },
  "willigr01": {
-  "fga": 36,
+  "fga": 42,
   "fta": 7,
-  "g": 5,
+  "g": 6,
   "name": "Grant Williams",
-  "pts": 41,
+  "pts": 50,
   "team": "CHO"
  },
  "willija06": {
@@ -3768,11 +3768,11 @@
   "team": "OKC"
  },
  "willike04": {
-  "fga": 132,
+  "fga": 142,
   "fta": 17,
-  "g": 20,
+  "g": 21,
   "name": "Kenrich Williams",
-  "pts": 169,
+  "pts": 178,
   "team": "OKC"
  },
  "willipa01": {
@@ -3792,19 +3792,19 @@
   "team": "POR"
  },
  "willizi01": {
-  "fga": 245,
-  "fta": 132,
-  "g": 18,
+  "fga": 264,
+  "fta": 140,
+  "g": 19,
   "name": "Zion Williamson",
-  "pts": 397,
+  "pts": 431,
   "team": "NOP"
  },
  "willizi02": {
-  "fga": 99,
-  "fta": 19,
-  "g": 17,
+  "fga": 102,
+  "fta": 21,
+  "g": 18,
   "name": "Ziaire Williams",
-  "pts": 142,
+  "pts": 149,
   "team": "LAL"
  },
  "wilsoca01": {
@@ -3824,11 +3824,11 @@
   "team": "NYK"
  },
  "wolfda01": {
-  "fga": 94,
+  "fga": 96,
   "fta": 27,
-  "g": 14,
+  "g": 15,
   "name": "Danny Wolf",
-  "pts": 126,
+  "pts": 129,
   "team": "BRK"
  },
  "yangha01": {
@@ -3848,11 +3848,11 @@
   "team": "POR"
  },
  "youngtr01": {
-  "fga": 246,
-  "fta": 134,
-  "g": 20,
+  "fga": 261,
+  "fta": 139,
+  "g": 21,
   "name": "Trae Young",
-  "pts": 343,
+  "pts": 369,
   "team": "WAS"
  },
  "zikarro01": {
