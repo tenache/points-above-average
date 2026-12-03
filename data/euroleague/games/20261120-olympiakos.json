@@ -7,11 +7,6 @@
    "fga": 4,
    "fta": 1,
    "pts": 3
-  },
-  "real-madrid": {
-   "fga": -2,
-   "fta": 0,
-   "pts": -3
   }
  },
  "players": {
@@ -76,14 +71,6 @@
    "fga": 2,
    "fta": 0,
    "name": "Eli John Ndiaye",
-   "pts": 3,
-   "team": "real-madrid"
-  },
-  "eli-ndiaye-1": {
-   "att": 2.0,
-   "fga": 2,
-   "fta": 0,
-   "name": "Eli Ndiaye",
    "pts": 3,
    "team": "real-madrid"
   },

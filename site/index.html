@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Points Above Average</title>
-<meta name="description" content="NBA players' points per attempt compared with the league average, updated every morning.">
+<meta name="description" content="NBA and EuroLeague players' points per attempt compared with the league average, updated every morning.">
 <style>
 :root {
   color-scheme: light;
@@ -297,7 +297,9 @@ const cls = (v) => (v > 0 ? "pos" : v < 0 ? "neg" : "");
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const playerLink = (r) => `<a href="${playerUrl(r.id)}" target="_blank" rel="noopener">${esc(r.name || r.id)}</a><span class="team">${esc(r.team)}</span>`;
 const norm = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-const matches = (r, q) => !q || norm(r.name || r.id).includes(q) || norm(r.team) === q;
+// A team is found by its code (NBA) or, in the EuroLeague's longer names, by a word's start ("madrid", "fener").
+const teamMatch = (team, q) => norm(team) === q || (EURO && q.length >= 3 && norm(team).split(/\s+/).some((w) => w.startsWith(q)));
+const matches = (r, q) => !q || norm(r.name || r.id).includes(q) || teamMatch(r.team, q);
 
 function sortable(tableId, columns, getRows, opts) {
   // A table whose headers sort it; opts: {key, dir, page, step, more, rankLabel, onSort, onRender}.
@@ -381,6 +383,7 @@ function setupTabs() {
     closeTip();
     if (name === "scatter") drawScatter();
     try { history.replaceState(null, "", "#" + name); } catch (e) { /* file:// or sandbox */ }
+    leagueLinks();
   }
   tabs.forEach((t, i) => {
     t.addEventListener("click", () => show(t.dataset.tab));
@@ -474,7 +477,7 @@ function renderGames(d) {
   const search = $("games-search");
   const rows = ranked(seasonGames(d), "paa1", fmt.signed1);
   // A team code finds that team's games on both sides: its players' lines and its opponents'.
-  const found = (r, q) => matches(r, q) || norm(r.opp) === q;
+  const found = (r, q) => matches(r, q) || (!!q && teamMatch(r.opp, q));
   const state = sortable("games-table", [
     { label: "Player", left: true, cell: (r) => `${playerLink(r)}<span class="team opp">vs ${esc(r.opp)}</span>`, sort: "name" },
     { label: "PAA", sort: "paa1", cell: (r) => `<span class="${cls(r.paa)}">${fmt.signed1(r.paa)}</span>`, title: "Points above average in the game" },
@@ -699,18 +702,22 @@ function drawScatter() {
   if (pickedDot()) showTip(pickedDot());
 }
 
+// Switching league keeps the open tab (also when opened in a new tab: the links carry it).
+function leagueLinks() {
+  document.querySelectorAll(".league a").forEach((a) => { a.href = a.getAttribute("href").split("#")[0] + location.hash; });
+}
+
 // Everything that differs between the leagues outside the numbers themselves.
 function setupLeague() {
   document.querySelectorAll(".league a").forEach((a) => {
     if ((a.dataset.league === "euroleague") === EURO) a.setAttribute("aria-current", "page");
-    // Switching league keeps the open tab.
-    a.addEventListener("click", () => { a.href = a.getAttribute("href").split("#")[0] + location.hash; });
   });
+  window.addEventListener("hashchange", leagueLinks);
   if (!EURO) return;
   document.title = "Points Above Average · EuroLeague";
   document.querySelectorAll(".league-name").forEach((x) => { x.textContent = "EuroLeague"; });
   $("tab-night").textContent = "Latest games";
-  $("attempt-line").textContent = "An attempt is a shot, or about 0.44 of a free throw (an estimate: see How it works).";
+  $("attempt-line").textContent = "An attempt is a shot, or a trip to the free-throw line, estimated as 0.44 attempts per free throw (see How it works).";
   $("about-attempt").innerHTML = "<b>An attempt</b>, in the EuroLeague, is estimated: field-goal attempts + 0.44 × free-throw attempts. Basketball-Reference has no EuroLeague play-by-play, so trips to the line can't be counted; 0.44 is its own estimate of trips per free throw, from the mix of two-shot trips, and-ones and three-shot trips. Technical free throws can't be told apart, so they count as the shooter's own. Turnovers don't count. The NBA page counts every trip from the play-by-play, so the two leagues' numbers are close but not measured the same way.";
   $("source-kind").textContent = "box scores";
 }

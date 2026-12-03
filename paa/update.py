@@ -11,6 +11,8 @@ import os
 from datetime import datetime, timezone
 from pathlib import Path
 
+import requests
+
 from . import euroleague, fetch, parse, stats
 
 SEASON_END_YEAR = 2027
@@ -217,13 +219,22 @@ def reparse_euroleague(cache_dir, log=print):
     return failed
 
 
+def write_empty(name, log=print):
+    """A league with no games yet this season (the EuroLeague starts weeks before the NBA):
+    its page says "no games yet" instead of failing to load."""
+    SITE.mkdir(exist_ok=True)
+    write_json(SITE / name, {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                             "season": SEASON_LABEL, "games": 0, "league_ppa": None})
+    log(f"no games yet: wrote an empty site/{name}")
+
+
 def build_euroleague(log=print):
-    """site/euroleague.json, or nothing when no EuroLeague game is saved yet (the NBA page
-    is still published). Teams are saved by their Basketball-Reference slug and shown by name."""
+    """site/euroleague.json. Teams are saved by their Basketball-Reference slug and shown by name.
+    Returns None, after writing an empty file, when no EuroLeague game is saved this season."""
     games = [json.loads(p.read_text(encoding="utf-8"))
              for p in sorted(euro_dir().glob("*.json")) if euro_season(p.stem)]
     if not games:
-        log("no EuroLeague games in data/: site/euroleague.json not built")
+        write_empty("euroleague.json", log)
         return None
     names = {slug: name for g in games for slug, name in g["teams"].items()}
     league, season_rows = stats.season(games, min_pts=EURO_MIN_PTS_PER_TEAM_GAME)
@@ -273,14 +284,50 @@ def main():
         failed += reparse(args.cache)
         failed += reparse_euroleague(args.cache)
     if not args.no_fetch:
-        failed += fetch_new(fetcher, args.max_games)
-        failed += fetch_euroleague(fetcher, args.max_games)
+        failed += fetch_both(fetcher, args.max_games)
     if fetcher.requests_made:
         print(f"{fetcher.requests_made} requests to Basketball-Reference")
-    build()
-    build_euroleague()
+    build_both()
     if failed:
         raise SystemExit(f"{len(failed)} games failed and will be tried again next run: {failed}")
+
+
+def site_refused(error):
+    """Basketball-Reference refusing, rate limiting or not answering: stop asking it anything,
+    for either league. A missing page (404) or a layout change is one league's problem."""
+    if isinstance(error, requests.RequestException):
+        response = getattr(error, "response", None)
+        return response is None or response.status_code != 404
+    return "(429)" in str(error)
+
+
+def fetch_both(fetcher, max_games, log=print):
+    """Each league's fetch on its own: one failing (a layout change, the NBA's pages not up yet
+    when the EuroLeague has started) doesn't stop the other. The failures fail the run at the end."""
+    failed = []
+    for name, fetch_league in (("NBA", fetch_new), ("EuroLeague", fetch_euroleague)):
+        try:
+            failed += fetch_league(fetcher, max_games, log=log)
+        except Exception as error:  # noqa: BLE001 - the other league still runs, the run still fails
+            if site_refused(error):
+                raise
+            log(f"{name}: {error}")
+            failed.append(f"{name}: {error}")
+    return failed
+
+
+def build_both(log=print):
+    """Both leagues' page data. A league with no games this season gets an empty file; with
+    neither, there's nothing to publish. Any other error fails the build, so the page that's
+    live stays up for both leagues until it's fixed."""
+    try:
+        nba = build(log=log)
+    except SystemExit:  # no NBA games this season (yet)
+        write_empty("data.json", log)
+        nba = None
+    euro = build_euroleague(log=log)
+    if nba is None and euro is None:
+        raise SystemExit("no games in data/ for either league: nothing to publish")
 
 
 if __name__ == "__main__":
