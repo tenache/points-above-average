@@ -296,3 +296,13 @@ def test_the_fetcher_says_rate_limited(tmp_path):
 
     with pytest.raises(fetch.RateLimited):
         fetch.Fetcher(session=Session(), delay=0).get("/x")
+
+
+def test_a_missing_nba_page_doesnt_stop_the_euroleague(data, monkeypatch):
+    # Before the NBA season its totals page may not be up yet (404): the EuroLeague still runs.
+    pages = both_pages()
+    pages[fetch.totals_path(update.SEASON_END_YEAR)] = 404
+    with pytest.raises(SystemExit, match="NBA: 404"):
+        run_main(monkeypatch, FakeFetcher(pages))
+    assert (data / "euroleague" / "games" / f"{GID}.json").exists()
+    assert site(data, "euroleague.json")["games"] == 1
