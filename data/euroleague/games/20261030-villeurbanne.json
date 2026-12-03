@@ -1,0 +1,180 @@
+{
+ "away": "vitoria",
+ "home": "villeurbanne",
+ "id": "20261030-villeurbanne",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "A.J. Lawson",
+   "pts": 7,
+   "team": "vitoria"
+  },
+  "bodian-massa-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Bodian Massa",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Both Gach",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "clement-frisch-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Clement Frisch",
+   "pts": 7,
+   "team": "vitoria"
+  },
+  "damion-baugh-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Damion Baugh",
+   "pts": 2,
+   "team": "vitoria"
+  },
+  "david-lighty-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "dj-stewart-jr-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "D.J. Stewart Jr.",
+   "pts": 5,
+   "team": "vitoria"
+  },
+  "hugo-besson-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Hugo Besson",
+   "pts": 10,
+   "team": "villeurbanne"
+  },
+  "jae-crowder-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Jae Crowder",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "joel-bolomboy-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Joel Bolomboy",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "kenneth-faried-1": {
+   "att": 11.4,
+   "fga": 7,
+   "fta": 10,
+   "name": "Kenneth Faried",
+   "pts": 17,
+   "team": "vitoria"
+  },
+  "kobi-simmons-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Kobi Simmons",
+   "pts": 12,
+   "team": "vitoria"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "marcio-santos-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Marcio Santos",
+   "pts": 13,
+   "team": "vitoria"
+  },
+  "matteo-spagnolo-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Matteo Spagnolo",
+   "pts": 7,
+   "team": "vitoria"
+  },
+  "nate-sestina-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Nate Sestina",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "patty-mills-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Patty Mills",
+   "pts": 20,
+   "team": "villeurbanne"
+  },
+  "stefan-joksimovic-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Stefan Joksimovic",
+   "pts": 9,
+   "team": "vitoria"
+  },
+  "tremont-waters-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Tremont Waters",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "tyty-washington-jr-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Tyty Washington Jr.",
+   "pts": 21,
+   "team": "villeurbanne"
+  },
+  "yves-pons-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Yves Pons",
+   "pts": 4,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "villeurbanne": "ASVEL",
+  "vitoria": "Baskonia"
+ }
+}

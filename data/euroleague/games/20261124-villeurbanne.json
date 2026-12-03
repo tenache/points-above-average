@@ -1,0 +1,180 @@
+{
+ "away": "milano",
+ "home": "villeurbanne",
+ "id": "20261124-villeurbanne",
+ "missing": {},
+ "players": {
+  "bodian-massa-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Bodian Massa",
+   "pts": 4,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 11.08,
+   "fga": 8,
+   "fta": 7,
+   "name": "Both Gach",
+   "pts": 14,
+   "team": "villeurbanne"
+  },
+  "darius-thompson-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Darius Thompson",
+   "pts": 9,
+   "team": "milano"
+  },
+  "devon-hall-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Devon Hall",
+   "pts": 5,
+   "team": "milano"
+  },
+  "garrison-mathews-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Garrison Mathews",
+   "pts": 3,
+   "team": "milano"
+  },
+  "giampaolo-ricci-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Giampaolo Ricci",
+   "pts": 8,
+   "team": "milano"
+  },
+  "hugo-besson-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Hugo Besson",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "jae-crowder-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Jae Crowder",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "jason-burnell-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Jason Burnell",
+   "pts": 7,
+   "team": "milano"
+  },
+  "joel-bolomboy-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Joel Bolomboy",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 7.2,
+   "fga": 5,
+   "fta": 5,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 8,
+   "team": "villeurbanne"
+  },
+  "marko-guduric-1": {
+   "att": 10.08,
+   "fga": 7,
+   "fta": 7,
+   "name": "Marko Gudurić",
+   "pts": 12,
+   "team": "milano"
+  },
+  "mathis-dossou-yovo-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Mathis Dossou-Yovo",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "moses-wright-1": {
+   "att": 19.32,
+   "fga": 18,
+   "fta": 3,
+   "name": "Moses Wright",
+   "pts": 29,
+   "team": "milano"
+  },
+  "nate-sestina-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Nate Sestina",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "ousmane-diop-1": {
+   "att": 2.44,
+   "fga": 2,
+   "fta": 1,
+   "name": "Ousmane Diop",
+   "pts": 5,
+   "team": "milano"
+  },
+  "patty-mills-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Patty Mills",
+   "pts": 11,
+   "team": "villeurbanne"
+  },
+  "rj-cole-1": {
+   "att": 10.52,
+   "fga": 7,
+   "fta": 8,
+   "name": "R.J. Cole",
+   "pts": 17,
+   "team": "milano"
+  },
+  "stefano-tonut-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Stefano Tonut",
+   "pts": 0,
+   "team": "milano"
+  },
+  "tremont-waters-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Tremont Waters",
+   "pts": 4,
+   "team": "villeurbanne"
+  },
+  "tyty-washington-jr-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Tyty Washington Jr.",
+   "pts": 19,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "milano": "Milano",
+  "villeurbanne": "ASVEL"
+ }
+}

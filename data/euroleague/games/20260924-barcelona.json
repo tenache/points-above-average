@@ -1,0 +1,178 @@
+{
+ "away": "anadolu-efes",
+ "home": "barcelona",
+ "id": "20260924-barcelona",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 7,
+   "fta": 9,
+   "pts": 17
+  }
+ },
+ "players": {
+  "bruno-fernando-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Bruno Fernando",
+   "pts": 6,
+   "team": "anadolu-efes"
+  },
+  "collin-malcolm-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Collin Malcolm",
+   "pts": 5,
+   "team": "anadolu-efes"
+  },
+  "dario-brizuela-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Darío Brizuela",
+   "pts": 20,
+   "team": "barcelona"
+  },
+  "ercan-osmani-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Ercan Osmani",
+   "pts": 6,
+   "team": "anadolu-efes"
+  },
+  "fatts-russell-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Fatts Russell",
+   "pts": 3,
+   "team": "anadolu-efes"
+  },
+  "joel-parra-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Joel Parra",
+   "pts": 5,
+   "team": "barcelona"
+  },
+  "jordan-loyd-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Jordan Loyd",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "justin-minaya-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Justin Minaya",
+   "pts": 3,
+   "team": "barcelona"
+  },
+  "justin-robinson-3": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Justin Robinson",
+   "pts": 10,
+   "team": "barcelona"
+  },
+  "kai-jones-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "kevin-punter-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Kevin Punter",
+   "pts": 19,
+   "team": "barcelona"
+  },
+  "matthew-strazel-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Matthew Strazel",
+   "pts": 12,
+   "team": "anadolu-efes"
+  },
+  "mike-james-1": {
+   "att": 16.52,
+   "fga": 13,
+   "fta": 8,
+   "name": "Mike James",
+   "pts": 22,
+   "team": "anadolu-efes"
+  },
+  "olek-balcerowski-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Olek Balcerowski",
+   "pts": 10,
+   "team": "barcelona"
+  },
+  "olivier-nkamhoua-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Olivier Nkamhoua",
+   "pts": 2,
+   "team": "barcelona"
+  },
+  "pj-dozier-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "PJ Dozier",
+   "pts": 3,
+   "team": "anadolu-efes"
+  },
+  "santiago-yusta-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Santiago Yusta",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "stanley-umude-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Stanley Umude",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "tyrese-martin-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 3,
+   "team": "barcelona"
+  },
+  "umoja-gibson-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Umoja Gibson",
+   "pts": 10,
+   "team": "barcelona"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "barcelona": "Barcelona"
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "away": "zalgiris",
+ "home": "virtus-bologna",
+ "id": "20261028-virtus-bologna",
+ "missing": {},
+ "players": {
+  "aliou-diarra-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Aliou Diarra",
+   "pts": 13,
+   "team": "virtus-bologna"
+  },
+  "arnas-butkevicius-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Arnas Butkevicius",
+   "pts": 5,
+   "team": "zalgiris"
+  },
+  "azuolas-tubelis-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Azuolas Tubelis",
+   "pts": 9,
+   "team": "zalgiris"
+  },
+  "bobi-klintman-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Bobi Klintman",
+   "pts": 2,
+   "team": "virtus-bologna"
+  },
+  "carsen-edwards-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Carsen Edwards",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "daniel-hackett-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Daniel Hackett",
+   "pts": 2,
+   "team": "virtus-bologna"
+  },
+  "derrick-alston-jr-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Derrick Alston Jr",
+   "pts": 18,
+   "team": "virtus-bologna"
+  },
+  "dustin-sleva-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Dustin Sleva",
+   "pts": 13,
+   "team": "zalgiris"
+  },
+  "edgaras-ulanovas-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Edgaras Ulanovas",
+   "pts": 3,
+   "team": "zalgiris"
+  },
+  "francesco-ferrari-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Francesco Ferrari",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "jonas-valanciunas-1": {
+   "att": 16.64,
+   "fga": 14,
+   "fta": 6,
+   "name": "Jonas Valančiūnas",
+   "pts": 17,
+   "team": "zalgiris"
+  },
+  "kaodirichi-akobundu-ehiogu-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Kaodirichi Akobundu-Ehiogu",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "keenan-evans-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Keenan Evans",
+   "pts": 4,
+   "team": "zalgiris"
+  },
+  "kessler-edwards-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Kessler Edwards",
+   "pts": 8,
+   "team": "virtus-bologna"
+  },
+  "kevin-kokila-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Kevin Kokila",
+   "pts": 2,
+   "team": "virtus-bologna"
+  },
+  "maodo-lo-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Maodo Lô",
+   "pts": 3,
+   "team": "zalgiris"
+  },
+  "marcus-carr-1": {
+   "att": 14.0,
+   "fga": 14,
+   "fta": 0,
+   "name": "Marcus Carr",
+   "pts": 9,
+   "team": "virtus-bologna"
+  },
+  "marius-grigonis-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Marius Grigonis",
+   "pts": 12,
+   "team": "zalgiris"
+  },
+  "mouhamet-diouf-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Mouhamet Diouf",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "rasheed-bello-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Rasheed Bello",
+   "pts": 4,
+   "team": "virtus-bologna"
+  },
+  "saben-lee-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Saben Lee",
+   "pts": 5,
+   "team": "zalgiris"
+  },
+  "sterling-brown-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Sterling Brown",
+   "pts": 14,
+   "team": "zalgiris"
+  },
+  "trent-frazier-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Trent Frazier",
+   "pts": 14,
+   "team": "virtus-bologna"
+  },
+  "wendell-moore-jr-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Wendell Moore Jr",
+   "pts": 2,
+   "team": "virtus-bologna"
+  }
+ },
+ "teams": {
+  "virtus-bologna": "Virtus",
+  "zalgiris": "Žalgiris"
+ }
+}

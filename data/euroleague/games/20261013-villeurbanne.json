@@ -1,0 +1,196 @@
+{
+ "away": "red-star",
+ "home": "villeurbanne",
+ "id": "20261013-villeurbanne",
+ "missing": {},
+ "players": {
+  "bodian-massa-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Bodian Massa",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Both Gach",
+   "pts": 19,
+   "team": "villeurbanne"
+  },
+  "chima-moneke-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Chima Moneke",
+   "pts": 18,
+   "team": "red-star"
+  },
+  "chris-jones-2": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Chris Jones",
+   "pts": 8,
+   "team": "red-star"
+  },
+  "david-kramer-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "David Krämer",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "david-lighty-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "David Lighty",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "dejan-davidovac-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Dejan Davidovac",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "hugo-besson-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Hugo Besson",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "jae-crowder-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Jae Crowder",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "jared-butler-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Jared Butler",
+   "pts": 0,
+   "team": "red-star"
+  },
+  "joel-bolomboy-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Joel Bolomboy",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "jordan-nwora-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Jordan Nwora",
+   "pts": 17,
+   "team": "red-star"
+  },
+  "nate-sestina-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Nate Sestina",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "nick-weiler-babb-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 0,
+   "team": "red-star"
+  },
+  "nikola-djurisic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Nikola Djurisic",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "ognjen-dobric-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Ognjen Dobrić",
+   "pts": 9,
+   "team": "red-star"
+  },
+  "patrick-baldwin-jr-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Patrick Baldwin Jr.",
+   "pts": 9,
+   "team": "red-star"
+  },
+  "patty-mills-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Patty Mills",
+   "pts": 11,
+   "team": "villeurbanne"
+  },
+  "semi-ojeleye-1": {
+   "att": 10.4,
+   "fga": 6,
+   "fta": 10,
+   "name": "Semi Ojeleye",
+   "pts": 15,
+   "team": "red-star"
+  },
+  "tremont-waters-1": {
+   "att": 15.0,
+   "fga": 15,
+   "fta": 0,
+   "name": "Tremont Waters",
+   "pts": 15,
+   "team": "villeurbanne"
+  },
+  "tyson-carter-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Tyson Carter",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "tyty-washington-jr-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Tyty Washington Jr.",
+   "pts": 7,
+   "team": "villeurbanne"
+  },
+  "yves-pons-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Yves Pons",
+   "pts": 6,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "red-star": "Red Star",
+  "villeurbanne": "ASVEL"
+ }
+}

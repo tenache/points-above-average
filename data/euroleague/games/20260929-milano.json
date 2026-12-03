@@ -1,0 +1,188 @@
+{
+ "away": "virtus-bologna",
+ "home": "milano",
+ "id": "20260929-milano",
+ "missing": {},
+ "players": {
+  "alec-peters-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Alec Peters",
+   "pts": 7,
+   "team": "milano"
+  },
+  "aliou-diarra-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Aliou Diarra",
+   "pts": 15,
+   "team": "virtus-bologna"
+  },
+  "bobi-klintman-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Bobi Klintman",
+   "pts": 7,
+   "team": "virtus-bologna"
+  },
+  "daniel-hackett-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Daniel Hackett",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "darius-thompson-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Darius Thompson",
+   "pts": 12,
+   "team": "milano"
+  },
+  "derrick-alston-jr-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Derrick Alston Jr",
+   "pts": 10,
+   "team": "virtus-bologna"
+  },
+  "devin-booker-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Devin Booker",
+   "pts": 3,
+   "team": "milano"
+  },
+  "devon-hall-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Devon Hall",
+   "pts": 12,
+   "team": "milano"
+  },
+  "francesco-ferrari-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Francesco Ferrari",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "garrison-mathews-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Garrison Mathews",
+   "pts": 6,
+   "team": "milano"
+  },
+  "jason-burnell-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Jason Burnell",
+   "pts": 6,
+   "team": "milano"
+  },
+  "kessler-edwards-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Kessler Edwards",
+   "pts": 6,
+   "team": "virtus-bologna"
+  },
+  "leandro-bolmaro-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Leandro Bolmaro",
+   "pts": 5,
+   "team": "milano"
+  },
+  "marcus-carr-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Marcus Carr",
+   "pts": 10,
+   "team": "virtus-bologna"
+  },
+  "marko-guduric-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Marko Gudurić",
+   "pts": 14,
+   "team": "milano"
+  },
+  "moses-wright-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Moses Wright",
+   "pts": 11,
+   "team": "milano"
+  },
+  "mouhamet-diouf-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Mouhamet Diouf",
+   "pts": 4,
+   "team": "virtus-bologna"
+  },
+  "rasheed-bello-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Rasheed Bello",
+   "pts": 8,
+   "team": "virtus-bologna"
+  },
+  "rj-cole-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "R.J. Cole",
+   "pts": 11,
+   "team": "milano"
+  },
+  "tommaso-baldasso-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Tommaso Baldasso",
+   "pts": 6,
+   "team": "virtus-bologna"
+  },
+  "trent-frazier-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Trent Frazier",
+   "pts": 7,
+   "team": "virtus-bologna"
+  },
+  "wendell-moore-jr-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Wendell Moore Jr",
+   "pts": 12,
+   "team": "virtus-bologna"
+  }
+ },
+ "teams": {
+  "milano": "Milano",
+  "virtus-bologna": "Virtus"
+ }
+}

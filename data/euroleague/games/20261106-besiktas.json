@@ -1,0 +1,188 @@
+{
+ "away": "zalgiris",
+ "home": "besiktas",
+ "id": "20261106-besiktas",
+ "missing": {},
+ "players": {
+  "ante-zizic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Ante Zizic",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "anthony-brown-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Anthony Brown",
+   "pts": 10,
+   "team": "besiktas"
+  },
+  "arnas-butkevicius-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Arnas Butkevicius",
+   "pts": 3,
+   "team": "zalgiris"
+  },
+  "azuolas-tubelis-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Azuolas Tubelis",
+   "pts": 14,
+   "team": "zalgiris"
+  },
+  "carsen-edwards-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Carsen Edwards",
+   "pts": 11,
+   "team": "zalgiris"
+  },
+  "conor-morgan-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Conor Morgan",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "david-dejulius-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "David DeJulius",
+   "pts": 5,
+   "team": "besiktas"
+  },
+  "devon-dotson-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Devon Dotson",
+   "pts": 8,
+   "team": "besiktas"
+  },
+  "dustin-sleva-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Dustin Sleva",
+   "pts": 5,
+   "team": "zalgiris"
+  },
+  "edgaras-ulanovas-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Edgaras Ulanovas",
+   "pts": 2,
+   "team": "zalgiris"
+  },
+  "eugene-omoruyi-1": {
+   "att": 14.52,
+   "fga": 11,
+   "fta": 8,
+   "name": "Eugene Omoruyi",
+   "pts": 17,
+   "team": "besiktas"
+  },
+  "james-birsen-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "James Birsen",
+   "pts": 2,
+   "team": "besiktas"
+  },
+  "jaylen-nowell-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Jaylen Nowell",
+   "pts": 4,
+   "team": "besiktas"
+  },
+  "jonas-valanciunas-1": {
+   "att": 12.08,
+   "fga": 9,
+   "fta": 7,
+   "name": "Jonas Valančiūnas",
+   "pts": 12,
+   "team": "zalgiris"
+  },
+  "kaodirichi-akobundu-ehiogu-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Kaodirichi Akobundu-Ehiogu",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "keenan-evans-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Keenan Evans",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "lonnie-walker-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Lonnie Walker",
+   "pts": 7,
+   "team": "besiktas"
+  },
+  "marius-grigonis-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Marius Grigonis",
+   "pts": 13,
+   "team": "zalgiris"
+  },
+  "saben-lee-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Saben Lee",
+   "pts": 10,
+   "team": "zalgiris"
+  },
+  "scottie-wilbekin-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Scottie Wilbekin",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "sterling-brown-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Sterling Brown",
+   "pts": 7,
+   "team": "zalgiris"
+  },
+  "wenyen-gabriel-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Wenyen Gabriel",
+   "pts": 14,
+   "team": "besiktas"
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "zalgiris": "Žalgiris"
+ }
+}

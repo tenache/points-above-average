@@ -1,0 +1,204 @@
+{
+ "away": "panathinaikos",
+ "home": "partizan",
+ "id": "20261013-partizan",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 4,
+   "team": "partizan"
+  },
+  "arijan-lakic-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 3,
+   "team": "partizan"
+  },
+  "bandja-sy-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Bandja Sy",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "brancou-badio-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Brancou Badio",
+   "pts": 9,
+   "team": "panathinaikos"
+  },
+  "carlik-jones-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Carlik Jones",
+   "pts": 8,
+   "team": "partizan"
+  },
+  "eleftherios-mantzoukas-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Eleftherios Mantzoukas",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "ethan-thompson-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Ethan Thompson",
+   "pts": 3,
+   "team": "partizan"
+  },
+  "guerschon-yabusele-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Guerschon Yabusele",
+   "pts": 7,
+   "team": "panathinaikos"
+  },
+  "jerian-grant-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Jerian Grant",
+   "pts": 5,
+   "team": "panathinaikos"
+  },
+  "joffrey-lauvergne-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Joffrey Lauvergne",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "juan-hernangomez-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Juancho Hernangómez",
+   "pts": 10,
+   "team": "panathinaikos"
+  },
+  "kevarrius-hayes-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Kevarrius Hayes",
+   "pts": 10,
+   "team": "partizan"
+  },
+  "konstantinos-mitoglou-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Dinos Mitoglou",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "kyle-allman-jr-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Kyle Allman Jr.",
+   "pts": 3,
+   "team": "partizan"
+  },
+  "lamar-stevens-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Lamar Stevens",
+   "pts": 8,
+   "team": "partizan"
+  },
+  "luca-vildoza-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Luca Vildoza",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "mathias-lessort-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Mathias Lessort",
+   "pts": 4,
+   "team": "panathinaikos"
+  },
+  "moustapha-fall-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Moustapha Fall",
+   "pts": 6,
+   "team": "panathinaikos"
+  },
+  "nigel-hayes-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Nigel Hayes",
+   "pts": 14,
+   "team": "panathinaikos"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Nikola Tanaskovic",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "nikos-rogavopoulos-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Nikos Rogkavopoulos",
+   "pts": 3,
+   "team": "panathinaikos"
+  },
+  "panagiotis-kalaitzakis-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Panagiotis Kalaitzakis",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "sylvain-francisco-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Sylvain Francisco",
+   "pts": 8,
+   "team": "panathinaikos"
+  },
+  "tonye-jekiri-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Tonye Jekiri",
+   "pts": 9,
+   "team": "partizan"
+  }
+ },
+ "teams": {
+  "panathinaikos": "Panathinaikos",
+  "partizan": "Partizan"
+ }
+}

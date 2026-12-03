@@ -1,0 +1,188 @@
+{
+ "away": "besiktas",
+ "home": "maccabi-tel-aviv",
+ "id": "20260930-maccabi-tel-aviv",
+ "missing": {},
+ "players": {
+  "ante-zizic-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Ante Zizic",
+   "pts": 9,
+   "team": "besiktas"
+  },
+  "anthony-brown-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Anthony Brown",
+   "pts": 20,
+   "team": "besiktas"
+  },
+  "berk-ugurlu-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Berk Ugurlu",
+   "pts": 2,
+   "team": "besiktas"
+  },
+  "bonzie-colson-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Bonzie Colson",
+   "pts": 17,
+   "team": "maccabi-tel-aviv"
+  },
+  "conor-morgan-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Conor Morgan",
+   "pts": 13,
+   "team": "besiktas"
+  },
+  "daniel-theis-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Daniel Theis",
+   "pts": 9,
+   "team": "maccabi-tel-aviv"
+  },
+  "devon-dotson-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Devon Dotson",
+   "pts": 17,
+   "team": "besiktas"
+  },
+  "eugene-omoruyi-1": {
+   "att": 11.64,
+   "fga": 9,
+   "fta": 6,
+   "name": "Eugene Omoruyi",
+   "pts": 11,
+   "team": "besiktas"
+  },
+  "furkan-korkmaz-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Furkan Korkmaz",
+   "pts": 11,
+   "team": "besiktas"
+  },
+  "gabriel-lundberg-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Gabriel Lundberg",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "james-birsen-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "James Birsen",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "jaylen-hoard-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Jaylen Hoard",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "jaylen-nowell-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Jaylen Nowell",
+   "pts": 6,
+   "team": "besiktas"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Jimmy Clark III",
+   "pts": 15,
+   "team": "maccabi-tel-aviv"
+  },
+  "keaton-wallace-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Keaton Wallace",
+   "pts": 9,
+   "team": "maccabi-tel-aviv"
+  },
+  "oshea-brissett-1": {
+   "att": 5.08,
+   "fga": 2,
+   "fta": 7,
+   "name": "Oshea Brissett",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "roman-sorkin-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Roman Sorkin",
+   "pts": 9,
+   "team": "maccabi-tel-aviv"
+  },
+  "scottie-wilbekin-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Scottie Wilbekin",
+   "pts": 20,
+   "team": "besiktas"
+  },
+  "tj-leaf-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "T.J. Leaf",
+   "pts": 4,
+   "team": "maccabi-tel-aviv"
+  },
+  "wenyen-gabriel-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Wenyen Gabriel",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "will-rayman-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Will Rayman",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "yam-madar-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Yam Madar",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "maccabi-tel-aviv": "Maccabi"
+ }
+}

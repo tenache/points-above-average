@@ -1,0 +1,188 @@
+{
+ "away": "maccabi-tel-aviv",
+ "home": "bayern-muenchen",
+ "id": "20261124-bayern-muenchen",
+ "missing": {},
+ "players": {
+  "andreas-obst-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Andreas Obst",
+   "pts": 12,
+   "team": "bayern-muenchen"
+  },
+  "armando-bacot-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Armando Bacot",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "austin-wiley-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Austin Wiley",
+   "pts": 1,
+   "team": "bayern-muenchen"
+  },
+  "bonzie-colson-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Bonzie Colson",
+   "pts": 7,
+   "team": "maccabi-tel-aviv"
+  },
+  "daniel-theis-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Daniel Theis",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "duane-washington-jr-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Duane Washington Jr.",
+   "pts": 13,
+   "team": "bayern-muenchen"
+  },
+  "gur-lavy-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Gur Lavy",
+   "pts": 4,
+   "team": "maccabi-tel-aviv"
+  },
+  "jaylen-hoard-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Jaylen Hoard",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Jimmy Clark III",
+   "pts": 13,
+   "team": "maccabi-tel-aviv"
+  },
+  "johannes-thiemann-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Johannes Thiemann",
+   "pts": 7,
+   "team": "bayern-muenchen"
+  },
+  "johannes-voigtmann-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Johannes Voigtmann",
+   "pts": 8,
+   "team": "bayern-muenchen"
+  },
+  "justinian-jessup-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Justinian Jessup",
+   "pts": 10,
+   "team": "bayern-muenchen"
+  },
+  "kamar-baldwin-1": {
+   "att": 13.0,
+   "fga": 13,
+   "fta": 0,
+   "name": "Kamar Baldwin",
+   "pts": 10,
+   "team": "maccabi-tel-aviv"
+  },
+  "keaton-wallace-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Keaton Wallace",
+   "pts": 12,
+   "team": "maccabi-tel-aviv"
+  },
+  "marjon-beauchamp-1": {
+   "att": 11.44,
+   "fga": 11,
+   "fta": 1,
+   "name": "MarJon Beauchamp",
+   "pts": 13,
+   "team": "bayern-muenchen"
+  },
+  "miles-norris-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Miles Norris",
+   "pts": 5,
+   "team": "bayern-muenchen"
+  },
+  "oscar-da-silva-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Oscar Da Silva",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "oshea-brissett-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Oshea Brissett",
+   "pts": 5,
+   "team": "maccabi-tel-aviv"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Rokas Jokubaitis",
+   "pts": 8,
+   "team": "bayern-muenchen"
+  },
+  "roman-sorkin-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Roman Sorkin",
+   "pts": 17,
+   "team": "maccabi-tel-aviv"
+  },
+  "tobias-brahe-jensen-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Tobias Jensen",
+   "pts": 0,
+   "team": "bayern-muenchen"
+  },
+  "yam-madar-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Yam Madar",
+   "pts": 13,
+   "team": "maccabi-tel-aviv"
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "maccabi-tel-aviv": "Maccabi"
+ }
+}

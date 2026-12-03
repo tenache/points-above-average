@@ -1,0 +1,180 @@
+{
+ "away": "paris-basket",
+ "home": "besiktas",
+ "id": "20261124-besiktas",
+ "missing": {},
+ "players": {
+  "alize-johnson-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Alize Johnson",
+   "pts": 12,
+   "team": "paris-basket"
+  },
+  "allan-dokossi-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Allan Dokossi",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "ante-zizic-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Ante Zizic",
+   "pts": 11,
+   "team": "besiktas"
+  },
+  "anthony-brown-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Anthony Brown",
+   "pts": 9,
+   "team": "besiktas"
+  },
+  "conor-morgan-1": {
+   "att": 2.76,
+   "fga": 1,
+   "fta": 4,
+   "name": "Conor Morgan",
+   "pts": 3,
+   "team": "besiktas"
+  },
+  "daquan-jeffries-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "DaQuan Jeffries",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "david-dejulius-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "David DeJulius",
+   "pts": 8,
+   "team": "besiktas"
+  },
+  "devon-dotson-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Devon Dotson",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "frank-ntilikina-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Frank Ntilikina",
+   "pts": 12,
+   "team": "paris-basket"
+  },
+  "furkan-korkmaz-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Furkan Korkmaz",
+   "pts": 7,
+   "team": "besiktas"
+  },
+  "james-birsen-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "James Birsen",
+   "pts": 2,
+   "team": "besiktas"
+  },
+  "jared-rhoden-1": {
+   "att": 18.88,
+   "fga": 18,
+   "fta": 2,
+   "name": "Jared Rhoden",
+   "pts": 21,
+   "team": "paris-basket"
+  },
+  "jeremy-morgan-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "joao-marcello-cardoso-pereira-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Joao Marcello Cardoso Pereira",
+   "pts": 8,
+   "team": "paris-basket"
+  },
+  "joel-ayayi-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Joel Ayayi",
+   "pts": 1,
+   "team": "paris-basket"
+  },
+  "leopold-cavaliere-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Leopold Cavaliere",
+   "pts": 1,
+   "team": "paris-basket"
+  },
+  "lonnie-walker-1": {
+   "att": 17.96,
+   "fga": 14,
+   "fta": 9,
+   "name": "Lonnie Walker",
+   "pts": 24,
+   "team": "besiktas"
+  },
+  "mouhamed-faye-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Mouhamed Faye",
+   "pts": 8,
+   "team": "paris-basket"
+  },
+  "nadir-hifi-1": {
+   "att": 15.88,
+   "fga": 15,
+   "fta": 2,
+   "name": "Nadir Hifi",
+   "pts": 15,
+   "team": "paris-basket"
+  },
+  "scottie-wilbekin-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Scottie Wilbekin",
+   "pts": 12,
+   "team": "besiktas"
+  },
+  "sebastian-herrera-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Sebastian Herrera",
+   "pts": 7,
+   "team": "paris-basket"
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "paris-basket": "Paris"
+ }
+}

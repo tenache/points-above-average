@@ -1,0 +1,196 @@
+{
+ "away": "partizan",
+ "home": "villeurbanne",
+ "id": "20261028-villeurbanne",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 3,
+   "team": "partizan"
+  },
+  "antonio-reeves-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Antonio Reeves",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "bodian-massa-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Bodian Massa",
+   "pts": 7,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Both Gach",
+   "pts": 8,
+   "team": "villeurbanne"
+  },
+  "carlik-jones-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Carlik Jones",
+   "pts": 7,
+   "team": "partizan"
+  },
+  "david-lighty-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "ethan-thompson-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Ethan Thompson",
+   "pts": 9,
+   "team": "partizan"
+  },
+  "hugo-besson-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Hugo Besson",
+   "pts": 8,
+   "team": "villeurbanne"
+  },
+  "jae-crowder-1": {
+   "att": 13.44,
+   "fga": 13,
+   "fta": 1,
+   "name": "Jae Crowder",
+   "pts": 13,
+   "team": "villeurbanne"
+  },
+  "joel-bolomboy-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Joel Bolomboy",
+   "pts": 12,
+   "team": "villeurbanne"
+  },
+  "joffrey-lauvergne-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Joffrey Lauvergne",
+   "pts": 1,
+   "team": "partizan"
+  },
+  "kevarrius-hayes-1": {
+   "att": 16.64,
+   "fga": 14,
+   "fta": 6,
+   "name": "Kevarrius Hayes",
+   "pts": 15,
+   "team": "partizan"
+  },
+  "kyle-allman-jr-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kyle Allman Jr.",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "lamar-stevens-1": {
+   "att": 10.52,
+   "fga": 7,
+   "fta": 8,
+   "name": "Lamar Stevens",
+   "pts": 13,
+   "team": "partizan"
+  },
+  "luca-vildoza-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Luca Vildoza",
+   "pts": 9,
+   "team": "partizan"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "nate-sestina-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Nate Sestina",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 3.44,
+   "fga": 3,
+   "fta": 1,
+   "name": "Nikola Tanaskovic",
+   "pts": 6,
+   "team": "partizan"
+  },
+  "patty-mills-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Patty Mills",
+   "pts": 14,
+   "team": "villeurbanne"
+  },
+  "robert-franks-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Robert Franks",
+   "pts": 7,
+   "team": "partizan"
+  },
+  "tremont-waters-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Tremont Waters",
+   "pts": 14,
+   "team": "villeurbanne"
+  },
+  "tyty-washington-jr-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Tyty Washington Jr.",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "yves-pons-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Yves Pons",
+   "pts": 0,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "partizan": "Partizan",
+  "villeurbanne": "ASVEL"
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "away": "virtus-bologna",
+ "home": "valencia",
+ "id": "20261119-valencia",
+ "missing": {},
+ "players": {
+  "aliou-diarra-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Aliou Diarra",
+   "pts": 9,
+   "team": "virtus-bologna"
+  },
+  "alvaro-cardenas-torre-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 3,
+   "team": "valencia"
+  },
+  "armoni-brooks-1": {
+   "att": 17.08,
+   "fga": 14,
+   "fta": 7,
+   "name": "Armoni Brooks",
+   "pts": 12,
+   "team": "valencia"
+  },
+  "bobi-klintman-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Bobi Klintman",
+   "pts": 12,
+   "team": "virtus-bologna"
+  },
+  "daniel-hackett-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Daniel Hackett",
+   "pts": 2,
+   "team": "virtus-bologna"
+  },
+  "derrick-alston-jr-1": {
+   "att": 6.2,
+   "fga": 4,
+   "fta": 5,
+   "name": "Derrick Alston Jr",
+   "pts": 8,
+   "team": "virtus-bologna"
+  },
+  "dylan-osetkowski-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Dylan Osetkowski",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Gonzalo Corbolan",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "jasiel-rivero-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jasiel Rivero",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "josep-puerto-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 7,
+   "team": "valencia"
+  },
+  "kameron-taylor-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Kameron Taylor",
+   "pts": 15,
+   "team": "valencia"
+  },
+  "kessler-edwards-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Kessler Edwards",
+   "pts": 7,
+   "team": "virtus-bologna"
+  },
+  "kevin-kokila-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Kevin Kokila",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "marcus-carr-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Marcus Carr",
+   "pts": 13,
+   "team": "virtus-bologna"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "mouhamadou-gueye-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Mouhamadou Gueye",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "mouhamet-diouf-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Mouhamet Diouf",
+   "pts": 5,
+   "team": "virtus-bologna"
+  },
+  "neal-sako-1": {
+   "att": 15.64,
+   "fga": 13,
+   "fta": 6,
+   "name": "Neal Sako",
+   "pts": 20,
+   "team": "valencia"
+  },
+  "nikola-mirotic-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Nikola Mirotic",
+   "pts": 11,
+   "team": "valencia"
+  },
+  "rasheed-bello-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Rasheed Bello",
+   "pts": 15,
+   "team": "virtus-bologna"
+  },
+  "tj-shorts-1": {
+   "att": 18.52,
+   "fga": 15,
+   "fta": 8,
+   "name": "TJ Shorts",
+   "pts": 20,
+   "team": "valencia"
+  },
+  "tommaso-baldasso-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Tommaso Baldasso",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "trent-frazier-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Trent Frazier",
+   "pts": 12,
+   "team": "virtus-bologna"
+  },
+  "wendell-moore-jr-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Wendell Moore Jr",
+   "pts": 4,
+   "team": "virtus-bologna"
+  }
+ },
+ "teams": {
+  "valencia": "Valencia",
+  "virtus-bologna": "Virtus"
+ }
+}

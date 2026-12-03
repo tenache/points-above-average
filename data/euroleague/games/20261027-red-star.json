@@ -1,0 +1,204 @@
+{
+ "away": "maccabi-tel-aviv",
+ "home": "red-star",
+ "id": "20261027-red-star",
+ "missing": {},
+ "players": {
+  "armando-bacot-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Armando Bacot",
+   "pts": 7,
+   "team": "maccabi-tel-aviv"
+  },
+  "bonzie-colson-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Bonzie Colson",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "chima-moneke-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Chima Moneke",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "chris-jones-2": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Chris Jones",
+   "pts": 8,
+   "team": "red-star"
+  },
+  "christian-koloko-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Christian Koloko",
+   "pts": 6,
+   "team": "red-star"
+  },
+  "daniel-theis-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Daniel Theis",
+   "pts": 4,
+   "team": "maccabi-tel-aviv"
+  },
+  "david-kramer-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "David Krämer",
+   "pts": 4,
+   "team": "red-star"
+  },
+  "dejan-davidovac-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Dejan Davidovac",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "ebuka-izundu-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Ebuka Izundu",
+   "pts": 4,
+   "team": "red-star"
+  },
+  "jared-butler-1": {
+   "att": 13.08,
+   "fga": 10,
+   "fta": 7,
+   "name": "Jared Butler",
+   "pts": 21,
+   "team": "red-star"
+  },
+  "jaylen-hoard-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Jaylen Hoard",
+   "pts": 4,
+   "team": "maccabi-tel-aviv"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 16.88,
+   "fga": 16,
+   "fta": 2,
+   "name": "Jimmy Clark III",
+   "pts": 19,
+   "team": "maccabi-tel-aviv"
+  },
+  "john-dibartolomeo-1": {
+   "att": 2.44,
+   "fga": 2,
+   "fta": 1,
+   "name": "John DiBartolomeo",
+   "pts": 1,
+   "team": "maccabi-tel-aviv"
+  },
+  "jordan-nwora-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Jordan Nwora",
+   "pts": 18,
+   "team": "red-star"
+  },
+  "keaton-wallace-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Keaton Wallace",
+   "pts": 3,
+   "team": "maccabi-tel-aviv"
+  },
+  "nick-weiler-babb-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 5,
+   "team": "red-star"
+  },
+  "ognjen-dobric-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Ognjen Dobrić",
+   "pts": 6,
+   "team": "red-star"
+  },
+  "oshea-brissett-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Oshea Brissett",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "roman-sorkin-1": {
+   "att": 9.64,
+   "fga": 7,
+   "fta": 6,
+   "name": "Roman Sorkin",
+   "pts": 13,
+   "team": "maccabi-tel-aviv"
+  },
+  "semi-ojeleye-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Semi Ojeleye",
+   "pts": 0,
+   "team": "red-star"
+  },
+  "tj-leaf-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "T.J. Leaf",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "tyson-carter-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Tyson Carter",
+   "pts": 24,
+   "team": "red-star"
+  },
+  "will-rayman-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Will Rayman",
+   "pts": 2,
+   "team": "maccabi-tel-aviv"
+  },
+  "yam-madar-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Yam Madar",
+   "pts": 7,
+   "team": "maccabi-tel-aviv"
+  }
+ },
+ "teams": {
+  "maccabi-tel-aviv": "Maccabi",
+  "red-star": "Red Star"
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "away": "olympiakos",
+ "home": "maccabi-tel-aviv",
+ "id": "20261117-maccabi-tel-aviv",
+ "missing": {
+  "olympiakos": {
+   "fga": 10,
+   "fta": 0,
+   "pts": 14
+  }
+ },
+ "players": {
+  "aleksandar-vezenkov-1": {
+   "att": 22.52,
+   "fga": 19,
+   "fta": 8,
+   "name": "Aleksandar Vezenkov",
+   "pts": 37,
+   "team": "olympiakos"
+  },
+  "armando-bacot-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Armando Bacot",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "bonzie-colson-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Bonzie Colson",
+   "pts": 10,
+   "team": "maccabi-tel-aviv"
+  },
+  "bryant-dunston-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Bryant Dunston",
+   "pts": 2,
+   "team": "olympiakos"
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Codi Miller-McIntyre",
+   "pts": 6,
+   "team": "olympiakos"
+  },
+  "daniel-theis-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Daniel Theis",
+   "pts": 10,
+   "team": "maccabi-tel-aviv"
+  },
+  "donta-hall-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Donta Hall",
+   "pts": 4,
+   "team": "olympiakos"
+  },
+  "evan-fournier-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Evan Fournier",
+   "pts": 16,
+   "team": "olympiakos"
+  },
+  "jaylen-hoard-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Jaylen Hoard",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Jimmy Clark III",
+   "pts": 15,
+   "team": "maccabi-tel-aviv"
+  },
+  "john-dibartolomeo-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "John DiBartolomeo",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "kamar-baldwin-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Kamar Baldwin",
+   "pts": 5,
+   "team": "maccabi-tel-aviv"
+  },
+  "keaton-wallace-1": {
+   "att": 14.88,
+   "fga": 14,
+   "fta": 2,
+   "name": "Keaton Wallace",
+   "pts": 18,
+   "team": "maccabi-tel-aviv"
+  },
+  "kostas-papanikolaou-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Kostas Papanikolaou",
+   "pts": 0,
+   "team": "olympiakos"
+  },
+  "mbaye-ndiaye-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Mbaye Ndiaye",
+   "pts": 4,
+   "team": "olympiakos"
+  },
+  "omiros-netzipoglou-1": {
+   "att": 3.44,
+   "fga": 3,
+   "fta": 1,
+   "name": "Omiros Netzipoglou",
+   "pts": 3,
+   "team": "olympiakos"
+  },
+  "oshea-brissett-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Oshea Brissett",
+   "pts": 4,
+   "team": "maccabi-tel-aviv"
+  },
+  "roman-sorkin-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Roman Sorkin",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "tj-leaf-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "T.J. Leaf",
+   "pts": 1,
+   "team": "maccabi-tel-aviv"
+  },
+  "tyrique-jones-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Tyrique Jones",
+   "pts": 4,
+   "team": "olympiakos"
+  },
+  "tyson-ward-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Tyson Ward",
+   "pts": 7,
+   "team": "olympiakos"
+  },
+  "yam-madar-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Yam Madar",
+   "pts": 12,
+   "team": "maccabi-tel-aviv"
+  }
+ },
+ "teams": {
+  "maccabi-tel-aviv": "Maccabi",
+  "olympiakos": "Olympiacos"
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "away": "ulker-fenerbahce",
+ "home": "milano",
+ "id": "20261119-milano",
+ "missing": {},
+ "players": {
+  "alec-peters-1": {
+   "att": 2.44,
+   "fga": 2,
+   "fta": 1,
+   "name": "Alec Peters",
+   "pts": 1,
+   "team": "milano"
+  },
+  "darius-thompson-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Darius Thompson",
+   "pts": 4,
+   "team": "milano"
+  },
+  "devon-hall-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Devon Hall",
+   "pts": 6,
+   "team": "milano"
+  },
+  "dwight-powell-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Dwight Powell",
+   "pts": 4,
+   "team": "ulker-fenerbahce"
+  },
+  "garrison-mathews-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Garrison Mathews",
+   "pts": 0,
+   "team": "milano"
+  },
+  "giampaolo-ricci-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Giampaolo Ricci",
+   "pts": 0,
+   "team": "milano"
+  },
+  "ignas-sargiunas-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Ignas Sargiunas",
+   "pts": 1,
+   "team": "ulker-fenerbahce"
+  },
+  "jason-burnell-1": {
+   "att": 2.44,
+   "fga": 2,
+   "fta": 1,
+   "name": "Jason Burnell",
+   "pts": 3,
+   "team": "milano"
+  },
+  "johnny-juzang-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Johnny Juzang",
+   "pts": 8,
+   "team": "ulker-fenerbahce"
+  },
+  "leandro-bolmaro-1": {
+   "att": 14.32,
+   "fga": 13,
+   "fta": 3,
+   "name": "Leandro Bolmaro",
+   "pts": 19,
+   "team": "milano"
+  },
+  "marcus-bingham-jr-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Marcus Bingham Jr.",
+   "pts": 7,
+   "team": "ulker-fenerbahce"
+  },
+  "marko-guduric-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Marko Gudurić",
+   "pts": 16,
+   "team": "milano"
+  },
+  "moses-wright-1": {
+   "att": 14.96,
+   "fga": 11,
+   "fta": 9,
+   "name": "Moses Wright",
+   "pts": 22,
+   "team": "milano"
+  },
+  "ousmane-diop-1": {
+   "att": 5.2,
+   "fga": 3,
+   "fta": 5,
+   "name": "Ousmane Diop",
+   "pts": 7,
+   "team": "milano"
+  },
+  "rj-cole-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "R.J. Cole",
+   "pts": 0,
+   "team": "milano"
+  },
+  "sertac-sanli-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Sertac Sanli",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "shane-larkin-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Shane Larkin",
+   "pts": 11,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Shavon Shields",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "talen-horton-tucker-1": {
+   "att": 14.32,
+   "fga": 13,
+   "fta": 3,
+   "name": "Talen Horton-Tucker",
+   "pts": 17,
+   "team": "ulker-fenerbahce"
+  },
+  "trent-forrest-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Trent Forrest",
+   "pts": 6,
+   "team": "ulker-fenerbahce"
+  },
+  "wade-baldwin-1": {
+   "att": 13.0,
+   "fga": 13,
+   "fta": 0,
+   "name": "Wade Baldwin",
+   "pts": 13,
+   "team": "ulker-fenerbahce"
+  },
+  "will-clyburn-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Will Clyburn",
+   "pts": 3,
+   "team": "ulker-fenerbahce"
+  }
+ },
+ "teams": {
+  "milano": "Milano",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

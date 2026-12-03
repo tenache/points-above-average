@@ -1,0 +1,194 @@
+{
+ "away": "bayern-muenchen",
+ "home": "anadolu-efes",
+ "id": "20261014-anadolu-efes",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 10,
+   "fta": 9,
+   "pts": 21
+  }
+ },
+ "players": {
+  "andreas-obst-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Andreas Obst",
+   "pts": 20,
+   "team": "bayern-muenchen"
+  },
+  "austin-wiley-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Austin Wiley",
+   "pts": 7,
+   "team": "bayern-muenchen"
+  },
+  "bruno-fernando-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Bruno Fernando",
+   "pts": 10,
+   "team": "anadolu-efes"
+  },
+  "cameron-payne-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Cameron Payne",
+   "pts": 18,
+   "team": "anadolu-efes"
+  },
+  "collin-malcolm-1": {
+   "att": 7.08,
+   "fga": 4,
+   "fta": 7,
+   "name": "Collin Malcolm",
+   "pts": 13,
+   "team": "anadolu-efes"
+  },
+  "duane-washington-jr-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Duane Washington Jr.",
+   "pts": 21,
+   "team": "bayern-muenchen"
+  },
+  "ercan-osmani-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Ercan Osmani",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "fatts-russell-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Fatts Russell",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "johannes-thiemann-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Johannes Thiemann",
+   "pts": 6,
+   "team": "bayern-muenchen"
+  },
+  "johannes-voigtmann-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Johannes Voigtmann",
+   "pts": 3,
+   "team": "bayern-muenchen"
+  },
+  "jordan-loyd-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Jordan Loyd",
+   "pts": 10,
+   "team": "anadolu-efes"
+  },
+  "justinian-jessup-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Justinian Jessup",
+   "pts": 3,
+   "team": "bayern-muenchen"
+  },
+  "kai-jones-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "kamar-baldwin-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Kamar Baldwin",
+   "pts": 5,
+   "team": "bayern-muenchen"
+  },
+  "marjon-beauchamp-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "MarJon Beauchamp",
+   "pts": 8,
+   "team": "bayern-muenchen"
+  },
+  "matthew-strazel-1": {
+   "att": 11.52,
+   "fga": 8,
+   "fta": 8,
+   "name": "Matthew Strazel",
+   "pts": 15,
+   "team": "anadolu-efes"
+  },
+  "miles-norris-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Miles Norris",
+   "pts": 9,
+   "team": "bayern-muenchen"
+  },
+  "oscar-da-silva-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Oscar Da Silva",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "pj-dozier-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "PJ Dozier",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Rokas Jokubaitis",
+   "pts": 9,
+   "team": "bayern-muenchen"
+  },
+  "santiago-yusta-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Santiago Yusta",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "vladimir-lucic-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Vladimir Lucic",
+   "pts": 6,
+   "team": "bayern-muenchen"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "bayern-muenchen": "Bayern"
+ }
+}

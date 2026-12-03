@@ -1,0 +1,188 @@
+{
+ "away": "besiktas",
+ "home": "partizan",
+ "id": "20261120-partizan",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 12,
+   "team": "partizan"
+  },
+  "ante-zizic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Ante Zizic",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "anthony-brown-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Anthony Brown",
+   "pts": 6,
+   "team": "besiktas"
+  },
+  "antonio-reeves-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Antonio Reeves",
+   "pts": 7,
+   "team": "partizan"
+  },
+  "arijan-lakic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "carlik-jones-1": {
+   "att": 14.64,
+   "fga": 12,
+   "fta": 6,
+   "name": "Carlik Jones",
+   "pts": 21,
+   "team": "partizan"
+  },
+  "conor-morgan-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Conor Morgan",
+   "pts": 8,
+   "team": "besiktas"
+  },
+  "daquan-jeffries-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "DaQuan Jeffries",
+   "pts": 8,
+   "team": "besiktas"
+  },
+  "david-dejulius-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "David DeJulius",
+   "pts": 7,
+   "team": "besiktas"
+  },
+  "devon-dotson-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Devon Dotson",
+   "pts": 4,
+   "team": "besiktas"
+  },
+  "eugene-omoruyi-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Eugene Omoruyi",
+   "pts": 6,
+   "team": "besiktas"
+  },
+  "furkan-korkmaz-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Furkan Korkmaz",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "james-birsen-1": {
+   "att": 2.76,
+   "fga": 1,
+   "fta": 4,
+   "name": "James Birsen",
+   "pts": 4,
+   "team": "besiktas"
+  },
+  "kevarrius-hayes-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Kevarrius Hayes",
+   "pts": 14,
+   "team": "partizan"
+  },
+  "kyle-allman-jr-1": {
+   "att": 12.08,
+   "fga": 9,
+   "fta": 7,
+   "name": "Kyle Allman Jr.",
+   "pts": 18,
+   "team": "partizan"
+  },
+  "lonnie-walker-1": {
+   "att": 17.44,
+   "fga": 17,
+   "fta": 1,
+   "name": "Lonnie Walker",
+   "pts": 22,
+   "team": "besiktas"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Nikola Tanaskovic",
+   "pts": 1,
+   "team": "partizan"
+  },
+  "robert-franks-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Robert Franks",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "scottie-wilbekin-1": {
+   "att": 15.0,
+   "fga": 15,
+   "fta": 0,
+   "name": "Scottie Wilbekin",
+   "pts": 14,
+   "team": "besiktas"
+  },
+  "tonye-jekiri-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Tonye Jekiri",
+   "pts": 11,
+   "team": "partizan"
+  },
+  "vanja-marinkovic-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Vanja Marinković",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "wenyen-gabriel-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Wenyen Gabriel",
+   "pts": 8,
+   "team": "besiktas"
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "partizan": "Partizan"
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "away": "maccabi-tel-aviv",
+ "home": "barcelona",
+ "id": "20261013-barcelona",
+ "missing": {},
+ "players": {
+  "agustin-ubal-1": {
+   "att": 2.76,
+   "fga": 1,
+   "fta": 4,
+   "name": "Agustin Ubal",
+   "pts": 6,
+   "team": "barcelona"
+  },
+  "armando-bacot-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Armando Bacot",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "bonzie-colson-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Bonzie Colson",
+   "pts": 12,
+   "team": "maccabi-tel-aviv"
+  },
+  "daniel-theis-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Daniel Theis",
+   "pts": 11,
+   "team": "maccabi-tel-aviv"
+  },
+  "dario-brizuela-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Darío Brizuela",
+   "pts": 1,
+   "team": "barcelona"
+  },
+  "gabriel-lundberg-1": {
+   "att": 8.08,
+   "fga": 5,
+   "fta": 7,
+   "name": "Gabriel Lundberg",
+   "pts": 13,
+   "team": "maccabi-tel-aviv"
+  },
+  "jaylen-hoard-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Jaylen Hoard",
+   "pts": 4,
+   "team": "maccabi-tel-aviv"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Jimmy Clark III",
+   "pts": 9,
+   "team": "maccabi-tel-aviv"
+  },
+  "joel-parra-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Joel Parra",
+   "pts": 11,
+   "team": "barcelona"
+  },
+  "josh-nebo-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Josh Nebo",
+   "pts": 5,
+   "team": "barcelona"
+  },
+  "justin-robinson-3": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Justin Robinson",
+   "pts": 11,
+   "team": "barcelona"
+  },
+  "keaton-wallace-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Keaton Wallace",
+   "pts": 5,
+   "team": "maccabi-tel-aviv"
+  },
+  "kevin-punter-1": {
+   "att": 13.64,
+   "fga": 11,
+   "fta": 6,
+   "name": "Kevin Punter",
+   "pts": 19,
+   "team": "barcelona"
+  },
+  "olek-balcerowski-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Olek Balcerowski",
+   "pts": 6,
+   "team": "barcelona"
+  },
+  "olivier-nkamhoua-1": {
+   "att": 3.3200000000000003,
+   "fga": 2,
+   "fta": 3,
+   "name": "Olivier Nkamhoua",
+   "pts": 5,
+   "team": "barcelona"
+  },
+  "oshea-brissett-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Oshea Brissett",
+   "pts": 7,
+   "team": "maccabi-tel-aviv"
+  },
+  "roman-sorkin-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Roman Sorkin",
+   "pts": 2,
+   "team": "maccabi-tel-aviv"
+  },
+  "stanley-umude-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Stanley Umude",
+   "pts": 0,
+   "team": "barcelona"
+  },
+  "tj-leaf-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "T.J. Leaf",
+   "pts": 2,
+   "team": "maccabi-tel-aviv"
+  },
+  "tosan-evbuomwan-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Tosan Evbuomwan",
+   "pts": 6,
+   "team": "barcelona"
+  },
+  "tyrese-martin-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "umoja-gibson-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Umoja Gibson",
+   "pts": 13,
+   "team": "barcelona"
+  },
+  "will-rayman-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Will Rayman",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "yam-madar-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Yam Madar",
+   "pts": 22,
+   "team": "maccabi-tel-aviv"
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "maccabi-tel-aviv": "Maccabi"
+ }
+}

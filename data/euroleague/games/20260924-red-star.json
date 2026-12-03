@@ -1,0 +1,204 @@
+{
+ "away": "zalgiris",
+ "home": "red-star",
+ "id": "20260924-red-star",
+ "missing": {},
+ "players": {
+  "arnas-butkevicius-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Arnas Butkevicius",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "azuolas-tubelis-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Azuolas Tubelis",
+   "pts": 10,
+   "team": "zalgiris"
+  },
+  "carsen-edwards-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Carsen Edwards",
+   "pts": 13,
+   "team": "zalgiris"
+  },
+  "chima-moneke-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Chima Moneke",
+   "pts": 9,
+   "team": "red-star"
+  },
+  "chris-jones-2": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Chris Jones",
+   "pts": 15,
+   "team": "red-star"
+  },
+  "david-kramer-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "David Krämer",
+   "pts": 11,
+   "team": "red-star"
+  },
+  "dovydas-giedraitis-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Dovydas Giedraitis",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "dustin-sleva-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Dustin Sleva",
+   "pts": 7,
+   "team": "zalgiris"
+  },
+  "ebuka-izundu-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Ebuka Izundu",
+   "pts": 7,
+   "team": "red-star"
+  },
+  "edgaras-ulanovas-1": {
+   "att": 5.52,
+   "fga": 2,
+   "fta": 8,
+   "name": "Edgaras Ulanovas",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "jared-butler-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Jared Butler",
+   "pts": 11,
+   "team": "red-star"
+  },
+  "johnathan-motley-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Johnathan Motley",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "jonas-valanciunas-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Jonas Valančiūnas",
+   "pts": 13,
+   "team": "zalgiris"
+  },
+  "jordan-nwora-1": {
+   "att": 11.64,
+   "fga": 9,
+   "fta": 6,
+   "name": "Jordan Nwora",
+   "pts": 10,
+   "team": "red-star"
+  },
+  "maodo-lo-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Maodo Lô",
+   "pts": 3,
+   "team": "zalgiris"
+  },
+  "marek-blazevic-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Marek Blazevic",
+   "pts": 5,
+   "team": "zalgiris"
+  },
+  "marius-grigonis-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Marius Grigonis",
+   "pts": 2,
+   "team": "zalgiris"
+  },
+  "nick-weiler-babb-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 0,
+   "team": "red-star"
+  },
+  "nigel-williams-goss-1": {
+   "att": 13.44,
+   "fga": 13,
+   "fta": 1,
+   "name": "Nigel Williams-Goss",
+   "pts": 14,
+   "team": "zalgiris"
+  },
+  "ognjen-dobric-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Ognjen Dobrić",
+   "pts": 0,
+   "team": "red-star"
+  },
+  "semi-ojeleye-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Semi Ojeleye",
+   "pts": 9,
+   "team": "red-star"
+  },
+  "stefan-miljenovic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Stefan Miljenovic",
+   "pts": 0,
+   "team": "red-star"
+  },
+  "sterling-brown-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Sterling Brown",
+   "pts": 10,
+   "team": "zalgiris"
+  },
+  "tyson-carter-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Tyson Carter",
+   "pts": 3,
+   "team": "red-star"
+  }
+ },
+ "teams": {
+  "red-star": "Red Star",
+  "zalgiris": "Žalgiris"
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "away": "vitoria",
+ "home": "partizan",
+ "id": "20261111-partizan",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "A.J. Lawson",
+   "pts": 6,
+   "team": "vitoria"
+  },
+  "alessandro-pajola-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 9,
+   "team": "partizan"
+  },
+  "antonio-reeves-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Antonio Reeves",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "arijan-lakic-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "carlik-jones-1": {
+   "att": 14.76,
+   "fga": 13,
+   "fta": 4,
+   "name": "Carlik Jones",
+   "pts": 16,
+   "team": "partizan"
+  },
+  "chris-duarte-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Chris Duarte",
+   "pts": 15,
+   "team": "vitoria"
+  },
+  "clement-frisch-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Clement Frisch",
+   "pts": 8,
+   "team": "vitoria"
+  },
+  "dj-stewart-jr-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "D.J. Stewart Jr.",
+   "pts": 6,
+   "team": "vitoria"
+  },
+  "ethan-thompson-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Ethan Thompson",
+   "pts": 4,
+   "team": "partizan"
+  },
+  "kenneth-faried-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Kenneth Faried",
+   "pts": 8,
+   "team": "vitoria"
+  },
+  "kobi-simmons-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Kobi Simmons",
+   "pts": 5,
+   "team": "vitoria"
+  },
+  "luca-vildoza-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Luca Vildoza",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "matteo-spagnolo-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Matteo Spagnolo",
+   "pts": 6,
+   "team": "vitoria"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Nikola Tanaskovic",
+   "pts": 14,
+   "team": "partizan"
+  },
+  "robert-franks-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Robert Franks",
+   "pts": 7,
+   "team": "partizan"
+  },
+  "rodions-kurucs-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Rodions Kurucs",
+   "pts": 10,
+   "team": "vitoria"
+  },
+  "stefan-joksimovic-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Stefan Joksimovic",
+   "pts": 2,
+   "team": "vitoria"
+  },
+  "tonye-jekiri-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Tonye Jekiri",
+   "pts": 17,
+   "team": "partizan"
+  },
+  "vanja-marinkovic-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Vanja Marinković",
+   "pts": 6,
+   "team": "partizan"
+  }
+ },
+ "teams": {
+  "partizan": "Partizan",
+  "vitoria": "Baskonia"
+ }
+}

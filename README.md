@@ -1,6 +1,6 @@
 # Points above average
 
-How many points a player scores above the league average, per game and per attempt, for the current NBA season, updated every morning.
+How many points a player scores above the league average, per game and per attempt, for the current NBA and EuroLeague seasons, updated every morning. A toggle at the top of the page switches league (`?league=euroleague`).
 
 ## The stat
 
@@ -26,12 +26,18 @@ The league average is total points over total attempts, across every player this
 - **Last night**: who did especially well and who did badly (ranked by each player's points above average in the game, with his PAA per attempt), among players with at least 10 points in the game.
 - **Scatter plots**: attempts or points per game against PAA per attempt, PAA per game or versus teammates.
 
+## EuroLeague
+
+Basketball-Reference has EuroLeague box scores but no play-by-play, so trips to the line can't be counted. There, an **attempt is estimated as FGA + 0.44 × FTA** (Basketball-Reference's own estimate of free-throw trips, as in true shooting), and technical free throws count as the shooter's own. The minimums are scaled to the EuroLeague's lower scoring: 4 points per team game, 7 points for a single game.
+
+Basketball-Reference often leaves players out of a EuroLeague box score. The lines it has are kept, and what each team is missing (its totals minus its players' lines) is saved with the game and reported on the page. A box score whose team totals don't match the final score is refused and tried again next run.
+
 ## Data
 
-Play-by-play from [Basketball-Reference](https://www.basketball-reference.com/), fetched politely (one request every few seconds, as its `robots.txt` asks) and only once per game. Each game's counts are saved in `data/`.
+Play-by-play from [Basketball-Reference](https://www.basketball-reference.com/), fetched politely (one request every few seconds, as its `robots.txt` asks) and only once per game. Each game's counts are saved in `data/` (EuroLeague games in `data/euroleague/games/`, from its box scores, fetched after the NBA's).
 
 ## Running it
 
-- `python -m paa.update` fetches the games played since the last run and builds `site/data.json`; `--no-fetch` only builds; `--reparse --cache cache` parses every saved game again after a parser fix.
+- `python -m paa.update` fetches the games played since the last run and builds `site/data.json` and `site/euroleague.json`; `--no-fetch` only builds; `--reparse --cache cache` parses every saved game again after a parser fix.
 - The GitHub Action (`.github/workflows/update.yml`) runs every morning at 09:47 UTC (a quiet minute: GitHub often delays or drops timed runs at :00 and :30), commits new games in `data/`, and publishes `site/` on GitHub Pages once the repository variable `PAGES_ENABLED` is `true` (Pages needs a public repository on a free plan).
 - Each season: set `SEASON_END_YEAR` and `SEASON_LABEL` in `paa/update.py`. GitHub turns off scheduled workflows after 60 days without commits, so after the summer the schedule has to be turned on again in the Actions tab.

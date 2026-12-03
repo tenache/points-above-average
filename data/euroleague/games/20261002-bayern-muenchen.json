@@ -1,0 +1,196 @@
+{
+ "away": "partizan",
+ "home": "bayern-muenchen",
+ "id": "20261002-bayern-muenchen",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Alessandro Pajola",
+   "pts": 4,
+   "team": "partizan"
+  },
+  "andreas-obst-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Andreas Obst",
+   "pts": 8,
+   "team": "bayern-muenchen"
+  },
+  "arijan-lakic-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 6,
+   "team": "partizan"
+  },
+  "austin-wiley-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Austin Wiley",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "bandja-sy-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Bandja Sy",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "carlik-jones-1": {
+   "att": 15.32,
+   "fga": 14,
+   "fta": 3,
+   "name": "Carlik Jones",
+   "pts": 16,
+   "team": "partizan"
+  },
+  "duane-washington-jr-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Duane Washington Jr.",
+   "pts": 20,
+   "team": "bayern-muenchen"
+  },
+  "ethan-thompson-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Ethan Thompson",
+   "pts": 3,
+   "team": "partizan"
+  },
+  "joffrey-lauvergne-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Joffrey Lauvergne",
+   "pts": 4,
+   "team": "partizan"
+  },
+  "johannes-thiemann-1": {
+   "att": 10.52,
+   "fga": 7,
+   "fta": 8,
+   "name": "Johannes Thiemann",
+   "pts": 17,
+   "team": "bayern-muenchen"
+  },
+  "johannes-voigtmann-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Johannes Voigtmann",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "justinian-jessup-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Justinian Jessup",
+   "pts": 7,
+   "team": "bayern-muenchen"
+  },
+  "kamar-baldwin-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Kamar Baldwin",
+   "pts": 5,
+   "team": "bayern-muenchen"
+  },
+  "kevarrius-hayes-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Kevarrius Hayes",
+   "pts": 7,
+   "team": "partizan"
+  },
+  "kyle-allman-jr-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Kyle Allman Jr.",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "luca-vildoza-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Luca Vildoza",
+   "pts": 8,
+   "team": "partizan"
+  },
+  "mario-nakic-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Mario Nakić",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "miles-norris-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Miles Norris",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Nikola Tanaskovic",
+   "pts": 6,
+   "team": "partizan"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Rokas Jokubaitis",
+   "pts": 5,
+   "team": "bayern-muenchen"
+  },
+  "tobias-brahe-jensen-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Tobias Jensen",
+   "pts": 3,
+   "team": "bayern-muenchen"
+  },
+  "tonye-jekiri-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Tonye Jekiri",
+   "pts": 17,
+   "team": "partizan"
+  },
+  "vladimir-lucic-1": {
+   "att": 6.2,
+   "fga": 4,
+   "fta": 5,
+   "name": "Vladimir Lucic",
+   "pts": 9,
+   "team": "bayern-muenchen"
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "partizan": "Partizan"
+ }
+}

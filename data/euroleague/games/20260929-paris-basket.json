@@ -1,0 +1,204 @@
+{
+ "away": "partizan",
+ "home": "paris-basket",
+ "id": "20260929-paris-basket",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 6,
+   "team": "partizan"
+  },
+  "allan-dokossi-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Allan Dokossi",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "arijan-lakic-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 3,
+   "team": "partizan"
+  },
+  "bandja-sy-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Bandja Sy",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "carlik-jones-1": {
+   "att": 14.96,
+   "fga": 11,
+   "fta": 9,
+   "name": "Carlik Jones",
+   "pts": 20,
+   "team": "partizan"
+  },
+  "daulton-hommes-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Daulton Hommes",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "ethan-thompson-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Ethan Thompson",
+   "pts": 3,
+   "team": "partizan"
+  },
+  "frank-ntilikina-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Frank Ntilikina",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "jared-rhoden-1": {
+   "att": 11.44,
+   "fga": 11,
+   "fta": 1,
+   "name": "Jared Rhoden",
+   "pts": 14,
+   "team": "paris-basket"
+  },
+  "jeremy-morgan-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 6,
+   "team": "paris-basket"
+  },
+  "kevarrius-hayes-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Kevarrius Hayes",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "kyle-allman-jr-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Kyle Allman Jr.",
+   "pts": 10,
+   "team": "partizan"
+  },
+  "lamar-stevens-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Lamar Stevens",
+   "pts": 8,
+   "team": "partizan"
+  },
+  "leopold-cavaliere-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Leopold Cavaliere",
+   "pts": 4,
+   "team": "paris-basket"
+  },
+  "luca-vildoza-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Luca Vildoza",
+   "pts": 16,
+   "team": "partizan"
+  },
+  "mario-nakic-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Mario Nakić",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "mouhamed-faye-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Mouhamed Faye",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "nadir-hifi-1": {
+   "att": 19.4,
+   "fga": 15,
+   "fta": 10,
+   "name": "Nadir Hifi",
+   "pts": 19,
+   "team": "paris-basket"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Nikola Tanaskovic",
+   "pts": 9,
+   "team": "partizan"
+  },
+  "sebastian-herrera-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Sebastian Herrera",
+   "pts": 9,
+   "team": "paris-basket"
+  },
+  "terry-tarpey-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Terry Tarpey",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "tj-warren-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "T.J. Warren",
+   "pts": 14,
+   "team": "paris-basket"
+  },
+  "tonye-jekiri-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Tonye Jekiri",
+   "pts": 15,
+   "team": "partizan"
+  },
+  "tyson-etienne-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Tyson Etienne",
+   "pts": 7,
+   "team": "paris-basket"
+  }
+ },
+ "teams": {
+  "paris-basket": "Paris",
+  "partizan": "Partizan"
+ }
+}

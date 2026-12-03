@@ -1,0 +1,196 @@
+{
+ "away": "zalgiris",
+ "home": "real-madrid",
+ "id": "20261125-real-madrid",
+ "missing": {},
+ "players": {
+  "alberto-abalde-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Alberto Abalde",
+   "pts": 7,
+   "team": "real-madrid"
+  },
+  "andres-feliz-1": {
+   "att": 16.84,
+   "fga": 12,
+   "fta": 11,
+   "name": "Andrés Feliz",
+   "pts": 20,
+   "team": "real-madrid"
+  },
+  "arnas-butkevicius-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Arnas Butkevicius",
+   "pts": 7,
+   "team": "zalgiris"
+  },
+  "azuolas-tubelis-1": {
+   "att": 16.76,
+   "fga": 15,
+   "fta": 4,
+   "name": "Azuolas Tubelis",
+   "pts": 21,
+   "team": "zalgiris"
+  },
+  "carsen-edwards-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Carsen Edwards",
+   "pts": 9,
+   "team": "zalgiris"
+  },
+  "chuma-okeke-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Chuma Okeke",
+   "pts": 9,
+   "team": "real-madrid"
+  },
+  "damian-jones-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Damian Jones",
+   "pts": 9,
+   "team": "real-madrid"
+  },
+  "dustin-sleva-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Dustin Sleva",
+   "pts": 8,
+   "team": "zalgiris"
+  },
+  "edgaras-ulanovas-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Edgaras Ulanovas",
+   "pts": 4,
+   "team": "zalgiris"
+  },
+  "gabriele-procida-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Gabriele Procida",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "jaime-pradilla-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Jaime Pradilla",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "jonas-valanciunas-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Jonas Valančiūnas",
+   "pts": 2,
+   "team": "zalgiris"
+  },
+  "kaodirichi-akobundu-ehiogu-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Kaodirichi Akobundu-Ehiogu",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "keenan-evans-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Keenan Evans",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "maodo-lo-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Maodo Lô",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "marius-grigonis-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Marius Grigonis",
+   "pts": 24,
+   "team": "zalgiris"
+  },
+  "nick-smith-jr-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Nick Smith Jr.",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "saben-lee-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Saben Lee",
+   "pts": 12,
+   "team": "zalgiris"
+  },
+  "sergio-llull-1": {
+   "att": 2.44,
+   "fga": 2,
+   "fta": 1,
+   "name": "Sergio Llull",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "sterling-brown-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Sterling Brown",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "theo-maledon-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Theo Maledon",
+   "pts": 15,
+   "team": "real-madrid"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 14,
+   "team": "real-madrid"
+  },
+  "walter-tavares-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Edy Tavares",
+   "pts": 16,
+   "team": "real-madrid"
+  }
+ },
+ "teams": {
+  "real-madrid": "Real Madrid",
+  "zalgiris": "Žalgiris"
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "away": "valencia",
+ "home": "partizan",
+ "id": "20261117-partizan",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 3,
+   "team": "partizan"
+  },
+  "alvaro-cardenas-torre-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "antonio-reeves-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Antonio Reeves",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "arijan-lakic-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "armoni-brooks-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Armoni Brooks",
+   "pts": 15,
+   "team": "valencia"
+  },
+  "carlik-jones-1": {
+   "att": 13.84,
+   "fga": 9,
+   "fta": 11,
+   "name": "Carlik Jones",
+   "pts": 21,
+   "team": "partizan"
+  },
+  "chris-silva-obame-correia-silva-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Chris Silva Obame Correia Silva",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "dylan-osetkowski-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Dylan Osetkowski",
+   "pts": 3,
+   "team": "valencia"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Gonzalo Corbolan",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "jasiel-rivero-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Jasiel Rivero",
+   "pts": 9,
+   "team": "valencia"
+  },
+  "josep-puerto-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Josep Puerto",
+   "pts": 9,
+   "team": "valencia"
+  },
+  "kameron-taylor-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Kameron Taylor",
+   "pts": 15,
+   "team": "valencia"
+  },
+  "lamar-stevens-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Lamar Stevens",
+   "pts": 6,
+   "team": "partizan"
+  },
+  "luca-vildoza-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Luca Vildoza",
+   "pts": 3,
+   "team": "partizan"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "mouhamadou-gueye-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Mouhamadou Gueye",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "neal-sako-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Neal Sako",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Nikola Tanaskovic",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "omari-moore-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Omari Moore",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "robert-franks-1": {
+   "att": 10.2,
+   "fga": 8,
+   "fta": 5,
+   "name": "Robert Franks",
+   "pts": 10,
+   "team": "partizan"
+  },
+  "tj-shorts-1": {
+   "att": 15.32,
+   "fga": 14,
+   "fta": 3,
+   "name": "TJ Shorts",
+   "pts": 12,
+   "team": "valencia"
+  },
+  "tonye-jekiri-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Tonye Jekiri",
+   "pts": 9,
+   "team": "partizan"
+  },
+  "vanja-marinkovic-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Vanja Marinković",
+   "pts": 10,
+   "team": "partizan"
+  }
+ },
+ "teams": {
+  "partizan": "Partizan",
+  "valencia": "Valencia"
+ }
+}

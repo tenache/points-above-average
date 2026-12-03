@@ -1,0 +1,188 @@
+{
+ "away": "partizan",
+ "home": "dubai",
+ "id": "20261125-dubai",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Alessandro Pajola",
+   "pts": 10,
+   "team": "partizan"
+  },
+  "antonio-reeves-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Antonio Reeves",
+   "pts": 3,
+   "team": "partizan"
+  },
+  "arijan-lakic-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "carlik-jones-1": {
+   "att": 17.32,
+   "fga": 16,
+   "fta": 3,
+   "name": "Carlik Jones",
+   "pts": 21,
+   "team": "partizan"
+  },
+  "chris-silva-obame-correia-silva-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Chris Silva Obame Correia Silva",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "dwayne-bacon-1": {
+   "att": 15.44,
+   "fga": 15,
+   "fta": 1,
+   "name": "Dwayne Bacon",
+   "pts": 13,
+   "team": "dubai"
+  },
+  "dzanan-musa-1": {
+   "att": 8.52,
+   "fga": 5,
+   "fta": 8,
+   "name": "Dzanan Musa",
+   "pts": 11,
+   "team": "dubai"
+  },
+  "elie-okobo-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Élie Okobo",
+   "pts": 4,
+   "team": "dubai"
+  },
+  "filip-petrusev-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Filip Petrušev",
+   "pts": 11,
+   "team": "dubai"
+  },
+  "jaron-blossomgame-1": {
+   "att": 8.08,
+   "fga": 5,
+   "fta": 7,
+   "name": "Jaron Blossomgame",
+   "pts": 13,
+   "team": "dubai"
+  },
+  "kevarrius-hayes-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Kevarrius Hayes",
+   "pts": 8,
+   "team": "partizan"
+  },
+  "kyle-allman-jr-1": {
+   "att": 9.64,
+   "fga": 7,
+   "fta": 6,
+   "name": "Kyle Allman Jr.",
+   "pts": 9,
+   "team": "partizan"
+  },
+  "marcelo-huertas-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Marcelinho Huertas",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "mario-nakic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Mario Nakić",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "mckinley-wright-iv-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "McKinley Wright IV",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "mfiondu-kabengele-1": {
+   "att": 17.32,
+   "fga": 16,
+   "fta": 3,
+   "name": "Mfiondu Kabengele",
+   "pts": 11,
+   "team": "dubai"
+  },
+  "nemanja-dangubic-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Nemanja Dangubic",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Nikola Tanaskovic",
+   "pts": 12,
+   "team": "partizan"
+  },
+  "robert-franks-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Robert Franks",
+   "pts": 10,
+   "team": "partizan"
+  },
+  "tonye-jekiri-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Tonye Jekiri",
+   "pts": 7,
+   "team": "partizan"
+  },
+  "tornike-shengelia-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Tornike Shengelia",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "vanja-marinkovic-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Vanja Marinković",
+   "pts": 2,
+   "team": "partizan"
+  }
+ },
+ "teams": {
+  "dubai": "Dubai",
+  "partizan": "Partizan"
+ }
+}

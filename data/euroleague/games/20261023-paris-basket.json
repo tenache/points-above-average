@@ -1,0 +1,196 @@
+{
+ "away": "valencia",
+ "home": "paris-basket",
+ "id": "20261023-paris-basket",
+ "missing": {},
+ "players": {
+  "alize-johnson-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Alize Johnson",
+   "pts": 9,
+   "team": "paris-basket"
+  },
+  "allan-dokossi-1": {
+   "att": 10.2,
+   "fga": 8,
+   "fta": 5,
+   "name": "Allan Dokossi",
+   "pts": 12,
+   "team": "paris-basket"
+  },
+  "alvaro-cardenas-torre-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 6,
+   "team": "valencia"
+  },
+  "armoni-brooks-1": {
+   "att": 13.64,
+   "fga": 11,
+   "fta": 6,
+   "name": "Armoni Brooks",
+   "pts": 22,
+   "team": "valencia"
+  },
+  "daulton-hommes-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Daulton Hommes",
+   "pts": 5,
+   "team": "paris-basket"
+  },
+  "dylan-osetkowski-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Dylan Osetkowski",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Gonzalo Corbolan",
+   "pts": 8,
+   "team": "valencia"
+  },
+  "jared-rhoden-1": {
+   "att": 19.88,
+   "fga": 19,
+   "fta": 2,
+   "name": "Jared Rhoden",
+   "pts": 20,
+   "team": "paris-basket"
+  },
+  "jasiel-rivero-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Jasiel Rivero",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "jeremy-morgan-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 12,
+   "team": "paris-basket"
+  },
+  "joel-ayayi-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Joel Ayayi",
+   "pts": 6,
+   "team": "paris-basket"
+  },
+  "josep-puerto-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "kameron-taylor-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Kameron Taylor",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "leopold-cavaliere-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Leopold Cavaliere",
+   "pts": 2,
+   "team": "paris-basket"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 3,
+   "team": "valencia"
+  },
+  "mouhamed-faye-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Mouhamed Faye",
+   "pts": 7,
+   "team": "paris-basket"
+  },
+  "nate-reuvers-1": {
+   "att": 6.640000000000001,
+   "fga": 4,
+   "fta": 6,
+   "name": "Nate Reuvers",
+   "pts": 9,
+   "team": "valencia"
+  },
+  "neal-sako-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Neal Sako",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "nikola-mirotic-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Nikola Mirotic",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "sebastian-herrera-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Sebastian Herrera",
+   "pts": 11,
+   "team": "paris-basket"
+  },
+  "terry-tarpey-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Terry Tarpey",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "tj-shorts-1": {
+   "att": 16.2,
+   "fga": 14,
+   "fta": 5,
+   "name": "TJ Shorts",
+   "pts": 25,
+   "team": "valencia"
+  },
+  "tyson-etienne-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Tyson Etienne",
+   "pts": 9,
+   "team": "paris-basket"
+  }
+ },
+ "teams": {
+  "paris-basket": "Paris",
+  "valencia": "Valencia"
+ }
+}

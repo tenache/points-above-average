@@ -1,0 +1,188 @@
+{
+ "away": "dubai",
+ "home": "ulker-fenerbahce",
+ "id": "20261002-ulker-fenerbahce-1",
+ "missing": {},
+ "players": {
+  "braxton-key-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Braxton Key",
+   "pts": 12,
+   "team": "ulker-fenerbahce"
+  },
+  "davis-bertans-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Dāvis Bertāns",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "dwayne-bacon-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Dwayne Bacon",
+   "pts": 12,
+   "team": "dubai"
+  },
+  "elie-okobo-1": {
+   "att": 16.4,
+   "fga": 12,
+   "fta": 10,
+   "name": "Élie Okobo",
+   "pts": 18,
+   "team": "dubai"
+  },
+  "filip-petrusev-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Filip Petrušev",
+   "pts": 3,
+   "team": "dubai"
+  },
+  "ignas-sargiunas-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Ignas Sargiunas",
+   "pts": 4,
+   "team": "ulker-fenerbahce"
+  },
+  "jaron-blossomgame-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Jaron Blossomgame",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "kosta-kondic-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Kosta Kondic",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "mamadi-diakite-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Mamadi Diakite",
+   "pts": 10,
+   "team": "dubai"
+  },
+  "marcus-bingham-jr-1": {
+   "att": 9.64,
+   "fga": 7,
+   "fta": 6,
+   "name": "Marcus Bingham Jr.",
+   "pts": 20,
+   "team": "ulker-fenerbahce"
+  },
+  "mckinley-wright-iv-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "McKinley Wright IV",
+   "pts": 12,
+   "team": "dubai"
+  },
+  "mfiondu-kabengele-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Mfiondu Kabengele",
+   "pts": 5,
+   "team": "dubai"
+  },
+  "nemanja-dangubic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Nemanja Dangubic",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "nicolo-melli-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Nicolò Melli",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "sertac-sanli-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Sertac Sanli",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Shavon Shields",
+   "pts": 9,
+   "team": "ulker-fenerbahce"
+  },
+  "talen-horton-tucker-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Talen Horton-Tucker",
+   "pts": 8,
+   "team": "ulker-fenerbahce"
+  },
+  "thomas-walkup-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Thomas Walkup",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "tornike-shengelia-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Tornike Shengelia",
+   "pts": 4,
+   "team": "dubai"
+  },
+  "trent-forrest-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Trent Forrest",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "wade-baldwin-1": {
+   "att": 13.0,
+   "fga": 13,
+   "fta": 0,
+   "name": "Wade Baldwin",
+   "pts": 14,
+   "team": "ulker-fenerbahce"
+  },
+  "will-clyburn-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Will Clyburn",
+   "pts": 3,
+   "team": "ulker-fenerbahce"
+  }
+ },
+ "teams": {
+  "dubai": "Dubai",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

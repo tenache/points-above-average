@@ -1,0 +1,180 @@
+{
+ "away": "ulker-fenerbahce",
+ "home": "real-madrid",
+ "id": "20261029-real-madrid",
+ "missing": {},
+ "players": {
+  "alberto-abalde-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Alberto Abalde",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "andres-feliz-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Andrés Feliz",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "braxton-key-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Braxton Key",
+   "pts": 6,
+   "team": "ulker-fenerbahce"
+  },
+  "chuma-okeke-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Chuma Okeke",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "damian-jones-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Damian Jones",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "facu-campazzo-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Facu Campazzo",
+   "pts": 10,
+   "team": "real-madrid"
+  },
+  "gabriele-procida-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Gabriele Procida",
+   "pts": 5,
+   "team": "real-madrid"
+  },
+  "jaime-pradilla-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Jaime Pradilla",
+   "pts": 4,
+   "team": "real-madrid"
+  },
+  "marcus-bingham-jr-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Marcus Bingham Jr.",
+   "pts": 3,
+   "team": "ulker-fenerbahce"
+  },
+  "mikael-jantunen-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Mikael Jantunen",
+   "pts": 0,
+   "team": "real-madrid"
+  },
+  "nicolo-melli-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Nicolò Melli",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "sertac-sanli-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Sertac Sanli",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "shane-larkin-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Shane Larkin",
+   "pts": 7,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Shavon Shields",
+   "pts": 8,
+   "team": "ulker-fenerbahce"
+  },
+  "talen-horton-tucker-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Talen Horton-Tucker",
+   "pts": 16,
+   "team": "ulker-fenerbahce"
+  },
+  "theo-maledon-1": {
+   "att": 15.280000000000001,
+   "fga": 10,
+   "fta": 12,
+   "name": "Theo Maledon",
+   "pts": 26,
+   "team": "real-madrid"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "trent-forrest-1": {
+   "att": 3.3200000000000003,
+   "fga": 2,
+   "fta": 3,
+   "name": "Trent Forrest",
+   "pts": 6,
+   "team": "ulker-fenerbahce"
+  },
+  "wade-baldwin-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Wade Baldwin",
+   "pts": 7,
+   "team": "ulker-fenerbahce"
+  },
+  "walter-tavares-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Edy Tavares",
+   "pts": 14,
+   "team": "real-madrid"
+  },
+  "will-clyburn-1": {
+   "att": 15.0,
+   "fga": 15,
+   "fta": 0,
+   "name": "Will Clyburn",
+   "pts": 21,
+   "team": "ulker-fenerbahce"
+  }
+ },
+ "teams": {
+  "real-madrid": "Real Madrid",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

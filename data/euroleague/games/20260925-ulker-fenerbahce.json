@@ -1,0 +1,180 @@
+{
+ "away": "virtus-bologna",
+ "home": "ulker-fenerbahce",
+ "id": "20260925-ulker-fenerbahce",
+ "missing": {},
+ "players": {
+  "aliou-diarra-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Aliou Diarra",
+   "pts": 8,
+   "team": "virtus-bologna"
+  },
+  "bobi-klintman-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Bobi Klintman",
+   "pts": 4,
+   "team": "virtus-bologna"
+  },
+  "braxton-key-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Braxton Key",
+   "pts": 11,
+   "team": "ulker-fenerbahce"
+  },
+  "chris-silva-obame-correia-silva-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Chris Silva Obame Correia Silva",
+   "pts": 3,
+   "team": "ulker-fenerbahce"
+  },
+  "daniel-hackett-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Daniel Hackett",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "derrick-alston-jr-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Derrick Alston Jr",
+   "pts": 10,
+   "team": "virtus-bologna"
+  },
+  "francesco-ferrari-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Francesco Ferrari",
+   "pts": 2,
+   "team": "virtus-bologna"
+  },
+  "ignas-sargiunas-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Ignas Sargiunas",
+   "pts": 6,
+   "team": "ulker-fenerbahce"
+  },
+  "kessler-edwards-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kessler Edwards",
+   "pts": 2,
+   "team": "virtus-bologna"
+  },
+  "marcus-carr-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Marcus Carr",
+   "pts": 12,
+   "team": "virtus-bologna"
+  },
+  "mouhamet-diouf-1": {
+   "att": 4.640000000000001,
+   "fga": 2,
+   "fta": 6,
+   "name": "Mouhamet Diouf",
+   "pts": 7,
+   "team": "virtus-bologna"
+  },
+  "nicolo-melli-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Nicolò Melli",
+   "pts": 4,
+   "team": "ulker-fenerbahce"
+  },
+  "rasheed-bello-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Rasheed Bello",
+   "pts": 6,
+   "team": "virtus-bologna"
+  },
+  "sertac-sanli-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Sertac Sanli",
+   "pts": 5,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 10.2,
+   "fga": 8,
+   "fta": 5,
+   "name": "Shavon Shields",
+   "pts": 12,
+   "team": "ulker-fenerbahce"
+  },
+  "talen-horton-tucker-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Talen Horton-Tucker",
+   "pts": 13,
+   "team": "ulker-fenerbahce"
+  },
+  "trent-forrest-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Trent Forrest",
+   "pts": 4,
+   "team": "ulker-fenerbahce"
+  },
+  "trent-frazier-1": {
+   "att": 13.76,
+   "fga": 12,
+   "fta": 4,
+   "name": "Trent Frazier",
+   "pts": 8,
+   "team": "virtus-bologna"
+  },
+  "wade-baldwin-1": {
+   "att": 11.52,
+   "fga": 8,
+   "fta": 8,
+   "name": "Wade Baldwin",
+   "pts": 12,
+   "team": "ulker-fenerbahce"
+  },
+  "wendell-moore-jr-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Wendell Moore Jr",
+   "pts": 9,
+   "team": "virtus-bologna"
+  },
+  "will-clyburn-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Will Clyburn",
+   "pts": 8,
+   "team": "ulker-fenerbahce"
+  }
+ },
+ "teams": {
+  "ulker-fenerbahce": "Fenerbahçe",
+  "virtus-bologna": "Virtus"
+ }
+}

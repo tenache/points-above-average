@@ -1,0 +1,188 @@
+{
+ "away": "dubai",
+ "home": "maccabi-tel-aviv",
+ "id": "20261119-maccabi-tel-aviv",
+ "missing": {},
+ "players": {
+  "armando-bacot-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Armando Bacot",
+   "pts": 4,
+   "team": "maccabi-tel-aviv"
+  },
+  "bonzie-colson-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Bonzie Colson",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "daniel-theis-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Daniel Theis",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "dwayne-bacon-1": {
+   "att": 13.2,
+   "fga": 11,
+   "fta": 5,
+   "name": "Dwayne Bacon",
+   "pts": 18,
+   "team": "dubai"
+  },
+  "dzanan-musa-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Dzanan Musa",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "elie-okobo-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Élie Okobo",
+   "pts": 8,
+   "team": "dubai"
+  },
+  "filip-petrusev-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Filip Petrušev",
+   "pts": 6,
+   "team": "dubai"
+  },
+  "jaron-blossomgame-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Jaron Blossomgame",
+   "pts": 9,
+   "team": "dubai"
+  },
+  "jaylen-hoard-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Jaylen Hoard",
+   "pts": 4,
+   "team": "maccabi-tel-aviv"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Jimmy Clark III",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "kamar-baldwin-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Kamar Baldwin",
+   "pts": 12,
+   "team": "maccabi-tel-aviv"
+  },
+  "keaton-wallace-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Keaton Wallace",
+   "pts": 7,
+   "team": "maccabi-tel-aviv"
+  },
+  "mamadi-diakite-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Mamadi Diakite",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "marcelo-huertas-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Marcelinho Huertas",
+   "pts": 4,
+   "team": "dubai"
+  },
+  "mckinley-wright-iv-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "McKinley Wright IV",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "mfiondu-kabengele-1": {
+   "att": 10.64,
+   "fga": 8,
+   "fta": 6,
+   "name": "Mfiondu Kabengele",
+   "pts": 9,
+   "team": "dubai"
+  },
+  "nemanja-dangubic-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Nemanja Dangubic",
+   "pts": 8,
+   "team": "dubai"
+  },
+  "oshea-brissett-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Oshea Brissett",
+   "pts": 7,
+   "team": "maccabi-tel-aviv"
+  },
+  "roman-sorkin-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Roman Sorkin",
+   "pts": 7,
+   "team": "maccabi-tel-aviv"
+  },
+  "thomas-walkup-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Thomas Walkup",
+   "pts": 8,
+   "team": "dubai"
+  },
+  "tornike-shengelia-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Tornike Shengelia",
+   "pts": 6,
+   "team": "dubai"
+  },
+  "yam-madar-1": {
+   "att": 12.08,
+   "fga": 9,
+   "fta": 7,
+   "name": "Yam Madar",
+   "pts": 17,
+   "team": "maccabi-tel-aviv"
+  }
+ },
+ "teams": {
+  "dubai": "Dubai",
+  "maccabi-tel-aviv": "Maccabi"
+ }
+}

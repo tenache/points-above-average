@@ -1,0 +1,188 @@
+{
+ "away": "milano",
+ "home": "maccabi-tel-aviv",
+ "id": "20261008-maccabi-tel-aviv",
+ "missing": {},
+ "players": {
+  "alec-peters-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Alec Peters",
+   "pts": 12,
+   "team": "milano"
+  },
+  "armando-bacot-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Armando Bacot",
+   "pts": 5,
+   "team": "maccabi-tel-aviv"
+  },
+  "bonzie-colson-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Bonzie Colson",
+   "pts": 13,
+   "team": "maccabi-tel-aviv"
+  },
+  "daniel-theis-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Daniel Theis",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "darius-thompson-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Darius Thompson",
+   "pts": 2,
+   "team": "milano"
+  },
+  "devin-booker-1": {
+   "att": 6.640000000000001,
+   "fga": 4,
+   "fta": 6,
+   "name": "Devin Booker",
+   "pts": 7,
+   "team": "milano"
+  },
+  "devon-hall-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Devon Hall",
+   "pts": 4,
+   "team": "milano"
+  },
+  "gabriel-lundberg-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Gabriel Lundberg",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "garrison-mathews-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Garrison Mathews",
+   "pts": 8,
+   "team": "milano"
+  },
+  "jason-burnell-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Jason Burnell",
+   "pts": 6,
+   "team": "milano"
+  },
+  "jaylen-hoard-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Jaylen Hoard",
+   "pts": 13,
+   "team": "maccabi-tel-aviv"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Jimmy Clark III",
+   "pts": 9,
+   "team": "maccabi-tel-aviv"
+  },
+  "keaton-wallace-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Keaton Wallace",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "leandro-bolmaro-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Leandro Bolmaro",
+   "pts": 4,
+   "team": "milano"
+  },
+  "marko-guduric-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Marko Gudurić",
+   "pts": 5,
+   "team": "milano"
+  },
+  "moses-wright-1": {
+   "att": 12.64,
+   "fga": 10,
+   "fta": 6,
+   "name": "Moses Wright",
+   "pts": 23,
+   "team": "milano"
+  },
+  "oshea-brissett-1": {
+   "att": 4.2,
+   "fga": 2,
+   "fta": 5,
+   "name": "Oshea Brissett",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "rj-cole-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "R.J. Cole",
+   "pts": 8,
+   "team": "milano"
+  },
+  "roman-sorkin-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Roman Sorkin",
+   "pts": 12,
+   "team": "maccabi-tel-aviv"
+  },
+  "tj-leaf-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "T.J. Leaf",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "will-rayman-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Will Rayman",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "yam-madar-1": {
+   "att": 13.08,
+   "fga": 10,
+   "fta": 7,
+   "name": "Yam Madar",
+   "pts": 17,
+   "team": "maccabi-tel-aviv"
+  }
+ },
+ "teams": {
+  "maccabi-tel-aviv": "Maccabi",
+  "milano": "Milano"
+ }
+}

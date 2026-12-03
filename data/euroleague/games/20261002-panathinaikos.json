@@ -1,0 +1,188 @@
+{
+ "away": "maccabi-tel-aviv",
+ "home": "panathinaikos",
+ "id": "20261002-panathinaikos",
+ "missing": {},
+ "players": {
+  "armando-bacot-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Armando Bacot",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "bonzie-colson-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Bonzie Colson",
+   "pts": 2,
+   "team": "maccabi-tel-aviv"
+  },
+  "brancou-badio-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "dimitrios-moraitis-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Dimitris Moraitis",
+   "pts": 3,
+   "team": "panathinaikos"
+  },
+  "eleftherios-mantzoukas-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Eleftherios Mantzoukas",
+   "pts": 11,
+   "team": "panathinaikos"
+  },
+  "gabriel-lundberg-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Gabriel Lundberg",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "guerschon-yabusele-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Guerschon Yabusele",
+   "pts": 17,
+   "team": "panathinaikos"
+  },
+  "isaac-bonga-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Isaac Bonga",
+   "pts": 10,
+   "team": "panathinaikos"
+  },
+  "jaylen-hoard-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Jaylen Hoard",
+   "pts": 2,
+   "team": "maccabi-tel-aviv"
+  },
+  "jerian-grant-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Jerian Grant",
+   "pts": 7,
+   "team": "panathinaikos"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Jimmy Clark III",
+   "pts": 7,
+   "team": "maccabi-tel-aviv"
+  },
+  "keaton-wallace-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Keaton Wallace",
+   "pts": 9,
+   "team": "maccabi-tel-aviv"
+  },
+  "konstantinos-mitoglou-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Dinos Mitoglou",
+   "pts": 8,
+   "team": "panathinaikos"
+  },
+  "mathias-lessort-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Mathias Lessort",
+   "pts": 7,
+   "team": "panathinaikos"
+  },
+  "nigel-hayes-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Nigel Hayes",
+   "pts": 13,
+   "team": "panathinaikos"
+  },
+  "oshea-brissett-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Oshea Brissett",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "panagiotis-kalaitzakis-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Panagiotis Kalaitzakis",
+   "pts": 3,
+   "team": "panathinaikos"
+  },
+  "roman-sorkin-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Roman Sorkin",
+   "pts": 13,
+   "team": "maccabi-tel-aviv"
+  },
+  "sylvain-francisco-1": {
+   "att": 14.52,
+   "fga": 11,
+   "fta": 8,
+   "name": "Sylvain Francisco",
+   "pts": 11,
+   "team": "panathinaikos"
+  },
+  "tj-leaf-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "T.J. Leaf",
+   "pts": 7,
+   "team": "maccabi-tel-aviv"
+  },
+  "will-rayman-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Will Rayman",
+   "pts": 3,
+   "team": "maccabi-tel-aviv"
+  },
+  "yam-madar-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Yam Madar",
+   "pts": 4,
+   "team": "maccabi-tel-aviv"
+  }
+ },
+ "teams": {
+  "maccabi-tel-aviv": "Maccabi",
+  "panathinaikos": "Panathinaikos"
+ }
+}

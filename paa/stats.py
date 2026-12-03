@@ -44,7 +44,7 @@ def league_average(games):
     return ratio(points, attempts)
 
 
-def season(games, names=None):
+def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME):
     """One row per player for the season, sorted by PAA per game (best first)."""
     names = names or {}
     league = league_average(games)
@@ -70,13 +70,13 @@ def season(games, names=None):
         row["paa_pg"] = row["paa"] / row["gp"]
         row["team_gp"] = sum(n for (p, _), n in played.items() if p == row["id"])
         row["pts_per_team_game"] = row["pts"] / row["team_gp"]
-        row["qualified"] = row["pts_per_team_game"] >= SEASON_MIN_PTS_PER_TEAM_GAME
+        row["qualified"] = row["pts_per_team_game"] >= min_pts
         out.append(row)
     out.sort(key=lambda r: -r["paa_pg"])
     return league, out
 
 
-def versus_teammates(games, names=None):
+def versus_teammates(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME):
     """One row per player and team: his points per attempt minus his teammates',
     counting only the games he played for that team. Sorted by that gap."""
     names = names or {}
@@ -104,12 +104,12 @@ def versus_teammates(games, names=None):
         out.append({"id": pid, "name": s["name"], "team": team, "gp": s["gp"],
                     "ppg": s["pts"] / s["gp"], "att": s["att"], "ppa": ppa, "rest_ppa": rest,
                     "diff": ppa - rest, "team_gp": played[(pid, team)],
-                    "qualified": s["pts"] / played[(pid, team)] >= SEASON_MIN_PTS_PER_TEAM_GAME})
+                    "qualified": s["pts"] / played[(pid, team)] >= min_pts})
     out.sort(key=lambda r: -r["diff"])
     return out
 
 
-def nights(games, names=None):
+def nights(games, names=None, min_pts=NIGHT_MIN_PTS):
     """{date: rows} with every player's game line, PAA per attempt measured against
     the league average through that date, so a night's numbers never change later."""
     names = names or {}
@@ -134,7 +134,7 @@ def nights(games, names=None):
                 rows.append({"id": pid, "name": names.get(pid) or p["name"], "team": p["team"],
                              "opp": opponent, "game": g["id"], "pts": p["pts"], "att": p["att"],
                              "ppa": ppa, "paa_pa": ppa - league, "paa": p["pts"] - league * p["att"],
-                             "qualified": p["pts"] >= NIGHT_MIN_PTS})
+                             "qualified": p["pts"] >= min_pts})
         rows.sort(key=lambda r: (-r["paa"], r["name"] or r["id"]))
         out[date] = {"league_ppa": league, "rows": rows}
     return out

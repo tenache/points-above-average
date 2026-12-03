@@ -1,0 +1,188 @@
+{
+ "away": "real-madrid",
+ "home": "hapoel-tel-aviv",
+ "id": "20261001-hapoel-tel-aviv",
+ "missing": {},
+ "players": {
+  "alberto-abalde-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Alberto Abalde",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "andres-feliz-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Andrés Feliz",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "antonio-blakeney-1": {
+   "att": 11.64,
+   "fga": 9,
+   "fta": 6,
+   "name": "Antonio Blakeney",
+   "pts": 12,
+   "team": "hapoel-tel-aviv"
+  },
+  "bruno-caboclo-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Bruno Caboclo",
+   "pts": 15,
+   "team": "hapoel-tel-aviv"
+  },
+  "chuma-okeke-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Chuma Okeke",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "damian-jones-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Damian Jones",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "daniel-oturu-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Daniel Oturu",
+   "pts": 7,
+   "team": "hapoel-tel-aviv"
+  },
+  "elijah-bryant-1": {
+   "att": 18.96,
+   "fga": 15,
+   "fta": 9,
+   "name": "Elijah Bryant",
+   "pts": 22,
+   "team": "hapoel-tel-aviv"
+  },
+  "facu-campazzo-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Facu Campazzo",
+   "pts": 3,
+   "team": "real-madrid"
+  },
+  "gabriel-deck-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Gabriel Alejandro Deck",
+   "pts": 1,
+   "team": "real-madrid"
+  },
+  "ishmail-wainright-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Ishmail Wainright",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "jaime-pradilla-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Jaime Pradilla",
+   "pts": 0,
+   "team": "real-madrid"
+  },
+  "khadeen-carrington-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Khadeen Carrington",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "mikael-jantunen-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Mikael Jantunen",
+   "pts": 7,
+   "team": "real-madrid"
+  },
+  "nick-smith-jr-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Nick Smith Jr.",
+   "pts": 12,
+   "team": "real-madrid"
+  },
+  "tai-odiase-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Tai Odiase",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "theo-maledon-1": {
+   "att": 15.08,
+   "fga": 12,
+   "fta": 7,
+   "name": "Theo Maledon",
+   "pts": 26,
+   "team": "real-madrid"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 16.88,
+   "fga": 16,
+   "fta": 2,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 21,
+   "team": "real-madrid"
+  },
+  "tomas-satoransky-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Tomas Satoransky",
+   "pts": 9,
+   "team": "hapoel-tel-aviv"
+  },
+  "vasilije-micic-1": {
+   "att": 18.2,
+   "fga": 16,
+   "fta": 5,
+   "name": "Vasilije Micic",
+   "pts": 22,
+   "team": "hapoel-tel-aviv"
+  },
+  "walter-tavares-1": {
+   "att": 7.08,
+   "fga": 4,
+   "fta": 7,
+   "name": "Edy Tavares",
+   "pts": 14,
+   "team": "real-madrid"
+  },
+  "zach-leday-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Zach LeDay",
+   "pts": 15,
+   "team": "hapoel-tel-aviv"
+  }
+ },
+ "teams": {
+  "hapoel-tel-aviv": "Hapoel",
+  "real-madrid": "Real Madrid"
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "away": "anadolu-efes",
+ "home": "red-star",
+ "id": "20261001-red-star",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 8,
+   "fta": 5,
+   "pts": 13
+  }
+ },
+ "players": {
+  "bruno-fernando-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Bruno Fernando",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "chima-moneke-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Chima Moneke",
+   "pts": 18,
+   "team": "red-star"
+  },
+  "chris-jones-2": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Chris Jones",
+   "pts": 1,
+   "team": "red-star"
+  },
+  "collin-malcolm-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Collin Malcolm",
+   "pts": 5,
+   "team": "anadolu-efes"
+  },
+  "david-kramer-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "David Krämer",
+   "pts": 9,
+   "team": "red-star"
+  },
+  "ebuka-izundu-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Ebuka Izundu",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "ercan-osmani-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Ercan Osmani",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "fatts-russell-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Fatts Russell",
+   "pts": 3,
+   "team": "anadolu-efes"
+  },
+  "jared-butler-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Jared Butler",
+   "pts": 3,
+   "team": "red-star"
+  },
+  "johnathan-motley-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Johnathan Motley",
+   "pts": 0,
+   "team": "red-star"
+  },
+  "jordan-loyd-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Jordan Loyd",
+   "pts": 17,
+   "team": "anadolu-efes"
+  },
+  "jordan-nwora-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Jordan Nwora",
+   "pts": 12,
+   "team": "red-star"
+  },
+  "kai-jones-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "matthew-strazel-1": {
+   "att": 13.76,
+   "fga": 12,
+   "fta": 4,
+   "name": "Matthew Strazel",
+   "pts": 13,
+   "team": "anadolu-efes"
+  },
+  "mike-james-1": {
+   "att": 14.32,
+   "fga": 13,
+   "fta": 3,
+   "name": "Mike James",
+   "pts": 11,
+   "team": "anadolu-efes"
+  },
+  "nick-weiler-babb-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "ognjen-dobric-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Ognjen Dobrić",
+   "pts": 10,
+   "team": "red-star"
+  },
+  "pj-dozier-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "PJ Dozier",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "santiago-yusta-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Santiago Yusta",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "semi-ojeleye-1": {
+   "att": 7.08,
+   "fga": 4,
+   "fta": 7,
+   "name": "Semi Ojeleye",
+   "pts": 9,
+   "team": "red-star"
+  },
+  "stefan-miljenovic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Stefan Miljenovic",
+   "pts": 0,
+   "team": "red-star"
+  },
+  "tyson-carter-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Tyson Carter",
+   "pts": 11,
+   "team": "red-star"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "red-star": "Red Star"
+ }
+}

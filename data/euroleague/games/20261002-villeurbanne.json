@@ -1,0 +1,204 @@
+{
+ "away": "valencia",
+ "home": "villeurbanne",
+ "id": "20261002-villeurbanne",
+ "missing": {},
+ "players": {
+  "armoni-brooks-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Armoni Brooks",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "bodian-massa-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Bodian Massa",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Both Gach",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "david-lighty-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "dylan-osetkowski-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Dylan Osetkowski",
+   "pts": 9,
+   "team": "valencia"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Gonzalo Corbolan",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "hugo-besson-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Hugo Besson",
+   "pts": 19,
+   "team": "villeurbanne"
+  },
+  "jae-crowder-1": {
+   "att": 18.76,
+   "fga": 17,
+   "fta": 4,
+   "name": "Jae Crowder",
+   "pts": 10,
+   "team": "villeurbanne"
+  },
+  "jasiel-rivero-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Jasiel Rivero",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "joel-bolomboy-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Joel Bolomboy",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "josep-puerto-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 9,
+   "team": "valencia"
+  },
+  "kameron-taylor-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Kameron Taylor",
+   "pts": 14,
+   "team": "valencia"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "myles-cale-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Myles Cale",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "nate-reuvers-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Nate Reuvers",
+   "pts": 13,
+   "team": "valencia"
+  },
+  "nate-sestina-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Nate Sestina",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "neal-sako-1": {
+   "att": 2.76,
+   "fga": 1,
+   "fta": 4,
+   "name": "Neal Sako",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "nikola-mirotic-1": {
+   "att": 12.08,
+   "fga": 9,
+   "fta": 7,
+   "name": "Nikola Mirotic",
+   "pts": 22,
+   "team": "valencia"
+  },
+  "omari-moore-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Omari Moore",
+   "pts": 7,
+   "team": "valencia"
+  },
+  "patty-mills-1": {
+   "att": 18.64,
+   "fga": 16,
+   "fta": 6,
+   "name": "Patty Mills",
+   "pts": 26,
+   "team": "villeurbanne"
+  },
+  "tj-shorts-1": {
+   "att": 12.52,
+   "fga": 9,
+   "fta": 8,
+   "name": "TJ Shorts",
+   "pts": 17,
+   "team": "valencia"
+  },
+  "tremont-waters-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Tremont Waters",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "yves-pons-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Yves Pons",
+   "pts": 3,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "valencia": "Valencia",
+  "villeurbanne": "ASVEL"
+ }
+}

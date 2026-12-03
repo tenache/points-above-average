@@ -1,0 +1,207 @@
+{
+ "away": "real-madrid",
+ "home": "olympiakos",
+ "id": "20261120-olympiakos",
+ "missing": {
+  "olympiakos": {
+   "fga": 4,
+   "fta": 1,
+   "pts": 3
+  },
+  "real-madrid": {
+   "fga": -2,
+   "fta": 0,
+   "pts": -3
+  }
+ },
+ "players": {
+  "alberto-abalde-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Alberto Abalde",
+   "pts": 5,
+   "team": "real-madrid"
+  },
+  "aleksandar-vezenkov-1": {
+   "att": 13.44,
+   "fga": 13,
+   "fta": 1,
+   "name": "Aleksandar Vezenkov",
+   "pts": 14,
+   "team": "olympiakos"
+  },
+  "andres-feliz-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Andrés Feliz",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "chuma-okeke-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Chuma Okeke",
+   "pts": 12,
+   "team": "real-madrid"
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Codi Miller-McIntyre",
+   "pts": 5,
+   "team": "olympiakos"
+  },
+  "damian-jones-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Damian Jones",
+   "pts": 10,
+   "team": "real-madrid"
+  },
+  "donta-hall-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Donta Hall",
+   "pts": 11,
+   "team": "olympiakos"
+  },
+  "eli-john-ndiaye-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Eli John Ndiaye",
+   "pts": 3,
+   "team": "real-madrid"
+  },
+  "eli-ndiaye-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Eli Ndiaye",
+   "pts": 3,
+   "team": "real-madrid"
+  },
+  "evan-fournier-1": {
+   "att": 14.32,
+   "fga": 13,
+   "fta": 3,
+   "name": "Evan Fournier",
+   "pts": 17,
+   "team": "olympiakos"
+  },
+  "gabriele-procida-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Gabriele Procida",
+   "pts": 3,
+   "team": "real-madrid"
+  },
+  "jaime-pradilla-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Jaime Pradilla",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "kostas-papanikolaou-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Kostas Papanikolaou",
+   "pts": 2,
+   "team": "olympiakos"
+  },
+  "mbaye-ndiaye-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Mbaye Ndiaye",
+   "pts": 6,
+   "team": "olympiakos"
+  },
+  "nick-smith-jr-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Nick Smith Jr.",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "nikolaos-plotas-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Nikolaos Plotas",
+   "pts": 0,
+   "team": "olympiakos"
+  },
+  "omiros-netzipoglou-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Omiros Netzipoglou",
+   "pts": 2,
+   "team": "olympiakos"
+  },
+  "sergio-llull-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Sergio Llull",
+   "pts": 3,
+   "team": "real-madrid"
+  },
+  "theo-maledon-1": {
+   "att": 10.08,
+   "fga": 7,
+   "fta": 7,
+   "name": "Theo Maledon",
+   "pts": 17,
+   "team": "real-madrid"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 7,
+   "team": "real-madrid"
+  },
+  "tyrique-jones-1": {
+   "att": 11.44,
+   "fga": 11,
+   "fta": 1,
+   "name": "Tyrique Jones",
+   "pts": 22,
+   "team": "olympiakos"
+  },
+  "tyson-ward-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Tyson Ward",
+   "pts": 10,
+   "team": "olympiakos"
+  },
+  "walter-tavares-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Edy Tavares",
+   "pts": 2,
+   "team": "real-madrid"
+  }
+ },
+ "teams": {
+  "olympiakos": "Olympiacos",
+  "real-madrid": "Real Madrid"
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "away": "besiktas",
+ "home": "anadolu-efes",
+ "id": "20261022-anadolu-efes",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 10,
+   "fta": 4,
+   "pts": 14
+  }
+ },
+ "players": {
+  "ante-zizic-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Ante Zizic",
+   "pts": 7,
+   "team": "besiktas"
+  },
+  "anthony-brown-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Anthony Brown",
+   "pts": 10,
+   "team": "besiktas"
+  },
+  "berk-ugurlu-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Berk Ugurlu",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "bruno-fernando-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Bruno Fernando",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "cameron-payne-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Cameron Payne",
+   "pts": 22,
+   "team": "anadolu-efes"
+  },
+  "collin-malcolm-1": {
+   "att": 14.44,
+   "fga": 14,
+   "fta": 1,
+   "name": "Collin Malcolm",
+   "pts": 15,
+   "team": "anadolu-efes"
+  },
+  "conor-morgan-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Conor Morgan",
+   "pts": 3,
+   "team": "besiktas"
+  },
+  "devon-dotson-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Devon Dotson",
+   "pts": 9,
+   "team": "besiktas"
+  },
+  "ercan-osmani-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Ercan Osmani",
+   "pts": 9,
+   "team": "anadolu-efes"
+  },
+  "eugene-omoruyi-1": {
+   "att": 12.44,
+   "fga": 12,
+   "fta": 1,
+   "name": "Eugene Omoruyi",
+   "pts": 16,
+   "team": "besiktas"
+  },
+  "james-birsen-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "James Birsen",
+   "pts": 6,
+   "team": "besiktas"
+  },
+  "jaylen-nowell-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Jaylen Nowell",
+   "pts": 14,
+   "team": "besiktas"
+  },
+  "jordan-loyd-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Jordan Loyd",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "kai-jones-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "lonnie-walker-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Lonnie Walker",
+   "pts": 5,
+   "team": "besiktas"
+  },
+  "matthew-strazel-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Matthew Strazel",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "santiago-yusta-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Santiago Yusta",
+   "pts": 13,
+   "team": "anadolu-efes"
+  },
+  "scottie-wilbekin-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Scottie Wilbekin",
+   "pts": 10,
+   "team": "besiktas"
+  },
+  "wenyen-gabriel-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Wenyen Gabriel",
+   "pts": 0,
+   "team": "besiktas"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "besiktas": "Beşiktaş"
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "away": "olympiakos",
+ "home": "zalgiris",
+ "id": "20260929-zalgiris",
+ "missing": {},
+ "players": {
+  "aleksandar-vezenkov-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Aleksandar Vezenkov",
+   "pts": 18,
+   "team": "olympiakos"
+  },
+  "arnas-butkevicius-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Arnas Butkevicius",
+   "pts": 7,
+   "team": "zalgiris"
+  },
+  "azuolas-tubelis-1": {
+   "att": 14.88,
+   "fga": 14,
+   "fta": 2,
+   "name": "Azuolas Tubelis",
+   "pts": 19,
+   "team": "zalgiris"
+  },
+  "carsen-edwards-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Carsen Edwards",
+   "pts": 16,
+   "team": "zalgiris"
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Codi Miller-McIntyre",
+   "pts": 4,
+   "team": "olympiakos"
+  },
+  "deividas-sirvydis-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Deividas Sirvydis",
+   "pts": 5,
+   "team": "zalgiris"
+  },
+  "donta-hall-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Donta Hall",
+   "pts": 1,
+   "team": "olympiakos"
+  },
+  "dovydas-giedraitis-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Dovydas Giedraitis",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "dustin-sleva-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Dustin Sleva",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "edgaras-ulanovas-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Edgaras Ulanovas",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "evan-fournier-1": {
+   "att": 14.64,
+   "fga": 12,
+   "fta": 6,
+   "name": "Evan Fournier",
+   "pts": 19,
+   "team": "olympiakos"
+  },
+  "jean-montero-1": {
+   "att": 13.2,
+   "fga": 11,
+   "fta": 5,
+   "name": "Jean Montero",
+   "pts": 15,
+   "team": "olympiakos"
+  },
+  "jonas-valanciunas-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Jonas Valančiūnas",
+   "pts": 11,
+   "team": "zalgiris"
+  },
+  "kostas-papanikolaou-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kostas Papanikolaou",
+   "pts": 2,
+   "team": "olympiakos"
+  },
+  "maodo-lo-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Maodo Lô",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "marek-blazevic-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Marek Blazevic",
+   "pts": 4,
+   "team": "zalgiris"
+  },
+  "marius-grigonis-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Marius Grigonis",
+   "pts": 9,
+   "team": "zalgiris"
+  },
+  "mbaye-ndiaye-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Mbaye Ndiaye",
+   "pts": 9,
+   "team": "olympiakos"
+  },
+  "sterling-brown-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Sterling Brown",
+   "pts": 20,
+   "team": "zalgiris"
+  },
+  "tyler-dorsey-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Tyler Dorsey",
+   "pts": 10,
+   "team": "olympiakos"
+  },
+  "tyrique-jones-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Tyrique Jones",
+   "pts": 5,
+   "team": "olympiakos"
+  },
+  "tyson-ward-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Tyson Ward",
+   "pts": 10,
+   "team": "olympiakos"
+  }
+ },
+ "teams": {
+  "olympiakos": "Olympiacos",
+  "zalgiris": "Žalgiris"
+ }
+}

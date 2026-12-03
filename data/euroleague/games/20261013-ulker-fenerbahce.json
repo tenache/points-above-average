@@ -1,0 +1,204 @@
+{
+ "away": "zalgiris",
+ "home": "ulker-fenerbahce",
+ "id": "20261013-ulker-fenerbahce",
+ "missing": {},
+ "players": {
+  "arnas-butkevicius-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Arnas Butkevicius",
+   "pts": 4,
+   "team": "zalgiris"
+  },
+  "azuolas-tubelis-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Azuolas Tubelis",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "braxton-key-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Braxton Key",
+   "pts": 15,
+   "team": "ulker-fenerbahce"
+  },
+  "carsen-edwards-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Carsen Edwards",
+   "pts": 20,
+   "team": "zalgiris"
+  },
+  "deividas-sirvydis-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Deividas Sirvydis",
+   "pts": 8,
+   "team": "zalgiris"
+  },
+  "dustin-sleva-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Dustin Sleva",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "edgaras-ulanovas-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Edgaras Ulanovas",
+   "pts": 5,
+   "team": "zalgiris"
+  },
+  "ignas-sargiunas-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Ignas Sargiunas",
+   "pts": 7,
+   "team": "ulker-fenerbahce"
+  },
+  "johnny-juzang-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Johnny Juzang",
+   "pts": 3,
+   "team": "ulker-fenerbahce"
+  },
+  "jonas-valanciunas-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Jonas Valančiūnas",
+   "pts": 8,
+   "team": "zalgiris"
+  },
+  "maodo-lo-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Maodo Lô",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "marcus-bingham-jr-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Marcus Bingham Jr.",
+   "pts": 5,
+   "team": "ulker-fenerbahce"
+  },
+  "marek-blazevic-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Marek Blazevic",
+   "pts": 4,
+   "team": "zalgiris"
+  },
+  "marius-grigonis-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Marius Grigonis",
+   "pts": 8,
+   "team": "zalgiris"
+  },
+  "nicolo-melli-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Nicolò Melli",
+   "pts": 10,
+   "team": "ulker-fenerbahce"
+  },
+  "saben-lee-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Saben Lee",
+   "pts": 4,
+   "team": "zalgiris"
+  },
+  "sertac-sanli-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Sertac Sanli",
+   "pts": 6,
+   "team": "ulker-fenerbahce"
+  },
+  "shane-larkin-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Shane Larkin",
+   "pts": 5,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Shavon Shields",
+   "pts": 17,
+   "team": "ulker-fenerbahce"
+  },
+  "sterling-brown-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Sterling Brown",
+   "pts": 7,
+   "team": "zalgiris"
+  },
+  "talen-horton-tucker-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Talen Horton-Tucker",
+   "pts": 7,
+   "team": "ulker-fenerbahce"
+  },
+  "trent-forrest-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Trent Forrest",
+   "pts": 4,
+   "team": "ulker-fenerbahce"
+  },
+  "wade-baldwin-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Wade Baldwin",
+   "pts": 6,
+   "team": "ulker-fenerbahce"
+  },
+  "will-clyburn-1": {
+   "att": 12.44,
+   "fga": 12,
+   "fta": 1,
+   "name": "Will Clyburn",
+   "pts": 14,
+   "team": "ulker-fenerbahce"
+  }
+ },
+ "teams": {
+  "ulker-fenerbahce": "Fenerbahçe",
+  "zalgiris": "Žalgiris"
+ }
+}

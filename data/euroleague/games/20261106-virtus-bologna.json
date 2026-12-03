@@ -1,0 +1,196 @@
+{
+ "away": "dubai",
+ "home": "virtus-bologna",
+ "id": "20261106-virtus-bologna",
+ "missing": {},
+ "players": {
+  "aliou-diarra-1": {
+   "att": 12.64,
+   "fga": 10,
+   "fta": 6,
+   "name": "Aliou Diarra",
+   "pts": 19,
+   "team": "virtus-bologna"
+  },
+  "bobi-klintman-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Bobi Klintman",
+   "pts": 7,
+   "team": "virtus-bologna"
+  },
+  "daniel-hackett-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Daniel Hackett",
+   "pts": 3,
+   "team": "virtus-bologna"
+  },
+  "davion-mintz-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Davion Mintz",
+   "pts": 4,
+   "team": "dubai"
+  },
+  "derrick-alston-jr-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Derrick Alston Jr",
+   "pts": 2,
+   "team": "virtus-bologna"
+  },
+  "dwayne-bacon-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Dwayne Bacon",
+   "pts": 13,
+   "team": "dubai"
+  },
+  "dzanan-musa-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Dzanan Musa",
+   "pts": 8,
+   "team": "dubai"
+  },
+  "elie-okobo-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Élie Okobo",
+   "pts": 10,
+   "team": "dubai"
+  },
+  "filip-petrusev-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Filip Petrušev",
+   "pts": 3,
+   "team": "dubai"
+  },
+  "francesco-ferrari-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Francesco Ferrari",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "jaron-blossomgame-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Jaron Blossomgame",
+   "pts": 9,
+   "team": "dubai"
+  },
+  "kessler-edwards-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Kessler Edwards",
+   "pts": 4,
+   "team": "virtus-bologna"
+  },
+  "kevin-kokila-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Kevin Kokila",
+   "pts": 3,
+   "team": "virtus-bologna"
+  },
+  "mamadi-diakite-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Mamadi Diakite",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "marcus-carr-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Marcus Carr",
+   "pts": 4,
+   "team": "virtus-bologna"
+  },
+  "mckinley-wright-iv-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "McKinley Wright IV",
+   "pts": 16,
+   "team": "dubai"
+  },
+  "mfiondu-kabengele-1": {
+   "att": 12.08,
+   "fga": 9,
+   "fta": 7,
+   "name": "Mfiondu Kabengele",
+   "pts": 16,
+   "team": "dubai"
+  },
+  "mouhamet-diouf-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Mouhamet Diouf",
+   "pts": 4,
+   "team": "virtus-bologna"
+  },
+  "nemanja-dangubic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Nemanja Dangubic",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "rasheed-bello-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Rasheed Bello",
+   "pts": 2,
+   "team": "virtus-bologna"
+  },
+  "tornike-shengelia-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Tornike Shengelia",
+   "pts": 14,
+   "team": "dubai"
+  },
+  "trent-frazier-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Trent Frazier",
+   "pts": 12,
+   "team": "virtus-bologna"
+  },
+  "wendell-moore-jr-1": {
+   "att": 16.32,
+   "fga": 15,
+   "fta": 3,
+   "name": "Wendell Moore Jr",
+   "pts": 15,
+   "team": "virtus-bologna"
+  }
+ },
+ "teams": {
+  "dubai": "Dubai",
+  "virtus-bologna": "Virtus"
+ }
+}

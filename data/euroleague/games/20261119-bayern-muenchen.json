@@ -1,0 +1,180 @@
+{
+ "away": "vitoria",
+ "home": "bayern-muenchen",
+ "id": "20261119-bayern-muenchen",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "A.J. Lawson",
+   "pts": 8,
+   "team": "vitoria"
+  },
+  "andreas-obst-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Andreas Obst",
+   "pts": 6,
+   "team": "bayern-muenchen"
+  },
+  "chris-duarte-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Chris Duarte",
+   "pts": 7,
+   "team": "vitoria"
+  },
+  "clement-frisch-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Clement Frisch",
+   "pts": 5,
+   "team": "vitoria"
+  },
+  "damion-baugh-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Damion Baugh",
+   "pts": 0,
+   "team": "vitoria"
+  },
+  "dj-stewart-jr-1": {
+   "att": 14.88,
+   "fga": 14,
+   "fta": 2,
+   "name": "D.J. Stewart Jr.",
+   "pts": 17,
+   "team": "vitoria"
+  },
+  "duane-washington-jr-1": {
+   "att": 14.76,
+   "fga": 13,
+   "fta": 4,
+   "name": "Duane Washington Jr.",
+   "pts": 23,
+   "team": "bayern-muenchen"
+  },
+  "johannes-thiemann-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Johannes Thiemann",
+   "pts": 15,
+   "team": "bayern-muenchen"
+  },
+  "johannes-voigtmann-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Johannes Voigtmann",
+   "pts": 9,
+   "team": "bayern-muenchen"
+  },
+  "justinian-jessup-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Justinian Jessup",
+   "pts": 13,
+   "team": "bayern-muenchen"
+  },
+  "kenan-kamenjas-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Kenan Kamenjas",
+   "pts": 16,
+   "team": "vitoria"
+  },
+  "kobi-simmons-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Kobi Simmons",
+   "pts": 16,
+   "team": "vitoria"
+  },
+  "marjon-beauchamp-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "MarJon Beauchamp",
+   "pts": 14,
+   "team": "bayern-muenchen"
+  },
+  "matteo-spagnolo-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Matteo Spagnolo",
+   "pts": 0,
+   "team": "vitoria"
+  },
+  "niels-giffey-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Niels Giffey",
+   "pts": 3,
+   "team": "bayern-muenchen"
+  },
+  "oscar-da-silva-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Oscar Da Silva",
+   "pts": 8,
+   "team": "bayern-muenchen"
+  },
+  "rodions-kurucs-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Rodions Kurucs",
+   "pts": 9,
+   "team": "vitoria"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Rokas Jokubaitis",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "stefan-joksimovic-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Stefan Joksimovic",
+   "pts": 3,
+   "team": "vitoria"
+  },
+  "tobias-brahe-jensen-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Tobias Jensen",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "vladimir-lucic-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Vladimir Lucic",
+   "pts": 3,
+   "team": "bayern-muenchen"
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "vitoria": "Baskonia"
+ }
+}

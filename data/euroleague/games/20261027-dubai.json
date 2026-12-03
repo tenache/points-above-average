@@ -1,0 +1,204 @@
+{
+ "away": "paris-basket",
+ "home": "dubai",
+ "id": "20261027-dubai",
+ "missing": {},
+ "players": {
+  "alize-johnson-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Alize Johnson",
+   "pts": 4,
+   "team": "paris-basket"
+  },
+  "allan-dokossi-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Allan Dokossi",
+   "pts": 9,
+   "team": "paris-basket"
+  },
+  "daulton-hommes-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Daulton Hommes",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "davion-mintz-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Davion Mintz",
+   "pts": 3,
+   "team": "dubai"
+  },
+  "davis-bertans-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Dāvis Bertāns",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "dwayne-bacon-1": {
+   "att": 18.0,
+   "fga": 18,
+   "fta": 0,
+   "name": "Dwayne Bacon",
+   "pts": 24,
+   "team": "dubai"
+  },
+  "dzanan-musa-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Dzanan Musa",
+   "pts": 8,
+   "team": "dubai"
+  },
+  "elie-okobo-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Élie Okobo",
+   "pts": 5,
+   "team": "dubai"
+  },
+  "filip-petrusev-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Filip Petrušev",
+   "pts": 8,
+   "team": "dubai"
+  },
+  "jared-rhoden-1": {
+   "att": 16.64,
+   "fga": 14,
+   "fta": 6,
+   "name": "Jared Rhoden",
+   "pts": 20,
+   "team": "paris-basket"
+  },
+  "jaron-blossomgame-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Jaron Blossomgame",
+   "pts": 1,
+   "team": "dubai"
+  },
+  "jeremy-morgan-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "joao-marcello-cardoso-pereira-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Joao Marcello Cardoso Pereira",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "joel-ayayi-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Joel Ayayi",
+   "pts": 7,
+   "team": "paris-basket"
+  },
+  "kosta-kondic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kosta Kondic",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "leopold-cavaliere-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Leopold Cavaliere",
+   "pts": 5,
+   "team": "paris-basket"
+  },
+  "mamadi-diakite-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Mamadi Diakite",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "mckinley-wright-iv-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "McKinley Wright IV",
+   "pts": 12,
+   "team": "dubai"
+  },
+  "mfiondu-kabengele-1": {
+   "att": 18.64,
+   "fga": 16,
+   "fta": 6,
+   "name": "Mfiondu Kabengele",
+   "pts": 22,
+   "team": "dubai"
+  },
+  "mouhamed-faye-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Mouhamed Faye",
+   "pts": 10,
+   "team": "paris-basket"
+  },
+  "nadir-hifi-1": {
+   "att": 19.4,
+   "fga": 15,
+   "fta": 10,
+   "name": "Nadir Hifi",
+   "pts": 20,
+   "team": "paris-basket"
+  },
+  "sebastian-herrera-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Sebastian Herrera",
+   "pts": 12,
+   "team": "paris-basket"
+  },
+  "terry-tarpey-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Terry Tarpey",
+   "pts": 9,
+   "team": "paris-basket"
+  },
+  "tornike-shengelia-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Tornike Shengelia",
+   "pts": 8,
+   "team": "dubai"
+  }
+ },
+ "teams": {
+  "dubai": "Dubai",
+  "paris-basket": "Paris"
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "away": "hapoel-tel-aviv",
+ "home": "valencia",
+ "id": "20261008-valencia",
+ "missing": {},
+ "players": {
+  "alvaro-cardenas-torre-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "antonio-blakeney-1": {
+   "att": 16.0,
+   "fga": 16,
+   "fta": 0,
+   "name": "Antonio Blakeney",
+   "pts": 30,
+   "team": "hapoel-tel-aviv"
+  },
+  "armoni-brooks-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Armoni Brooks",
+   "pts": 9,
+   "team": "valencia"
+  },
+  "bruno-caboclo-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Bruno Caboclo",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "daniel-oturu-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Daniel Oturu",
+   "pts": 6,
+   "team": "hapoel-tel-aviv"
+  },
+  "dylan-osetkowski-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Dylan Osetkowski",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "elijah-bryant-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Elijah Bryant",
+   "pts": 12,
+   "team": "hapoel-tel-aviv"
+  },
+  "eugene-german-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Eugene German",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Gonzalo Corbolan",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "ishmail-wainright-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Ishmail Wainright",
+   "pts": 6,
+   "team": "hapoel-tel-aviv"
+  },
+  "jacob-toppin-1": {
+   "att": 2.44,
+   "fga": 2,
+   "fta": 1,
+   "name": "Jacob Toppin",
+   "pts": 5,
+   "team": "hapoel-tel-aviv"
+  },
+  "jasiel-rivero-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Jasiel Rivero",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "josep-puerto-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 11,
+   "team": "valencia"
+  },
+  "kameron-taylor-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Kameron Taylor",
+   "pts": 17,
+   "team": "valencia"
+  },
+  "nate-reuvers-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Nate Reuvers",
+   "pts": 6,
+   "team": "valencia"
+  },
+  "neal-sako-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Neal Sako",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "nikola-mirotic-1": {
+   "att": 10.2,
+   "fga": 8,
+   "fta": 5,
+   "name": "Nikola Mirotic",
+   "pts": 9,
+   "team": "valencia"
+  },
+  "omari-moore-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Omari Moore",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "tai-odiase-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Tai Odiase",
+   "pts": 8,
+   "team": "hapoel-tel-aviv"
+  },
+  "tj-shorts-1": {
+   "att": 13.64,
+   "fga": 11,
+   "fta": 6,
+   "name": "TJ Shorts",
+   "pts": 15,
+   "team": "valencia"
+  },
+  "tomas-satoransky-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Tomas Satoransky",
+   "pts": 4,
+   "team": "hapoel-tel-aviv"
+  },
+  "vasilije-micic-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Vasilije Micic",
+   "pts": 4,
+   "team": "hapoel-tel-aviv"
+  },
+  "zach-leday-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Zach LeDay",
+   "pts": 7,
+   "team": "hapoel-tel-aviv"
+  }
+ },
+ "teams": {
+  "hapoel-tel-aviv": "Hapoel",
+  "valencia": "Valencia"
+ }
+}

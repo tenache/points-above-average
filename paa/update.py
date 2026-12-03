@@ -1,4 +1,4 @@
-"""Fetch the games played since the last run, then rebuild the page's data.
+"""Fetch the games played since the last run (NBA, then EuroLeague), then rebuild the page's data.
 
     python -m paa.update              # fetch what's new, then build site/data.json
     python -m paa.update --no-fetch   # build from data/ only
@@ -11,12 +11,15 @@ import os
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import fetch, parse, stats
+from . import euroleague, fetch, parse, stats
 
 SEASON_END_YEAR = 2027
 SEASON_LABEL = "2026-27"
 MONTHS = ["october", "november", "december", "january", "february", "march", "april", "may", "june"]
 MONTH_NUMBERS = [10, 11, 12, 1, 2, 3, 4, 5, 6]
+# EuroLeague games score about 0.7 times the NBA's (40 minutes, slower), so its minimums are scaled down.
+EURO_MIN_PTS_PER_TEAM_GAME = 4
+EURO_MIN_NIGHT_PTS = 7
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -161,6 +164,100 @@ def build(log=print):
     return page
 
 
+# EuroLeague: box scores only (see paa/euroleague.py), saved in data/euroleague/games/ and
+# published as site/euroleague.json. Fetched after the NBA's, with the same fetcher and delay.
+
+def euro_dir():
+    return DATA / "euroleague" / "games"
+
+
+def euro_season(game_id):
+    return f"{SEASON_END_YEAR - 1}0701" <= game_id[:8] < f"{SEASON_END_YEAR}0701"
+
+
+def save_euro_game(fetcher, gid):
+    game = euroleague.game(fetcher.get(euroleague.box_path(gid)), gid)
+    write_json(euro_dir() / f"{gid}.json", game, indent=1, sort_keys=True, ensure_ascii=False)
+
+
+def fetch_euroleague(fetcher, max_games, log=print):
+    """Like fetch_new: a game that fails is skipped and tried again next run."""
+    euro_dir().mkdir(parents=True, exist_ok=True)
+    saved = {p.stem for p in euro_dir().glob("*.json") if euro_season(p.stem)}
+    played = euroleague.game_ids(fetcher.get(euroleague.schedule_path(SEASON_END_YEAR), use_cache=False))
+    missing = saved - set(played)
+    if missing:
+        raise RuntimeError(f"the EuroLeague schedule doesn't list {len(missing)} saved games, e.g. {min(missing)}: "
+                           "has Basketball-Reference's layout changed?")
+    new = [gid for gid in played if gid not in saved]
+    log(f"EuroLeague: {len(played)} games played so far, {len(new)} new")
+    failed = []
+    for gid in new[:max_games]:
+        try:
+            save_euro_game(fetcher, gid)
+        except Exception as error:  # noqa: BLE001 - one bad page mustn't block the rest
+            if not skippable(error):
+                raise
+            failed.append(f"{gid}: {error}")
+    if len(new) > max_games:
+        log(f"EuroLeague: stopped after {max_games} games; run again for the remaining {len(new) - max_games}")
+    return failed
+
+
+def reparse_euroleague(cache_dir, log=print):
+    fetcher = fetch.Fetcher(cache_dir=cache_dir, offline=True)
+    failed = []
+    paths = [p for p in sorted(euro_dir().glob("*.json")) if euro_season(p.stem)]
+    for path in paths:
+        try:
+            save_euro_game(fetcher, path.stem)
+        except (ValueError, FileNotFoundError) as error:
+            failed.append(f"{path.stem}: {error}")
+    log(f"parsed {len(paths)} saved EuroLeague games again")
+    return failed
+
+
+def build_euroleague(log=print):
+    """site/euroleague.json, or nothing when no EuroLeague game is saved yet (the NBA page
+    is still published). Teams are saved by their Basketball-Reference slug and shown by name."""
+    games = [json.loads(p.read_text(encoding="utf-8"))
+             for p in sorted(euro_dir().glob("*.json")) if euro_season(p.stem)]
+    if not games:
+        log("no EuroLeague games in data/: site/euroleague.json not built")
+        return None
+    names = {slug: name for g in games for slug, name in g["teams"].items()}
+    league, season_rows = stats.season(games, min_pts=EURO_MIN_PTS_PER_TEAM_GAME)
+    nights = stats.nights(games, min_pts=EURO_MIN_NIGHT_PTS)
+    for night in nights.values():
+        night["rows"] = [r for r in night["rows"] if r["qualified"]]
+    teammates = stats.versus_teammates(games, min_pts=EURO_MIN_PTS_PER_TEAM_GAME)
+    for row in season_rows + teammates + [r for n in nights.values() for r in n["rows"]]:
+        row["team"] = names.get(row["team"], row["team"])
+        if "opp" in row:
+            row["opp"] = names.get(row["opp"], row["opp"])
+    page = {
+        "updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+        "season": SEASON_LABEL,
+        "games": len(games),
+        "last_night": max(nights),
+        "league_ppa": league,
+        "min_pts_per_team_game": EURO_MIN_PTS_PER_TEAM_GAME,
+        "min_night_pts": EURO_MIN_NIGHT_PTS,
+        "trips_per_fta": euroleague.TRIPS_PER_FTA,
+        "players": season_rows,
+        "teammates": teammates,
+        "nights": nights,
+        # Team box scores Basketball-Reference left players out of, and the points they lost.
+        "check": {"players_checked": 0, "mismatches": [], "team_games": 2 * len(games),
+                  "incomplete": sum(len(g["missing"]) for g in games),
+                  "missing_pts": sum(m["pts"] for g in games for m in g["missing"].values())},
+    }
+    SITE.mkdir(exist_ok=True)
+    write_json(SITE / "euroleague.json", rounded(page), ensure_ascii=False, separators=(",", ":"))
+    log(f"built site/euroleague.json: {len(games)} games, league {league:.4f} points per attempt")
+    return page
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--no-fetch", action="store_true", help="build from data/ only")
@@ -174,11 +271,14 @@ def main():
     failed = []
     if args.reparse:
         failed += reparse(args.cache)
+        failed += reparse_euroleague(args.cache)
     if not args.no_fetch:
         failed += fetch_new(fetcher, args.max_games)
+        failed += fetch_euroleague(fetcher, args.max_games)
     if fetcher.requests_made:
         print(f"{fetcher.requests_made} requests to Basketball-Reference")
     build()
+    build_euroleague()
     if failed:
         raise SystemExit(f"{len(failed)} games failed and will be tried again next run: {failed}")
 

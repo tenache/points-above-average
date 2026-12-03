@@ -1,0 +1,204 @@
+{
+ "away": "maccabi-tel-aviv",
+ "home": "villeurbanne",
+ "id": "20260924-villeurbanne",
+ "missing": {},
+ "players": {
+  "armando-bacot-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Armando Bacot",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "bodian-massa-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Bodian Massa",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "bonzie-colson-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Bonzie Colson",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "both-gach-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Both Gach",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "daniel-theis-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Daniel Theis",
+   "pts": 9,
+   "team": "maccabi-tel-aviv"
+  },
+  "david-lighty-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "David Lighty",
+   "pts": 10,
+   "team": "villeurbanne"
+  },
+  "gabriel-lundberg-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Gabriel Lundberg",
+   "pts": 5,
+   "team": "maccabi-tel-aviv"
+  },
+  "hugo-besson-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Hugo Besson",
+   "pts": 8,
+   "team": "villeurbanne"
+  },
+  "jae-crowder-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Jae Crowder",
+   "pts": 19,
+   "team": "villeurbanne"
+  },
+  "jaylen-hoard-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Jaylen Hoard",
+   "pts": 15,
+   "team": "maccabi-tel-aviv"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Jimmy Clark III",
+   "pts": 9,
+   "team": "maccabi-tel-aviv"
+  },
+  "joel-bolomboy-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Joel Bolomboy",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "john-dibartolomeo-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "John DiBartolomeo",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "keaton-wallace-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Keaton Wallace",
+   "pts": 2,
+   "team": "maccabi-tel-aviv"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 8.96,
+   "fga": 5,
+   "fta": 9,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 14,
+   "team": "villeurbanne"
+  },
+  "myles-cale-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Myles Cale",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "nate-sestina-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Nate Sestina",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "oshea-brissett-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Oshea Brissett",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "patty-mills-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Patty Mills",
+   "pts": 15,
+   "team": "villeurbanne"
+  },
+  "roman-sorkin-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Roman Sorkin",
+   "pts": 13,
+   "team": "maccabi-tel-aviv"
+  },
+  "tremont-waters-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Tremont Waters",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "will-rayman-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Will Rayman",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "yam-madar-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Yam Madar",
+   "pts": 13,
+   "team": "maccabi-tel-aviv"
+  },
+  "yves-pons-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Yves Pons",
+   "pts": 9,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "maccabi-tel-aviv": "Maccabi",
+  "villeurbanne": "ASVEL"
+ }
+}
