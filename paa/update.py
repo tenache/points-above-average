@@ -298,7 +298,7 @@ def site_refused(error):
     if isinstance(error, requests.RequestException):
         response = getattr(error, "response", None)
         return response is None or response.status_code != 404
-    return "(429)" in str(error)
+    return isinstance(error, fetch.RateLimited)
 
 
 def fetch_both(fetcher, max_games, log=print):

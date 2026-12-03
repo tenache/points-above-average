@@ -75,8 +75,12 @@ def test_a_box_score_missing_a_player_keeps_the_others_and_says_what_is_missing(
 
 def test_a_box_score_missing_too_much_is_refused():
     # Rows that stopped being read (a layout change) look like a huge gap: refused, tried again.
-    with pytest.raises(ValueError, match="missing too much"):
-        euroleague.game(box_page(AWAY, HOME, home_totals=(70, 22, 104)), GID)
+    # Olympiacos's lines: fga 20, fta 8, pts 25. Each cap on its own, just over and just at it.
+    for totals in ((46, 8, 25), (20, 29, 25), (20, 8, 66)):
+        with pytest.raises(ValueError, match="missing too much"):
+            euroleague.game(box_page(AWAY, HOME, home_totals=totals), GID)
+    assert euroleague.game(box_page(AWAY, HOME, home_totals=(45, 28, 65)), GID)["missing"] == {
+        "olympiakos": {"fga": 25, "fta": 20, "pts": 40}}
     with pytest.raises(ValueError, match="only 2 players"):
         euroleague.game(box_page(AWAY, HOME[:2]), GID)
 
@@ -86,6 +90,10 @@ def test_a_player_listed_twice_under_two_names_counts_once():
     twice = HOME + [("evan-j-fournier-1", "Evan J. Fournier", 1908, 16, 8, 23)]
     game = euroleague.game(box_page(AWAY, twice, home_totals=(20, 8, 25)), GID)
     assert "evan-j-fournier-1" not in game["players"] and game["missing"] == {}
+    # The same numbers with other minutes is another player: refused, not dropped.
+    other = HOME + [("evan-j-fournier-1", "Evan J. Fournier", 1500, 16, 8, 23)]
+    with pytest.raises(ValueError, match="more than its team totals"):
+        euroleague.game(box_page(AWAY, other, home_totals=(20, 8, 25)), GID)
     # More than the totals with no repeated line: misread, refused.
     with pytest.raises(ValueError, match="more than its team totals"):
         euroleague.game(box_page(AWAY, HOME, home_totals=(20, 8, 24)), GID)
@@ -196,6 +204,8 @@ def test_the_euroleague_season_starts_before_the_nbas(data):
     save(data, "20260920-bbb", "aaa", "bbb", [("q", "aaa", 30, 30), ("r", "bbb", 30, 30)])
     save(data, "20260620-bbb", "aaa", "bbb", [("old", "aaa", 30, 30), ("r", "bbb", 30, 30)])  # last season
     assert not update.this_season("20260920") and update.euro_season("20260920-bbb")
+    assert update.euro_season("20260701-bbb") and not update.euro_season("20260630-bbb")
+    assert update.euro_season("20270630-bbb") and not update.euro_season("20270701-bbb")
     update.build_euroleague(**quiet)
     saved = site(data, "euroleague.json")
     assert saved["games"] == 1 and "old" not in [r["id"] for r in saved["players"]]
@@ -250,10 +260,39 @@ def test_one_league_failing_doesnt_stop_the_other(data, monkeypatch):
     assert site(data, "euroleague.json")["games"] == 2 and site(data, "data.json")["games"] == 1
 
 
-def test_a_refusal_stops_both_leagues(data, monkeypatch):
+class RaisingFetcher(FakeFetcher):
+    """A page can be an exception to raise (a timeout, a rate limit)."""
+
+    def get(self, path, use_cache=True):
+        if isinstance(self.pages.get(path), Exception):
+            self.requests_made += 1
+            raise self.pages[path]
+        return super().get(path, use_cache)
+
+
+@pytest.mark.parametrize("refusal, error", [
+    (403, requests.HTTPError),
+    (requests.Timeout("no answer"), requests.Timeout),
+    (fetch.RateLimited("429"), fetch.RateLimited),
+])
+def test_a_refusal_stops_both_leagues(data, monkeypatch, refusal, error):
     pages = both_pages()
-    pages[fetch.pbp_path(NBA_GAME)] = 403
-    fetcher = FakeFetcher(pages)
-    with pytest.raises(requests.HTTPError):
+    pages[fetch.pbp_path(NBA_GAME)] = refusal
+    fetcher = RaisingFetcher(pages)
+    with pytest.raises(error):
         run_main(monkeypatch, fetcher)
     assert fetcher.requests_made == 2  # the NBA schedule and the refused game: no EuroLeague request
+
+
+def test_the_fetcher_says_rate_limited(tmp_path):
+    class Answer:
+        status_code = 429
+
+    class Session:
+        headers = {}
+
+        def get(self, *args, **kwargs):
+            return Answer()
+
+    with pytest.raises(fetch.RateLimited):
+        fetch.Fetcher(session=Session(), delay=0).get("/x")

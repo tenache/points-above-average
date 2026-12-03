@@ -395,8 +395,12 @@ function setupTabs() {
       next.focus();
     });
   });
-  const start = location.hash.slice(1);
-  show([...tabs].some((t) => t.dataset.tab === start) ? start : "leaders");
+  const fromHash = () => {
+    const name = location.hash.slice(1);
+    return [...tabs].some((t) => t.dataset.tab === name) ? name : "leaders";
+  };
+  window.addEventListener("hashchange", () => show(fromHash()));
+  show(fromHash());
 }
 
 let DATA;

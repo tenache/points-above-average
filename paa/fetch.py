@@ -14,6 +14,10 @@ USER_AGENT = "points-above-average/0.1 (personal stats page; github.com/tenache/
 DELAY = 4.0  # seconds between requests, above the 3 s robots.txt asks for
 
 
+class RateLimited(RuntimeError):
+    """Basketball-Reference said too many requests (429): stop asking it anything."""
+
+
 class Fetcher:
     def __init__(self, cache_dir=None, delay=DELAY, session=None, offline=False):
         self.cache_dir = Path(cache_dir) if cache_dir else None
@@ -37,7 +41,7 @@ class Fetcher:
         self._last = time.monotonic()
         self.requests_made += 1
         if response.status_code == 429:
-            raise RuntimeError("Basketball-Reference says too many requests (429); stopping")
+            raise RateLimited("Basketball-Reference says too many requests (429); stopping")
         response.raise_for_status()
         response.encoding = "utf-8"
         if cached:
