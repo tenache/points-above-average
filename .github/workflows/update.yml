@@ -59,7 +59,8 @@ jobs:
             echo "No new games."
             exit 0
           fi
-          latest=$(ls data/games | sort | tail -1)
+          # Both leagues' game files start with the date (NBA 202611010HHH, EuroLeague 20261125-olympiakos).
+          latest=$( (ls data/games; ls data/euroleague/games 2>/dev/null) | cut -c1-8 | sort | tail -1)
           git commit -m "Games through ${latest:0:4}-${latest:4:2}-${latest:6:2}"
           git pull --rebase
           git push

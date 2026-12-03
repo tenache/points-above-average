@@ -1,0 +1,196 @@
+{
+ "away": "real-madrid",
+ "home": "milano",
+ "id": "20261013-milano",
+ "missing": {},
+ "players": {
+  "alberto-abalde-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Alberto Abalde",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "alec-peters-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Alec Peters",
+   "pts": 1,
+   "team": "milano"
+  },
+  "andres-feliz-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Andrés Feliz",
+   "pts": 15,
+   "team": "real-madrid"
+  },
+  "chuma-okeke-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Chuma Okeke",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "damian-jones-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Damian Jones",
+   "pts": 12,
+   "team": "real-madrid"
+  },
+  "darius-thompson-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Darius Thompson",
+   "pts": 0,
+   "team": "milano"
+  },
+  "devin-booker-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Devin Booker",
+   "pts": 7,
+   "team": "milano"
+  },
+  "devon-hall-1": {
+   "att": 12.2,
+   "fga": 10,
+   "fta": 5,
+   "name": "Devon Hall",
+   "pts": 17,
+   "team": "milano"
+  },
+  "facu-campazzo-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Facu Campazzo",
+   "pts": 13,
+   "team": "real-madrid"
+  },
+  "gabriele-procida-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Gabriele Procida",
+   "pts": 1,
+   "team": "real-madrid"
+  },
+  "garrison-mathews-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Garrison Mathews",
+   "pts": 14,
+   "team": "milano"
+  },
+  "giampaolo-ricci-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Giampaolo Ricci",
+   "pts": 0,
+   "team": "milano"
+  },
+  "jaime-pradilla-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Jaime Pradilla",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "jason-burnell-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jason Burnell",
+   "pts": 3,
+   "team": "milano"
+  },
+  "leandro-bolmaro-1": {
+   "att": 15.88,
+   "fga": 15,
+   "fta": 2,
+   "name": "Leandro Bolmaro",
+   "pts": 21,
+   "team": "milano"
+  },
+  "marko-guduric-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Marko Gudurić",
+   "pts": 8,
+   "team": "milano"
+  },
+  "mikael-jantunen-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Mikael Jantunen",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "moses-wright-1": {
+   "att": 9.08,
+   "fga": 6,
+   "fta": 7,
+   "name": "Moses Wright",
+   "pts": 11,
+   "team": "milano"
+  },
+  "nick-smith-jr-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Nick Smith Jr.",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "rj-cole-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "R.J. Cole",
+   "pts": 7,
+   "team": "milano"
+  },
+  "theo-maledon-1": {
+   "att": 10.96,
+   "fga": 7,
+   "fta": 9,
+   "name": "Theo Maledon",
+   "pts": 16,
+   "team": "real-madrid"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 3,
+   "team": "real-madrid"
+  },
+  "walter-tavares-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Edy Tavares",
+   "pts": 10,
+   "team": "real-madrid"
+  }
+ },
+ "teams": {
+  "milano": "Milano",
+  "real-madrid": "Real Madrid"
+ }
+}

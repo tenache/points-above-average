@@ -1,0 +1,188 @@
+{
+ "away": "red-star",
+ "home": "partizan",
+ "id": "20261022-partizan",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Alessandro Pajola",
+   "pts": 7,
+   "team": "partizan"
+  },
+  "arijan-lakic-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 3,
+   "team": "partizan"
+  },
+  "carlik-jones-1": {
+   "att": 18.76,
+   "fga": 17,
+   "fta": 4,
+   "name": "Carlik Jones",
+   "pts": 26,
+   "team": "partizan"
+  },
+  "chima-moneke-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Chima Moneke",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "chris-jones-2": {
+   "att": 16.32,
+   "fga": 15,
+   "fta": 3,
+   "name": "Chris Jones",
+   "pts": 22,
+   "team": "red-star"
+  },
+  "david-kramer-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "David Krämer",
+   "pts": 7,
+   "team": "red-star"
+  },
+  "dejan-davidovac-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Dejan Davidovac",
+   "pts": 1,
+   "team": "red-star"
+  },
+  "ebuka-izundu-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Ebuka Izundu",
+   "pts": 4,
+   "team": "red-star"
+  },
+  "ethan-thompson-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Ethan Thompson",
+   "pts": 6,
+   "team": "partizan"
+  },
+  "jared-butler-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Jared Butler",
+   "pts": 6,
+   "team": "red-star"
+  },
+  "joffrey-lauvergne-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Joffrey Lauvergne",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "jordan-nwora-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Jordan Nwora",
+   "pts": 16,
+   "team": "red-star"
+  },
+  "kevarrius-hayes-1": {
+   "att": 10.64,
+   "fga": 8,
+   "fta": 6,
+   "name": "Kevarrius Hayes",
+   "pts": 13,
+   "team": "partizan"
+  },
+  "kyle-allman-jr-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Kyle Allman Jr.",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "lamar-stevens-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Lamar Stevens",
+   "pts": 16,
+   "team": "partizan"
+  },
+  "luca-vildoza-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Luca Vildoza",
+   "pts": 8,
+   "team": "partizan"
+  },
+  "nick-weiler-babb-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 3,
+   "team": "red-star"
+  },
+  "nikola-djurisic-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Nikola Djurisic",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Nikola Tanaskovic",
+   "pts": 4,
+   "team": "partizan"
+  },
+  "patrick-baldwin-jr-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Patrick Baldwin Jr.",
+   "pts": 0,
+   "team": "red-star"
+  },
+  "semi-ojeleye-1": {
+   "att": 8.84,
+   "fga": 4,
+   "fta": 11,
+   "name": "Semi Ojeleye",
+   "pts": 13,
+   "team": "red-star"
+  },
+  "tyson-carter-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Tyson Carter",
+   "pts": 6,
+   "team": "red-star"
+  }
+ },
+ "teams": {
+  "partizan": "Partizan",
+  "red-star": "Red Star"
+ }
+}

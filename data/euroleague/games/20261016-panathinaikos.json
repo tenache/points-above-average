@@ -1,0 +1,204 @@
+{
+ "away": "hapoel-tel-aviv",
+ "home": "panathinaikos",
+ "id": "20261016-panathinaikos",
+ "missing": {},
+ "players": {
+  "amir-coffey-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Amir Coffey",
+   "pts": 7,
+   "team": "hapoel-tel-aviv"
+  },
+  "antonio-blakeney-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Antonio Blakeney",
+   "pts": 9,
+   "team": "hapoel-tel-aviv"
+  },
+  "brancou-badio-1": {
+   "att": 8.64,
+   "fga": 6,
+   "fta": 6,
+   "name": "Brancou Badio",
+   "pts": 12,
+   "team": "panathinaikos"
+  },
+  "bruno-caboclo-1": {
+   "att": 3.44,
+   "fga": 3,
+   "fta": 1,
+   "name": "Bruno Caboclo",
+   "pts": 8,
+   "team": "hapoel-tel-aviv"
+  },
+  "daniel-oturu-1": {
+   "att": 11.44,
+   "fga": 11,
+   "fta": 1,
+   "name": "Daniel Oturu",
+   "pts": 13,
+   "team": "hapoel-tel-aviv"
+  },
+  "dimitrios-moraitis-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Dimitris Moraitis",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "eleftherios-mantzoukas-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Eleftherios Mantzoukas",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "elijah-bryant-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Elijah Bryant",
+   "pts": 14,
+   "team": "hapoel-tel-aviv"
+  },
+  "eugene-german-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Eugene German",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "guerschon-yabusele-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Guerschon Yabusele",
+   "pts": 7,
+   "team": "panathinaikos"
+  },
+  "ishmail-wainright-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Ishmail Wainright",
+   "pts": 3,
+   "team": "hapoel-tel-aviv"
+  },
+  "jacob-toppin-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Jacob Toppin",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "jerian-grant-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Jerian Grant",
+   "pts": 8,
+   "team": "panathinaikos"
+  },
+  "juan-hernangomez-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Juancho Hernangómez",
+   "pts": 4,
+   "team": "panathinaikos"
+  },
+  "konstantinos-mitoglou-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Dinos Mitoglou",
+   "pts": 5,
+   "team": "panathinaikos"
+  },
+  "mathias-lessort-1": {
+   "att": 8.64,
+   "fga": 6,
+   "fta": 6,
+   "name": "Mathias Lessort",
+   "pts": 11,
+   "team": "panathinaikos"
+  },
+  "moustapha-fall-1": {
+   "att": 1.76,
+   "fga": 0,
+   "fta": 4,
+   "name": "Moustapha Fall",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "nigel-hayes-1": {
+   "att": 14.32,
+   "fga": 13,
+   "fta": 3,
+   "name": "Nigel Hayes",
+   "pts": 8,
+   "team": "panathinaikos"
+  },
+  "panagiotis-kalaitzakis-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Panagiotis Kalaitzakis",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "sylvain-francisco-1": {
+   "att": 15.2,
+   "fga": 13,
+   "fta": 5,
+   "name": "Sylvain Francisco",
+   "pts": 22,
+   "team": "panathinaikos"
+  },
+  "tai-odiase-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Tai Odiase",
+   "pts": 6,
+   "team": "hapoel-tel-aviv"
+  },
+  "tomas-satoransky-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Tomas Satoransky",
+   "pts": 5,
+   "team": "hapoel-tel-aviv"
+  },
+  "vasilije-micic-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Vasilije Micic",
+   "pts": 9,
+   "team": "hapoel-tel-aviv"
+  },
+  "zach-leday-1": {
+   "att": 12.64,
+   "fga": 10,
+   "fta": 6,
+   "name": "Zach LeDay",
+   "pts": 17,
+   "team": "hapoel-tel-aviv"
+  }
+ },
+ "teams": {
+  "hapoel-tel-aviv": "Hapoel",
+  "panathinaikos": "Panathinaikos"
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "away": "bayern-muenchen",
+ "home": "valencia",
+ "id": "20261112-valencia",
+ "missing": {},
+ "players": {
+  "alvaro-cardenas-torre-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 9,
+   "team": "valencia"
+  },
+  "andreas-obst-1": {
+   "att": 16.0,
+   "fga": 16,
+   "fta": 0,
+   "name": "Andreas Obst",
+   "pts": 22,
+   "team": "bayern-muenchen"
+  },
+  "armoni-brooks-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Armoni Brooks",
+   "pts": 14,
+   "team": "valencia"
+  },
+  "austin-wiley-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Austin Wiley",
+   "pts": 10,
+   "team": "bayern-muenchen"
+  },
+  "duane-washington-jr-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Duane Washington Jr.",
+   "pts": 13,
+   "team": "bayern-muenchen"
+  },
+  "dylan-osetkowski-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Dylan Osetkowski",
+   "pts": 9,
+   "team": "valencia"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Gonzalo Corbolan",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "jasiel-rivero-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Jasiel Rivero",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "johannes-thiemann-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Johannes Thiemann",
+   "pts": 6,
+   "team": "bayern-muenchen"
+  },
+  "johannes-voigtmann-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Johannes Voigtmann",
+   "pts": 0,
+   "team": "bayern-muenchen"
+  },
+  "josep-puerto-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "justinian-jessup-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Justinian Jessup",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "kameron-taylor-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Kameron Taylor",
+   "pts": 7,
+   "team": "valencia"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 6,
+   "team": "valencia"
+  },
+  "marjon-beauchamp-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "MarJon Beauchamp",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "miles-norris-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Miles Norris",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "mouhamadou-gueye-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Mouhamadou Gueye",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "neal-sako-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Neal Sako",
+   "pts": 11,
+   "team": "valencia"
+  },
+  "omari-moore-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Omari Moore",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "oscar-da-silva-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Oscar Da Silva",
+   "pts": 12,
+   "team": "bayern-muenchen"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Rokas Jokubaitis",
+   "pts": 10,
+   "team": "bayern-muenchen"
+  },
+  "tj-shorts-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "TJ Shorts",
+   "pts": 14,
+   "team": "valencia"
+  },
+  "vladimir-lucic-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Vladimir Lucic",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "valencia": "Valencia"
+ }
+}

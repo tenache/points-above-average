@@ -1,0 +1,188 @@
+{
+ "away": "bayern-muenchen",
+ "home": "hapoel-tel-aviv",
+ "id": "20260924-hapoel-tel-aviv",
+ "missing": {},
+ "players": {
+  "andreas-obst-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Andreas Obst",
+   "pts": 19,
+   "team": "bayern-muenchen"
+  },
+  "antonio-blakeney-1": {
+   "att": 12.44,
+   "fga": 12,
+   "fta": 1,
+   "name": "Antonio Blakeney",
+   "pts": 11,
+   "team": "hapoel-tel-aviv"
+  },
+  "austin-wiley-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Austin Wiley",
+   "pts": 6,
+   "team": "bayern-muenchen"
+  },
+  "daniel-oturu-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Daniel Oturu",
+   "pts": 20,
+   "team": "hapoel-tel-aviv"
+  },
+  "elijah-bryant-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Elijah Bryant",
+   "pts": 10,
+   "team": "hapoel-tel-aviv"
+  },
+  "eugene-german-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Eugene German",
+   "pts": 8,
+   "team": "hapoel-tel-aviv"
+  },
+  "ishmail-wainright-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Ishmail Wainright",
+   "pts": 2,
+   "team": "hapoel-tel-aviv"
+  },
+  "jacob-toppin-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Jacob Toppin",
+   "pts": 11,
+   "team": "hapoel-tel-aviv"
+  },
+  "johannes-thiemann-1": {
+   "att": 10.64,
+   "fga": 8,
+   "fta": 6,
+   "name": "Johannes Thiemann",
+   "pts": 15,
+   "team": "bayern-muenchen"
+  },
+  "johannes-voigtmann-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Johannes Voigtmann",
+   "pts": 10,
+   "team": "bayern-muenchen"
+  },
+  "justinian-jessup-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Justinian Jessup",
+   "pts": 11,
+   "team": "bayern-muenchen"
+  },
+  "justus-hollatz-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Justus Hollatz",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "marjon-beauchamp-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "MarJon Beauchamp",
+   "pts": 8,
+   "team": "bayern-muenchen"
+  },
+  "miles-norris-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Miles Norris",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "oscar-da-silva-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Oscar Da Silva",
+   "pts": 0,
+   "team": "bayern-muenchen"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Rokas Jokubaitis",
+   "pts": 6,
+   "team": "bayern-muenchen"
+  },
+  "tai-odiase-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Tai Odiase",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "tobias-brahe-jensen-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Tobias Jensen",
+   "pts": 5,
+   "team": "bayern-muenchen"
+  },
+  "tomas-satoransky-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Tomas Satoransky",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "vasilije-micic-1": {
+   "att": 16.08,
+   "fga": 13,
+   "fta": 7,
+   "name": "Vasilije Micic",
+   "pts": 14,
+   "team": "hapoel-tel-aviv"
+  },
+  "vladimir-lucic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Vladimir Lucic",
+   "pts": 0,
+   "team": "bayern-muenchen"
+  },
+  "zach-leday-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Zach LeDay",
+   "pts": 8,
+   "team": "hapoel-tel-aviv"
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "hapoel-tel-aviv": "Hapoel"
+ }
+}

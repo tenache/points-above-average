@@ -1,0 +1,196 @@
+{
+ "away": "maccabi-tel-aviv",
+ "home": "partizan",
+ "id": "20261106-partizan",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "antonio-reeves-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Antonio Reeves",
+   "pts": 13,
+   "team": "partizan"
+  },
+  "arijan-lakic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "armando-bacot-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Armando Bacot",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "bonzie-colson-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Bonzie Colson",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "carlik-jones-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Carlik Jones",
+   "pts": 7,
+   "team": "partizan"
+  },
+  "daniel-theis-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Daniel Theis",
+   "pts": 11,
+   "team": "maccabi-tel-aviv"
+  },
+  "ethan-thompson-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Ethan Thompson",
+   "pts": 16,
+   "team": "partizan"
+  },
+  "jaylen-hoard-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Jaylen Hoard",
+   "pts": 9,
+   "team": "maccabi-tel-aviv"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Jimmy Clark III",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "joffrey-lauvergne-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Joffrey Lauvergne",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "john-dibartolomeo-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "John DiBartolomeo",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "keaton-wallace-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Keaton Wallace",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "lamar-stevens-1": {
+   "att": 13.76,
+   "fga": 12,
+   "fta": 4,
+   "name": "Lamar Stevens",
+   "pts": 14,
+   "team": "partizan"
+  },
+  "luca-vildoza-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Luca Vildoza",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 6.4,
+   "fga": 2,
+   "fta": 10,
+   "name": "Nikola Tanaskovic",
+   "pts": 11,
+   "team": "partizan"
+  },
+  "oshea-brissett-1": {
+   "att": 10.52,
+   "fga": 7,
+   "fta": 8,
+   "name": "Oshea Brissett",
+   "pts": 7,
+   "team": "maccabi-tel-aviv"
+  },
+  "robert-franks-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Robert Franks",
+   "pts": 11,
+   "team": "partizan"
+  },
+  "roman-sorkin-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Roman Sorkin",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "tj-leaf-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "T.J. Leaf",
+   "pts": 8,
+   "team": "maccabi-tel-aviv"
+  },
+  "vanja-marinkovic-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Vanja Marinković",
+   "pts": 9,
+   "team": "partizan"
+  },
+  "will-rayman-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Will Rayman",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "yam-madar-1": {
+   "att": 10.2,
+   "fga": 8,
+   "fta": 5,
+   "name": "Yam Madar",
+   "pts": 10,
+   "team": "maccabi-tel-aviv"
+  }
+ },
+ "teams": {
+  "maccabi-tel-aviv": "Maccabi",
+  "partizan": "Partizan"
+ }
+}

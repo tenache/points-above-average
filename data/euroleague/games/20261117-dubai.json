@@ -1,0 +1,194 @@
+{
+ "away": "anadolu-efes",
+ "home": "dubai",
+ "id": "20261117-dubai",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 8,
+   "fta": 6,
+   "pts": 15
+  }
+ },
+ "players": {
+  "cameron-payne-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Cameron Payne",
+   "pts": 5,
+   "team": "anadolu-efes"
+  },
+  "collin-malcolm-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Collin Malcolm",
+   "pts": 9,
+   "team": "anadolu-efes"
+  },
+  "dwayne-bacon-1": {
+   "att": 12.08,
+   "fga": 9,
+   "fta": 7,
+   "name": "Dwayne Bacon",
+   "pts": 13,
+   "team": "dubai"
+  },
+  "dzanan-musa-1": {
+   "att": 9.52,
+   "fga": 6,
+   "fta": 8,
+   "name": "Dzanan Musa",
+   "pts": 14,
+   "team": "dubai"
+  },
+  "elie-okobo-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Élie Okobo",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "ercan-osmani-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Ercan Osmani",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "fatts-russell-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Fatts Russell",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "filip-petrusev-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Filip Petrušev",
+   "pts": 10,
+   "team": "dubai"
+  },
+  "george-papagiannis-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Georgios Papagiannis",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "jaron-blossomgame-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Jaron Blossomgame",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "jordan-loyd-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Jordan Loyd",
+   "pts": 8,
+   "team": "anadolu-efes"
+  },
+  "kai-jones-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "mamadi-diakite-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Mamadi Diakite",
+   "pts": 3,
+   "team": "dubai"
+  },
+  "marcelo-huertas-1": {
+   "att": 1.44,
+   "fga": 1,
+   "fta": 1,
+   "name": "Marcelinho Huertas",
+   "pts": 1,
+   "team": "dubai"
+  },
+  "matthew-strazel-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Matthew Strazel",
+   "pts": 20,
+   "team": "anadolu-efes"
+  },
+  "mckinley-wright-iv-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "McKinley Wright IV",
+   "pts": 4,
+   "team": "dubai"
+  },
+  "mfiondu-kabengele-1": {
+   "att": 16.0,
+   "fga": 16,
+   "fta": 0,
+   "name": "Mfiondu Kabengele",
+   "pts": 18,
+   "team": "dubai"
+  },
+  "nemanja-dangubic-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Nemanja Dangubic",
+   "pts": 4,
+   "team": "dubai"
+  },
+  "pj-dozier-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "PJ Dozier",
+   "pts": 10,
+   "team": "anadolu-efes"
+  },
+  "santiago-yusta-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Santiago Yusta",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "thomas-walkup-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Thomas Walkup",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "tornike-shengelia-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Tornike Shengelia",
+   "pts": 9,
+   "team": "dubai"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "dubai": "Dubai"
+ }
+}

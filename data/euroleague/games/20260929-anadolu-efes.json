@@ -1,0 +1,194 @@
+{
+ "away": "real-madrid",
+ "home": "anadolu-efes",
+ "id": "20260929-anadolu-efes",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 7,
+   "fta": 3,
+   "pts": 10
+  }
+ },
+ "players": {
+  "alberto-abalde-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Alberto Abalde",
+   "pts": 3,
+   "team": "real-madrid"
+  },
+  "andres-feliz-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Andrés Feliz",
+   "pts": 10,
+   "team": "real-madrid"
+  },
+  "bruno-fernando-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Bruno Fernando",
+   "pts": 8,
+   "team": "anadolu-efes"
+  },
+  "chuma-okeke-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Chuma Okeke",
+   "pts": 11,
+   "team": "real-madrid"
+  },
+  "collin-malcolm-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Collin Malcolm",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "damian-jones-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Damian Jones",
+   "pts": 4,
+   "team": "real-madrid"
+  },
+  "ercan-osmani-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Ercan Osmani",
+   "pts": 5,
+   "team": "anadolu-efes"
+  },
+  "facu-campazzo-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Facu Campazzo",
+   "pts": 16,
+   "team": "real-madrid"
+  },
+  "fatts-russell-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Fatts Russell",
+   "pts": 5,
+   "team": "anadolu-efes"
+  },
+  "gabriel-deck-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Gabriel Alejandro Deck",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "jaime-pradilla-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Jaime Pradilla",
+   "pts": 4,
+   "team": "real-madrid"
+  },
+  "jordan-loyd-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Jordan Loyd",
+   "pts": 12,
+   "team": "anadolu-efes"
+  },
+  "kai-jones-1": {
+   "att": 3.44,
+   "fga": 3,
+   "fta": 1,
+   "name": "Kai Jones",
+   "pts": 5,
+   "team": "anadolu-efes"
+  },
+  "matthew-strazel-1": {
+   "att": 13.08,
+   "fga": 10,
+   "fta": 7,
+   "name": "Matthew Strazel",
+   "pts": 14,
+   "team": "anadolu-efes"
+  },
+  "mikael-jantunen-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Mikael Jantunen",
+   "pts": 7,
+   "team": "real-madrid"
+  },
+  "mike-james-1": {
+   "att": 14.88,
+   "fga": 14,
+   "fta": 2,
+   "name": "Mike James",
+   "pts": 12,
+   "team": "anadolu-efes"
+  },
+  "nick-smith-jr-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Nick Smith Jr.",
+   "pts": 10,
+   "team": "real-madrid"
+  },
+  "pj-dozier-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "PJ Dozier",
+   "pts": 18,
+   "team": "anadolu-efes"
+  },
+  "santiago-yusta-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Santiago Yusta",
+   "pts": 3,
+   "team": "anadolu-efes"
+  },
+  "theo-maledon-1": {
+   "att": 8.64,
+   "fga": 6,
+   "fta": 6,
+   "name": "Theo Maledon",
+   "pts": 9,
+   "team": "real-madrid"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 0,
+   "team": "real-madrid"
+  },
+  "walter-tavares-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Edy Tavares",
+   "pts": 8,
+   "team": "real-madrid"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "real-madrid": "Real Madrid"
+ }
+}

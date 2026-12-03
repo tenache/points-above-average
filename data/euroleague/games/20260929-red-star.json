@@ -1,0 +1,188 @@
+{
+ "away": "hapoel-tel-aviv",
+ "home": "red-star",
+ "id": "20260929-red-star",
+ "missing": {},
+ "players": {
+  "antonio-blakeney-1": {
+   "att": 13.64,
+   "fga": 11,
+   "fta": 6,
+   "name": "Antonio Blakeney",
+   "pts": 12,
+   "team": "hapoel-tel-aviv"
+  },
+  "chima-moneke-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Chima Moneke",
+   "pts": 9,
+   "team": "red-star"
+  },
+  "chris-jones-2": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Chris Jones",
+   "pts": 6,
+   "team": "red-star"
+  },
+  "daniel-oturu-1": {
+   "att": 7.2,
+   "fga": 5,
+   "fta": 5,
+   "name": "Daniel Oturu",
+   "pts": 5,
+   "team": "hapoel-tel-aviv"
+  },
+  "david-kramer-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "David Krämer",
+   "pts": 0,
+   "team": "red-star"
+  },
+  "ebuka-izundu-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Ebuka Izundu",
+   "pts": 5,
+   "team": "red-star"
+  },
+  "elijah-bryant-1": {
+   "att": 14.96,
+   "fga": 11,
+   "fta": 9,
+   "name": "Elijah Bryant",
+   "pts": 18,
+   "team": "hapoel-tel-aviv"
+  },
+  "eugene-german-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Eugene German",
+   "pts": 2,
+   "team": "hapoel-tel-aviv"
+  },
+  "ishmail-wainright-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Ishmail Wainright",
+   "pts": 5,
+   "team": "hapoel-tel-aviv"
+  },
+  "jared-butler-1": {
+   "att": 12.44,
+   "fga": 12,
+   "fta": 1,
+   "name": "Jared Butler",
+   "pts": 19,
+   "team": "red-star"
+  },
+  "johnathan-motley-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Johnathan Motley",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "jordan-nwora-1": {
+   "att": 13.96,
+   "fga": 10,
+   "fta": 9,
+   "name": "Jordan Nwora",
+   "pts": 13,
+   "team": "red-star"
+  },
+  "khadeen-carrington-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Khadeen Carrington",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "nick-weiler-babb-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "ognjen-dobric-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Ognjen Dobrić",
+   "pts": 5,
+   "team": "red-star"
+  },
+  "semi-ojeleye-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Semi Ojeleye",
+   "pts": 4,
+   "team": "red-star"
+  },
+  "stefan-miljenovic-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Stefan Miljenovic",
+   "pts": 3,
+   "team": "red-star"
+  },
+  "tai-odiase-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Tai Odiase",
+   "pts": 8,
+   "team": "hapoel-tel-aviv"
+  },
+  "tomas-satoransky-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Tomas Satoransky",
+   "pts": 8,
+   "team": "hapoel-tel-aviv"
+  },
+  "tyson-carter-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Tyson Carter",
+   "pts": 12,
+   "team": "red-star"
+  },
+  "vasilije-micic-1": {
+   "att": 17.88,
+   "fga": 17,
+   "fta": 2,
+   "name": "Vasilije Micic",
+   "pts": 11,
+   "team": "hapoel-tel-aviv"
+  },
+  "zach-leday-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Zach LeDay",
+   "pts": 12,
+   "team": "hapoel-tel-aviv"
+  }
+ },
+ "teams": {
+  "hapoel-tel-aviv": "Hapoel",
+  "red-star": "Red Star"
+ }
+}

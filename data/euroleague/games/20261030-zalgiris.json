@@ -1,0 +1,188 @@
+{
+ "away": "partizan",
+ "home": "zalgiris",
+ "id": "20261030-zalgiris",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "antonio-reeves-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Antonio Reeves",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "arijan-lakic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "arnas-butkevicius-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Arnas Butkevicius",
+   "pts": 7,
+   "team": "zalgiris"
+  },
+  "azuolas-tubelis-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Azuolas Tubelis",
+   "pts": 11,
+   "team": "zalgiris"
+  },
+  "carlik-jones-1": {
+   "att": 14.88,
+   "fga": 14,
+   "fta": 2,
+   "name": "Carlik Jones",
+   "pts": 7,
+   "team": "partizan"
+  },
+  "carsen-edwards-1": {
+   "att": 15.52,
+   "fga": 12,
+   "fta": 8,
+   "name": "Carsen Edwards",
+   "pts": 17,
+   "team": "zalgiris"
+  },
+  "dustin-sleva-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Dustin Sleva",
+   "pts": 3,
+   "team": "zalgiris"
+  },
+  "edgaras-ulanovas-1": {
+   "att": 3.64,
+   "fga": 1,
+   "fta": 6,
+   "name": "Edgaras Ulanovas",
+   "pts": 4,
+   "team": "zalgiris"
+  },
+  "ethan-thompson-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Ethan Thompson",
+   "pts": 15,
+   "team": "partizan"
+  },
+  "joffrey-lauvergne-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Joffrey Lauvergne",
+   "pts": 4,
+   "team": "partizan"
+  },
+  "jonas-valanciunas-1": {
+   "att": 10.52,
+   "fga": 7,
+   "fta": 8,
+   "name": "Jonas Valančiūnas",
+   "pts": 16,
+   "team": "zalgiris"
+  },
+  "kaodirichi-akobundu-ehiogu-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Kaodirichi Akobundu-Ehiogu",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "keenan-evans-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Keenan Evans",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "kevarrius-hayes-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Kevarrius Hayes",
+   "pts": 8,
+   "team": "partizan"
+  },
+  "lamar-stevens-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Lamar Stevens",
+   "pts": 4,
+   "team": "partizan"
+  },
+  "luca-vildoza-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Luca Vildoza",
+   "pts": 14,
+   "team": "partizan"
+  },
+  "marius-grigonis-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Marius Grigonis",
+   "pts": 4,
+   "team": "zalgiris"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 17.76,
+   "fga": 16,
+   "fta": 4,
+   "name": "Nikola Tanaskovic",
+   "pts": 19,
+   "team": "partizan"
+  },
+  "robert-franks-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Robert Franks",
+   "pts": 4,
+   "team": "partizan"
+  },
+  "saben-lee-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Saben Lee",
+   "pts": 4,
+   "team": "zalgiris"
+  },
+  "sterling-brown-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Sterling Brown",
+   "pts": 9,
+   "team": "zalgiris"
+  }
+ },
+ "teams": {
+  "partizan": "Partizan",
+  "zalgiris": "Žalgiris"
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "away": "bayern-muenchen",
+ "home": "red-star",
+ "id": "20261029-red-star",
+ "missing": {},
+ "players": {
+  "andreas-obst-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Andreas Obst",
+   "pts": 3,
+   "team": "bayern-muenchen"
+  },
+  "austin-wiley-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Austin Wiley",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "chima-moneke-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Chima Moneke",
+   "pts": 15,
+   "team": "red-star"
+  },
+  "chris-jones-2": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Chris Jones",
+   "pts": 6,
+   "team": "red-star"
+  },
+  "christian-koloko-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Christian Koloko",
+   "pts": 12,
+   "team": "red-star"
+  },
+  "david-kramer-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "David Krämer",
+   "pts": 10,
+   "team": "red-star"
+  },
+  "dejan-davidovac-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Dejan Davidovac",
+   "pts": 5,
+   "team": "red-star"
+  },
+  "duane-washington-jr-1": {
+   "att": 14.52,
+   "fga": 11,
+   "fta": 8,
+   "name": "Duane Washington Jr.",
+   "pts": 16,
+   "team": "bayern-muenchen"
+  },
+  "jared-butler-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Jared Butler",
+   "pts": 9,
+   "team": "red-star"
+  },
+  "johannes-thiemann-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Johannes Thiemann",
+   "pts": 6,
+   "team": "bayern-muenchen"
+  },
+  "johannes-voigtmann-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Johannes Voigtmann",
+   "pts": 0,
+   "team": "bayern-muenchen"
+  },
+  "johnathan-motley-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Johnathan Motley",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "jordan-nwora-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Jordan Nwora",
+   "pts": 14,
+   "team": "red-star"
+  },
+  "justus-hollatz-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Justus Hollatz",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "miles-norris-1": {
+   "att": 11.64,
+   "fga": 9,
+   "fta": 6,
+   "name": "Miles Norris",
+   "pts": 14,
+   "team": "bayern-muenchen"
+  },
+  "nick-weiler-babb-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Nick Weiler-Babb",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "niels-giffey-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Niels Giffey",
+   "pts": 7,
+   "team": "bayern-muenchen"
+  },
+  "ognjen-dobric-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Ognjen Dobrić",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "oscar-da-silva-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Oscar Da Silva",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Rokas Jokubaitis",
+   "pts": 0,
+   "team": "bayern-muenchen"
+  },
+  "semi-ojeleye-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Semi Ojeleye",
+   "pts": 12,
+   "team": "red-star"
+  },
+  "tobias-brahe-jensen-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Tobias Jensen",
+   "pts": 7,
+   "team": "bayern-muenchen"
+  },
+  "tyson-carter-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Tyson Carter",
+   "pts": 14,
+   "team": "red-star"
+  },
+  "vladimir-lucic-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Vladimir Lucic",
+   "pts": 12,
+   "team": "bayern-muenchen"
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "red-star": "Red Star"
+ }
+}

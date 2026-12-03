@@ -1,0 +1,196 @@
+{
+ "away": "dubai",
+ "home": "milano",
+ "id": "20261015-milano",
+ "missing": {},
+ "players": {
+  "alec-peters-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Alec Peters",
+   "pts": 12,
+   "team": "milano"
+  },
+  "darius-thompson-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Darius Thompson",
+   "pts": 4,
+   "team": "milano"
+  },
+  "davion-mintz-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Davion Mintz",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "davis-bertans-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Dāvis Bertāns",
+   "pts": 11,
+   "team": "dubai"
+  },
+  "devin-booker-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Devin Booker",
+   "pts": 9,
+   "team": "milano"
+  },
+  "devon-hall-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Devon Hall",
+   "pts": 6,
+   "team": "milano"
+  },
+  "dwayne-bacon-1": {
+   "att": 16.76,
+   "fga": 15,
+   "fta": 4,
+   "name": "Dwayne Bacon",
+   "pts": 29,
+   "team": "dubai"
+  },
+  "elie-okobo-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Élie Okobo",
+   "pts": 10,
+   "team": "dubai"
+  },
+  "filip-petrusev-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Filip Petrušev",
+   "pts": 7,
+   "team": "dubai"
+  },
+  "garrison-mathews-1": {
+   "att": 15.16,
+   "fga": 9,
+   "fta": 14,
+   "name": "Garrison Mathews",
+   "pts": 21,
+   "team": "milano"
+  },
+  "giampaolo-ricci-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Giampaolo Ricci",
+   "pts": 0,
+   "team": "milano"
+  },
+  "jaron-blossomgame-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Jaron Blossomgame",
+   "pts": 14,
+   "team": "dubai"
+  },
+  "jason-burnell-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jason Burnell",
+   "pts": 0,
+   "team": "milano"
+  },
+  "leandro-bolmaro-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Leandro Bolmaro",
+   "pts": 11,
+   "team": "milano"
+  },
+  "mamadi-diakite-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Mamadi Diakite",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "marko-guduric-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Marko Gudurić",
+   "pts": 3,
+   "team": "milano"
+  },
+  "mckinley-wright-iv-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "McKinley Wright IV",
+   "pts": 6,
+   "team": "dubai"
+  },
+  "mfiondu-kabengele-1": {
+   "att": 10.64,
+   "fga": 8,
+   "fta": 6,
+   "name": "Mfiondu Kabengele",
+   "pts": 18,
+   "team": "dubai"
+  },
+  "moses-wright-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Moses Wright",
+   "pts": 16,
+   "team": "milano"
+  },
+  "ousmane-diop-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Ousmane Diop",
+   "pts": 1,
+   "team": "milano"
+  },
+  "rj-cole-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "R.J. Cole",
+   "pts": 14,
+   "team": "milano"
+  },
+  "thomas-walkup-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Thomas Walkup",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "tornike-shengelia-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Tornike Shengelia",
+   "pts": 4,
+   "team": "dubai"
+  }
+ },
+ "teams": {
+  "dubai": "Dubai",
+  "milano": "Milano"
+ }
+}

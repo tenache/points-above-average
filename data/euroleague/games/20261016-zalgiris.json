@@ -1,0 +1,170 @@
+{
+ "away": "anadolu-efes",
+ "home": "zalgiris",
+ "id": "20261016-zalgiris",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 12,
+   "fta": 4,
+   "pts": 14
+  }
+ },
+ "players": {
+  "arnas-butkevicius-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Arnas Butkevicius",
+   "pts": 7,
+   "team": "zalgiris"
+  },
+  "azuolas-tubelis-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Azuolas Tubelis",
+   "pts": 7,
+   "team": "zalgiris"
+  },
+  "bruno-fernando-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Bruno Fernando",
+   "pts": 6,
+   "team": "anadolu-efes"
+  },
+  "cameron-payne-1": {
+   "att": 12.2,
+   "fga": 10,
+   "fta": 5,
+   "name": "Cameron Payne",
+   "pts": 16,
+   "team": "anadolu-efes"
+  },
+  "carsen-edwards-1": {
+   "att": 17.76,
+   "fga": 16,
+   "fta": 4,
+   "name": "Carsen Edwards",
+   "pts": 16,
+   "team": "zalgiris"
+  },
+  "collin-malcolm-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Collin Malcolm",
+   "pts": 15,
+   "team": "anadolu-efes"
+  },
+  "deividas-sirvydis-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Deividas Sirvydis",
+   "pts": 3,
+   "team": "zalgiris"
+  },
+  "dustin-sleva-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Dustin Sleva",
+   "pts": 3,
+   "team": "zalgiris"
+  },
+  "edgaras-ulanovas-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Edgaras Ulanovas",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "ercan-osmani-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Ercan Osmani",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "jonas-valanciunas-1": {
+   "att": 6.2,
+   "fga": 4,
+   "fta": 5,
+   "name": "Jonas Valančiūnas",
+   "pts": 5,
+   "team": "zalgiris"
+  },
+  "jordan-loyd-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Jordan Loyd",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "kai-jones-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 8,
+   "team": "anadolu-efes"
+  },
+  "marius-grigonis-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Marius Grigonis",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "matthew-strazel-1": {
+   "att": 15.52,
+   "fga": 12,
+   "fta": 8,
+   "name": "Matthew Strazel",
+   "pts": 19,
+   "team": "anadolu-efes"
+  },
+  "nigel-williams-goss-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Nigel Williams-Goss",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "pj-dozier-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "PJ Dozier",
+   "pts": 5,
+   "team": "anadolu-efes"
+  },
+  "saben-lee-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Saben Lee",
+   "pts": 4,
+   "team": "zalgiris"
+  },
+  "sterling-brown-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Sterling Brown",
+   "pts": 13,
+   "team": "zalgiris"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "zalgiris": "Žalgiris"
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "away": "virtus-bologna",
+ "home": "bayern-muenchen",
+ "id": "20261008-bayern-muenchen",
+ "missing": {},
+ "players": {
+  "aliou-diarra-1": {
+   "att": 3.52,
+   "fga": 0,
+   "fta": 8,
+   "name": "Aliou Diarra",
+   "pts": 6,
+   "team": "virtus-bologna"
+  },
+  "andreas-obst-1": {
+   "att": 13.0,
+   "fga": 13,
+   "fta": 0,
+   "name": "Andreas Obst",
+   "pts": 9,
+   "team": "bayern-muenchen"
+  },
+  "austin-wiley-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Austin Wiley",
+   "pts": 6,
+   "team": "bayern-muenchen"
+  },
+  "bobi-klintman-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Bobi Klintman",
+   "pts": 15,
+   "team": "virtus-bologna"
+  },
+  "daniel-hackett-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Daniel Hackett",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "derrick-alston-jr-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Derrick Alston Jr",
+   "pts": 11,
+   "team": "virtus-bologna"
+  },
+  "duane-washington-jr-1": {
+   "att": 17.88,
+   "fga": 17,
+   "fta": 2,
+   "name": "Duane Washington Jr.",
+   "pts": 18,
+   "team": "bayern-muenchen"
+  },
+  "johannes-thiemann-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Johannes Thiemann",
+   "pts": 6,
+   "team": "bayern-muenchen"
+  },
+  "johannes-voigtmann-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Johannes Voigtmann",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "justinian-jessup-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Justinian Jessup",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "justus-hollatz-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Justus Hollatz",
+   "pts": 3,
+   "team": "bayern-muenchen"
+  },
+  "kessler-edwards-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Kessler Edwards",
+   "pts": 5,
+   "team": "virtus-bologna"
+  },
+  "kevin-kokila-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Kevin Kokila",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "marcus-carr-1": {
+   "att": 8.64,
+   "fga": 6,
+   "fta": 6,
+   "name": "Marcus Carr",
+   "pts": 13,
+   "team": "virtus-bologna"
+  },
+  "marjon-beauchamp-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "MarJon Beauchamp",
+   "pts": 15,
+   "team": "bayern-muenchen"
+  },
+  "mouhamet-diouf-1": {
+   "att": 3.64,
+   "fga": 1,
+   "fta": 6,
+   "name": "Mouhamet Diouf",
+   "pts": 5,
+   "team": "virtus-bologna"
+  },
+  "niels-giffey-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Niels Giffey",
+   "pts": 0,
+   "team": "bayern-muenchen"
+  },
+  "oscar-da-silva-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Oscar Da Silva",
+   "pts": 18,
+   "team": "bayern-muenchen"
+  },
+  "rasheed-bello-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Rasheed Bello",
+   "pts": 4,
+   "team": "virtus-bologna"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Rokas Jokubaitis",
+   "pts": 8,
+   "team": "bayern-muenchen"
+  },
+  "tommaso-baldasso-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Tommaso Baldasso",
+   "pts": 5,
+   "team": "virtus-bologna"
+  },
+  "trent-frazier-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Trent Frazier",
+   "pts": 10,
+   "team": "virtus-bologna"
+  },
+  "vladimir-lucic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Vladimir Lucic",
+   "pts": 0,
+   "team": "bayern-muenchen"
+  },
+  "wendell-moore-jr-1": {
+   "att": 13.76,
+   "fga": 12,
+   "fta": 4,
+   "name": "Wendell Moore Jr",
+   "pts": 20,
+   "team": "virtus-bologna"
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "virtus-bologna": "Virtus"
+ }
+}

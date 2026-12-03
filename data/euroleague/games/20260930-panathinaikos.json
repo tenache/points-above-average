@@ -1,0 +1,196 @@
+{
+ "away": "villeurbanne",
+ "home": "panathinaikos",
+ "id": "20260930-panathinaikos",
+ "missing": {},
+ "players": {
+  "bodian-massa-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Bodian Massa",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Both Gach",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "brancou-badio-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 5,
+   "team": "panathinaikos"
+  },
+  "david-lighty-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 11,
+   "team": "villeurbanne"
+  },
+  "dimitrios-moraitis-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Dimitris Moraitis",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "eleftherios-mantzoukas-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Eleftherios Mantzoukas",
+   "pts": 16,
+   "team": "panathinaikos"
+  },
+  "guerschon-yabusele-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Guerschon Yabusele",
+   "pts": 9,
+   "team": "panathinaikos"
+  },
+  "hugo-besson-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Hugo Besson",
+   "pts": 10,
+   "team": "villeurbanne"
+  },
+  "isaac-bonga-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Isaac Bonga",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "jae-crowder-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Jae Crowder",
+   "pts": 4,
+   "team": "villeurbanne"
+  },
+  "jerian-grant-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Jerian Grant",
+   "pts": 13,
+   "team": "panathinaikos"
+  },
+  "joel-bolomboy-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Joel Bolomboy",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "konstantinos-mitoglou-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Dinos Mitoglou",
+   "pts": 5,
+   "team": "panathinaikos"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 7,
+   "team": "villeurbanne"
+  },
+  "mathias-lessort-1": {
+   "att": 10.4,
+   "fga": 6,
+   "fta": 10,
+   "name": "Mathias Lessort",
+   "pts": 12,
+   "team": "panathinaikos"
+  },
+  "myles-cale-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Myles Cale",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "nate-sestina-1": {
+   "att": 10.64,
+   "fga": 8,
+   "fta": 6,
+   "name": "Nate Sestina",
+   "pts": 14,
+   "team": "villeurbanne"
+  },
+  "nikos-rogavopoulos-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Nikos Rogkavopoulos",
+   "pts": 12,
+   "team": "panathinaikos"
+  },
+  "panagiotis-kalaitzakis-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Panagiotis Kalaitzakis",
+   "pts": 7,
+   "team": "panathinaikos"
+  },
+  "patty-mills-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Patty Mills",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "sylvain-francisco-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Sylvain Francisco",
+   "pts": 19,
+   "team": "panathinaikos"
+  },
+  "tremont-waters-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Tremont Waters",
+   "pts": 7,
+   "team": "villeurbanne"
+  },
+  "yves-pons-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Yves Pons",
+   "pts": 2,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "panathinaikos": "Panathinaikos",
+  "villeurbanne": "ASVEL"
+ }
+}

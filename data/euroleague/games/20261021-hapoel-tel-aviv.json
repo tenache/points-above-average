@@ -1,0 +1,204 @@
+{
+ "away": "virtus-bologna",
+ "home": "hapoel-tel-aviv",
+ "id": "20261021-hapoel-tel-aviv",
+ "missing": {},
+ "players": {
+  "aliou-diarra-1": {
+   "att": 8.4,
+   "fga": 4,
+   "fta": 10,
+   "name": "Aliou Diarra",
+   "pts": 12,
+   "team": "virtus-bologna"
+  },
+  "amir-coffey-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Amir Coffey",
+   "pts": 9,
+   "team": "hapoel-tel-aviv"
+  },
+  "antonio-blakeney-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Antonio Blakeney",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "bobi-klintman-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Bobi Klintman",
+   "pts": 9,
+   "team": "virtus-bologna"
+  },
+  "bruno-caboclo-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Bruno Caboclo",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "daniel-hackett-1": {
+   "att": 3.3200000000000003,
+   "fga": 2,
+   "fta": 3,
+   "name": "Daniel Hackett",
+   "pts": 5,
+   "team": "virtus-bologna"
+  },
+  "daniel-oturu-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Daniel Oturu",
+   "pts": 8,
+   "team": "hapoel-tel-aviv"
+  },
+  "derrick-alston-jr-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Derrick Alston Jr",
+   "pts": 12,
+   "team": "virtus-bologna"
+  },
+  "elijah-bryant-1": {
+   "att": 14.0,
+   "fga": 14,
+   "fta": 0,
+   "name": "Elijah Bryant",
+   "pts": 12,
+   "team": "hapoel-tel-aviv"
+  },
+  "eugene-german-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Eugene German",
+   "pts": 6,
+   "team": "hapoel-tel-aviv"
+  },
+  "ishmail-wainright-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Ishmail Wainright",
+   "pts": 2,
+   "team": "hapoel-tel-aviv"
+  },
+  "jacob-toppin-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Jacob Toppin",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "kessler-edwards-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Kessler Edwards",
+   "pts": 3,
+   "team": "virtus-bologna"
+  },
+  "kevin-kokila-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Kevin Kokila",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "marcus-carr-1": {
+   "att": 13.0,
+   "fga": 13,
+   "fta": 0,
+   "name": "Marcus Carr",
+   "pts": 10,
+   "team": "virtus-bologna"
+  },
+  "mouhamet-diouf-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Mouhamet Diouf",
+   "pts": 1,
+   "team": "virtus-bologna"
+  },
+  "rasheed-bello-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Rasheed Bello",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "tai-odiase-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Tai Odiase",
+   "pts": 13,
+   "team": "hapoel-tel-aviv"
+  },
+  "tomas-satoransky-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Tomas Satoransky",
+   "pts": 2,
+   "team": "hapoel-tel-aviv"
+  },
+  "tommaso-baldasso-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Tommaso Baldasso",
+   "pts": 10,
+   "team": "virtus-bologna"
+  },
+  "trent-frazier-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Trent Frazier",
+   "pts": 8,
+   "team": "virtus-bologna"
+  },
+  "vasilije-micic-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Vasilije Micic",
+   "pts": 16,
+   "team": "hapoel-tel-aviv"
+  },
+  "wendell-moore-jr-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Wendell Moore Jr",
+   "pts": 11,
+   "team": "virtus-bologna"
+  },
+  "zach-leday-1": {
+   "att": 15.96,
+   "fga": 12,
+   "fta": 9,
+   "name": "Zach LeDay",
+   "pts": 22,
+   "team": "hapoel-tel-aviv"
+  }
+ },
+ "teams": {
+  "hapoel-tel-aviv": "Hapoel",
+  "virtus-bologna": "Virtus"
+ }
+}

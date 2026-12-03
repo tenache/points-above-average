@@ -1,0 +1,196 @@
+{
+ "away": "milano",
+ "home": "panathinaikos",
+ "id": "20261027-panathinaikos",
+ "missing": {},
+ "players": {
+  "brancou-badio-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Brancou Badio",
+   "pts": 1,
+   "team": "panathinaikos"
+  },
+  "darius-thompson-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Darius Thompson",
+   "pts": 10,
+   "team": "milano"
+  },
+  "devin-booker-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Devin Booker",
+   "pts": 10,
+   "team": "milano"
+  },
+  "devon-hall-1": {
+   "att": 13.76,
+   "fga": 12,
+   "fta": 4,
+   "name": "Devon Hall",
+   "pts": 15,
+   "team": "milano"
+  },
+  "garrison-mathews-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Garrison Mathews",
+   "pts": 2,
+   "team": "milano"
+  },
+  "giampaolo-ricci-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Giampaolo Ricci",
+   "pts": 0,
+   "team": "milano"
+  },
+  "guerschon-yabusele-1": {
+   "att": 9.64,
+   "fga": 7,
+   "fta": 6,
+   "name": "Guerschon Yabusele",
+   "pts": 9,
+   "team": "panathinaikos"
+  },
+  "isaac-bonga-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Isaac Bonga",
+   "pts": 4,
+   "team": "panathinaikos"
+  },
+  "jason-burnell-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Jason Burnell",
+   "pts": 2,
+   "team": "milano"
+  },
+  "jerian-grant-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jerian Grant",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "juan-hernangomez-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Juancho Hernangómez",
+   "pts": 11,
+   "team": "panathinaikos"
+  },
+  "kendrick-nunn-1": {
+   "att": 13.84,
+   "fga": 9,
+   "fta": 11,
+   "name": "Kendrick Nunn",
+   "pts": 20,
+   "team": "panathinaikos"
+  },
+  "kostas-sloukas-1": {
+   "att": 3.3200000000000003,
+   "fga": 2,
+   "fta": 3,
+   "name": "Kostas Sloukas",
+   "pts": 3,
+   "team": "panathinaikos"
+  },
+  "leandro-bolmaro-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Leandro Bolmaro",
+   "pts": 10,
+   "team": "milano"
+  },
+  "marko-guduric-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Marko Gudurić",
+   "pts": 3,
+   "team": "milano"
+  },
+  "mathias-lessort-1": {
+   "att": 10.64,
+   "fga": 8,
+   "fta": 6,
+   "name": "Mathias Lessort",
+   "pts": 13,
+   "team": "panathinaikos"
+  },
+  "moses-wright-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Moses Wright",
+   "pts": 9,
+   "team": "milano"
+  },
+  "moustapha-fall-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Moustapha Fall",
+   "pts": 4,
+   "team": "panathinaikos"
+  },
+  "nigel-hayes-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Nigel Hayes",
+   "pts": 7,
+   "team": "panathinaikos"
+  },
+  "ousmane-diop-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Ousmane Diop",
+   "pts": 4,
+   "team": "milano"
+  },
+  "panagiotis-kalaitzakis-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Panagiotis Kalaitzakis",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "rj-cole-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "R.J. Cole",
+   "pts": 10,
+   "team": "milano"
+  },
+  "sylvain-francisco-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Sylvain Francisco",
+   "pts": 6,
+   "team": "panathinaikos"
+  }
+ },
+ "teams": {
+  "milano": "Milano",
+  "panathinaikos": "Panathinaikos"
+ }
+}

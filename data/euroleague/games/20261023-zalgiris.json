@@ -1,0 +1,204 @@
+{
+ "away": "villeurbanne",
+ "home": "zalgiris",
+ "id": "20261023-zalgiris",
+ "missing": {},
+ "players": {
+  "arnas-butkevicius-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Arnas Butkevicius",
+   "pts": 5,
+   "team": "zalgiris"
+  },
+  "azuolas-tubelis-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Azuolas Tubelis",
+   "pts": 14,
+   "team": "zalgiris"
+  },
+  "bodian-massa-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Bodian Massa",
+   "pts": 4,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Both Gach",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "carsen-edwards-1": {
+   "att": 12.2,
+   "fga": 10,
+   "fta": 5,
+   "name": "Carsen Edwards",
+   "pts": 16,
+   "team": "zalgiris"
+  },
+  "david-lighty-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "dovydas-giedraitis-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Dovydas Giedraitis",
+   "pts": 2,
+   "team": "zalgiris"
+  },
+  "dustin-sleva-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Dustin Sleva",
+   "pts": 9,
+   "team": "zalgiris"
+  },
+  "edgaras-ulanovas-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Edgaras Ulanovas",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "hugo-besson-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Hugo Besson",
+   "pts": 13,
+   "team": "villeurbanne"
+  },
+  "jae-crowder-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Jae Crowder",
+   "pts": 12,
+   "team": "villeurbanne"
+  },
+  "joel-bolomboy-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Joel Bolomboy",
+   "pts": 4,
+   "team": "villeurbanne"
+  },
+  "jonas-valanciunas-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Jonas Valančiūnas",
+   "pts": 15,
+   "team": "zalgiris"
+  },
+  "maodo-lo-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Maodo Lô",
+   "pts": 9,
+   "team": "zalgiris"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 10,
+   "team": "villeurbanne"
+  },
+  "marek-blazevic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Marek Blazevic",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "marius-grigonis-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Marius Grigonis",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "myles-cale-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Myles Cale",
+   "pts": 4,
+   "team": "villeurbanne"
+  },
+  "nate-sestina-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Nate Sestina",
+   "pts": 8,
+   "team": "villeurbanne"
+  },
+  "patty-mills-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Patty Mills",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "saben-lee-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Saben Lee",
+   "pts": 12,
+   "team": "zalgiris"
+  },
+  "sterling-brown-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Sterling Brown",
+   "pts": 11,
+   "team": "zalgiris"
+  },
+  "tremont-waters-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Tremont Waters",
+   "pts": 7,
+   "team": "villeurbanne"
+  },
+  "tyty-washington-jr-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Tyty Washington Jr.",
+   "pts": 7,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "villeurbanne": "ASVEL",
+  "zalgiris": "Žalgiris"
+ }
+}

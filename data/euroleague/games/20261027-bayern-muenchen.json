@@ -1,0 +1,204 @@
+{
+ "away": "barcelona",
+ "home": "bayern-muenchen",
+ "id": "20261027-bayern-muenchen",
+ "missing": {},
+ "players": {
+  "andreas-obst-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Andreas Obst",
+   "pts": 14,
+   "team": "bayern-muenchen"
+  },
+  "austin-wiley-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Austin Wiley",
+   "pts": 10,
+   "team": "bayern-muenchen"
+  },
+  "dario-brizuela-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Darío Brizuela",
+   "pts": 1,
+   "team": "barcelona"
+  },
+  "duane-washington-jr-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Duane Washington Jr.",
+   "pts": 5,
+   "team": "bayern-muenchen"
+  },
+  "johannes-thiemann-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Johannes Thiemann",
+   "pts": 6,
+   "team": "bayern-muenchen"
+  },
+  "johannes-voigtmann-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Johannes Voigtmann",
+   "pts": 0,
+   "team": "bayern-muenchen"
+  },
+  "josh-nebo-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Josh Nebo",
+   "pts": 12,
+   "team": "barcelona"
+  },
+  "juan-nunez-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Juan Nunez",
+   "pts": 2,
+   "team": "barcelona"
+  },
+  "justin-minaya-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Justin Minaya",
+   "pts": 2,
+   "team": "barcelona"
+  },
+  "justin-robinson-3": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Justin Robinson",
+   "pts": 11,
+   "team": "barcelona"
+  },
+  "justinian-jessup-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Justinian Jessup",
+   "pts": 6,
+   "team": "bayern-muenchen"
+  },
+  "justus-hollatz-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Justus Hollatz",
+   "pts": 3,
+   "team": "bayern-muenchen"
+  },
+  "kevin-punter-1": {
+   "att": 14.52,
+   "fga": 11,
+   "fta": 8,
+   "name": "Kevin Punter",
+   "pts": 23,
+   "team": "barcelona"
+  },
+  "marjon-beauchamp-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "MarJon Beauchamp",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "miles-norris-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Miles Norris",
+   "pts": 17,
+   "team": "bayern-muenchen"
+  },
+  "olek-balcerowski-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Olek Balcerowski",
+   "pts": 9,
+   "team": "barcelona"
+  },
+  "olivier-nkamhoua-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Olivier Nkamhoua",
+   "pts": 2,
+   "team": "barcelona"
+  },
+  "oscar-da-silva-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Oscar Da Silva",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Rokas Jokubaitis",
+   "pts": 17,
+   "team": "bayern-muenchen"
+  },
+  "stanley-umude-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Stanley Umude",
+   "pts": 2,
+   "team": "barcelona"
+  },
+  "tosan-evbuomwan-1": {
+   "att": 5.2,
+   "fga": 3,
+   "fta": 5,
+   "name": "Tosan Evbuomwan",
+   "pts": 5,
+   "team": "barcelona"
+  },
+  "tyrese-martin-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 12,
+   "team": "barcelona"
+  },
+  "umoja-gibson-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Umoja Gibson",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "vladimir-lucic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Vladimir Lucic",
+   "pts": 0,
+   "team": "bayern-muenchen"
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "bayern-muenchen": "Bayern"
+ }
+}

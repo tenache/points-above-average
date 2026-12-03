@@ -1,0 +1,170 @@
+{
+ "away": "olympiakos",
+ "home": "besiktas",
+ "id": "20261028-besiktas",
+ "missing": {
+  "olympiakos": {
+   "fga": 2,
+   "fta": 4,
+   "pts": 4
+  }
+ },
+ "players": {
+  "aleksandar-vezenkov-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Aleksandar Vezenkov",
+   "pts": 16,
+   "team": "olympiakos"
+  },
+  "ante-zizic-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Ante Zizic",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "anthony-brown-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Anthony Brown",
+   "pts": 9,
+   "team": "besiktas"
+  },
+  "berk-ugurlu-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Berk Ugurlu",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Codi Miller-McIntyre",
+   "pts": 9,
+   "team": "olympiakos"
+  },
+  "conor-morgan-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Conor Morgan",
+   "pts": 11,
+   "team": "besiktas"
+  },
+  "david-dejulius-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "David DeJulius",
+   "pts": 12,
+   "team": "besiktas"
+  },
+  "donta-hall-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Donta Hall",
+   "pts": 14,
+   "team": "olympiakos"
+  },
+  "eugene-omoruyi-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Eugene Omoruyi",
+   "pts": 7,
+   "team": "besiktas"
+  },
+  "james-birsen-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "James Birsen",
+   "pts": 10,
+   "team": "besiktas"
+  },
+  "jaylen-nowell-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Jaylen Nowell",
+   "pts": 15,
+   "team": "besiktas"
+  },
+  "kostas-papanikolaou-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Kostas Papanikolaou",
+   "pts": 3,
+   "team": "olympiakos"
+  },
+  "mbaye-ndiaye-1": {
+   "att": 7.2,
+   "fga": 5,
+   "fta": 5,
+   "name": "Mbaye Ndiaye",
+   "pts": 7,
+   "team": "olympiakos"
+  },
+  "nikolaos-plotas-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Nikolaos Plotas",
+   "pts": 0,
+   "team": "olympiakos"
+  },
+  "omiros-netzipoglou-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Omiros Netzipoglou",
+   "pts": 0,
+   "team": "olympiakos"
+  },
+  "scottie-wilbekin-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Scottie Wilbekin",
+   "pts": 5,
+   "team": "besiktas"
+  },
+  "tyrique-jones-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Tyrique Jones",
+   "pts": 15,
+   "team": "olympiakos"
+  },
+  "tyson-ward-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Tyson Ward",
+   "pts": 13,
+   "team": "olympiakos"
+  },
+  "wenyen-gabriel-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Wenyen Gabriel",
+   "pts": 4,
+   "team": "besiktas"
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "olympiakos": "Olympiacos"
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "away": "valencia",
+ "home": "besiktas",
+ "id": "20260925-besiktas",
+ "missing": {},
+ "players": {
+  "alvaro-cardenas-torre-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "ante-zizic-1": {
+   "att": 2.3200000000000003,
+   "fga": 1,
+   "fta": 3,
+   "name": "Ante Zizic",
+   "pts": 4,
+   "team": "besiktas"
+  },
+  "anthony-brown-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Anthony Brown",
+   "pts": 7,
+   "team": "besiktas"
+  },
+  "armoni-brooks-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Armoni Brooks",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "berk-ugurlu-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Berk Ugurlu",
+   "pts": 3,
+   "team": "besiktas"
+  },
+  "conor-morgan-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Conor Morgan",
+   "pts": 15,
+   "team": "besiktas"
+  },
+  "daquan-jeffries-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "DaQuan Jeffries",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "david-dejulius-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "David DeJulius",
+   "pts": 4,
+   "team": "besiktas"
+  },
+  "devon-dotson-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Devon Dotson",
+   "pts": 9,
+   "team": "besiktas"
+  },
+  "dylan-osetkowski-1": {
+   "att": 2.44,
+   "fga": 2,
+   "fta": 1,
+   "name": "Dylan Osetkowski",
+   "pts": 1,
+   "team": "valencia"
+  },
+  "eugene-omoruyi-1": {
+   "att": 14.52,
+   "fga": 11,
+   "fta": 8,
+   "name": "Eugene Omoruyi",
+   "pts": 17,
+   "team": "besiktas"
+  },
+  "jasiel-rivero-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Jasiel Rivero",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "jaylen-nowell-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Jaylen Nowell",
+   "pts": 17,
+   "team": "besiktas"
+  },
+  "josep-puerto-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "kameron-taylor-1": {
+   "att": 8.2,
+   "fga": 6,
+   "fta": 5,
+   "name": "Kameron Taylor",
+   "pts": 12,
+   "team": "valencia"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 7,
+   "team": "valencia"
+  },
+  "nate-reuvers-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Nate Reuvers",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "neal-sako-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Neal Sako",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "nikola-mirotic-1": {
+   "att": 8.64,
+   "fga": 6,
+   "fta": 6,
+   "name": "Nikola Mirotic",
+   "pts": 13,
+   "team": "valencia"
+  },
+  "omari-moore-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Omari Moore",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "scottie-wilbekin-1": {
+   "att": 12.44,
+   "fga": 12,
+   "fta": 1,
+   "name": "Scottie Wilbekin",
+   "pts": 12,
+   "team": "besiktas"
+  },
+  "tj-shorts-1": {
+   "att": 20.88,
+   "fga": 20,
+   "fta": 2,
+   "name": "TJ Shorts",
+   "pts": 26,
+   "team": "valencia"
+  },
+  "wenyen-gabriel-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Wenyen Gabriel",
+   "pts": 6,
+   "team": "besiktas"
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "valencia": "Valencia"
+ }
+}

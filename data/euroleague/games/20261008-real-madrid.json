@@ -1,0 +1,196 @@
+{
+ "away": "partizan",
+ "home": "real-madrid",
+ "id": "20261008-real-madrid",
+ "missing": {},
+ "players": {
+  "alberto-abalde-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Alberto Abalde",
+   "pts": 5,
+   "team": "real-madrid"
+  },
+  "alessandro-pajola-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Alessandro Pajola",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "andres-feliz-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Andrés Feliz",
+   "pts": 9,
+   "team": "real-madrid"
+  },
+  "arijan-lakic-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Arijan Lakić",
+   "pts": 4,
+   "team": "partizan"
+  },
+  "bandja-sy-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Bandja Sy",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "carlik-jones-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Carlik Jones",
+   "pts": 19,
+   "team": "partizan"
+  },
+  "chuma-okeke-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Chuma Okeke",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "damian-jones-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Damian Jones",
+   "pts": 7,
+   "team": "real-madrid"
+  },
+  "ethan-thompson-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Ethan Thompson",
+   "pts": 14,
+   "team": "partizan"
+  },
+  "facu-campazzo-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Facu Campazzo",
+   "pts": 12,
+   "team": "real-madrid"
+  },
+  "jaime-pradilla-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Jaime Pradilla",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "joffrey-lauvergne-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Joffrey Lauvergne",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "kevarrius-hayes-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Kevarrius Hayes",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "kyle-allman-jr-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Kyle Allman Jr.",
+   "pts": 6,
+   "team": "partizan"
+  },
+  "luca-vildoza-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Luca Vildoza",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "mario-nakic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Mario Nakić",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "mikael-jantunen-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Mikael Jantunen",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "nick-smith-jr-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Nick Smith Jr.",
+   "pts": 9,
+   "team": "real-madrid"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Nikola Tanaskovic",
+   "pts": 8,
+   "team": "partizan"
+  },
+  "theo-maledon-1": {
+   "att": 13.08,
+   "fga": 10,
+   "fta": 7,
+   "name": "Theo Maledon",
+   "pts": 13,
+   "team": "real-madrid"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 7,
+   "team": "real-madrid"
+  },
+  "tonye-jekiri-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Tonye Jekiri",
+   "pts": 11,
+   "team": "partizan"
+  },
+  "walter-tavares-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Edy Tavares",
+   "pts": 8,
+   "team": "real-madrid"
+  }
+ },
+ "teams": {
+  "partizan": "Partizan",
+  "real-madrid": "Real Madrid"
+ }
+}

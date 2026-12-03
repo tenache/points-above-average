@@ -1,0 +1,172 @@
+{
+ "away": "ulker-fenerbahce",
+ "home": "barcelona",
+ "id": "20261124-barcelona",
+ "missing": {},
+ "players": {
+  "agustin-ubal-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Agustin Ubal",
+   "pts": 1,
+   "team": "barcelona"
+  },
+  "dario-brizuela-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Darío Brizuela",
+   "pts": 2,
+   "team": "barcelona"
+  },
+  "dwight-powell-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Dwight Powell",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "ignas-sargiunas-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Ignas Sargiunas",
+   "pts": 4,
+   "team": "ulker-fenerbahce"
+  },
+  "joel-parra-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Joel Parra",
+   "pts": 4,
+   "team": "barcelona"
+  },
+  "johnny-juzang-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Johnny Juzang",
+   "pts": 6,
+   "team": "ulker-fenerbahce"
+  },
+  "juan-nunez-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Juan Nunez",
+   "pts": 5,
+   "team": "barcelona"
+  },
+  "justin-minaya-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Justin Minaya",
+   "pts": 13,
+   "team": "barcelona"
+  },
+  "justin-robinson-3": {
+   "att": 15.0,
+   "fga": 15,
+   "fta": 0,
+   "name": "Justin Robinson",
+   "pts": 12,
+   "team": "barcelona"
+  },
+  "marcus-bingham-jr-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Marcus Bingham Jr.",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "olek-balcerowski-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Olek Balcerowski",
+   "pts": 6,
+   "team": "barcelona"
+  },
+  "olivier-nkamhoua-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Olivier Nkamhoua",
+   "pts": 3,
+   "team": "barcelona"
+  },
+  "sertac-sanli-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Sertac Sanli",
+   "pts": 3,
+   "team": "ulker-fenerbahce"
+  },
+  "shane-larkin-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Shane Larkin",
+   "pts": 19,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 16.44,
+   "fga": 16,
+   "fta": 1,
+   "name": "Shavon Shields",
+   "pts": 26,
+   "team": "ulker-fenerbahce"
+  },
+  "stanley-umude-1": {
+   "att": 10.64,
+   "fga": 8,
+   "fta": 6,
+   "name": "Stanley Umude",
+   "pts": 18,
+   "team": "barcelona"
+  },
+  "talen-horton-tucker-1": {
+   "att": 13.52,
+   "fga": 10,
+   "fta": 8,
+   "name": "Talen Horton-Tucker",
+   "pts": 11,
+   "team": "ulker-fenerbahce"
+  },
+  "tyrese-martin-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 13,
+   "team": "barcelona"
+  },
+  "wade-baldwin-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Wade Baldwin",
+   "pts": 5,
+   "team": "ulker-fenerbahce"
+  },
+  "will-clyburn-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Will Clyburn",
+   "pts": 7,
+   "team": "ulker-fenerbahce"
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

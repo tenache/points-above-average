@@ -1,0 +1,180 @@
+{
+ "away": "real-madrid",
+ "home": "vitoria",
+ "id": "20261027-vitoria",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 13.76,
+   "fga": 12,
+   "fta": 4,
+   "name": "A.J. Lawson",
+   "pts": 17,
+   "team": "vitoria"
+  },
+  "alberto-abalde-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Alberto Abalde",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "andres-feliz-1": {
+   "att": 11.64,
+   "fga": 9,
+   "fta": 6,
+   "name": "Andrés Feliz",
+   "pts": 12,
+   "team": "real-madrid"
+  },
+  "chuma-okeke-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Chuma Okeke",
+   "pts": 5,
+   "team": "real-madrid"
+  },
+  "clement-frisch-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Clement Frisch",
+   "pts": 2,
+   "team": "vitoria"
+  },
+  "damian-jones-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Damian Jones",
+   "pts": 13,
+   "team": "real-madrid"
+  },
+  "damion-baugh-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Damion Baugh",
+   "pts": 10,
+   "team": "vitoria"
+  },
+  "dj-stewart-jr-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "D.J. Stewart Jr.",
+   "pts": 13,
+   "team": "vitoria"
+  },
+  "facu-campazzo-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Facu Campazzo",
+   "pts": 3,
+   "team": "real-madrid"
+  },
+  "gabriele-procida-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Gabriele Procida",
+   "pts": 5,
+   "team": "real-madrid"
+  },
+  "jaime-pradilla-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Jaime Pradilla",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "kenneth-faried-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Kenneth Faried",
+   "pts": 7,
+   "team": "vitoria"
+  },
+  "kobi-simmons-1": {
+   "att": 15.2,
+   "fga": 13,
+   "fta": 5,
+   "name": "Kobi Simmons",
+   "pts": 17,
+   "team": "vitoria"
+  },
+  "marcio-santos-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Marcio Santos",
+   "pts": 8,
+   "team": "vitoria"
+  },
+  "matteo-spagnolo-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Matteo Spagnolo",
+   "pts": 0,
+   "team": "vitoria"
+  },
+  "max-shulga-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Max Shulga",
+   "pts": 0,
+   "team": "real-madrid"
+  },
+  "mikael-jantunen-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Mikael Jantunen",
+   "pts": 13,
+   "team": "real-madrid"
+  },
+  "stefan-joksimovic-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Stefan Joksimovic",
+   "pts": 12,
+   "team": "vitoria"
+  },
+  "theo-maledon-1": {
+   "att": 18.2,
+   "fga": 16,
+   "fta": 5,
+   "name": "Theo Maledon",
+   "pts": 19,
+   "team": "real-madrid"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 14,
+   "team": "real-madrid"
+  },
+  "walter-tavares-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Edy Tavares",
+   "pts": 10,
+   "team": "real-madrid"
+  }
+ },
+ "teams": {
+  "real-madrid": "Real Madrid",
+  "vitoria": "Baskonia"
+ }
+}

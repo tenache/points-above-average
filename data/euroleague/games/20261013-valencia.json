@@ -1,0 +1,202 @@
+{
+ "away": "olympiakos",
+ "home": "valencia",
+ "id": "20261013-valencia",
+ "missing": {
+  "olympiakos": {
+   "fga": 1,
+   "fta": 0,
+   "pts": 0
+  }
+ },
+ "players": {
+  "aleksandar-vezenkov-1": {
+   "att": 13.52,
+   "fga": 10,
+   "fta": 8,
+   "name": "Aleksandar Vezenkov",
+   "pts": 14,
+   "team": "olympiakos"
+  },
+  "alvaro-cardenas-torre-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "armoni-brooks-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Armoni Brooks",
+   "pts": 14,
+   "team": "valencia"
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Codi Miller-McIntyre",
+   "pts": 3,
+   "team": "olympiakos"
+  },
+  "donta-hall-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Donta Hall",
+   "pts": 0,
+   "team": "olympiakos"
+  },
+  "dylan-osetkowski-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Dylan Osetkowski",
+   "pts": 3,
+   "team": "valencia"
+  },
+  "evan-fournier-1": {
+   "att": 22.08,
+   "fga": 19,
+   "fta": 7,
+   "name": "Evan Fournier",
+   "pts": 23,
+   "team": "olympiakos"
+  },
+  "jasiel-rivero-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Jasiel Rivero",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "jean-montero-1": {
+   "att": 16.4,
+   "fga": 12,
+   "fta": 10,
+   "name": "Jean Montero",
+   "pts": 26,
+   "team": "olympiakos"
+  },
+  "josep-puerto-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Josep Puerto",
+   "pts": 6,
+   "team": "valencia"
+  },
+  "kameron-taylor-1": {
+   "att": 13.2,
+   "fga": 11,
+   "fta": 5,
+   "name": "Kameron Taylor",
+   "pts": 15,
+   "team": "valencia"
+  },
+  "kostas-papanikolaou-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Kostas Papanikolaou",
+   "pts": 9,
+   "team": "olympiakos"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "mbaye-ndiaye-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Mbaye Ndiaye",
+   "pts": 11,
+   "team": "olympiakos"
+  },
+  "nate-reuvers-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Nate Reuvers",
+   "pts": 13,
+   "team": "valencia"
+  },
+  "neal-sako-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Neal Sako",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "nikola-milutinov-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Nikola Milutinov",
+   "pts": 7,
+   "team": "olympiakos"
+  },
+  "nikola-mirotic-1": {
+   "att": 13.08,
+   "fga": 10,
+   "fta": 7,
+   "name": "Nikola Mirotic",
+   "pts": 19,
+   "team": "valencia"
+  },
+  "omari-moore-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Omari Moore",
+   "pts": 7,
+   "team": "valencia"
+  },
+  "tj-shorts-1": {
+   "att": 16.52,
+   "fga": 13,
+   "fta": 8,
+   "name": "TJ Shorts",
+   "pts": 16,
+   "team": "valencia"
+  },
+  "tyler-dorsey-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Tyler Dorsey",
+   "pts": 2,
+   "team": "olympiakos"
+  },
+  "tyrique-jones-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Tyrique Jones",
+   "pts": 2,
+   "team": "olympiakos"
+  },
+  "tyson-ward-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Tyson Ward",
+   "pts": 5,
+   "team": "olympiakos"
+  }
+ },
+ "teams": {
+  "olympiakos": "Olympiacos",
+  "valencia": "Valencia"
+ }
+}

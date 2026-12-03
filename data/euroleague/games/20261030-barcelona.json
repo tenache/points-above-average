@@ -1,0 +1,204 @@
+{
+ "away": "valencia",
+ "home": "barcelona",
+ "id": "20261030-barcelona",
+ "missing": {},
+ "players": {
+  "agustin-ubal-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Agustin Ubal",
+   "pts": 2,
+   "team": "barcelona"
+  },
+  "alvaro-cardenas-torre-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "armoni-brooks-1": {
+   "att": 17.44,
+   "fga": 17,
+   "fta": 1,
+   "name": "Armoni Brooks",
+   "pts": 26,
+   "team": "valencia"
+  },
+  "dario-brizuela-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Darío Brizuela",
+   "pts": 15,
+   "team": "barcelona"
+  },
+  "dylan-osetkowski-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Dylan Osetkowski",
+   "pts": 11,
+   "team": "valencia"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Gonzalo Corbolan",
+   "pts": 3,
+   "team": "valencia"
+  },
+  "jasiel-rivero-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Jasiel Rivero",
+   "pts": 12,
+   "team": "valencia"
+  },
+  "joel-parra-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Joel Parra",
+   "pts": 19,
+   "team": "barcelona"
+  },
+  "josep-puerto-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "josh-nebo-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Josh Nebo",
+   "pts": 3,
+   "team": "barcelona"
+  },
+  "justin-minaya-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Justin Minaya",
+   "pts": 0,
+   "team": "barcelona"
+  },
+  "justin-robinson-3": {
+   "att": 12.64,
+   "fga": 10,
+   "fta": 6,
+   "name": "Justin Robinson",
+   "pts": 22,
+   "team": "barcelona"
+  },
+  "kameron-taylor-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Kameron Taylor",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "kevin-punter-1": {
+   "att": 13.76,
+   "fga": 12,
+   "fta": 4,
+   "name": "Kevin Punter",
+   "pts": 18,
+   "team": "barcelona"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "mouhamadou-gueye-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Mouhamadou Gueye",
+   "pts": 7,
+   "team": "valencia"
+  },
+  "neal-sako-1": {
+   "att": 6.640000000000001,
+   "fga": 4,
+   "fta": 6,
+   "name": "Neal Sako",
+   "pts": 6,
+   "team": "valencia"
+  },
+  "olek-balcerowski-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Olek Balcerowski",
+   "pts": 4,
+   "team": "barcelona"
+  },
+  "olivier-nkamhoua-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Olivier Nkamhoua",
+   "pts": 8,
+   "team": "barcelona"
+  },
+  "omari-moore-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Omari Moore",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "stanley-umude-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Stanley Umude",
+   "pts": 0,
+   "team": "barcelona"
+  },
+  "tj-shorts-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "TJ Shorts",
+   "pts": 11,
+   "team": "valencia"
+  },
+  "tosan-evbuomwan-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Tosan Evbuomwan",
+   "pts": 4,
+   "team": "barcelona"
+  },
+  "tyrese-martin-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 3,
+   "team": "barcelona"
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "valencia": "Valencia"
+ }
+}

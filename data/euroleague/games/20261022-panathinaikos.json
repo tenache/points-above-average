@@ -1,0 +1,180 @@
+{
+ "away": "vitoria",
+ "home": "panathinaikos",
+ "id": "20261022-panathinaikos",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 12.08,
+   "fga": 9,
+   "fta": 7,
+   "name": "A.J. Lawson",
+   "pts": 8,
+   "team": "vitoria"
+  },
+  "brancou-badio-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 3,
+   "team": "panathinaikos"
+  },
+  "clement-frisch-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Clement Frisch",
+   "pts": 11,
+   "team": "vitoria"
+  },
+  "damion-baugh-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Damion Baugh",
+   "pts": 8,
+   "team": "vitoria"
+  },
+  "dj-stewart-jr-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "D.J. Stewart Jr.",
+   "pts": 0,
+   "team": "vitoria"
+  },
+  "guerschon-yabusele-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Guerschon Yabusele",
+   "pts": 9,
+   "team": "panathinaikos"
+  },
+  "isaac-bonga-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Isaac Bonga",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "jerian-grant-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Jerian Grant",
+   "pts": 5,
+   "team": "panathinaikos"
+  },
+  "juan-hernangomez-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Juancho Hernangómez",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "kendrick-nunn-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Kendrick Nunn",
+   "pts": 11,
+   "team": "panathinaikos"
+  },
+  "kenneth-faried-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Kenneth Faried",
+   "pts": 6,
+   "team": "vitoria"
+  },
+  "konstantinos-mitoglou-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Dinos Mitoglou",
+   "pts": 8,
+   "team": "panathinaikos"
+  },
+  "marcio-santos-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Marcio Santos",
+   "pts": 7,
+   "team": "vitoria"
+  },
+  "mathias-lessort-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Mathias Lessort",
+   "pts": 20,
+   "team": "panathinaikos"
+  },
+  "matteo-spagnolo-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Matteo Spagnolo",
+   "pts": 16,
+   "team": "vitoria"
+  },
+  "moustapha-fall-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Moustapha Fall",
+   "pts": 1,
+   "team": "panathinaikos"
+  },
+  "nigel-hayes-1": {
+   "att": 12.08,
+   "fga": 9,
+   "fta": 7,
+   "name": "Nigel Hayes",
+   "pts": 18,
+   "team": "panathinaikos"
+  },
+  "rodions-kurucs-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Rodions Kurucs",
+   "pts": 0,
+   "team": "vitoria"
+  },
+  "stefan-joksimovic-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Stefan Joksimovic",
+   "pts": 13,
+   "team": "vitoria"
+  },
+  "sylvain-francisco-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Sylvain Francisco",
+   "pts": 10,
+   "team": "panathinaikos"
+  },
+  "tadas-sedekerskis-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Tadas Sedekerskis",
+   "pts": 10,
+   "team": "vitoria"
+  }
+ },
+ "teams": {
+  "panathinaikos": "Panathinaikos",
+  "vitoria": "Baskonia"
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "away": "barcelona",
+ "home": "besiktas",
+ "id": "20261002-besiktas-1",
+ "missing": {},
+ "players": {
+  "ante-zizic-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Ante Zizic",
+   "pts": 10,
+   "team": "besiktas"
+  },
+  "anthony-brown-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Anthony Brown",
+   "pts": 6,
+   "team": "besiktas"
+  },
+  "berk-ugurlu-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Berk Ugurlu",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "conor-morgan-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Conor Morgan",
+   "pts": 8,
+   "team": "besiktas"
+  },
+  "dario-brizuela-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Darío Brizuela",
+   "pts": 8,
+   "team": "barcelona"
+  },
+  "david-dejulius-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "David DeJulius",
+   "pts": 2,
+   "team": "besiktas"
+  },
+  "devon-dotson-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Devon Dotson",
+   "pts": 11,
+   "team": "besiktas"
+  },
+  "eugene-omoruyi-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Eugene Omoruyi",
+   "pts": 4,
+   "team": "besiktas"
+  },
+  "furkan-korkmaz-1": {
+   "att": 3.3200000000000003,
+   "fga": 2,
+   "fta": 3,
+   "name": "Furkan Korkmaz",
+   "pts": 2,
+   "team": "besiktas"
+  },
+  "james-birsen-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "James Birsen",
+   "pts": 6,
+   "team": "besiktas"
+  },
+  "jaylen-nowell-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Jaylen Nowell",
+   "pts": 10,
+   "team": "besiktas"
+  },
+  "joel-parra-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Joel Parra",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "juan-nunez-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Juan Nunez",
+   "pts": 0,
+   "team": "barcelona"
+  },
+  "justin-minaya-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Justin Minaya",
+   "pts": 5,
+   "team": "barcelona"
+  },
+  "justin-robinson-3": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Justin Robinson",
+   "pts": 9,
+   "team": "barcelona"
+  },
+  "kevin-punter-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Kevin Punter",
+   "pts": 16,
+   "team": "barcelona"
+  },
+  "olek-balcerowski-1": {
+   "att": 8.08,
+   "fga": 5,
+   "fta": 7,
+   "name": "Olek Balcerowski",
+   "pts": 11,
+   "team": "barcelona"
+  },
+  "olivier-nkamhoua-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Olivier Nkamhoua",
+   "pts": 11,
+   "team": "barcelona"
+  },
+  "scottie-wilbekin-1": {
+   "att": 14.88,
+   "fga": 14,
+   "fta": 2,
+   "name": "Scottie Wilbekin",
+   "pts": 17,
+   "team": "besiktas"
+  },
+  "stanley-umude-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Stanley Umude",
+   "pts": 6,
+   "team": "barcelona"
+  },
+  "tyrese-martin-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "umoja-gibson-1": {
+   "att": 9.64,
+   "fga": 7,
+   "fta": 6,
+   "name": "Umoja Gibson",
+   "pts": 15,
+   "team": "barcelona"
+  },
+  "wenyen-gabriel-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Wenyen Gabriel",
+   "pts": 6,
+   "team": "besiktas"
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "besiktas": "Beşiktaş"
+ }
+}

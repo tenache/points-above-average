@@ -1,0 +1,196 @@
+{
+ "away": "villeurbanne",
+ "home": "real-madrid",
+ "id": "20261015-real-madrid",
+ "missing": {},
+ "players": {
+  "alberto-abalde-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Alberto Abalde",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "andres-feliz-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Andrés Feliz",
+   "pts": 26,
+   "team": "real-madrid"
+  },
+  "bodian-massa-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Bodian Massa",
+   "pts": 4,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Both Gach",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "chuma-okeke-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Chuma Okeke",
+   "pts": 10,
+   "team": "real-madrid"
+  },
+  "damian-jones-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Damian Jones",
+   "pts": 5,
+   "team": "real-madrid"
+  },
+  "david-lighty-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "edwin-jackson-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Edwin Jackson",
+   "pts": 13,
+   "team": "villeurbanne"
+  },
+  "facu-campazzo-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Facu Campazzo",
+   "pts": 3,
+   "team": "real-madrid"
+  },
+  "gabriele-procida-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Gabriele Procida",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "hugo-besson-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Hugo Besson",
+   "pts": 16,
+   "team": "villeurbanne"
+  },
+  "jaime-pradilla-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Jaime Pradilla",
+   "pts": 12,
+   "team": "real-madrid"
+  },
+  "joel-bolomboy-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Joel Bolomboy",
+   "pts": 12,
+   "team": "villeurbanne"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "mikael-jantunen-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Mikael Jantunen",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "myles-cale-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Myles Cale",
+   "pts": 8,
+   "team": "villeurbanne"
+  },
+  "nate-sestina-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Nate Sestina",
+   "pts": 8,
+   "team": "villeurbanne"
+  },
+  "nick-smith-jr-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Nick Smith Jr.",
+   "pts": 7,
+   "team": "real-madrid"
+  },
+  "theo-maledon-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Theo Maledon",
+   "pts": 16,
+   "team": "real-madrid"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 3,
+   "team": "real-madrid"
+  },
+  "tyty-washington-jr-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Tyty Washington Jr.",
+   "pts": 17,
+   "team": "villeurbanne"
+  },
+  "walter-tavares-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Edy Tavares",
+   "pts": 9,
+   "team": "real-madrid"
+  },
+  "yves-pons-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Yves Pons",
+   "pts": 2,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "real-madrid": "Real Madrid",
+  "villeurbanne": "ASVEL"
+ }
+}

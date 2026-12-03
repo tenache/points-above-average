@@ -1,0 +1,188 @@
+{
+ "away": "milano",
+ "home": "vitoria",
+ "id": "20261002-vitoria",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "A.J. Lawson",
+   "pts": 16,
+   "team": "vitoria"
+  },
+  "alec-peters-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Alec Peters",
+   "pts": 10,
+   "team": "milano"
+  },
+  "chris-duarte-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Chris Duarte",
+   "pts": 10,
+   "team": "vitoria"
+  },
+  "damion-baugh-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Damion Baugh",
+   "pts": 9,
+   "team": "vitoria"
+  },
+  "darius-thompson-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Darius Thompson",
+   "pts": 2,
+   "team": "milano"
+  },
+  "devin-booker-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Devin Booker",
+   "pts": 6,
+   "team": "milano"
+  },
+  "devon-hall-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Devon Hall",
+   "pts": 12,
+   "team": "milano"
+  },
+  "dj-stewart-jr-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "D.J. Stewart Jr.",
+   "pts": 12,
+   "team": "vitoria"
+  },
+  "garrison-mathews-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Garrison Mathews",
+   "pts": 3,
+   "team": "milano"
+  },
+  "giampaolo-ricci-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Giampaolo Ricci",
+   "pts": 3,
+   "team": "milano"
+  },
+  "jason-burnell-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Jason Burnell",
+   "pts": 8,
+   "team": "milano"
+  },
+  "kenneth-faried-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Kenneth Faried",
+   "pts": 6,
+   "team": "vitoria"
+  },
+  "kobi-simmons-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Kobi Simmons",
+   "pts": 9,
+   "team": "vitoria"
+  },
+  "leandro-bolmaro-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Leandro Bolmaro",
+   "pts": 7,
+   "team": "milano"
+  },
+  "marcio-santos-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Marcio Santos",
+   "pts": 10,
+   "team": "vitoria"
+  },
+  "markus-howard-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Markus Howard",
+   "pts": 0,
+   "team": "vitoria"
+  },
+  "matteo-spagnolo-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Matteo Spagnolo",
+   "pts": 5,
+   "team": "vitoria"
+  },
+  "moses-wright-1": {
+   "att": 15.52,
+   "fga": 12,
+   "fta": 8,
+   "name": "Moses Wright",
+   "pts": 17,
+   "team": "milano"
+  },
+  "rj-cole-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "R.J. Cole",
+   "pts": 8,
+   "team": "milano"
+  },
+  "rodions-kurucs-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Rodions Kurucs",
+   "pts": 5,
+   "team": "vitoria"
+  },
+  "stefan-joksimovic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Stefan Joksimovic",
+   "pts": 0,
+   "team": "vitoria"
+  },
+  "tadas-sedekerskis-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Tadas Sedekerskis",
+   "pts": 4,
+   "team": "vitoria"
+  }
+ },
+ "teams": {
+  "milano": "Milano",
+  "vitoria": "Baskonia"
+ }
+}

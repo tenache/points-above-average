@@ -1,0 +1,204 @@
+{
+ "away": "bayern-muenchen",
+ "home": "ulker-fenerbahce",
+ "id": "20260929-ulker-fenerbahce",
+ "missing": {},
+ "players": {
+  "andreas-obst-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Andreas Obst",
+   "pts": 8,
+   "team": "bayern-muenchen"
+  },
+  "austin-wiley-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Austin Wiley",
+   "pts": 8,
+   "team": "bayern-muenchen"
+  },
+  "braxton-key-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Braxton Key",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "chris-silva-obame-correia-silva-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Chris Silva Obame Correia Silva",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "duane-washington-jr-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Duane Washington Jr.",
+   "pts": 20,
+   "team": "bayern-muenchen"
+  },
+  "ignas-sargiunas-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Ignas Sargiunas",
+   "pts": 9,
+   "team": "ulker-fenerbahce"
+  },
+  "johannes-thiemann-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Johannes Thiemann",
+   "pts": 5,
+   "team": "bayern-muenchen"
+  },
+  "johannes-voigtmann-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Johannes Voigtmann",
+   "pts": 1,
+   "team": "bayern-muenchen"
+  },
+  "johnny-juzang-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Johnny Juzang",
+   "pts": 8,
+   "team": "ulker-fenerbahce"
+  },
+  "justinian-jessup-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Justinian Jessup",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "justus-hollatz-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Justus Hollatz",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "marcus-bingham-jr-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Marcus Bingham Jr.",
+   "pts": 12,
+   "team": "ulker-fenerbahce"
+  },
+  "marjon-beauchamp-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "MarJon Beauchamp",
+   "pts": 7,
+   "team": "bayern-muenchen"
+  },
+  "miles-norris-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Miles Norris",
+   "pts": 3,
+   "team": "bayern-muenchen"
+  },
+  "nicolo-melli-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Nicolò Melli",
+   "pts": 11,
+   "team": "ulker-fenerbahce"
+  },
+  "oscar-da-silva-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Oscar Da Silva",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 10.08,
+   "fga": 7,
+   "fta": 7,
+   "name": "Rokas Jokubaitis",
+   "pts": 12,
+   "team": "bayern-muenchen"
+  },
+  "sertac-sanli-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Sertac Sanli",
+   "pts": 10,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 3.44,
+   "fga": 3,
+   "fta": 1,
+   "name": "Shavon Shields",
+   "pts": 3,
+   "team": "ulker-fenerbahce"
+  },
+  "talen-horton-tucker-1": {
+   "att": 15.32,
+   "fga": 14,
+   "fta": 3,
+   "name": "Talen Horton-Tucker",
+   "pts": 19,
+   "team": "ulker-fenerbahce"
+  },
+  "trent-forrest-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Trent Forrest",
+   "pts": 4,
+   "team": "ulker-fenerbahce"
+  },
+  "vladimir-lucic-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Vladimir Lucic",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "wade-baldwin-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Wade Baldwin",
+   "pts": 13,
+   "team": "ulker-fenerbahce"
+  },
+  "will-clyburn-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Will Clyburn",
+   "pts": 7,
+   "team": "ulker-fenerbahce"
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

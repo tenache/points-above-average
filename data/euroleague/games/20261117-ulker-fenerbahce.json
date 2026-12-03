@@ -1,0 +1,196 @@
+{
+ "away": "villeurbanne",
+ "home": "ulker-fenerbahce",
+ "id": "20261117-ulker-fenerbahce",
+ "missing": {},
+ "players": {
+  "bodian-massa-1": {
+   "att": 7.08,
+   "fga": 4,
+   "fta": 7,
+   "name": "Bodian Massa",
+   "pts": 11,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Both Gach",
+   "pts": 8,
+   "team": "villeurbanne"
+  },
+  "david-lighty-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "dwight-powell-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Dwight Powell",
+   "pts": 8,
+   "team": "ulker-fenerbahce"
+  },
+  "edwin-jackson-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Edwin Jackson",
+   "pts": 14,
+   "team": "villeurbanne"
+  },
+  "hugo-besson-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Hugo Besson",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "ignas-sargiunas-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Ignas Sargiunas",
+   "pts": 8,
+   "team": "ulker-fenerbahce"
+  },
+  "johnny-juzang-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Johnny Juzang",
+   "pts": 15,
+   "team": "ulker-fenerbahce"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 8.64,
+   "fga": 6,
+   "fta": 6,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 12,
+   "team": "villeurbanne"
+  },
+  "marcus-bingham-jr-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Marcus Bingham Jr.",
+   "pts": 8,
+   "team": "ulker-fenerbahce"
+  },
+  "mathis-dossou-yovo-1": {
+   "att": 14.64,
+   "fga": 12,
+   "fta": 6,
+   "name": "Mathis Dossou-Yovo",
+   "pts": 19,
+   "team": "villeurbanne"
+  },
+  "melih-mahmutoglu-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Melih Mahmutoglu",
+   "pts": 5,
+   "team": "ulker-fenerbahce"
+  },
+  "nate-sestina-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Nate Sestina",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "sertac-sanli-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Sertac Sanli",
+   "pts": 6,
+   "team": "ulker-fenerbahce"
+  },
+  "shane-larkin-1": {
+   "att": 10.2,
+   "fga": 8,
+   "fta": 5,
+   "name": "Shane Larkin",
+   "pts": 25,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Shavon Shields",
+   "pts": 8,
+   "team": "ulker-fenerbahce"
+  },
+  "talen-horton-tucker-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Talen Horton-Tucker",
+   "pts": 11,
+   "team": "ulker-fenerbahce"
+  },
+  "tremont-waters-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Tremont Waters",
+   "pts": 3,
+   "team": "villeurbanne"
+  },
+  "trent-forrest-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Trent Forrest",
+   "pts": 7,
+   "team": "ulker-fenerbahce"
+  },
+  "tyty-washington-jr-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Tyty Washington Jr.",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "wade-baldwin-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Wade Baldwin",
+   "pts": 7,
+   "team": "ulker-fenerbahce"
+  },
+  "will-clyburn-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Will Clyburn",
+   "pts": 7,
+   "team": "ulker-fenerbahce"
+  },
+  "yohan-bassoumba-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Yohan Bassoumba",
+   "pts": 0,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "ulker-fenerbahce": "Fenerbahçe",
+  "villeurbanne": "ASVEL"
+ }
+}

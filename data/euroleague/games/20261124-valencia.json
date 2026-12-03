@@ -1,0 +1,196 @@
+{
+ "away": "panathinaikos",
+ "home": "valencia",
+ "id": "20261124-valencia",
+ "missing": {},
+ "players": {
+  "alvaro-cardenas-torre-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 7,
+   "team": "valencia"
+  },
+  "armoni-brooks-1": {
+   "att": 14.0,
+   "fga": 14,
+   "fta": 0,
+   "name": "Armoni Brooks",
+   "pts": 14,
+   "team": "valencia"
+  },
+  "brancou-badio-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "dylan-osetkowski-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Dylan Osetkowski",
+   "pts": 6,
+   "team": "valencia"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Gonzalo Corbolan",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "guerschon-yabusele-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Guerschon Yabusele",
+   "pts": 10,
+   "team": "panathinaikos"
+  },
+  "isaac-bonga-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Isaac Bonga",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "jerian-grant-1": {
+   "att": 8.08,
+   "fga": 5,
+   "fta": 7,
+   "name": "Jerian Grant",
+   "pts": 14,
+   "team": "panathinaikos"
+  },
+  "josep-puerto-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "juan-hernangomez-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Juancho Hernangómez",
+   "pts": 7,
+   "team": "panathinaikos"
+  },
+  "kameron-taylor-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Kameron Taylor",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "kendrick-nunn-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Kendrick Nunn",
+   "pts": 13,
+   "team": "panathinaikos"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "mathias-lessort-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Mathias Lessort",
+   "pts": 9,
+   "team": "panathinaikos"
+  },
+  "mouhamadou-gueye-1": {
+   "att": 2.76,
+   "fga": 1,
+   "fta": 4,
+   "name": "Mouhamadou Gueye",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "moustapha-fall-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Moustapha Fall",
+   "pts": 6,
+   "team": "panathinaikos"
+  },
+  "neal-sako-1": {
+   "att": 8.64,
+   "fga": 6,
+   "fta": 6,
+   "name": "Neal Sako",
+   "pts": 13,
+   "team": "valencia"
+  },
+  "nigel-hayes-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Nigel Hayes",
+   "pts": 11,
+   "team": "panathinaikos"
+  },
+  "nikola-mirotic-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Nikola Mirotic",
+   "pts": 8,
+   "team": "valencia"
+  },
+  "nikos-rogavopoulos-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Nikos Rogkavopoulos",
+   "pts": 10,
+   "team": "panathinaikos"
+  },
+  "omari-moore-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Omari Moore",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "sylvain-francisco-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Sylvain Francisco",
+   "pts": 4,
+   "team": "panathinaikos"
+  },
+  "tj-shorts-1": {
+   "att": 15.0,
+   "fga": 15,
+   "fta": 0,
+   "name": "TJ Shorts",
+   "pts": 15,
+   "team": "valencia"
+  }
+ },
+ "teams": {
+  "panathinaikos": "Panathinaikos",
+  "valencia": "Valencia"
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "away": "panathinaikos",
+ "home": "virtus-bologna",
+ "id": "20261117-virtus-bologna",
+ "missing": {},
+ "players": {
+  "aliou-diarra-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Aliou Diarra",
+   "pts": 15,
+   "team": "virtus-bologna"
+  },
+  "brancou-badio-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "daniel-hackett-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Daniel Hackett",
+   "pts": 4,
+   "team": "virtus-bologna"
+  },
+  "derrick-alston-jr-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Derrick Alston Jr",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "francesco-ferrari-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Francesco Ferrari",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "guerschon-yabusele-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Guerschon Yabusele",
+   "pts": 7,
+   "team": "panathinaikos"
+  },
+  "isaac-bonga-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Isaac Bonga",
+   "pts": 10,
+   "team": "panathinaikos"
+  },
+  "juan-hernangomez-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Juancho Hernangómez",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "kendrick-nunn-1": {
+   "att": 17.88,
+   "fga": 17,
+   "fta": 2,
+   "name": "Kendrick Nunn",
+   "pts": 18,
+   "team": "panathinaikos"
+  },
+  "kessler-edwards-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Kessler Edwards",
+   "pts": 2,
+   "team": "virtus-bologna"
+  },
+  "kevin-kokila-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Kevin Kokila",
+   "pts": 10,
+   "team": "virtus-bologna"
+  },
+  "konstantinos-mitoglou-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Dinos Mitoglou",
+   "pts": 6,
+   "team": "panathinaikos"
+  },
+  "kostas-sloukas-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Kostas Sloukas",
+   "pts": 10,
+   "team": "panathinaikos"
+  },
+  "marcus-carr-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Marcus Carr",
+   "pts": 8,
+   "team": "virtus-bologna"
+  },
+  "mathias-lessort-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Mathias Lessort",
+   "pts": 9,
+   "team": "panathinaikos"
+  },
+  "mouhamet-diouf-1": {
+   "att": 12.84,
+   "fga": 8,
+   "fta": 11,
+   "name": "Mouhamet Diouf",
+   "pts": 15,
+   "team": "virtus-bologna"
+  },
+  "nigel-hayes-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Nigel Hayes",
+   "pts": 9,
+   "team": "panathinaikos"
+  },
+  "nikos-rogavopoulos-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Nikos Rogkavopoulos",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "panagiotis-kalaitzakis-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Panagiotis Kalaitzakis",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "rasheed-bello-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Rasheed Bello",
+   "pts": 11,
+   "team": "virtus-bologna"
+  },
+  "sylvain-francisco-1": {
+   "att": 12.2,
+   "fga": 10,
+   "fta": 5,
+   "name": "Sylvain Francisco",
+   "pts": 10,
+   "team": "panathinaikos"
+  },
+  "tommaso-baldasso-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Tommaso Baldasso",
+   "pts": 0,
+   "team": "virtus-bologna"
+  },
+  "trent-frazier-1": {
+   "att": 13.0,
+   "fga": 13,
+   "fta": 0,
+   "name": "Trent Frazier",
+   "pts": 10,
+   "team": "virtus-bologna"
+  },
+  "wendell-moore-jr-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Wendell Moore Jr",
+   "pts": 9,
+   "team": "virtus-bologna"
+  }
+ },
+ "teams": {
+  "panathinaikos": "Panathinaikos",
+  "virtus-bologna": "Virtus"
+ }
+}

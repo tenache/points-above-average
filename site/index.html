@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Points Above Average</title>
-<meta name="description" content="NBA players' points per attempt compared with the league average, updated every morning.">
+<meta name="description" content="NBA and EuroLeague players' points per attempt compared with the league average, updated every morning.">
 <style>
 :root {
   color-scheme: light;
@@ -73,11 +73,11 @@ p { margin: 0 0 8px; }
 .tile .label { color: var(--ink-2); font-size: 13px; }
 .tile .value { font-size: 24px; font-weight: 600; }
 nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; position: sticky; top: 0; padding: 8px 0; background: var(--page); z-index: 2; }
-nav button, .seg button {
+nav button, .seg button, .seg a {
   font: inherit; font-size: 14px; color: var(--ink); background: var(--surface);
   border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; cursor: pointer;
 }
-nav button[aria-selected="true"], .seg button[aria-pressed="true"] { background: var(--ink); color: var(--page); border-color: var(--ink); }
+nav button[aria-selected="true"], .seg button[aria-pressed="true"], .seg a[aria-current="page"] { background: var(--ink); color: var(--page); border-color: var(--ink); }
 section { display: none; }
 section.active { display: block; }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
@@ -90,6 +90,8 @@ input[type="search"], input[type="date"], select {
 }
 input[type="search"] { width: 200px; max-width: 100%; }
 .seg { display: inline-flex; gap: 4px; }
+.seg a { text-decoration: none; }
+.league { margin: 4px 0 12px; }
 .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 table { border-collapse: collapse; width: 100%; font-size: 14px; }
 th, td { padding: 6px 8px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--grid); }
@@ -143,7 +145,11 @@ footer a { color: inherit; }
 <body>
 <main>
   <h1>Points above average</h1>
-  <p class="lede">How many more points a player scores per game than an average NBA shooter would on the same attempts. An attempt is a shot, or one trip to the free-throw line. <span id="season-line"></span></p>
+  <div class="seg league" role="group" aria-label="League">
+    <a href="./" data-league="nba">NBA</a>
+    <a href="./?league=euroleague" data-league="euroleague">EuroLeague</a>
+  </div>
+  <p class="lede">How many more points a player scores per game than an average <span class="league-name">NBA</span> shooter would on the same attempts. <span id="attempt-line">An attempt is a shot, or one trip to the free-throw line.</span> <span id="season-line"></span></p>
 
   <div class="tiles" id="tiles"></div>
 
@@ -234,7 +240,7 @@ footer a { color: inherit; }
           <option value="paa_pg">PAA per game (vs the league)</option>
           <option value="diff">Versus his teammates</option>
         </select></label>
-        <label><input type="checkbox" id="sall"> Everyone (not just 5+ points per team game)</label>
+        <label><input type="checkbox" id="sall"> <span>Everyone (not just <span id="sall-min">5</span>+ points per team game)</span></label>
         <input type="search" id="ssearch" placeholder="Find a player" aria-label="Find a player in the chart">
       </div>
       <div class="chart-wrap" id="chart-wrap"><svg id="chart" role="img" aria-label="Scatter plot of players"></svg><div class="tip" id="tip"></div></div>
@@ -247,18 +253,18 @@ footer a { color: inherit; }
       <h2>How it works</h2>
       <p><b>PAA per game</b>, the leaderboard's main number, is the running total (points − league average × attempts) over the games he played. It rewards volume and efficiency together: a great shooter who shoots a lot piles it up, a star who shoots a lot at a below-average rate goes negative. Last night's <b>PAA</b> is the same number for one game.</p>
       <p><b>PAA per attempt</b> = the player's points per attempt − the league's points per attempt. Positive is better than average. If the league scores 1 point per attempt, a made 2 is +1, and a made 2 followed by a miss is 0.</p>
-      <p><b>An attempt</b> is a field-goal attempt or one trip to the free-throw line: two or three free throws in a trip count as one attempt, so 2 of 2 from the line is worth the same as a made 2. An and-one is one attempt (the free throw adds a point to the shot). Technical and flagrant free throws are left out, points included. Turnovers don't count.</p>
+      <p id="about-attempt"><b>An attempt</b> is a field-goal attempt or one trip to the free-throw line: two or three free throws in a trip count as one attempt, so 2 of 2 from the line is worth the same as a made 2. An and-one is one attempt (the free throw adds a point to the shot). Technical and flagrant free throws are left out, points included. Turnovers don't count.</p>
       <p><b>The league average</b> is every player's points over every player's attempts this season, counted the same way. Last night's numbers use the average through that night, so they don't change later.</p>
-      <p><b>Best games</b> ranks every game this season with at least 10 points by its PAA, each against the league average through that night, like last night's.</p>
+      <p><b>Best games</b> ranks every game this season with at least <span class="min-night">10</span> points by its PAA, each against the league average through that night, like last night's.</p>
       <p><b>Total PAA</b> is that running total for the whole season.</p>
-      <p><b>Who's on the boards</b>: players with at least 5 points per team game, his season points over the games his team has played. A good bench player qualifies, and a player who stops playing drops off: 45 points in game 1 stays on for 9 team games.</p>
+      <p><b>Who's on the boards</b>: players with at least <span class="min-season">5</span> points per team game, his season points over the games his team has played. A good bench player qualifies, and a player who stops playing drops off: 45 points in game 1 stays on for <span id="stays-on">9</span> team games.</p>
       <p><b>Versus teammates</b> compares a player with the rest of his team in the games he played, so a player on a bad shooting team doesn't get punished for his teammates, and vice versa. Traded players get one row per team.</p>
       <p class="note" id="check-line"></p>
     </div>
   </section>
 
   <footer>
-    Data from <a href="https://www.basketball-reference.com/">Basketball-Reference</a> play-by-play, fetched once a day. <span id="through"></span>
+    Data from <a href="https://www.basketball-reference.com/">Basketball-Reference</a> <span id="source-kind">play-by-play</span>, fetched once a day. <span id="through"></span>
     <span id="updated"></span>
   </footer>
 </main>
@@ -267,6 +273,9 @@ footer a { color: inherit; }
 "use strict";
 const $ = (id) => document.getElementById(id);
 const BBREF = "https://www.basketball-reference.com/players/";
+// The league comes from the address (?league=euroleague), so a link opens the same league.
+const EURO = new URLSearchParams(location.search).get("league") === "euroleague";
+const playerUrl = (id) => EURO ? `https://www.basketball-reference.com/international/players/${esc(encodeURIComponent(id))}.html` : `${BBREF}${esc(id[0])}/${esc(id)}.html`;
 const fmt = {
   signed: (v) => signedFixed(v, 3),
   signed1: (v) => signedFixed(v, 1),
@@ -274,6 +283,8 @@ const fmt = {
   three: (v) => v.toFixed(3),
   one: (v) => v.toFixed(1),
   int: (v) => String(Math.round(v)),
+  // EuroLeague attempts are estimated (FGA + 0.44 × FTA), so they aren't whole numbers.
+  att: (v) => Number.isInteger(v) ? String(v) : v.toFixed(1),
 };
 function signedFixed(v, digits) {
   const text = Math.abs(v).toFixed(digits);
@@ -281,11 +292,14 @@ function signedFixed(v, digits) {
   return (v > 0 ? "+" : "−") + text;
 }
 const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+const attempts = (n) => `${fmt.att(n)} attempt${n === 1 ? "" : "s"}`;
 const cls = (v) => (v > 0 ? "pos" : v < 0 ? "neg" : "");
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const playerLink = (r) => `<a href="${BBREF}${esc(r.id[0])}/${esc(r.id)}.html" target="_blank" rel="noopener">${esc(r.name || r.id)}</a><span class="team">${esc(r.team)}</span>`;
+const playerLink = (r) => `<a href="${playerUrl(r.id)}" target="_blank" rel="noopener">${esc(r.name || r.id)}</a><span class="team">${esc(r.team)}</span>`;
 const norm = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-const matches = (r, q) => !q || norm(r.name || r.id).includes(q) || r.team.toLowerCase() === q;
+// A team is found by its code (NBA) or, in the EuroLeague's longer names, by a word's start ("madrid", "fener").
+const teamMatch = (team, q) => norm(team) === q || (EURO && q.length >= 3 && norm(team).split(/\s+/).some((w) => w.startsWith(q)));
+const matches = (r, q) => !q || norm(r.name || r.id).includes(q) || teamMatch(r.team, q);
 
 function sortable(tableId, columns, getRows, opts) {
   // A table whose headers sort it; opts: {key, dir, page, step, more, rankLabel, onSort, onRender}.
@@ -369,6 +383,7 @@ function setupTabs() {
     closeTip();
     if (name === "scatter") drawScatter();
     try { history.replaceState(null, "", "#" + name); } catch (e) { /* file:// or sandbox */ }
+    leagueLinks();
   }
   tabs.forEach((t, i) => {
     t.addEventListener("click", () => show(t.dataset.tab));
@@ -380,8 +395,12 @@ function setupTabs() {
       next.focus();
     });
   });
-  const start = location.hash.slice(1);
-  show([...tabs].some((t) => t.dataset.tab === start) ? start : "leaders");
+  const fromHash = () => {
+    const name = location.hash.slice(1);
+    return [...tabs].some((t) => t.dataset.tab === name) ? name : "leaders";
+  };
+  window.addEventListener("hashchange", () => show(fromHash()));
+  show(fromHash());
 }
 
 let DATA;
@@ -404,13 +423,17 @@ function renderHeader(d) {
   $("tiles").innerHTML = [
     ["League average", `${fmt.three(d.league_ppa)}<div class="note">points per attempt</div>`],
     ["Top of the league", leader ? `${esc(leader.name)} <span class="${cls(leader.paa_pg)}">${fmt.signed2(leader.paa_pg)}</span><div class="note">a game (${fmt.signed(leader.paa_pa)} per attempt), ${plural(leader.gp, "game")} of his team's ${leader.team_gp}</div>` : "—"],
-    [nightLabel(d.last_night, true), night ? `${esc(night.name)} <span class="${cls(night.paa)}">${fmt.signed1(night.paa)}</span><div class="note">points above average: ${night.pts} points on ${plural(night.att, "attempt")} (${fmt.signed(night.paa_pa)} per attempt)</div>` : "—"],
-    ["Best game this season", best && best.paa > 0 ? `${esc(best.name || best.id)} <span class="${cls(best.paa)}">${fmt.signed1(best.paa)}</span><div class="note">points above average: ${best.pts} points on ${plural(best.att, "attempt")}, vs ${esc(best.opp)} on ${shortDate(best.date)}</div>` : "—"],
+    [nightLabel(d.last_night, true), night ? `${esc(night.name)} <span class="${cls(night.paa)}">${fmt.signed1(night.paa)}</span><div class="note">points above average: ${night.pts} points on ${attempts(night.att)} (${fmt.signed(night.paa_pa)} per attempt)</div>` : "—"],
+    ["Best game this season", best && best.paa > 0 ? `${esc(best.name || best.id)} <span class="${cls(best.paa)}">${fmt.signed1(best.paa)}</span><div class="note">points above average: ${best.pts} points on ${attempts(best.att)}, vs ${esc(best.opp)} on ${shortDate(best.date)}</div>` : "—"],
   ].map(([label, value]) => `<div class="tile"><div class="label">${label}</div><div class="value" style="font-size:${label === "League average" ? 24 : 18}px">${value}</div></div>`).join("");
   $("through").textContent = `Games through ${shortDate(d.last_night)}.`;
   $("updated").textContent = `Updated ${new Date(d.updated).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}.`;
   const c = d.check;
-  $("check-line").textContent = c.players_checked
+  $("check-line").textContent = EURO
+    ? (c.incomplete
+      ? `Check: Basketball-Reference left players out of ${c.incomplete} of ${c.team_games} team box scores (${c.missing_pts} points in all). Those players' games aren't counted; everyone else's are, and their teammates' numbers in those games are a little off.`
+      : `Check: every team box score adds up to its team totals and the final score.`)
+    : c.players_checked
     ? (c.mismatches.length
       ? `Check: ${c.mismatches.length} of ${c.players_checked} players differ slightly from Basketball-Reference's own season totals (its play-by-play and box scores don't always agree, and a game can reach one before the other).`
       : `Check: shot, free-throw and point totals match Basketball-Reference's season totals for all ${c.players_checked} players.`)
@@ -458,13 +481,13 @@ function renderGames(d) {
   const search = $("games-search");
   const rows = ranked(seasonGames(d), "paa1", fmt.signed1);
   // A team code finds that team's games on both sides: its players' lines and its opponents'.
-  const found = (r, q) => matches(r, q) || r.opp.toLowerCase() === q;
+  const found = (r, q) => matches(r, q) || (!!q && teamMatch(r.opp, q));
   const state = sortable("games-table", [
     { label: "Player", left: true, cell: (r) => `${playerLink(r)}<span class="team opp">vs ${esc(r.opp)}</span>`, sort: "name" },
     { label: "PAA", sort: "paa1", cell: (r) => `<span class="${cls(r.paa)}">${fmt.signed1(r.paa)}</span>`, title: "Points above average in the game" },
     { label: "PAA / att", sort: "paa_pa", cell: (r) => `<span class="${cls(r.paa_pa)}">${fmt.signed(r.paa_pa)}</span>`, title: "Points per attempt minus the league's through that night" },
     { label: "Pts", sort: "pts", cell: (r) => r.pts },
-    { label: "Att", sort: "att", cell: (r) => r.att },
+    { label: "Att", sort: "att", cell: (r) => fmt.att(r.att) },
     { label: "Date", left: true, sort: "date", dir: "desc", cell: (r) => esc(shortDate(r.date)) },
   ], () => rows.filter((r) => found(r, norm(search.value.trim()))),
   { key: "paa1", dir: "desc", page: 25, step: 100, more: "games-more", rankLabel: "points above average in the game",
@@ -504,7 +527,7 @@ function renderNights(d) {
     { label: "PAA", cell: (r) => `<span class="${cls(r.paa)}">${fmt.signed1(r.paa)}</span>`, title: "Points above average in the game" },
     { label: "PAA / att", cell: (r) => `<span class="${cls(r.paa_pa)}">${fmt.signed(r.paa_pa)}</span>`, title: "Points per attempt minus the league's" },
     { label: "Pts", cell: (r) => r.pts },
-    { label: "Att", cell: (r) => r.att },
+    { label: "Att", cell: (r) => fmt.att(r.att) },
   ];
   // The top 10 by the game's PAA as shown; players tied with the 10th stay in, and ties share a rank.
   function top(rows) {
@@ -683,10 +706,31 @@ function drawScatter() {
   if (pickedDot()) showTip(pickedDot());
 }
 
+// Switching league keeps the open tab (also when opened in a new tab: the links carry it).
+function leagueLinks() {
+  document.querySelectorAll(".league a").forEach((a) => { a.href = a.getAttribute("href").split("#")[0] + location.hash; });
+}
+
+// Everything that differs between the leagues outside the numbers themselves.
+function setupLeague() {
+  document.querySelectorAll(".league a").forEach((a) => {
+    if ((a.dataset.league === "euroleague") === EURO) a.setAttribute("aria-current", "page");
+  });
+  window.addEventListener("hashchange", leagueLinks);
+  if (!EURO) return;
+  document.title = "Points Above Average · EuroLeague";
+  document.querySelectorAll(".league-name").forEach((x) => { x.textContent = "EuroLeague"; });
+  $("tab-night").textContent = "Latest games";
+  $("attempt-line").textContent = "An attempt is a shot, or a trip to the free-throw line, estimated as 0.44 attempts per free throw (see How it works).";
+  $("about-attempt").innerHTML = "<b>An attempt</b>, in the EuroLeague, is estimated: field-goal attempts + 0.44 × free-throw attempts. Basketball-Reference has no EuroLeague play-by-play, so trips to the line can't be counted; 0.44 is its own estimate of trips per free throw, from the mix of two-shot trips, and-ones and three-shot trips. Technical free throws can't be told apart, so they count as the shooter's own. Turnovers don't count. The NBA page counts every trip from the play-by-play, so the two leagues' numbers are close but not measured the same way.";
+  $("source-kind").textContent = "box scores";
+}
+
 async function start() {
+  setupLeague();
   setupTabs();
   try {
-    const response = await fetch("data.json", { cache: "no-cache" });
+    const response = await fetch(EURO ? "euroleague.json" : "data.json", { cache: "no-cache" });
     if (!response.ok) throw new Error(response.status);
     DATA = await response.json();
   } catch (e) {
@@ -697,6 +741,10 @@ async function start() {
     $("tiles").innerHTML = `<p class="note">No games yet this season. Come back after the first night.</p>`;
     return;
   }
+  $("sall-min").textContent = DATA.min_pts_per_team_game;
+  document.querySelectorAll(".min-season").forEach((x) => { x.textContent = DATA.min_pts_per_team_game; });
+  document.querySelectorAll(".min-night").forEach((x) => { x.textContent = DATA.min_night_pts; });
+  $("stays-on").textContent = Math.floor(45 / DATA.min_pts_per_team_game);
   renderHeader(DATA);
   renderLeaders(DATA);
   renderGames(DATA);

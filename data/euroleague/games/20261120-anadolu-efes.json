@@ -1,0 +1,194 @@
+{
+ "away": "villeurbanne",
+ "home": "anadolu-efes",
+ "id": "20261120-anadolu-efes",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 6,
+   "fta": 4,
+   "pts": 12
+  }
+ },
+ "players": {
+  "bodian-massa-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Bodian Massa",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Both Gach",
+   "pts": 7,
+   "team": "villeurbanne"
+  },
+  "cameron-payne-1": {
+   "att": 14.2,
+   "fga": 12,
+   "fta": 5,
+   "name": "Cameron Payne",
+   "pts": 15,
+   "team": "anadolu-efes"
+  },
+  "collin-malcolm-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Collin Malcolm",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "david-lighty-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "edwin-jackson-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Edwin Jackson",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "ercan-osmani-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Ercan Osmani",
+   "pts": 8,
+   "team": "anadolu-efes"
+  },
+  "erkan-yilmaz-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Erkan Yilmaz",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "george-papagiannis-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Georgios Papagiannis",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "jae-crowder-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Jae Crowder",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "jordan-loyd-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Jordan Loyd",
+   "pts": 20,
+   "team": "anadolu-efes"
+  },
+  "kai-jones-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 10,
+   "team": "anadolu-efes"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 10.52,
+   "fga": 7,
+   "fta": 8,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 16,
+   "team": "villeurbanne"
+  },
+  "mathis-dossou-yovo-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Mathis Dossou-Yovo",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "matthew-strazel-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Matthew Strazel",
+   "pts": 20,
+   "team": "anadolu-efes"
+  },
+  "nate-sestina-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Nate Sestina",
+   "pts": 16,
+   "team": "villeurbanne"
+  },
+  "patty-mills-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Patty Mills",
+   "pts": 15,
+   "team": "villeurbanne"
+  },
+  "pj-dozier-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "PJ Dozier",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "santiago-yusta-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Santiago Yusta",
+   "pts": 14,
+   "team": "anadolu-efes"
+  },
+  "tremont-waters-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Tremont Waters",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "tyty-washington-jr-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Tyty Washington Jr.",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "yohan-bassoumba-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Yohan Bassoumba",
+   "pts": 0,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "villeurbanne": "ASVEL"
+ }
+}

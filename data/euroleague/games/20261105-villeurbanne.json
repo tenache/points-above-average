@@ -1,0 +1,188 @@
+{
+ "away": "bayern-muenchen",
+ "home": "villeurbanne",
+ "id": "20261105-villeurbanne",
+ "missing": {},
+ "players": {
+  "andreas-obst-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Andreas Obst",
+   "pts": 5,
+   "team": "bayern-muenchen"
+  },
+  "austin-wiley-1": {
+   "att": 12.52,
+   "fga": 9,
+   "fta": 8,
+   "name": "Austin Wiley",
+   "pts": 22,
+   "team": "bayern-muenchen"
+  },
+  "bodian-massa-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Bodian Massa",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Both Gach",
+   "pts": 18,
+   "team": "villeurbanne"
+  },
+  "edwin-jackson-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Edwin Jackson",
+   "pts": 3,
+   "team": "villeurbanne"
+  },
+  "hugo-besson-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Hugo Besson",
+   "pts": 11,
+   "team": "villeurbanne"
+  },
+  "jae-crowder-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Jae Crowder",
+   "pts": 4,
+   "team": "villeurbanne"
+  },
+  "joel-bolomboy-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Joel Bolomboy",
+   "pts": 8,
+   "team": "villeurbanne"
+  },
+  "johannes-thiemann-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Johannes Thiemann",
+   "pts": 13,
+   "team": "bayern-muenchen"
+  },
+  "johannes-voigtmann-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Johannes Voigtmann",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "justinian-jessup-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Justinian Jessup",
+   "pts": 14,
+   "team": "bayern-muenchen"
+  },
+  "kamar-baldwin-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Kamar Baldwin",
+   "pts": 4,
+   "team": "bayern-muenchen"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "marjon-beauchamp-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "MarJon Beauchamp",
+   "pts": 8,
+   "team": "bayern-muenchen"
+  },
+  "miles-norris-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Miles Norris",
+   "pts": 0,
+   "team": "bayern-muenchen"
+  },
+  "nate-sestina-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Nate Sestina",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "patty-mills-1": {
+   "att": 16.0,
+   "fga": 16,
+   "fta": 0,
+   "name": "Patty Mills",
+   "pts": 22,
+   "team": "villeurbanne"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Rokas Jokubaitis",
+   "pts": 13,
+   "team": "bayern-muenchen"
+  },
+  "tremont-waters-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Tremont Waters",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "tyty-washington-jr-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Tyty Washington Jr.",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "vladimir-lucic-1": {
+   "att": 10.64,
+   "fga": 8,
+   "fta": 6,
+   "name": "Vladimir Lucic",
+   "pts": 18,
+   "team": "bayern-muenchen"
+  },
+  "yves-pons-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Yves Pons",
+   "pts": 5,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "villeurbanne": "ASVEL"
+ }
+}

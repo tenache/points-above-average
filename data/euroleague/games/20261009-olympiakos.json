@@ -1,0 +1,191 @@
+{
+ "away": "anadolu-efes",
+ "home": "olympiakos",
+ "id": "20261009-olympiakos",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 6,
+   "fta": 2,
+   "pts": 1
+  },
+  "olympiakos": {
+   "fga": 2,
+   "fta": 0,
+   "pts": 2
+  }
+ },
+ "players": {
+  "aleksandar-vezenkov-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Aleksandar Vezenkov",
+   "pts": 9,
+   "team": "olympiakos"
+  },
+  "bruno-fernando-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Bruno Fernando",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "bryant-dunston-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Bryant Dunston",
+   "pts": 2,
+   "team": "olympiakos"
+  },
+  "cameron-payne-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Cameron Payne",
+   "pts": 12,
+   "team": "anadolu-efes"
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Codi Miller-McIntyre",
+   "pts": 8,
+   "team": "olympiakos"
+  },
+  "collin-malcolm-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Collin Malcolm",
+   "pts": 6,
+   "team": "anadolu-efes"
+  },
+  "ercan-osmani-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Ercan Osmani",
+   "pts": 6,
+   "team": "anadolu-efes"
+  },
+  "evan-fournier-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Evan Fournier",
+   "pts": 7,
+   "team": "olympiakos"
+  },
+  "fatts-russell-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Fatts Russell",
+   "pts": 5,
+   "team": "anadolu-efes"
+  },
+  "jean-montero-1": {
+   "att": 15.76,
+   "fga": 14,
+   "fta": 4,
+   "name": "Jean Montero",
+   "pts": 16,
+   "team": "olympiakos"
+  },
+  "jordan-loyd-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Jordan Loyd",
+   "pts": 10,
+   "team": "anadolu-efes"
+  },
+  "kai-jones-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "kostas-papanikolaou-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Kostas Papanikolaou",
+   "pts": 8,
+   "team": "olympiakos"
+  },
+  "matthew-strazel-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Matthew Strazel",
+   "pts": 7,
+   "team": "anadolu-efes"
+  },
+  "mbaye-ndiaye-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Mbaye Ndiaye",
+   "pts": 9,
+   "team": "olympiakos"
+  },
+  "nikola-milutinov-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Nikola Milutinov",
+   "pts": 4,
+   "team": "olympiakos"
+  },
+  "pj-dozier-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "PJ Dozier",
+   "pts": 11,
+   "team": "anadolu-efes"
+  },
+  "santiago-yusta-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Santiago Yusta",
+   "pts": 8,
+   "team": "anadolu-efes"
+  },
+  "tyler-dorsey-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Tyler Dorsey",
+   "pts": 4,
+   "team": "olympiakos"
+  },
+  "tyrique-jones-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Tyrique Jones",
+   "pts": 11,
+   "team": "olympiakos"
+  },
+  "tyson-ward-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Tyson Ward",
+   "pts": 9,
+   "team": "olympiakos"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "olympiakos": "Olympiacos"
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "away": "partizan",
+ "home": "ulker-fenerbahce",
+ "id": "20261015-ulker-fenerbahce",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "arijan-lakic-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "bandja-sy-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Bandja Sy",
+   "pts": 0,
+   "team": "partizan"
+  },
+  "braxton-key-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Braxton Key",
+   "pts": 5,
+   "team": "ulker-fenerbahce"
+  },
+  "carlik-jones-1": {
+   "att": 9.64,
+   "fga": 7,
+   "fta": 6,
+   "name": "Carlik Jones",
+   "pts": 6,
+   "team": "partizan"
+  },
+  "ethan-thompson-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Ethan Thompson",
+   "pts": 13,
+   "team": "partizan"
+  },
+  "joffrey-lauvergne-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Joffrey Lauvergne",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "johnny-juzang-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Johnny Juzang",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "kevarrius-hayes-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Kevarrius Hayes",
+   "pts": 12,
+   "team": "partizan"
+  },
+  "kyle-allman-jr-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Kyle Allman Jr.",
+   "pts": 7,
+   "team": "partizan"
+  },
+  "lamar-stevens-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Lamar Stevens",
+   "pts": 12,
+   "team": "partizan"
+  },
+  "luca-vildoza-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Luca Vildoza",
+   "pts": 5,
+   "team": "partizan"
+  },
+  "marcus-bingham-jr-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Marcus Bingham Jr.",
+   "pts": 4,
+   "team": "ulker-fenerbahce"
+  },
+  "nicolo-melli-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Nicolò Melli",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "nikola-tanaskovic-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Nikola Tanaskovic",
+   "pts": 6,
+   "team": "partizan"
+  },
+  "sertac-sanli-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Sertac Sanli",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "shane-larkin-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Shane Larkin",
+   "pts": 3,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 13.2,
+   "fga": 11,
+   "fta": 5,
+   "name": "Shavon Shields",
+   "pts": 17,
+   "team": "ulker-fenerbahce"
+  },
+  "talen-horton-tucker-1": {
+   "att": 12.2,
+   "fga": 10,
+   "fta": 5,
+   "name": "Talen Horton-Tucker",
+   "pts": 14,
+   "team": "ulker-fenerbahce"
+  },
+  "tonye-jekiri-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Tonye Jekiri",
+   "pts": 2,
+   "team": "partizan"
+  },
+  "trent-forrest-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Trent Forrest",
+   "pts": 5,
+   "team": "ulker-fenerbahce"
+  },
+  "wade-baldwin-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Wade Baldwin",
+   "pts": 11,
+   "team": "ulker-fenerbahce"
+  },
+  "will-clyburn-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Will Clyburn",
+   "pts": 11,
+   "team": "ulker-fenerbahce"
+  }
+ },
+ "teams": {
+  "partizan": "Partizan",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

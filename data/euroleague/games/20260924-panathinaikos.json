@@ -1,0 +1,188 @@
+{
+ "away": "paris-basket",
+ "home": "panathinaikos",
+ "id": "20260924-panathinaikos",
+ "missing": {},
+ "players": {
+  "alize-johnson-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Alize Johnson",
+   "pts": 6,
+   "team": "paris-basket"
+  },
+  "allan-dokossi-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Allan Dokossi",
+   "pts": 4,
+   "team": "paris-basket"
+  },
+  "brancou-badio-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Brancou Badio",
+   "pts": 4,
+   "team": "panathinaikos"
+  },
+  "daulton-hommes-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Daulton Hommes",
+   "pts": 2,
+   "team": "paris-basket"
+  },
+  "eleftherios-mantzoukas-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Eleftherios Mantzoukas",
+   "pts": 10,
+   "team": "panathinaikos"
+  },
+  "guerschon-yabusele-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Guerschon Yabusele",
+   "pts": 13,
+   "team": "panathinaikos"
+  },
+  "isaac-bonga-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Isaac Bonga",
+   "pts": 5,
+   "team": "panathinaikos"
+  },
+  "jared-rhoden-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Jared Rhoden",
+   "pts": 11,
+   "team": "paris-basket"
+  },
+  "jeremy-morgan-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "jerian-grant-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Jerian Grant",
+   "pts": 7,
+   "team": "panathinaikos"
+  },
+  "juan-hernangomez-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Juancho Hernangómez",
+   "pts": 5,
+   "team": "panathinaikos"
+  },
+  "konstantinos-mitoglou-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Dinos Mitoglou",
+   "pts": 11,
+   "team": "panathinaikos"
+  },
+  "leopold-cavaliere-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Leopold Cavaliere",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "mathias-lessort-1": {
+   "att": 12.280000000000001,
+   "fga": 7,
+   "fta": 12,
+   "name": "Mathias Lessort",
+   "pts": 15,
+   "team": "panathinaikos"
+  },
+  "mouhamed-faye-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Mouhamed Faye",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "nadir-hifi-1": {
+   "att": 14.32,
+   "fga": 13,
+   "fta": 3,
+   "name": "Nadir Hifi",
+   "pts": 11,
+   "team": "paris-basket"
+  },
+  "panagiotis-kalaitzakis-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Panagiotis Kalaitzakis",
+   "pts": 3,
+   "team": "panathinaikos"
+  },
+  "sebastian-herrera-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Sebastian Herrera",
+   "pts": 9,
+   "team": "paris-basket"
+  },
+  "sylvain-francisco-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Sylvain Francisco",
+   "pts": 18,
+   "team": "panathinaikos"
+  },
+  "terry-tarpey-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Terry Tarpey",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "tj-warren-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "T.J. Warren",
+   "pts": 9,
+   "team": "paris-basket"
+  },
+  "tyson-etienne-1": {
+   "att": 15.2,
+   "fga": 13,
+   "fta": 5,
+   "name": "Tyson Etienne",
+   "pts": 17,
+   "team": "paris-basket"
+  }
+ },
+ "teams": {
+  "panathinaikos": "Panathinaikos",
+  "paris-basket": "Paris"
+ }
+}

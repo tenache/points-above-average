@@ -1,0 +1,172 @@
+{
+ "away": "hapoel-tel-aviv",
+ "home": "vitoria",
+ "id": "20261117-vitoria",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "A.J. Lawson",
+   "pts": 8,
+   "team": "vitoria"
+  },
+  "amir-coffey-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Amir Coffey",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "antonio-blakeney-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Antonio Blakeney",
+   "pts": 8,
+   "team": "hapoel-tel-aviv"
+  },
+  "chris-duarte-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Chris Duarte",
+   "pts": 13,
+   "team": "vitoria"
+  },
+  "clement-frisch-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Clement Frisch",
+   "pts": 9,
+   "team": "vitoria"
+  },
+  "damion-baugh-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Damion Baugh",
+   "pts": 4,
+   "team": "vitoria"
+  },
+  "daniel-oturu-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Daniel Oturu",
+   "pts": 12,
+   "team": "hapoel-tel-aviv"
+  },
+  "dj-stewart-jr-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "D.J. Stewart Jr.",
+   "pts": 15,
+   "team": "vitoria"
+  },
+  "elijah-bryant-1": {
+   "att": 13.2,
+   "fga": 11,
+   "fta": 5,
+   "name": "Elijah Bryant",
+   "pts": 15,
+   "team": "hapoel-tel-aviv"
+  },
+  "ishmail-wainright-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Ishmail Wainright",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "jacob-toppin-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Jacob Toppin",
+   "pts": 3,
+   "team": "hapoel-tel-aviv"
+  },
+  "kenan-kamenjas-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Kenan Kamenjas",
+   "pts": 12,
+   "team": "vitoria"
+  },
+  "kobi-simmons-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Kobi Simmons",
+   "pts": 7,
+   "team": "vitoria"
+  },
+  "rodions-kurucs-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Rodions Kurucs",
+   "pts": 2,
+   "team": "vitoria"
+  },
+  "rolands-smits-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Rolands Šmits",
+   "pts": 12,
+   "team": "vitoria"
+  },
+  "tai-odiase-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Tai Odiase",
+   "pts": 16,
+   "team": "hapoel-tel-aviv"
+  },
+  "tomas-satoransky-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Tomas Satoransky",
+   "pts": 6,
+   "team": "hapoel-tel-aviv"
+  },
+  "tomer-ginat-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Tomer Ginat",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "vasilije-micic-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Vasilije Micic",
+   "pts": 14,
+   "team": "hapoel-tel-aviv"
+  },
+  "zach-leday-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Zach LeDay",
+   "pts": 11,
+   "team": "hapoel-tel-aviv"
+  }
+ },
+ "teams": {
+  "hapoel-tel-aviv": "Hapoel",
+  "vitoria": "Baskonia"
+ }
+}

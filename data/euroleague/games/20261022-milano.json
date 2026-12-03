@@ -1,0 +1,180 @@
+{
+ "away": "barcelona",
+ "home": "milano",
+ "id": "20261022-milano",
+ "missing": {},
+ "players": {
+  "alec-peters-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Alec Peters",
+   "pts": 13,
+   "team": "milano"
+  },
+  "darius-thompson-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Darius Thompson",
+   "pts": 12,
+   "team": "milano"
+  },
+  "devin-booker-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Devin Booker",
+   "pts": 4,
+   "team": "milano"
+  },
+  "devon-hall-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Devon Hall",
+   "pts": 5,
+   "team": "milano"
+  },
+  "garrison-mathews-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Garrison Mathews",
+   "pts": 3,
+   "team": "milano"
+  },
+  "jason-burnell-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Jason Burnell",
+   "pts": 15,
+   "team": "milano"
+  },
+  "joel-parra-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Joel Parra",
+   "pts": 12,
+   "team": "barcelona"
+  },
+  "josh-nebo-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Josh Nebo",
+   "pts": 11,
+   "team": "barcelona"
+  },
+  "justin-minaya-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Justin Minaya",
+   "pts": 1,
+   "team": "barcelona"
+  },
+  "justin-robinson-3": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Justin Robinson",
+   "pts": 10,
+   "team": "barcelona"
+  },
+  "kevin-punter-1": {
+   "att": 17.32,
+   "fga": 16,
+   "fta": 3,
+   "name": "Kevin Punter",
+   "pts": 17,
+   "team": "barcelona"
+  },
+  "leandro-bolmaro-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Leandro Bolmaro",
+   "pts": 12,
+   "team": "milano"
+  },
+  "marko-guduric-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Marko Gudurić",
+   "pts": 2,
+   "team": "milano"
+  },
+  "moses-wright-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Moses Wright",
+   "pts": 6,
+   "team": "milano"
+  },
+  "olek-balcerowski-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Olek Balcerowski",
+   "pts": 0,
+   "team": "barcelona"
+  },
+  "olivier-nkamhoua-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Olivier Nkamhoua",
+   "pts": 4,
+   "team": "barcelona"
+  },
+  "rj-cole-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "R.J. Cole",
+   "pts": 9,
+   "team": "milano"
+  },
+  "stanley-umude-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Stanley Umude",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "tosan-evbuomwan-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Tosan Evbuomwan",
+   "pts": 0,
+   "team": "barcelona"
+  },
+  "tyrese-martin-1": {
+   "att": 13.44,
+   "fga": 13,
+   "fta": 1,
+   "name": "Tyrese Martin",
+   "pts": 14,
+   "team": "barcelona"
+  },
+  "umoja-gibson-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Umoja Gibson",
+   "pts": 13,
+   "team": "barcelona"
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "milano": "Milano"
+ }
+}

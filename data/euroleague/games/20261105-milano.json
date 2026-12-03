@@ -1,0 +1,188 @@
+{
+ "away": "valencia",
+ "home": "milano",
+ "id": "20261105-milano",
+ "missing": {},
+ "players": {
+  "alec-peters-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Alec Peters",
+   "pts": 5,
+   "team": "milano"
+  },
+  "alvaro-cardenas-torre-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 3,
+   "team": "valencia"
+  },
+  "armoni-brooks-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Armoni Brooks",
+   "pts": 16,
+   "team": "valencia"
+  },
+  "darius-thompson-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Darius Thompson",
+   "pts": 2,
+   "team": "milano"
+  },
+  "devon-hall-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Devon Hall",
+   "pts": 3,
+   "team": "milano"
+  },
+  "dylan-osetkowski-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Dylan Osetkowski",
+   "pts": 6,
+   "team": "valencia"
+  },
+  "garrison-mathews-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Garrison Mathews",
+   "pts": 0,
+   "team": "milano"
+  },
+  "giampaolo-ricci-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Giampaolo Ricci",
+   "pts": 10,
+   "team": "milano"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Gonzalo Corbolan",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "jasiel-rivero-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jasiel Rivero",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "jason-burnell-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Jason Burnell",
+   "pts": 2,
+   "team": "milano"
+  },
+  "josep-puerto-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "kameron-taylor-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Kameron Taylor",
+   "pts": 17,
+   "team": "valencia"
+  },
+  "leandro-bolmaro-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Leandro Bolmaro",
+   "pts": 16,
+   "team": "milano"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "marko-guduric-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Marko Gudurić",
+   "pts": 9,
+   "team": "milano"
+  },
+  "moses-wright-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Moses Wright",
+   "pts": 6,
+   "team": "milano"
+  },
+  "neal-sako-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Neal Sako",
+   "pts": 14,
+   "team": "valencia"
+  },
+  "omari-moore-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Omari Moore",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "ousmane-diop-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Ousmane Diop",
+   "pts": 11,
+   "team": "milano"
+  },
+  "rj-cole-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "R.J. Cole",
+   "pts": 9,
+   "team": "milano"
+  },
+  "tj-shorts-1": {
+   "att": 13.0,
+   "fga": 13,
+   "fta": 0,
+   "name": "TJ Shorts",
+   "pts": 15,
+   "team": "valencia"
+  }
+ },
+ "teams": {
+  "milano": "Milano",
+  "valencia": "Valencia"
+ }
+}

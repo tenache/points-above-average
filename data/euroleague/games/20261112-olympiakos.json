@@ -1,0 +1,178 @@
+{
+ "away": "dubai",
+ "home": "olympiakos",
+ "id": "20261112-olympiakos",
+ "missing": {
+  "olympiakos": {
+   "fga": 9,
+   "fta": 0,
+   "pts": 12
+  }
+ },
+ "players": {
+  "aleksandar-vezenkov-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Aleksandar Vezenkov",
+   "pts": 20,
+   "team": "olympiakos"
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Codi Miller-McIntyre",
+   "pts": 10,
+   "team": "olympiakos"
+  },
+  "davion-mintz-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Davion Mintz",
+   "pts": 2,
+   "team": "dubai"
+  },
+  "donta-hall-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Donta Hall",
+   "pts": 0,
+   "team": "olympiakos"
+  },
+  "dwayne-bacon-1": {
+   "att": 15.96,
+   "fga": 12,
+   "fta": 9,
+   "name": "Dwayne Bacon",
+   "pts": 20,
+   "team": "dubai"
+  },
+  "dzanan-musa-1": {
+   "att": 15.88,
+   "fga": 15,
+   "fta": 2,
+   "name": "Dzanan Musa",
+   "pts": 9,
+   "team": "dubai"
+  },
+  "elie-okobo-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Élie Okobo",
+   "pts": 3,
+   "team": "dubai"
+  },
+  "evan-fournier-1": {
+   "att": 15.64,
+   "fga": 13,
+   "fta": 6,
+   "name": "Evan Fournier",
+   "pts": 28,
+   "team": "olympiakos"
+  },
+  "filip-petrusev-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Filip Petrušev",
+   "pts": 8,
+   "team": "dubai"
+  },
+  "jaron-blossomgame-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Jaron Blossomgame",
+   "pts": 6,
+   "team": "dubai"
+  },
+  "john-konchar-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "John Konchar",
+   "pts": 0,
+   "team": "olympiakos"
+  },
+  "mamadi-diakite-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Mamadi Diakite",
+   "pts": 5,
+   "team": "dubai"
+  },
+  "mbaye-ndiaye-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Mbaye Ndiaye",
+   "pts": 11,
+   "team": "olympiakos"
+  },
+  "mckinley-wright-iv-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "McKinley Wright IV",
+   "pts": 4,
+   "team": "dubai"
+  },
+  "mfiondu-kabengele-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Mfiondu Kabengele",
+   "pts": 12,
+   "team": "dubai"
+  },
+  "nikola-milutinov-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Nikola Milutinov",
+   "pts": 5,
+   "team": "olympiakos"
+  },
+  "omiros-netzipoglou-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Omiros Netzipoglou",
+   "pts": 0,
+   "team": "olympiakos"
+  },
+  "tornike-shengelia-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Tornike Shengelia",
+   "pts": 3,
+   "team": "dubai"
+  },
+  "tyrique-jones-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Tyrique Jones",
+   "pts": 8,
+   "team": "olympiakos"
+  },
+  "tyson-ward-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Tyson Ward",
+   "pts": 7,
+   "team": "olympiakos"
+  }
+ },
+ "teams": {
+  "dubai": "Dubai",
+  "olympiakos": "Olympiacos"
+ }
+}

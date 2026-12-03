@@ -1,0 +1,196 @@
+{
+ "away": "zalgiris",
+ "home": "barcelona",
+ "id": "20261009-barcelona",
+ "missing": {},
+ "players": {
+  "arnas-butkevicius-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Arnas Butkevicius",
+   "pts": 5,
+   "team": "zalgiris"
+  },
+  "azuolas-tubelis-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Azuolas Tubelis",
+   "pts": 8,
+   "team": "zalgiris"
+  },
+  "carsen-edwards-1": {
+   "att": 14.32,
+   "fga": 13,
+   "fta": 3,
+   "name": "Carsen Edwards",
+   "pts": 19,
+   "team": "zalgiris"
+  },
+  "dario-brizuela-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Darío Brizuela",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "dustin-sleva-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Dustin Sleva",
+   "pts": 14,
+   "team": "zalgiris"
+  },
+  "edgaras-ulanovas-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Edgaras Ulanovas",
+   "pts": 7,
+   "team": "zalgiris"
+  },
+  "joel-parra-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Joel Parra",
+   "pts": 4,
+   "team": "barcelona"
+  },
+  "jonas-valanciunas-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Jonas Valančiūnas",
+   "pts": 12,
+   "team": "zalgiris"
+  },
+  "josh-nebo-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Josh Nebo",
+   "pts": 4,
+   "team": "barcelona"
+  },
+  "juan-nunez-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Juan Nunez",
+   "pts": 4,
+   "team": "barcelona"
+  },
+  "justin-robinson-3": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Justin Robinson",
+   "pts": 20,
+   "team": "barcelona"
+  },
+  "kevin-punter-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Kevin Punter",
+   "pts": 9,
+   "team": "barcelona"
+  },
+  "maodo-lo-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Maodo Lô",
+   "pts": 4,
+   "team": "zalgiris"
+  },
+  "marek-blazevic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Marek Blazevic",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "marius-grigonis-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Marius Grigonis",
+   "pts": 12,
+   "team": "zalgiris"
+  },
+  "olek-balcerowski-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Olek Balcerowski",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "olivier-nkamhoua-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Olivier Nkamhoua",
+   "pts": 3,
+   "team": "barcelona"
+  },
+  "saben-lee-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Saben Lee",
+   "pts": 5,
+   "team": "zalgiris"
+  },
+  "stanley-umude-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Stanley Umude",
+   "pts": 6,
+   "team": "barcelona"
+  },
+  "sterling-brown-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Sterling Brown",
+   "pts": 2,
+   "team": "zalgiris"
+  },
+  "tosan-evbuomwan-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Tosan Evbuomwan",
+   "pts": 8,
+   "team": "barcelona"
+  },
+  "tyrese-martin-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 6,
+   "team": "barcelona"
+  },
+  "umoja-gibson-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Umoja Gibson",
+   "pts": 3,
+   "team": "barcelona"
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "zalgiris": "Žalgiris"
+ }
+}

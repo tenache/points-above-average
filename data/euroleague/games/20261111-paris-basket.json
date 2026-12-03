@@ -1,0 +1,188 @@
+{
+ "away": "ulker-fenerbahce",
+ "home": "paris-basket",
+ "id": "20261111-paris-basket",
+ "missing": {},
+ "players": {
+  "alize-johnson-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Alize Johnson",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "allan-dokossi-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Allan Dokossi",
+   "pts": 11,
+   "team": "paris-basket"
+  },
+  "braxton-key-1": {
+   "att": 2.44,
+   "fga": 2,
+   "fta": 1,
+   "name": "Braxton Key",
+   "pts": 4,
+   "team": "ulker-fenerbahce"
+  },
+  "dwight-powell-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Dwight Powell",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "frank-ntilikina-1": {
+   "att": 13.64,
+   "fga": 11,
+   "fta": 6,
+   "name": "Frank Ntilikina",
+   "pts": 22,
+   "team": "paris-basket"
+  },
+  "ignas-sargiunas-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Ignas Sargiunas",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "jared-rhoden-1": {
+   "att": 10.08,
+   "fga": 7,
+   "fta": 7,
+   "name": "Jared Rhoden",
+   "pts": 13,
+   "team": "paris-basket"
+  },
+  "jeremy-morgan-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "leopold-cavaliere-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Leopold Cavaliere",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "marcus-bingham-jr-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Marcus Bingham Jr.",
+   "pts": 14,
+   "team": "ulker-fenerbahce"
+  },
+  "mouhamed-faye-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Mouhamed Faye",
+   "pts": 10,
+   "team": "paris-basket"
+  },
+  "nadir-hifi-1": {
+   "att": 18.88,
+   "fga": 18,
+   "fta": 2,
+   "name": "Nadir Hifi",
+   "pts": 11,
+   "team": "paris-basket"
+  },
+  "sebastian-herrera-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Sebastian Herrera",
+   "pts": 12,
+   "team": "paris-basket"
+  },
+  "shane-larkin-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Shane Larkin",
+   "pts": 5,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Shavon Shields",
+   "pts": 11,
+   "team": "ulker-fenerbahce"
+  },
+  "talen-horton-tucker-1": {
+   "att": 22.08,
+   "fga": 19,
+   "fta": 7,
+   "name": "Talen Horton-Tucker",
+   "pts": 32,
+   "team": "ulker-fenerbahce"
+  },
+  "terry-tarpey-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Terry Tarpey",
+   "pts": 2,
+   "team": "paris-basket"
+  },
+  "tj-warren-1": {
+   "att": 13.0,
+   "fga": 13,
+   "fta": 0,
+   "name": "T.J. Warren",
+   "pts": 19,
+   "team": "paris-basket"
+  },
+  "trent-forrest-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Trent Forrest",
+   "pts": 10,
+   "team": "ulker-fenerbahce"
+  },
+  "tyson-etienne-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Tyson Etienne",
+   "pts": 11,
+   "team": "paris-basket"
+  },
+  "wade-baldwin-1": {
+   "att": 14.76,
+   "fga": 13,
+   "fta": 4,
+   "name": "Wade Baldwin",
+   "pts": 22,
+   "team": "ulker-fenerbahce"
+  },
+  "will-clyburn-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Will Clyburn",
+   "pts": 11,
+   "team": "ulker-fenerbahce"
+  }
+ },
+ "teams": {
+  "paris-basket": "Paris",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

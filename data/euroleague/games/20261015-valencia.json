@@ -1,0 +1,188 @@
+{
+ "away": "maccabi-tel-aviv",
+ "home": "valencia",
+ "id": "20261015-valencia",
+ "missing": {},
+ "players": {
+  "alvaro-cardenas-torre-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "armoni-brooks-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Armoni Brooks",
+   "pts": 14,
+   "team": "valencia"
+  },
+  "bonzie-colson-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Bonzie Colson",
+   "pts": 11,
+   "team": "maccabi-tel-aviv"
+  },
+  "daniel-theis-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Daniel Theis",
+   "pts": 2,
+   "team": "maccabi-tel-aviv"
+  },
+  "dylan-osetkowski-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Dylan Osetkowski",
+   "pts": 3,
+   "team": "valencia"
+  },
+  "gabriel-lundberg-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Gabriel Lundberg",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Gonzalo Corbolan",
+   "pts": 14,
+   "team": "valencia"
+  },
+  "jasiel-rivero-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Jasiel Rivero",
+   "pts": 6,
+   "team": "valencia"
+  },
+  "jaylen-hoard-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Jaylen Hoard",
+   "pts": 12,
+   "team": "maccabi-tel-aviv"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Jimmy Clark III",
+   "pts": 17,
+   "team": "maccabi-tel-aviv"
+  },
+  "josep-puerto-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 8,
+   "team": "valencia"
+  },
+  "kameron-taylor-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Kameron Taylor",
+   "pts": 7,
+   "team": "valencia"
+  },
+  "keaton-wallace-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Keaton Wallace",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "nate-reuvers-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Nate Reuvers",
+   "pts": 6,
+   "team": "valencia"
+  },
+  "neal-sako-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Neal Sako",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "nikola-mirotic-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Nikola Mirotic",
+   "pts": 12,
+   "team": "valencia"
+  },
+  "omari-moore-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Omari Moore",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "oshea-brissett-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Oshea Brissett",
+   "pts": 14,
+   "team": "maccabi-tel-aviv"
+  },
+  "roman-sorkin-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Roman Sorkin",
+   "pts": 16,
+   "team": "maccabi-tel-aviv"
+  },
+  "tj-leaf-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "T.J. Leaf",
+   "pts": 2,
+   "team": "maccabi-tel-aviv"
+  },
+  "tj-shorts-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "TJ Shorts",
+   "pts": 9,
+   "team": "valencia"
+  },
+  "yam-madar-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Yam Madar",
+   "pts": 11,
+   "team": "maccabi-tel-aviv"
+  }
+ },
+ "teams": {
+  "maccabi-tel-aviv": "Maccabi",
+  "valencia": "Valencia"
+ }
+}

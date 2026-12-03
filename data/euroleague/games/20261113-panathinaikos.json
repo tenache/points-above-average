@@ -1,0 +1,180 @@
+{
+ "away": "barcelona",
+ "home": "panathinaikos",
+ "id": "20261113-panathinaikos",
+ "missing": {},
+ "players": {
+  "brancou-badio-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "dario-brizuela-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Darío Brizuela",
+   "pts": 4,
+   "team": "barcelona"
+  },
+  "guerschon-yabusele-1": {
+   "att": 8.64,
+   "fga": 6,
+   "fta": 6,
+   "name": "Guerschon Yabusele",
+   "pts": 6,
+   "team": "panathinaikos"
+  },
+  "isaac-bonga-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Isaac Bonga",
+   "pts": 4,
+   "team": "panathinaikos"
+  },
+  "jerian-grant-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Jerian Grant",
+   "pts": 3,
+   "team": "panathinaikos"
+  },
+  "joel-parra-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Joel Parra",
+   "pts": 5,
+   "team": "barcelona"
+  },
+  "josh-nebo-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Josh Nebo",
+   "pts": 5,
+   "team": "barcelona"
+  },
+  "juan-hernangomez-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Juancho Hernangómez",
+   "pts": 8,
+   "team": "panathinaikos"
+  },
+  "justin-minaya-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Justin Minaya",
+   "pts": 2,
+   "team": "barcelona"
+  },
+  "justin-robinson-3": {
+   "att": 14.52,
+   "fga": 11,
+   "fta": 8,
+   "name": "Justin Robinson",
+   "pts": 24,
+   "team": "barcelona"
+  },
+  "kendrick-nunn-1": {
+   "att": 15.32,
+   "fga": 14,
+   "fta": 3,
+   "name": "Kendrick Nunn",
+   "pts": 19,
+   "team": "panathinaikos"
+  },
+  "konstantinos-mitoglou-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Dinos Mitoglou",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "kostas-sloukas-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Kostas Sloukas",
+   "pts": 1,
+   "team": "panathinaikos"
+  },
+  "mathias-lessort-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Mathias Lessort",
+   "pts": 5,
+   "team": "panathinaikos"
+  },
+  "nigel-hayes-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Nigel Hayes",
+   "pts": 9,
+   "team": "panathinaikos"
+  },
+  "olek-balcerowski-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Olek Balcerowski",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "olivier-nkamhoua-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Olivier Nkamhoua",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "stanley-umude-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Stanley Umude",
+   "pts": 9,
+   "team": "barcelona"
+  },
+  "sylvain-francisco-1": {
+   "att": 15.2,
+   "fga": 13,
+   "fta": 5,
+   "name": "Sylvain Francisco",
+   "pts": 17,
+   "team": "panathinaikos"
+  },
+  "tyrese-martin-1": {
+   "att": 11.64,
+   "fga": 9,
+   "fta": 6,
+   "name": "Tyrese Martin",
+   "pts": 13,
+   "team": "barcelona"
+  },
+  "umoja-gibson-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Umoja Gibson",
+   "pts": 0,
+   "team": "barcelona"
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "panathinaikos": "Panathinaikos"
+ }
+}

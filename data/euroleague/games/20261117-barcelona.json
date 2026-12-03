@@ -1,0 +1,188 @@
+{
+ "away": "paris-basket",
+ "home": "barcelona",
+ "id": "20261117-barcelona",
+ "missing": {},
+ "players": {
+  "agustin-ubal-1": {
+   "att": 1.44,
+   "fga": 1,
+   "fta": 1,
+   "name": "Agustin Ubal",
+   "pts": 2,
+   "team": "barcelona"
+  },
+  "alize-johnson-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Alize Johnson",
+   "pts": 4,
+   "team": "paris-basket"
+  },
+  "allan-dokossi-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Allan Dokossi",
+   "pts": 11,
+   "team": "paris-basket"
+  },
+  "dario-brizuela-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Darío Brizuela",
+   "pts": 8,
+   "team": "barcelona"
+  },
+  "frank-ntilikina-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Frank Ntilikina",
+   "pts": 1,
+   "team": "paris-basket"
+  },
+  "jared-rhoden-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Jared Rhoden",
+   "pts": 5,
+   "team": "paris-basket"
+  },
+  "jeremy-morgan-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "joao-marcello-cardoso-pereira-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Joao Marcello Cardoso Pereira",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "joel-parra-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Joel Parra",
+   "pts": 11,
+   "team": "barcelona"
+  },
+  "josh-nebo-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Josh Nebo",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "justin-minaya-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Justin Minaya",
+   "pts": 6,
+   "team": "barcelona"
+  },
+  "justin-robinson-3": {
+   "att": 16.32,
+   "fga": 15,
+   "fta": 3,
+   "name": "Justin Robinson",
+   "pts": 15,
+   "team": "barcelona"
+  },
+  "mouhamed-faye-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Mouhamed Faye",
+   "pts": 8,
+   "team": "paris-basket"
+  },
+  "nadir-hifi-1": {
+   "att": 23.08,
+   "fga": 20,
+   "fta": 7,
+   "name": "Nadir Hifi",
+   "pts": 25,
+   "team": "paris-basket"
+  },
+  "olek-balcerowski-1": {
+   "att": 9.52,
+   "fga": 6,
+   "fta": 8,
+   "name": "Olek Balcerowski",
+   "pts": 17,
+   "team": "barcelona"
+  },
+  "olivier-nkamhoua-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Olivier Nkamhoua",
+   "pts": 5,
+   "team": "barcelona"
+  },
+  "sebastian-herrera-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Sebastian Herrera",
+   "pts": 11,
+   "team": "paris-basket"
+  },
+  "stanley-umude-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Stanley Umude",
+   "pts": 8,
+   "team": "barcelona"
+  },
+  "terry-tarpey-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Terry Tarpey",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "tj-warren-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "T.J. Warren",
+   "pts": 8,
+   "team": "paris-basket"
+  },
+  "tyrese-martin-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Tyrese Martin",
+   "pts": 7,
+   "team": "barcelona"
+  },
+  "tyson-etienne-1": {
+   "att": 14.0,
+   "fga": 14,
+   "fta": 0,
+   "name": "Tyson Etienne",
+   "pts": 10,
+   "team": "paris-basket"
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "paris-basket": "Paris"
+ }
+}

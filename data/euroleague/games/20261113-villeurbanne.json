@@ -1,0 +1,196 @@
+{
+ "away": "besiktas",
+ "home": "villeurbanne",
+ "id": "20261113-villeurbanne",
+ "missing": {},
+ "players": {
+  "ante-zizic-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Ante Zizic",
+   "pts": 4,
+   "team": "besiktas"
+  },
+  "anthony-brown-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Anthony Brown",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "bodian-massa-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Bodian Massa",
+   "pts": 4,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Both Gach",
+   "pts": 13,
+   "team": "villeurbanne"
+  },
+  "conor-morgan-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Conor Morgan",
+   "pts": 6,
+   "team": "besiktas"
+  },
+  "daquan-jeffries-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "DaQuan Jeffries",
+   "pts": 5,
+   "team": "besiktas"
+  },
+  "david-dejulius-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "David DeJulius",
+   "pts": 15,
+   "team": "besiktas"
+  },
+  "david-lighty-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "David Lighty",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "devon-dotson-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Devon Dotson",
+   "pts": 6,
+   "team": "besiktas"
+  },
+  "eugene-omoruyi-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Eugene Omoruyi",
+   "pts": 10,
+   "team": "besiktas"
+  },
+  "furkan-korkmaz-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Furkan Korkmaz",
+   "pts": 5,
+   "team": "besiktas"
+  },
+  "hugo-besson-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Hugo Besson",
+   "pts": 7,
+   "team": "villeurbanne"
+  },
+  "jae-crowder-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Jae Crowder",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "joel-bolomboy-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Joel Bolomboy",
+   "pts": 4,
+   "team": "villeurbanne"
+  },
+  "lonnie-walker-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Lonnie Walker",
+   "pts": 13,
+   "team": "besiktas"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "mathis-dossou-yovo-1": {
+   "att": 3.3200000000000003,
+   "fga": 2,
+   "fta": 3,
+   "name": "Mathis Dossou-Yovo",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "nate-sestina-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Nate Sestina",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "patty-mills-1": {
+   "att": 12.2,
+   "fga": 10,
+   "fta": 5,
+   "name": "Patty Mills",
+   "pts": 13,
+   "team": "villeurbanne"
+  },
+  "scottie-wilbekin-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Scottie Wilbekin",
+   "pts": 16,
+   "team": "besiktas"
+  },
+  "tremont-waters-1": {
+   "att": 16.08,
+   "fga": 13,
+   "fta": 7,
+   "name": "Tremont Waters",
+   "pts": 26,
+   "team": "villeurbanne"
+  },
+  "tyty-washington-jr-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Tyty Washington Jr.",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "wenyen-gabriel-1": {
+   "att": 10.64,
+   "fga": 8,
+   "fta": 6,
+   "name": "Wenyen Gabriel",
+   "pts": 15,
+   "team": "besiktas"
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "villeurbanne": "ASVEL"
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "away": "vitoria",
+ "home": "valencia",
+ "id": "20260929-valencia",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "A.J. Lawson",
+   "pts": 13,
+   "team": "vitoria"
+  },
+  "armoni-brooks-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Armoni Brooks",
+   "pts": 17,
+   "team": "valencia"
+  },
+  "chris-duarte-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Chris Duarte",
+   "pts": 9,
+   "team": "vitoria"
+  },
+  "clement-frisch-1": {
+   "att": 2.76,
+   "fga": 1,
+   "fta": 4,
+   "name": "Clement Frisch",
+   "pts": 5,
+   "team": "vitoria"
+  },
+  "damion-baugh-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Damion Baugh",
+   "pts": 4,
+   "team": "vitoria"
+  },
+  "dj-stewart-jr-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "D.J. Stewart Jr.",
+   "pts": 14,
+   "team": "vitoria"
+  },
+  "dylan-osetkowski-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Dylan Osetkowski",
+   "pts": 12,
+   "team": "valencia"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Gonzalo Corbolan",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "jasiel-rivero-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Jasiel Rivero",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "josep-puerto-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Josep Puerto",
+   "pts": 13,
+   "team": "valencia"
+  },
+  "kameron-taylor-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Kameron Taylor",
+   "pts": 6,
+   "team": "valencia"
+  },
+  "kenneth-faried-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Kenneth Faried",
+   "pts": 15,
+   "team": "vitoria"
+  },
+  "kobi-simmons-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Kobi Simmons",
+   "pts": 0,
+   "team": "vitoria"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 3,
+   "team": "valencia"
+  },
+  "markus-howard-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Markus Howard",
+   "pts": 5,
+   "team": "vitoria"
+  },
+  "matteo-spagnolo-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Matteo Spagnolo",
+   "pts": 5,
+   "team": "vitoria"
+  },
+  "nate-reuvers-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Nate Reuvers",
+   "pts": 7,
+   "team": "valencia"
+  },
+  "neal-sako-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Neal Sako",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "nikola-mirotic-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Nikola Mirotic",
+   "pts": 13,
+   "team": "valencia"
+  },
+  "omari-moore-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Omari Moore",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "rodions-kurucs-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Rodions Kurucs",
+   "pts": 0,
+   "team": "vitoria"
+  },
+  "stefan-joksimovic-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Stefan Joksimovic",
+   "pts": 2,
+   "team": "vitoria"
+  },
+  "tadas-sedekerskis-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Tadas Sedekerskis",
+   "pts": 16,
+   "team": "vitoria"
+  },
+  "tj-shorts-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "TJ Shorts",
+   "pts": 12,
+   "team": "valencia"
+  }
+ },
+ "teams": {
+  "valencia": "Valencia",
+  "vitoria": "Baskonia"
+ }
+}

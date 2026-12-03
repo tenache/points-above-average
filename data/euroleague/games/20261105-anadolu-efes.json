@@ -1,0 +1,194 @@
+{
+ "away": "paris-basket",
+ "home": "anadolu-efes",
+ "id": "20261105-anadolu-efes",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 8,
+   "fta": 2,
+   "pts": 10
+  }
+ },
+ "players": {
+  "alize-johnson-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Alize Johnson",
+   "pts": 1,
+   "team": "paris-basket"
+  },
+  "allan-dokossi-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Allan Dokossi",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "bruno-fernando-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Bruno Fernando",
+   "pts": 14,
+   "team": "anadolu-efes"
+  },
+  "cameron-payne-1": {
+   "att": 24.32,
+   "fga": 23,
+   "fta": 3,
+   "name": "Cameron Payne",
+   "pts": 33,
+   "team": "anadolu-efes"
+  },
+  "collin-malcolm-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Collin Malcolm",
+   "pts": 20,
+   "team": "anadolu-efes"
+  },
+  "ercan-osmani-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Ercan Osmani",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "erkan-yilmaz-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Erkan Yilmaz",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "george-papagiannis-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Georgios Papagiannis",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "jared-rhoden-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Jared Rhoden",
+   "pts": 14,
+   "team": "paris-basket"
+  },
+  "jeremy-morgan-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "joao-marcello-cardoso-pereira-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Joao Marcello Cardoso Pereira",
+   "pts": 8,
+   "team": "paris-basket"
+  },
+  "joel-ayayi-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Joel Ayayi",
+   "pts": 2,
+   "team": "paris-basket"
+  },
+  "jordan-loyd-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Jordan Loyd",
+   "pts": 3,
+   "team": "anadolu-efes"
+  },
+  "kai-jones-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Kai Jones",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "leopold-cavaliere-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Leopold Cavaliere",
+   "pts": 2,
+   "team": "paris-basket"
+  },
+  "matthew-strazel-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Matthew Strazel",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "mouhamed-faye-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Mouhamed Faye",
+   "pts": 7,
+   "team": "paris-basket"
+  },
+  "nadir-hifi-1": {
+   "att": 17.08,
+   "fga": 14,
+   "fta": 7,
+   "name": "Nadir Hifi",
+   "pts": 28,
+   "team": "paris-basket"
+  },
+  "santiago-yusta-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Santiago Yusta",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "sebastian-herrera-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Sebastian Herrera",
+   "pts": 5,
+   "team": "paris-basket"
+  },
+  "tj-warren-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "T.J. Warren",
+   "pts": 13,
+   "team": "paris-basket"
+  },
+  "tyson-etienne-1": {
+   "att": 14.44,
+   "fga": 14,
+   "fta": 1,
+   "name": "Tyson Etienne",
+   "pts": 12,
+   "team": "paris-basket"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "paris-basket": "Paris"
+ }
+}

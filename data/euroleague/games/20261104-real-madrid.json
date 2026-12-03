@@ -1,0 +1,188 @@
+{
+ "away": "panathinaikos",
+ "home": "real-madrid",
+ "id": "20261104-real-madrid",
+ "missing": {},
+ "players": {
+  "alberto-abalde-1": {
+   "att": 15.2,
+   "fga": 13,
+   "fta": 5,
+   "name": "Alberto Abalde",
+   "pts": 23,
+   "team": "real-madrid"
+  },
+  "andres-feliz-1": {
+   "att": 19.08,
+   "fga": 16,
+   "fta": 7,
+   "name": "Andrés Feliz",
+   "pts": 27,
+   "team": "real-madrid"
+  },
+  "brancou-badio-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 7,
+   "team": "panathinaikos"
+  },
+  "chuma-okeke-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Chuma Okeke",
+   "pts": 4,
+   "team": "real-madrid"
+  },
+  "damian-jones-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Damian Jones",
+   "pts": 15,
+   "team": "real-madrid"
+  },
+  "gabriele-procida-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Gabriele Procida",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "guerschon-yabusele-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Guerschon Yabusele",
+   "pts": 6,
+   "team": "panathinaikos"
+  },
+  "isaac-bonga-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Isaac Bonga",
+   "pts": 10,
+   "team": "panathinaikos"
+  },
+  "jaime-pradilla-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jaime Pradilla",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "juan-hernangomez-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Juancho Hernangómez",
+   "pts": 3,
+   "team": "panathinaikos"
+  },
+  "kendrick-nunn-1": {
+   "att": 16.52,
+   "fga": 13,
+   "fta": 8,
+   "name": "Kendrick Nunn",
+   "pts": 33,
+   "team": "panathinaikos"
+  },
+  "konstantinos-mitoglou-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Dinos Mitoglou",
+   "pts": 9,
+   "team": "panathinaikos"
+  },
+  "kostas-sloukas-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Kostas Sloukas",
+   "pts": 8,
+   "team": "panathinaikos"
+  },
+  "mathias-lessort-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Mathias Lessort",
+   "pts": 20,
+   "team": "panathinaikos"
+  },
+  "max-shulga-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Max Shulga",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "nick-smith-jr-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Nick Smith Jr.",
+   "pts": 0,
+   "team": "real-madrid"
+  },
+  "nigel-hayes-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Nigel Hayes",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "olivier-sarr-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Olivier Sarr",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "sergio-llull-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Sergio Llull",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "sylvain-francisco-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Sylvain Francisco",
+   "pts": 19,
+   "team": "panathinaikos"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 4,
+   "team": "real-madrid"
+  },
+  "walter-tavares-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Edy Tavares",
+   "pts": 13,
+   "team": "real-madrid"
+  }
+ },
+ "teams": {
+  "panathinaikos": "Panathinaikos",
+  "real-madrid": "Real Madrid"
+ }
+}

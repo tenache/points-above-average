@@ -1,0 +1,196 @@
+{
+ "away": "real-madrid",
+ "home": "dubai",
+ "id": "20260924-dubai",
+ "missing": {},
+ "players": {
+  "alberto-abalde-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Alberto Abalde",
+   "pts": 3,
+   "team": "real-madrid"
+  },
+  "andres-feliz-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Andrés Feliz",
+   "pts": 9,
+   "team": "real-madrid"
+  },
+  "damian-jones-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Damian Jones",
+   "pts": 10,
+   "team": "real-madrid"
+  },
+  "davion-mintz-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Davion Mintz",
+   "pts": 3,
+   "team": "dubai"
+  },
+  "davis-bertans-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Dāvis Bertāns",
+   "pts": 3,
+   "team": "dubai"
+  },
+  "dwayne-bacon-1": {
+   "att": 16.08,
+   "fga": 13,
+   "fta": 7,
+   "name": "Dwayne Bacon",
+   "pts": 24,
+   "team": "dubai"
+  },
+  "elie-okobo-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Élie Okobo",
+   "pts": 8,
+   "team": "dubai"
+  },
+  "facu-campazzo-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Facu Campazzo",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "filip-petrusev-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Filip Petrušev",
+   "pts": 3,
+   "team": "dubai"
+  },
+  "gabriel-deck-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Gabriel Alejandro Deck",
+   "pts": 0,
+   "team": "real-madrid"
+  },
+  "gabriele-procida-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Gabriele Procida",
+   "pts": 0,
+   "team": "real-madrid"
+  },
+  "jaime-pradilla-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Jaime Pradilla",
+   "pts": 5,
+   "team": "real-madrid"
+  },
+  "jaron-blossomgame-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Jaron Blossomgame",
+   "pts": 0,
+   "team": "dubai"
+  },
+  "mamadi-diakite-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Mamadi Diakite",
+   "pts": 6,
+   "team": "dubai"
+  },
+  "mckinley-wright-iv-1": {
+   "att": 10.2,
+   "fga": 8,
+   "fta": 5,
+   "name": "McKinley Wright IV",
+   "pts": 12,
+   "team": "dubai"
+  },
+  "mfiondu-kabengele-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Mfiondu Kabengele",
+   "pts": 9,
+   "team": "dubai"
+  },
+  "mikael-jantunen-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Mikael Jantunen",
+   "pts": 10,
+   "team": "real-madrid"
+  },
+  "olivier-sarr-1": {
+   "att": 2.3200000000000003,
+   "fga": 1,
+   "fta": 3,
+   "name": "Olivier Sarr",
+   "pts": 4,
+   "team": "real-madrid"
+  },
+  "theo-maledon-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Theo Maledon",
+   "pts": 11,
+   "team": "real-madrid"
+  },
+  "thomas-walkup-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Thomas Walkup",
+   "pts": 5,
+   "team": "dubai"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 11,
+   "team": "real-madrid"
+  },
+  "tornike-shengelia-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Tornike Shengelia",
+   "pts": 5,
+   "team": "dubai"
+  },
+  "walter-tavares-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Edy Tavares",
+   "pts": 8,
+   "team": "real-madrid"
+  }
+ },
+ "teams": {
+  "dubai": "Dubai",
+  "real-madrid": "Real Madrid"
+ }
+}

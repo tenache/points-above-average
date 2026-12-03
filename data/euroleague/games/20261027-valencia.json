@@ -1,0 +1,204 @@
+{
+ "away": "ulker-fenerbahce",
+ "home": "valencia",
+ "id": "20261027-valencia",
+ "missing": {},
+ "players": {
+  "alvaro-cardenas-torre-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "armoni-brooks-1": {
+   "att": 14.32,
+   "fga": 13,
+   "fta": 3,
+   "name": "Armoni Brooks",
+   "pts": 16,
+   "team": "valencia"
+  },
+  "braxton-key-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Braxton Key",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "chris-silva-obame-correia-silva-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Chris Silva Obame Correia Silva",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "dylan-osetkowski-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Dylan Osetkowski",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Gonzalo Corbolan",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "ignas-sargiunas-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Ignas Sargiunas",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "jasiel-rivero-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Jasiel Rivero",
+   "pts": 4,
+   "team": "valencia"
+  },
+  "josep-puerto-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "kameron-taylor-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Kameron Taylor",
+   "pts": 16,
+   "team": "valencia"
+  },
+  "marcus-bingham-jr-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Marcus Bingham Jr.",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "mouhamadou-gueye-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Mouhamadou Gueye",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "neal-sako-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Neal Sako",
+   "pts": 9,
+   "team": "valencia"
+  },
+  "nicolo-melli-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Nicolò Melli",
+   "pts": 5,
+   "team": "ulker-fenerbahce"
+  },
+  "nikola-mirotic-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Nikola Mirotic",
+   "pts": 12,
+   "team": "valencia"
+  },
+  "omari-moore-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Omari Moore",
+   "pts": 0,
+   "team": "valencia"
+  },
+  "sertac-sanli-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Sertac Sanli",
+   "pts": 4,
+   "team": "ulker-fenerbahce"
+  },
+  "shane-larkin-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Shane Larkin",
+   "pts": 4,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 13.76,
+   "fga": 12,
+   "fta": 4,
+   "name": "Shavon Shields",
+   "pts": 18,
+   "team": "ulker-fenerbahce"
+  },
+  "talen-horton-tucker-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Talen Horton-Tucker",
+   "pts": 5,
+   "team": "ulker-fenerbahce"
+  },
+  "tj-shorts-1": {
+   "att": 17.4,
+   "fga": 13,
+   "fta": 10,
+   "name": "TJ Shorts",
+   "pts": 23,
+   "team": "valencia"
+  },
+  "trent-forrest-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Trent Forrest",
+   "pts": 6,
+   "team": "ulker-fenerbahce"
+  },
+  "wade-baldwin-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Wade Baldwin",
+   "pts": 19,
+   "team": "ulker-fenerbahce"
+  },
+  "will-clyburn-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Will Clyburn",
+   "pts": 15,
+   "team": "ulker-fenerbahce"
+  }
+ },
+ "teams": {
+  "ulker-fenerbahce": "Fenerbahçe",
+  "valencia": "Valencia"
+ }
+}

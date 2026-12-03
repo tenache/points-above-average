@@ -1,0 +1,196 @@
+{
+ "away": "zalgiris",
+ "home": "paris-basket",
+ "id": "20261001-paris-basket",
+ "missing": {},
+ "players": {
+  "alize-johnson-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Alize Johnson",
+   "pts": 6,
+   "team": "paris-basket"
+  },
+  "allan-dokossi-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Allan Dokossi",
+   "pts": 8,
+   "team": "paris-basket"
+  },
+  "arnas-butkevicius-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Arnas Butkevicius",
+   "pts": 2,
+   "team": "zalgiris"
+  },
+  "azuolas-tubelis-1": {
+   "att": 11.64,
+   "fga": 9,
+   "fta": 6,
+   "name": "Azuolas Tubelis",
+   "pts": 18,
+   "team": "zalgiris"
+  },
+  "carsen-edwards-1": {
+   "att": 22.88,
+   "fga": 22,
+   "fta": 2,
+   "name": "Carsen Edwards",
+   "pts": 19,
+   "team": "zalgiris"
+  },
+  "daulton-hommes-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Daulton Hommes",
+   "pts": 6,
+   "team": "paris-basket"
+  },
+  "dovydas-giedraitis-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Dovydas Giedraitis",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "dustin-sleva-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Dustin Sleva",
+   "pts": 1,
+   "team": "zalgiris"
+  },
+  "edgaras-ulanovas-1": {
+   "att": 4.640000000000001,
+   "fga": 2,
+   "fta": 6,
+   "name": "Edgaras Ulanovas",
+   "pts": 5,
+   "team": "zalgiris"
+  },
+  "jared-rhoden-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Jared Rhoden",
+   "pts": 9,
+   "team": "paris-basket"
+  },
+  "jeremy-morgan-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "joel-ayayi-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Joel Ayayi",
+   "pts": 4,
+   "team": "paris-basket"
+  },
+  "jonas-valanciunas-1": {
+   "att": 7.96,
+   "fga": 4,
+   "fta": 9,
+   "name": "Jonas Valančiūnas",
+   "pts": 12,
+   "team": "zalgiris"
+  },
+  "leopold-cavaliere-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Leopold Cavaliere",
+   "pts": 8,
+   "team": "paris-basket"
+  },
+  "maodo-lo-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Maodo Lô",
+   "pts": 2,
+   "team": "zalgiris"
+  },
+  "marek-blazevic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Marek Blazevic",
+   "pts": 0,
+   "team": "zalgiris"
+  },
+  "marius-grigonis-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Marius Grigonis",
+   "pts": 6,
+   "team": "zalgiris"
+  },
+  "mouhamed-faye-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Mouhamed Faye",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "nadir-hifi-1": {
+   "att": 23.52,
+   "fga": 20,
+   "fta": 8,
+   "name": "Nadir Hifi",
+   "pts": 21,
+   "team": "paris-basket"
+  },
+  "sebastian-herrera-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Sebastian Herrera",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "sterling-brown-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Sterling Brown",
+   "pts": 13,
+   "team": "zalgiris"
+  },
+  "tj-warren-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "T.J. Warren",
+   "pts": 14,
+   "team": "paris-basket"
+  },
+  "tyson-etienne-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Tyson Etienne",
+   "pts": 0,
+   "team": "paris-basket"
+  }
+ },
+ "teams": {
+  "paris-basket": "Paris",
+  "zalgiris": "Žalgiris"
+ }
+}

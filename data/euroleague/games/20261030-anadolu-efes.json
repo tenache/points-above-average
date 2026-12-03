@@ -1,0 +1,186 @@
+{
+ "away": "panathinaikos",
+ "home": "anadolu-efes",
+ "id": "20261030-anadolu-efes",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 10,
+   "fta": 5,
+   "pts": 11
+  }
+ },
+ "players": {
+  "brancou-badio-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 5,
+   "team": "panathinaikos"
+  },
+  "bruno-fernando-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Bruno Fernando",
+   "pts": 15,
+   "team": "anadolu-efes"
+  },
+  "cameron-payne-1": {
+   "att": 16.0,
+   "fga": 16,
+   "fta": 0,
+   "name": "Cameron Payne",
+   "pts": 14,
+   "team": "anadolu-efes"
+  },
+  "collin-malcolm-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Collin Malcolm",
+   "pts": 15,
+   "team": "anadolu-efes"
+  },
+  "ercan-osmani-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Ercan Osmani",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "erkan-yilmaz-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Erkan Yilmaz",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "guerschon-yabusele-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Guerschon Yabusele",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "isaac-bonga-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Isaac Bonga",
+   "pts": 8,
+   "team": "panathinaikos"
+  },
+  "jerian-grant-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Jerian Grant",
+   "pts": 6,
+   "team": "panathinaikos"
+  },
+  "jordan-loyd-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Jordan Loyd",
+   "pts": 10,
+   "team": "anadolu-efes"
+  },
+  "juan-hernangomez-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Juancho Hernangómez",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "kai-jones-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Kai Jones",
+   "pts": 4,
+   "team": "anadolu-efes"
+  },
+  "kendrick-nunn-1": {
+   "att": 16.32,
+   "fga": 15,
+   "fta": 3,
+   "name": "Kendrick Nunn",
+   "pts": 17,
+   "team": "panathinaikos"
+  },
+  "konstantinos-mitoglou-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Dinos Mitoglou",
+   "pts": 4,
+   "team": "panathinaikos"
+  },
+  "mathias-lessort-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Mathias Lessort",
+   "pts": 5,
+   "team": "panathinaikos"
+  },
+  "matthew-strazel-1": {
+   "att": 10.08,
+   "fga": 7,
+   "fta": 7,
+   "name": "Matthew Strazel",
+   "pts": 8,
+   "team": "anadolu-efes"
+  },
+  "moustapha-fall-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Moustapha Fall",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "nigel-hayes-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Nigel Hayes",
+   "pts": 11,
+   "team": "panathinaikos"
+  },
+  "panagiotis-kalaitzakis-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Panagiotis Kalaitzakis",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "santiago-yusta-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Santiago Yusta",
+   "pts": 6,
+   "team": "anadolu-efes"
+  },
+  "sylvain-francisco-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Sylvain Francisco",
+   "pts": 8,
+   "team": "panathinaikos"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "panathinaikos": "Panathinaikos"
+ }
+}
