@@ -1,0 +1,52 @@
+name: Assist research (issue #20)
+
+# One-off research run: fetches every saved game's play-by-play again (politely) and NBA.com's
+# tracking stats, and commits the results to research/out/ on this branch. Remove before merging.
+on:
+  push:
+    branches: [assist-credit]
+    paths: [research/**, .github/workflows/research.yml]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    concurrency:
+      group: fetch  # never alongside the daily update: one polite fetcher at a time
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore fetched pages
+        uses: actions/cache@v6
+        with:
+          path: cache
+          key: bref-pages-${{ github.run_id }}
+          restore-keys: bref-pages-
+      - name: Run the research
+        run: python -m research.assists --cache cache
+      - name: Save the fetched pages for the parser backfill
+        if: ${{ !cancelled() }}
+        uses: actions/cache/save@v6
+        with:
+          path: cache
+          key: bref-pages-${{ github.run_id }}-final
+      - name: Commit the results
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f research/out
+          git diff --cached --quiet && exit 0
+          git commit -m "Assist research results"
+          git pull --rebase
+          git push
