@@ -44,10 +44,96 @@ def league_average(games):
     return ratio(points, attempts)
 
 
-def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME):
-    """One row per player for the season, sorted by PAA per game (best first)."""
+# Assist credit (issue #20). The passer of a made, assisted field goal worth v points gets f × v of
+# it and the shooter keeps the rest, so the two add up to the shot's points: nothing is counted twice.
+# f = 1 − p_u / p_a for the shot's zone, p_a and p_u being the league's FG% on assisted and unassisted
+# shots there; per assisted attempt the passer then averages (p_a − p_u) × v, the points the pass adds.
+ZONES = ("rim", "short", "long", "three")  # 0–3 ft, 4–9 ft, twos from 10 ft or more, threes
+
+
+def zone(value, distance):
+    if value == "3":
+        return "three"
+    if not distance:
+        return None  # the page didn't say: the shot isn't split
+    feet = int(distance)
+    return "rim" if feet <= 3 else "short" if feet <= 9 else "long"
+
+
+def regression_share(seasons, zone_name):
+    """p_a, p_u and f for a zone from play-by-play, which marks assists on makes only. Each player's
+    attempts there are his assisted makes / p_a + his unassisted makes / p_u, so a least-squares fit
+    (no intercept) of attempts on the two kinds of makes, one row per player and season, gives 1/p_a
+    and 1/p_u. Sound at the rim and on short twos; on jumpers who shoots confounds it (good pull-up
+    shooters are rarely assisted), so those zones use NBA.com's tracking instead."""
+    rows = defaultdict(lambda: [0, 0, 0])  # (season, player) -> [assisted makes, unassisted makes, attempts]
+    for i, games in enumerate(seasons):
+        for g in games:
+            for shot in g.get("shots", ()):
+                shooter, value, made, distance, _, passer = shot.split("|")
+                if zone(value, distance) != zone_name:
+                    continue
+                row = rows[(i, shooter)]
+                row[2] += 1
+                if made == "1":
+                    row[0 if passer else 1] += 1
+    saa = sum(a * a for a, u, _ in rows.values())
+    suu = sum(u * u for a, u, _ in rows.values())
+    sau = sum(a * u for a, u, _ in rows.values())
+    say = sum(a * n for a, u, n in rows.values())
+    suy = sum(u * n for a, u, n in rows.values())
+    det = saa * suu - sau * sau
+    if not det:
+        return None
+    inv_a, inv_u = (say * suu - suy * sau) / det, (suy * saa - say * sau) / det
+    if inv_a <= 0 or inv_u <= 0:
+        return None
+    p_a, p_u = 1 / inv_a, 1 / inv_u
+    return {"f": max(0.0, 1 - p_u / p_a), "p_a": p_a, "p_u": p_u, "source": "play-by-play",
+            "fga": sum(n for _, _, n in rows.values())}
+
+
+def tracking_share(tracking, kind):
+    """f for jumpers from NBA.com tracking: pull-up FG% over catch-and-shoot FG%, each player compared
+    only with himself, the seasons' sums added (paa/tracking.py, within_player)."""
+    num = sum(t["within_player"][kind]["num"] for t in tracking)
+    den = sum(t["within_player"][kind]["den"] for t in tracking)
+    if not den:
+        return None
+    return {"f": max(0.0, 1 - num / den), "pull_up_over_catch": num / den, "source": "tracking",
+            "players": sum(t["within_player"][kind]["players"] for t in tracking)}
+
+
+def assist_shares(seasons, tracking):
+    """{zone: {"f": passer's share, ...how it was found}} from this season's and last season's games
+    and tracking copies, or None when a zone can't be worked out (no tracking copy, say)."""
+    shares = {"rim": regression_share(seasons, "rim"), "short": regression_share(seasons, "short"),
+              "long": tracking_share(tracking, "two"), "three": tracking_share(tracking, "three")}
+    return shares if all(shares.values()) else None
+
+
+def assist_credit(games, shares):
+    """{player: [points credited to him as the passer, points his passers took from his makes]}."""
+    out = defaultdict(lambda: [0.0, 0.0])
+    for g in games:
+        for shot in g.get("shots", ()):
+            shooter, value, made, distance, _, passer = shot.split("|")
+            z = zone(value, distance)
+            if made != "1" or not passer or z is None:
+                continue
+            credit = shares[z]["f"] * int(value)
+            out[passer][0] += credit
+            out[shooter][1] += credit
+    return out
+
+
+def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None):
+    """One row per player for the season, sorted by PAA per game (best first). With assist shares,
+    each row also has PAA with assists: his PAA, plus what his passes earned, minus his passers' part
+    of his assisted makes. A player with no attempts gets no row, so his passes don't show."""
     names = names or {}
     league = league_average(games)
+    credit = assist_credit(games, shares) if shares else None
     played = stint_team_games(games)
     rows = {}
     for g in sorted(games, key=lambda g: g["id"]):
@@ -71,6 +157,11 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME):
         row["team_gp"] = sum(n for (p, _), n in played.items() if p == row["id"])
         row["pts_per_team_game"] = row["pts"] / row["team_gp"]
         row["qualified"] = row["pts_per_team_game"] >= min_pts
+        if credit is not None:
+            got, given = credit.get(row["id"], (0.0, 0.0))
+            row["ast_pts"] = got
+            row["paa_ast"] = row["paa"] + got - given
+            row["paa_ast_pg"] = row["paa_ast"] / row["gp"]
         out.append(row)
     out.sort(key=lambda r: -r["paa_pg"])
     return league, out

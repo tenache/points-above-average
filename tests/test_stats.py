@@ -148,3 +148,92 @@ def test_a_night_is_ordered_by_the_game_s_points_above_average():
     rows = stats.nights([game("202611010HHH", "AAA", "HHH", {"vol": line("AAA", 20, 10), "eff": line("AAA", 6, 2),
                                                              "h": line("HHH", 0, 14)})])["2026-11-01"]["rows"]
     assert [r["id"] for r in rows] == ["vol", "eff", "h"]
+
+
+SHARES = {"rim": {"f": 0.25}, "short": {"f": 0.2}, "long": {"f": 0.05}, "three": {"f": 0.1}}
+
+
+def tracked(two, three):
+    return {"within_player": {"two": {"num": two[0], "den": two[1], "players": 1},
+                              "three": {"num": three[0], "den": three[1], "players": 1}}}
+
+
+@pytest.mark.parametrize("value, distance, expected", [
+    ("2", "0", "rim"), ("2", "3", "rim"), ("2", "4", "short"), ("2", "9", "short"), ("2", "10", "long"),
+    ("2", "22", "long"), ("3", "22", "three"), ("3", "", "three"), ("2", "", None)])
+def test_zones(value, distance, expected):
+    assert stats.zone(value, distance) == expected
+
+
+def test_an_assisted_make_is_split_and_a_miss_gives_the_passer_nothing():
+    # League: 8 points on 8 attempts. A made, assisted 2 at the rim: the passer gets 0.25 × 2 = 0.5,
+    # the shooter keeps 2 − 0.5 − 1 = +0.5. A made, assisted 3: 0.1 × 3 = 0.3 to the passer.
+    shots = ["s|2|1|0|layup|p", "s|2|0|0|layup|p", "s|3|1|25|jump shot|p", "p|2|0|15|jump shot|"]  # a miss naming a passer: still nothing
+    games = [dict(game("202611010HHH", "AAA", "HHH", {
+        "s": line("AAA", 5, 3), "p": line("AAA", 0, 1), "rest": line("HHH", 3, 4)}), shots=shots)]
+    _, rows = stats.season(games, shares=SHARES)
+    by_id = {r["id"]: r for r in rows}
+    assert by_id["p"]["ast_pts"] == pytest.approx(0.8)
+    assert by_id["p"]["paa_ast"] == pytest.approx(by_id["p"]["paa"] + 0.8)
+    assert by_id["s"]["ast_pts"] == 0
+    assert by_id["s"]["paa_ast"] == pytest.approx(by_id["s"]["paa"] - 0.8)
+    assert by_id["rest"]["paa_ast"] == by_id["rest"]["paa"]
+    assert by_id["p"]["paa_ast_pg"] == by_id["p"]["paa_ast"]  # one game
+
+
+def test_with_assists_adds_up_to_the_same_league_total():
+    shots = ["a|2|1|2|layup|b", "b|3|1|24|jump shot|a", "a|2|1|6|floater|c", "c|2|1|14|jump shot|b",
+             "c|2|0|1|layup|", "b|2|1||dunk|a"]  # the last has no distance: not split
+    games = [dict(game("202611010HHH", "AAA", "HHH", {
+        "a": line("AAA", 6, 4), "b": line("AAA", 7, 3), "c": line("HHH", 2, 3)}), shots=shots)]
+    _, rows = stats.season(games, shares=SHARES)
+    assert sum(r["paa_ast"] for r in rows) == pytest.approx(sum(r["paa"] for r in rows))
+    by_id = {r["id"]: r for r in rows}
+    _, rows = stats.season(games + [game("202611020HHH", "AAA", "HHH", {"a": line("AAA", 2, 2)})], shares=SHARES)
+    a = {r["id"]: r for r in rows}["a"]
+    assert a["paa_ast_pg"] == pytest.approx(a["paa_ast"] / 2)
+    assert by_id["a"]["ast_pts"] == pytest.approx(0.3)  # only b's three; the dunk without a distance isn't split
+    assert by_id["b"]["ast_pts"] == pytest.approx(0.5 + 0.1)
+
+
+def test_no_shares_no_assist_columns():
+    _, rows = stats.season([game("202611010HHH", "AAA", "HHH", {"a": line("AAA", 2, 2)})])
+    assert "paa_ast" not in rows[0]
+
+
+def test_the_regression_finds_the_assisted_and_unassisted_fg_pct():
+    # p_a = 0.8, p_u = 0.5 at the rim: attempts = assisted makes / 0.8 + unassisted makes / 0.5.
+    def shots(player, assisted, unassisted, misses):
+        return ([f"{player}|2|1|0|layup|x"] * assisted + [f"{player}|2|1|0|layup|"] * unassisted
+                + [f"{player}|2|0|0|layup|"] * misses + [f"{player}|3|1|25|jump shot|x"])  # threes don't count
+    games = [{"shots": shots("a", 8, 5, 2 + 5)}, {"shots": shots("b", 4, 10, 1 + 10)}]  # 8/.8 + 5/.5 = 20 attempts
+    share = stats.regression_share([games], "rim")
+    assert (share["p_a"], share["p_u"], share["f"]) == (pytest.approx(0.8), pytest.approx(0.5), pytest.approx(1 - 0.5 / 0.8))
+    assert share["fga"] == 20 + 25
+    assert stats.regression_share([games], "short") is None  # no shots there
+
+
+def test_a_player_is_one_row_per_season_in_the_regression():
+    # The same player in two seasons: two rows, not one, so each season fits on its own terms.
+    one = [{"shots": ["a|2|1|0|layup|x"] * 8 + ["a|2|1|0|layup|"] * 5 + ["a|2|0|0|layup|"] * 7}]
+    two = [{"shots": ["a|2|1|0|layup|x"] * 4 + ["a|2|1|0|layup|"] * 10 + ["a|2|0|0|layup|"] * 11}]
+    assert stats.regression_share([one, two], "rim")["p_a"] == pytest.approx(0.8)
+    assert stats.regression_share([one + two], "rim") is None  # one row: two unknowns can't be found
+
+
+def test_jumpers_and_threes_come_from_tracking_pooled_over_seasons():
+    tracking = [tracked((90, 100), (80, 100)), tracked((100, 100), (100, 100))]
+    assert stats.tracking_share(tracking, "two")["f"] == pytest.approx(1 - 190 / 200)
+    assert stats.tracking_share(tracking, "three")["f"] == pytest.approx(1 - 180 / 200)
+    assert stats.tracking_share([tracked((120, 100), (1, 1))], "two")["f"] == 0  # never negative
+    assert stats.tracking_share([], "two") is None
+
+
+def test_no_tracking_copy_no_split():
+    games = [{"shots": ["a|2|1|0|layup|x"] * 8 + ["a|2|1|0|layup|"] * 5 + ["a|2|0|0|layup|"] * 7
+                       + ["b|2|1|0|layup|x"] * 4 + ["b|2|1|0|layup|"] * 10 + ["b|2|0|0|layup|"] * 11
+                       + ["a|2|1|5|floater|x"] * 8 + ["a|2|1|5|floater|"] * 5 + ["a|2|0|5|floater|"] * 7
+                       + ["b|2|1|5|floater|x"] * 4 + ["b|2|1|5|floater|"] * 10 + ["b|2|0|5|floater|"] * 11}]
+    assert stats.assist_shares([games], []) is None
+    shares = stats.assist_shares([games], [tracked((90, 100), (80, 100))])
+    assert {z: round(v["f"], 3) for z, v in shares.items()} == {"rim": 0.375, "short": 0.375, "long": 0.1, "three": 0.2}

@@ -228,3 +228,28 @@ def test_reparse_parses_past_seasons_too(data, tmp_path):
     failed = update.reparse(tmp_path / "cache", log=lines.append,
                             fetcher=FakeFetcher({fetch.pbp_path(past): page, fetch.pbp_path(GOOD): 404}))
     assert len(failed) == 1 and lines[-1] == "parsed 1 of 2 saved games again"
+
+
+def test_the_assist_split_uses_this_season_and_last_and_both_tracking_copies(data, monkeypatch):
+    game = saved_game(data)
+    past = dict(game, id="202601100HHH")
+    (data / "games" / "202601100HHH.json").write_text(json.dumps(past))
+    (data / "games" / "202504200HHH.json").write_text(json.dumps(dict(game, id="202504200HHH")))  # not listed: playoffs
+    (data / "seasons").mkdir()
+    (data / "seasons" / "2026.json").write_text(json.dumps({"season": "2025-26", "regular_season": ["202601100HHH"]}))
+    lines = []
+    page = update.build(log=lines.append)
+    assert page["assist"] is None and "paa_ast" not in page["players"][0]  # no tracking copy yet
+    assert any("no assist split" in line for line in lines)
+    (data / "tracking").mkdir()
+    for season, copied in (("2026-27", "2026-12-04"), ("2025-26", "2026-12-01"), ("2024-25", "2026-12-01")):
+        (data / "tracking" / f"{season}.json").write_text(json.dumps({"season": season, "copied": copied}))
+    seen = {}
+    zones = {z: {"f": 0.1} for z in ("rim", "short", "long", "three")}
+    monkeypatch.setattr(update.stats, "assist_shares", lambda seasons, tracking: seen.update(
+        seasons=[[g["id"] for g in s] for s in seasons], tracking=[t["season"] for t in tracking]) or zones)
+    page = update.build(log=lines.append)
+    assert seen == {"seasons": [[GOOD], ["202601100HHH"]], "tracking": ["2026-27", "2025-26"]}
+    assert page["assist"] == {"zones": zones, "games": {"2026-27": 1, "2025-26": 1},
+                              "tracking_copied": {"2026-27": "2026-12-04", "2025-26": "2026-12-01"}}
+    assert "paa_ast" in page["players"][0]
