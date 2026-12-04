@@ -8,6 +8,7 @@ PLAYER_HREF = re.compile(r"^/players/\w/(\w+)\.html$")
 GAME_HREF = re.compile(r"^/boxscores/(\d{9}[A-Z]{3})\.html$")
 TEAM_HREF = re.compile(r"^/teams/([A-Z]{3})/\d{4}\.html$")
 FIELD_GOAL = re.compile(r"^(makes|misses) ([23])-pt\b")
+SHOT_DETAIL = re.compile(r"^(?:makes|misses) [23]-pt (.*?)(?: (?:at rim|from (\d+) ft))?(?: \(|$)")
 FREE_THROW = re.compile(r"^(makes|misses) ([a-z ]*?)free throw(?: (\d) of (\d))?")
 # Free throws that aren't the shooter's own scoring chance: left out, points included.
 NOT_OWN_SHOT = ("technical", "flagrant")
@@ -70,6 +71,7 @@ def game(pbp_html, game_id):
     loose_ball = None
     period = 0
     unparsed = []
+    shots = []
 
     def vote(link, team, weight):
         pid = _player_id(link)
@@ -132,6 +134,7 @@ def game(pbp_html, game_id):
             stats = players[pid]
             made = (shot or throw).group(1) == "makes"
             if shot:
+                shots.append(_shot(pid, shot.group(2), made, " ".join(rest.split()), cell))
                 stats["fga"] += 1
                 stats["att"] += 1
                 if made:
@@ -175,7 +178,25 @@ def game(pbp_html, game_id):
         if [counted[away], counted[home]] != [int(x) for x in scores]:
             raise ValueError(f"{game_id}: plays add up to {counted[away]}-{counted[home]}, "
                              f"the final score is {scores[0]}-{scores[1]}")
-    return {"id": game_id, "away": away, "home": home, "players": players, "unparsed": unparsed}
+    return {"id": game_id, "away": away, "home": home, "players": players, "shots": shots, "unparsed": unparsed}
+
+
+def _shot(shooter, value, made, text, cell):
+    """One field-goal attempt as "shooter|value|made|distance|kind|passer".
+
+    value is 2 or 3 whether it went in or not (distance alone can't tell a long two from a three);
+    made is 1 or 0; distance is in feet, 0 "at rim", empty when the page doesn't say; kind is
+    the page's words ("jump shot", "layup"...); passer is empty unless the page says "(assist by ...)",
+    which it only does on makes. A block names the blocker, never a passer."""
+    detail = SHOT_DETAIL.match(text)
+    kind, feet = (detail.group(1), detail.group(2)) if detail else ("", None)
+    distance = "0" if " at rim" in text else (feet or "")
+    passer = ""
+    for link in cell.find_all("a", href=PLAYER_HREF)[1:]:
+        before = link.previous_sibling
+        if isinstance(before, str) and before.rstrip().endswith("assist by"):
+            passer = _player_id(link)
+    return "|".join((shooter, value, str(int(made)), distance, kind, passer))
 
 
 def season_totals(totals_html):
