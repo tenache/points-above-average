@@ -3,6 +3,7 @@
     python -m paa.update              # fetch what's new, then build site/data.json
     python -m paa.update --no-fetch   # build from data/ only
     python -m paa.update --no-fetch --reparse --cache cache   # parse saved games again, from cached pages
+    python -m paa.update --no-fetch --reparse --fetch-missing --cache cache   # same, fetching pages not cached
 """
 
 import argparse
@@ -108,9 +109,10 @@ def fetch_new(fetcher, max_games, log=print):
     return failed
 
 
-def reparse(cache_dir, log=print):
-    """Parse every saved game again (after a parser fix), from cached pages only: never online."""
-    fetcher = fetch.Fetcher(cache_dir=cache_dir, offline=True)
+def reparse(cache_dir, log=print, fetch_missing=False):
+    """Parse every saved game again (after a parser fix), from cached pages. Never online, unless
+    fetch_missing: then a page not in the cache is fetched politely (and cached), as for a new game."""
+    fetcher = fetch.Fetcher(cache_dir=cache_dir, offline=not fetch_missing)
     failed = []
     for path in sorted((DATA / "games").glob("*.json")):
         if not this_season(path.stem):
@@ -119,6 +121,12 @@ def reparse(cache_dir, log=print):
             save_game(fetcher, path.stem)
         except (ValueError, FileNotFoundError) as error:
             failed.append(f"{path.stem}: {error}")
+        except Exception as error:  # noqa: BLE001 - a 404 is one bad game; a refusal stops the run
+            if not skippable(error):
+                raise
+            failed.append(f"{path.stem}: {error}")
+    if fetch_missing:
+        log(f"fetched {fetcher.requests_made} pages that weren't cached")
     log(f"parsed {len(list((DATA / 'games').glob('*.json')))} saved games again")
     return failed
 
@@ -274,6 +282,8 @@ def main():
     parser.add_argument("--no-fetch", action="store_true", help="build from data/ only")
     parser.add_argument("--max-games", type=int, default=400, help="new games to fetch in one run")
     parser.add_argument("--reparse", action="store_true", help="parse every saved game again")
+    parser.add_argument("--fetch-missing", action="store_true",
+                        help="with --reparse: fetch the pages that aren't cached (politely) instead of skipping them")
     parser.add_argument("--cache", help="folder that keeps fetched pages between runs")
     args = parser.parse_args()
     if args.reparse and not args.cache:
@@ -281,7 +291,7 @@ def main():
     fetcher = fetch.Fetcher(cache_dir=args.cache)
     failed = []
     if args.reparse:
-        failed += reparse(args.cache)
+        failed += reparse(args.cache, fetch_missing=args.fetch_missing)
         failed += reparse_euroleague(args.cache)
     if not args.no_fetch:
         failed += fetch_both(fetcher, args.max_games)

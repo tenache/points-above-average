@@ -226,3 +226,40 @@ def test_traded_players_keep_the_combined_row_and_the_latest_team():
     totals = parse.season_totals(html)
     assert totals[A] == {"name": "Ann A", "team": "NYK", "g": 10, "fga": 100, "fta": 20, "pts": 120}
     assert totals[B]["team"] == "MIA"
+
+
+def shots(plays, game_id="202611220HHH"):
+    return parse.game(pbp_page(plays), game_id)["shots"]
+
+
+def test_each_field_goal_attempt_is_kept_with_distance_kind_and_passer():
+    assert shots([
+        (1, "11:00.0", "away", f"{player(A)} makes 3-pt jump shot from 25 ft (assist by {player(B)})"),
+        (1, "10:00.0", "away", f"{player(A)} makes 2-pt jump shot from 17 ft"),
+        (1, "9:00.0", "away", f"{player(A)} misses 2-pt layup from 3 ft"),
+    ]) == [f"{A}|3|25|jump shot|{B}", f"{A}|2|17|jump shot|", f"{A}|0|3|layup|"]
+
+
+def test_at_rim_is_distance_zero():
+    assert shots([(1, "11:00.0", "home", f"{player(H)} makes 2-pt dunk at rim")]) == [f"{H}|2|0|dunk|"]
+
+
+def test_a_blocker_is_not_a_passer():
+    assert shots([
+        (1, "11:00.0", "away", f"{player(A)} misses 2-pt layup at rim (block by {player(H)})"),
+        (1, "10:00.0", "away", f"{player(A)} misses 3-pt jump shot from 24 ft (block by {player(H)})"),
+    ]) == [f"{A}|0|0|layup|", f"{A}|0|24|jump shot|"]
+
+
+def test_an_assisted_and_one_keeps_the_field_goal_s_points_and_the_passer():
+    plays = [
+        (2, "3:10.0", "away", f"{player(A)} makes 2-pt layup from 2 ft (assist by {player(B)})"),
+        (2, "3:10.0", "home", f"Shooting foul by {player(H)} (drawn by {player(A)})"),
+        (2, "3:10.0", "away", f"{player(A)} makes free throw 1 of 1"),
+    ]
+    assert shots(plays) == [f"{A}|2|2|layup|{B}"]
+    assert counts(plays)[A]["pts"] == 3
+
+
+def test_free_throws_are_not_shots():
+    assert shots([(1, "5:00.0", "home", f"{player(H)} makes free throw 1 of 2")]) == []

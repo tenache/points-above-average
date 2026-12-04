@@ -36,10 +36,12 @@ Basketball-Reference often leaves players out of a EuroLeague box score. The lin
 
 Play-by-play from [Basketball-Reference](https://www.basketball-reference.com/), fetched politely (one request every few seconds, as its `robots.txt` asks) and only once per game. Each game's counts are saved in `data/` (EuroLeague games in `data/euroleague/games/`, from its box scores, fetched after the NBA's).
 
+Each NBA game also keeps every field-goal attempt in `shots`, one string per shot, `shooter|points|distance|kind|passer`: points is 0 for a miss, distance is in feet (0 "at rim"), kind is the page's words (`jump shot`, `layup`, `dunk`, `hook shot`), and passer is the player in "(assist by …)", empty otherwise. Play-by-play only names a passer on makes. A stat that needs another split of the shots can read them from `data/` without fetching anything again.
+
 NBA.com's tracking tables (potential assists, catch-and-shoot and pull-up shooting) can't be fetched automatically, so a person copies them about once a month: [docs/nba-tracking-tables.md](docs/nba-tracking-tables.md).
 
 ## Running it
 
-- `python -m paa.update` fetches the games played since the last run and builds `site/data.json` and `site/euroleague.json`; `--no-fetch` only builds; `--reparse --cache cache` parses every saved game again after a parser fix.
+- `python -m paa.update` fetches the games played since the last run and builds `site/data.json` and `site/euroleague.json`; `--no-fetch` only builds; `--reparse --cache cache` parses every saved game again after a parser fix, from cached pages only; add `--fetch-missing` to fetch (politely) the pages the cache doesn't have.
 - The GitHub Action (`.github/workflows/update.yml`) runs every morning at 09:47 UTC (a quiet minute: GitHub often delays or drops timed runs at :00 and :30), commits new games in `data/`, and publishes `site/` on GitHub Pages once the repository variable `PAGES_ENABLED` is `true` (Pages needs a public repository on a free plan).
 - Each season: set `SEASON_END_YEAR` and `SEASON_LABEL` in `paa/update.py`. GitHub turns off scheduled workflows after 60 days without commits, so after the summer the schedule has to be turned on again in the Actions tab.

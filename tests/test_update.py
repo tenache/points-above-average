@@ -90,3 +90,20 @@ def test_build_writes_the_page_data(data):
     page = update.build(log=lambda *_: None)
     assert page["league_ppa"] == 1 and page["last_night"] == "2026-11-01"
     assert [r["name"] for r in page["players"]] == ["Ann A", "hhhh01"]
+
+
+def test_reparse_can_fetch_the_pages_it_doesnt_have(data, tmp_path, monkeypatch):
+    (data / "games").mkdir(parents=True)
+    for gid in (GOOD, BAD):
+        (data / "games" / f"{gid}.json").write_text("{}", encoding="utf-8")
+    page = pbp_page([(1, "11:00.0", "away", f"{player('aaaa01')} makes 2-pt jump shot from 8 ft")])
+    online = FakeFetcher({fetch.pbp_path(GOOD): page, fetch.pbp_path(BAD): 404})
+    monkeypatch.setattr(fetch, "Fetcher", lambda cache_dir, offline: online if not offline else pytest.fail("offline"))
+    failed = update.reparse(tmp_path / "cache", fetch_missing=True)
+    assert len(failed) == 1 and failed[0].startswith(BAD)
+    saved = json.loads((data / "games" / f"{GOOD}.json").read_text(encoding="utf-8"))
+    assert saved["shots"] == ["aaaa01|2|8|jump shot|"]
+    refusing = FakeFetcher({fetch.pbp_path(BAD): 403, fetch.pbp_path(GOOD): page})
+    monkeypatch.setattr(fetch, "Fetcher", lambda cache_dir, offline: refusing)
+    with pytest.raises(requests.HTTPError):
+        update.reparse(tmp_path / "cache", fetch_missing=True)
