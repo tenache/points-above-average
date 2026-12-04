@@ -152,3 +152,24 @@ def test_build_warns_about_games_without_shots(data):
     lines = []
     update.build(log=lines.append)
     assert any("1 games have no shot list" in line for line in lines)
+
+
+def test_a_past_season_is_fetched_once_kept_apart_and_checked(data, monkeypatch):
+    old, play_in = "202604120HHH", "202604150HHH"
+    months = {fetch.schedule_path(2026, m): '<table id="schedule"><tbody></tbody></table>' for m in update.MONTHS[:7]}
+    months[fetch.schedule_path(2026, "april")] = (
+        '<table id="schedule"><tbody>'
+        f'<tr><td><a href="/boxscores/{old}.html">Box Score</a></td><td data-stat="game_remarks"></td></tr>'
+        f'<tr><td><a href="/boxscores/{play_in}.html">Box Score</a></td><td data-stat="game_remarks">Play-In Game</td></tr>'
+        '</tbody></table>')
+    page = pbp_page([(1, "11:00.0", "away", f"{player('aaaa01')} makes 2-pt jump shot from 8 ft")])
+    fetcher = FakeFetcher({**months, fetch.pbp_path(old): page})
+    failed = update.fetch_past_season(fetcher, 2026)
+    assert (data / "games" / f"{old}.json").exists() and not (data / "games" / f"{play_in}.json").exists()
+    assert len(failed) == 1 and "not at 82" in failed[0]  # one game is not a season
+    assert update.load_games() == []  # this season's pages never see it
+    before = fetcher.requests_made
+    update.fetch_past_season(fetcher, 2026)
+    assert fetcher.requests_made - before == 7  # the schedule again, no game page twice
+    with pytest.raises(SystemExit):
+        update.fetch_past_season(fetcher, update.SEASON_END_YEAR)

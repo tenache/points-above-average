@@ -270,3 +270,19 @@ def test_an_assisted_and_one_keeps_the_field_goal_s_points_and_the_passer():
 
 def test_free_throws_are_not_shots():
     assert shots([(1, "5:00.0", "home", f"{player(H)} makes free throw 1 of 2")]) == []
+
+
+def test_regular_season_stops_at_the_play_in_and_leaves_out_the_cup_final():
+    games = [("a", ""), ("qf", "NBA Cup"), ("final", "NBA Cup"), ("b", ""), ("c", ""),
+             ("p1", "Play-In Game"), ("d", ""), ("p2", "Play-In Game"), ("e", "")]
+    assert parse.regular_season(games) == ["a", "qf", "b", "c"]
+    assert parse.regular_season([("a", ""), ("b", "")]) == ["a", "b"]
+
+
+def test_schedule_notes_reads_the_notes_column():
+    page = ('<table id="schedule"><tbody>'
+            '<tr><td><a href="/boxscores/202604140ORL.html">Box Score</a></td><td data-stat="game_remarks">Play-In Game</td></tr>'
+            '<tr><td><a href="/boxscores/202604120ATL.html">Box Score</a></td><td data-stat="game_remarks"></td></tr>'
+            '<tr><td>not played yet</td><td data-stat="game_remarks"></td></tr>'
+            '</tbody></table>')
+    assert parse.schedule_notes(page) == [("202604140ORL", "Play-In Game"), ("202604120ATL", "")]

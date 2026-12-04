@@ -28,6 +28,30 @@ def game_ids(schedule_html):
     return ids
 
 
+def schedule_notes(schedule_html):
+    """(game id, notes) for each played game on a month's schedule page, in page order.
+    Notes say "Play-In Game" or "NBA Cup" for those games, and are empty otherwise."""
+    soup = BeautifulSoup(schedule_html, "html.parser")
+    out = []
+    for row in soup.select("table#schedule tbody tr"):
+        link = next((a for a in row.find_all("a", href=True) if GAME_HREF.match(a["href"])), None)
+        if link is None:
+            continue
+        notes = row.find(attrs={"data-stat": "game_remarks"})
+        out.append((GAME_HREF.match(link["href"]).group(1), notes.get_text(strip=True) if notes else ""))
+    return out
+
+
+def regular_season(games):
+    """The regular-season ids among a whole season's (id, notes), in date order: everything before
+    the first play-in game, without the NBA Cup final (the season's last Cup game, which doesn't count
+    in regular-season stats; the Cup's earlier knockout games do)."""
+    first_play_in = next((i for i, (_, notes) in enumerate(games) if "Play-In" in notes), len(games))
+    season = games[:first_play_in]
+    cup = [gid for gid, notes in season if "NBA Cup" in notes]
+    return [gid for gid, _ in season if not cup or gid != cup[-1]]
+
+
 def _player_id(link):
     match = PLAYER_HREF.match(link.get("href", ""))
     return match.group(1) if match else None

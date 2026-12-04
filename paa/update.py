@@ -109,6 +109,42 @@ def fetch_new(fetcher, max_games, log=print):
     return failed
 
 
+def fetch_past_season(fetcher, end_year, log=print):
+    """Fetch a finished season's regular-season games, once (the cache keeps every page), for the
+    averages that top up with last season (issue #21). Saved in data/games/ next to this season's;
+    load_games only reads this season's."""
+    if end_year >= SEASON_END_YEAR:
+        raise SystemExit(f"--past-season {end_year}: only a season before {SEASON_END_YEAR} is finished")
+    games = []
+    for month in MONTHS[:7]:  # October to April; play-in and playoffs start in April
+        games += parse.schedule_notes(fetcher.get(fetch.schedule_path(end_year, month)))
+    ids = parse.regular_season(games)
+    log(f"{end_year - 1}-{str(end_year)[2:]}: {len(ids)} regular-season games")
+    games_dir = DATA / "games"
+    games_dir.mkdir(parents=True, exist_ok=True)
+    failed = []
+    for gid in ids:
+        if (games_dir / f"{gid}.json").exists():
+            continue
+        try:
+            save_game(fetcher, gid)
+        except Exception as error:  # noqa: BLE001 - one bad page mustn't block the rest
+            if not skippable(error):
+                raise
+            failed.append(f"{gid}: {error}")
+    played = {}
+    for gid in ids:
+        path = games_dir / f"{gid}.json"
+        if path.exists():
+            game = json.loads(path.read_text(encoding="utf-8"))
+            for team in (game["away"], game["home"]):
+                played[team] = played.get(team, 0) + 1
+    off = {team: n for team, n in played.items() if n != 82}
+    if off or len(played) != 30:
+        failed.append(f"{end_year}: {len(played)} teams saved, not at 82 games: {off}")
+    return failed
+
+
 def reparse(cache_dir, log=print, fetcher=None):
     """Parse every saved game again (after a parser fix), from cached pages. Never online, unless given
     an online `fetcher` (the run's own, so its delay holds across everything it fetches): then a page
@@ -291,6 +327,8 @@ def main():
     parser.add_argument("--reparse", action="store_true", help="parse every saved game again")
     parser.add_argument("--fetch-missing", action="store_true",
                         help="with --reparse: fetch the pages that aren't cached (politely) instead of skipping them")
+    parser.add_argument("--past-season", type=int, metavar="END_YEAR",
+                        help="fetch a finished season's regular-season games once (2026 for 2025-26)")
     parser.add_argument("--cache", help="folder that keeps fetched pages between runs")
     args = parser.parse_args()
     if args.reparse and not args.cache:
@@ -299,6 +337,8 @@ def main():
         parser.error("--fetch-missing only works with --reparse")
     fetcher = fetch.Fetcher(cache_dir=args.cache)
     failed = []
+    if args.past_season:
+        failed += fetch_past_season(fetcher, args.past_season)
     if args.reparse:
         failed += reparse(args.cache, fetcher=fetcher if args.fetch_missing else None)
         failed += reparse_euroleague(args.cache)
