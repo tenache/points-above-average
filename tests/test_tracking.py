@@ -260,3 +260,41 @@ def test_main_saves_nothing_when_a_table_is_missing(tmp_path, monkeypatch, capsy
     assert run_main(tmp_path, monkeypatch) == 1
     assert PULL in capsys.readouterr().err
     assert not (tmp_path / "out").exists()
+
+
+def test_a_traded_player_may_have_played_more_games_than_any_team():
+    passing, catch, pull = tables()
+    catch["Player 0"]["gp"] = 24
+    tracking.check_tables(passing, catch, pull)
+    catch["Player 0"]["gp"] = 25
+    with pytest.raises(tracking.PasteError, match="same season"):
+        tracking.check_tables(passing, catch, pull)
+
+
+def test_a_finished_season_with_one_team_short_is_refused():
+    passing, catch, _ = tables(gp=82)
+    with pytest.raises(tracking.PasteError, match="81–82"):
+        tracking.check_season("2025-26", "2026-27", {**passing, "fewest_games": 81}, catch)
+
+
+def test_no_saved_games_points_to_the_daily_update_not_the_copy():
+    passing, catch, _ = tables(gp=7)
+    with pytest.raises(tracking.PasteError, match="daily update"):
+        tracking.check_season("2026-27", "2026-27", passing, catch, [])
+
+
+def test_a_header_like_menu_line_with_tabs_is_skipped():
+    text = "Team\tPlayers\tStandings\n" + passing_text()
+    assert tracking.team_passing(text)["teams"] == 30
+
+
+def test_main_compares_with_the_copy_already_saved(tmp_path, monkeypatch, capsys):
+    write_season(tmp_path / "raw" / "2026-27", passing_text(),
+                 players_text([player_row(f"Player {i}", 2, 5, 2, 4) for i in range(250)]),
+                 players_text(filler(250, pull=True), pull=True))
+    out = tmp_path / "out"
+    out.mkdir()
+    (out / "2026-27.json").write_text(json.dumps(
+        {"copied": "2026-11-01", "passing": {"team_games": 600}, "catch_shoot": {"players": 300}}), encoding="utf-8")
+    assert run_main(tmp_path, monkeypatch) == 1
+    assert "fewer players (250)" in capsys.readouterr().err

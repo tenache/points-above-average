@@ -164,7 +164,7 @@ def check_tables(passing, catch, pull):
     if set(catch) != set(pull):
         only = len(set(catch) ^ set(pull))
         raise PasteError(f"catch & shoot and pull-up list different players ({only} in only one of them). "
-                         "Copy both again, from the same season.")
+                         "Copy both again, from the same season (a game may have finished between the two copies).")
     c, u = totals(catch), totals(pull)
     share = {name: t["three"]["fga"] / max(1, t["two"]["fga"] + t["three"]["fga"]) for name, t in (("c", c), ("u", u))}
     if share["c"] <= share["u"]:
@@ -183,7 +183,8 @@ def check_season(season, current, passing, catch, games=(), previous=None):
     if season < current:
         if passing["fewest_games"] != SEASON_GAMES or passing["most_games"] != SEASON_GAMES:
             raise PasteError(f"{season} is finished, so every team should have {SEASON_GAMES} games; these have "
-                             f"{passing['fewest_games']}–{passing['most_games']}. Is it the right season?")
+                             f"{passing['fewest_games']}–{passing['most_games']}. Is it the right season? (For a season "
+                             "shorter than 82 games, a lockout say, change SEASON_GAMES in paa/tracking.py.)")
     else:
         played = {}
         names = set()
@@ -192,6 +193,9 @@ def check_season(season, current, passing, catch, games=(), previous=None):
                 played[team] = played.get(team, 0) + 1
             names |= set(g["players"])
         saved_most = max(played.values(), default=0)
+        if saved_most == 0:
+            raise PasteError(f"no {season} games are saved in data/games yet. Run git pull; if they're still missing, "
+                             "check the daily update is on for this season (README, Running it).")
         if passing["most_games"] > saved_most + GAMES_AHEAD:
             raise PasteError(f"a team has {passing['most_games']} games in the table but at most {saved_most} "
                              f"in data/games: is it {season}?")

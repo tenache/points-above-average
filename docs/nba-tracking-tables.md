@@ -100,7 +100,7 @@ Do this for each row of the table above, one at a time.
 
 4. **Player pages only: show every player.** Below the table there's a page selector (*Page 1 of 10*, say). Open it and pick **All**, the last option. Scroll to the bottom: the last names should start with Z. If the table stops at 50 rows (names starting with A or B), the page selector is still on page 1, and the parser will refuse the file.
 
-5. **Copy the whole page.** Click on an empty part of the page (not on a link or a button), then press **Ctrl+A** and **Ctrl+C** (on a Mac, **Cmd+A** and **Cmd+C**). It copies menus and other text too; that's fine, the parser finds the table.
+5. **Copy the table, from its header to its last row.** Click just before the first column's name (*Team* or *PLAYER*), scroll to the bottom of the table, hold **Shift** and click just after the last number of the last row (or drag down instead of Shift+click), then press **Ctrl+C** (on a Mac, **Cmd+C**).
 
 6. **Paste and save.** In the text file, press **Ctrl+V**, then **Ctrl+S** (on a Mac, **Cmd+V** and **Cmd+S**). Close the file. If your editor asks for an encoding, pick UTF-8.
 
@@ -150,6 +150,6 @@ Once the assist credit is live ([#20](https://github.com/tenache/points-above-av
 
 In October, when a new season starts:
 
-1. Set the new season in the app first (`SEASON_END_YEAR` and `SEASON_LABEL` in `paa/update.py`, see the README); the parser refuses a season after the one the app follows.
+1. Set the new season in the app first: `SEASON_END_YEAR` and `SEASON_LABEL` in `paa/update.py`, committed and pushed, and the daily update's schedule turned back on in GitHub's Actions tab (see the README, *Running it*). The parser refuses a season after the one the app follows, and the new season's first copy needs its games saved by the daily update.
 2. On this page, replace every `2026-27` with the new season (for example `2027-28`) and every `2025-26` with the season that just ended. That covers the links, the folder names and the commands. Commit the change.
-3. If the season that just ended wasn't copied after its regular season ended, copy its three tables once more now, with its own season in the links and the folder. The parser checks that every team has played 82 games.
+3. If the season that just ended wasn't copied after its regular season ended, copy its three tables once more now, with its own season in the links and the folder. The parser checks that every team has played 82 games (for a shorter season, change `SEASON_GAMES` in `paa/tracking.py`).
