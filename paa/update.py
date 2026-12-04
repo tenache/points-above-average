@@ -19,7 +19,7 @@ from . import euroleague, fetch, parse, stats
 from .tracking import SEASON_GAMES
 
 SEASON_END_YEAR = 2027
-SEASON_LABEL = "2026-27"
+SEASON_LABEL = f"{SEASON_END_YEAR - 1}-{str(SEASON_END_YEAR)[2:]}"  # "2026-27"
 MONTHS = ["october", "november", "december", "january", "february", "march", "april", "may", "june"]
 MONTH_NUMBERS = [10, 11, 12, 1, 2, 3, 4, 5, 6]
 TEAMS = 30
@@ -91,12 +91,15 @@ def assist_split(games, log=print):
     tracking = [json.loads(path.read_text(encoding="utf-8"))
                 for path in (DATA / "tracking" / f"{label}.json" for label in seasons) if path.exists()]
     for copy in tracking:
-        played = seasons[copy["season"]]
+        played = seasons.get(copy["season"])
+        if not played:
+            continue
         through = stats.game_date(max(g["id"] for g in played))
         if copy["season"] == season_label(last) and copy["copied"] < through:
             log(f"the {copy['season']} tracking copy is from {copy['copied']}, before its last game ({through}): "
                 "copy it again (docs/nba-tracking-tables.md)")
-        if copy["season"] == season_label(SEASON_END_YEAR) and date.fromisoformat(through) - date.fromisoformat(
+        final = copy.get("passing", {}).get("fewest_games") == SEASON_GAMES  # copied after the regular season
+        if copy["season"] == season_label(SEASON_END_YEAR) and not final and date.fromisoformat(through) - date.fromisoformat(
                 copy["copied"]) > timedelta(days=STALE_TRACKING_DAYS):
             log(f"the {copy['season']} tracking copy is from {copy['copied']}, more than {STALE_TRACKING_DAYS} days "
                 f"before the latest game ({through}): time for this month's copy (docs/nba-tracking-tables.md)")

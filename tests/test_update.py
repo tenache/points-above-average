@@ -287,3 +287,8 @@ def test_old_tracking_copies_are_flagged(data, monkeypatch):
     assert flagged("2026-11-01", "2026-04-12") == []
     assert flagged("2026-09-17", "2026-04-12") == []  # 45 days
     assert flagged("2026-09-16", "2026-03-01") == ["the 2026-27", "the 2025-26"]  # 46 days; copied mid-season
+    (data / "tracking" / "2026-27.json").write_text(json.dumps(
+        {"season": "2026-27", "copied": "2026-04-20", "passing": {"fewest_games": 82}}))
+    lines = []
+    update.assist_split([dict(game, id="202606150HHH")], lines.append)  # the Finals, two months on
+    assert not any(line.startswith("the 2026-27") for line in lines)  # the final copy: nothing more to copy
