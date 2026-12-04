@@ -237,18 +237,25 @@ def test_each_field_goal_attempt_is_kept_with_distance_kind_and_passer():
         (1, "11:00.0", "away", f"{player(A)} makes 3-pt jump shot from 25 ft (assist by {player(B)})"),
         (1, "10:00.0", "away", f"{player(A)} makes 2-pt jump shot from 17 ft"),
         (1, "9:00.0", "away", f"{player(A)} misses 2-pt layup from 3 ft"),
-    ]) == [f"{A}|3|25|jump shot|{B}", f"{A}|2|17|jump shot|", f"{A}|0|3|layup|"]
+    ]) == [f"{A}|3|1|25|jump shot|{B}", f"{A}|2|1|17|jump shot|", f"{A}|2|0|3|layup|"]
+
+
+def test_a_missed_two_and_a_missed_three_from_the_same_distance_stay_apart():
+    assert shots([
+        (1, "11:00.0", "away", f"{player(A)} misses 2-pt jump shot from 23 ft"),
+        (1, "10:00.0", "away", f"{player(A)} misses 3-pt jump shot from 23 ft"),
+    ]) == [f"{A}|2|0|23|jump shot|", f"{A}|3|0|23|jump shot|"]
 
 
 def test_at_rim_is_distance_zero():
-    assert shots([(1, "11:00.0", "home", f"{player(H)} makes 2-pt dunk at rim")]) == [f"{H}|2|0|dunk|"]
+    assert shots([(1, "11:00.0", "home", f"{player(H)} makes 2-pt dunk at rim")]) == [f"{H}|2|1|0|dunk|"]
 
 
 def test_a_blocker_is_not_a_passer():
     assert shots([
         (1, "11:00.0", "away", f"{player(A)} misses 2-pt layup at rim (block by {player(H)})"),
         (1, "10:00.0", "away", f"{player(A)} misses 3-pt jump shot from 24 ft (block by {player(H)})"),
-    ]) == [f"{A}|0|0|layup|", f"{A}|0|24|jump shot|"]
+    ]) == [f"{A}|2|0|0|layup|", f"{A}|3|0|24|jump shot|"]
 
 
 def test_an_assisted_and_one_keeps_the_field_goal_s_points_and_the_passer():
@@ -257,7 +264,7 @@ def test_an_assisted_and_one_keeps_the_field_goal_s_points_and_the_passer():
         (2, "3:10.0", "home", f"Shooting foul by {player(H)} (drawn by {player(A)})"),
         (2, "3:10.0", "away", f"{player(A)} makes free throw 1 of 1"),
     ]
-    assert shots(plays) == [f"{A}|2|2|layup|{B}"]
+    assert shots(plays) == [f"{A}|2|1|2|layup|{B}"]
     assert counts(plays)[A]["pts"] == 3
 
 

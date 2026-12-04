@@ -98,12 +98,14 @@ def test_reparse_can_fetch_the_pages_it_doesnt_have(data, tmp_path, monkeypatch)
         (data / "games" / f"{gid}.json").write_text("{}", encoding="utf-8")
     page = pbp_page([(1, "11:00.0", "away", f"{player('aaaa01')} makes 2-pt jump shot from 8 ft")])
     online = FakeFetcher({fetch.pbp_path(GOOD): page, fetch.pbp_path(BAD): 404})
-    monkeypatch.setattr(fetch, "Fetcher", lambda cache_dir, offline: online if not offline else pytest.fail("offline"))
-    failed = update.reparse(tmp_path / "cache", fetch_missing=True)
+    monkeypatch.setattr(requests.Session, "get", lambda *a, **k: pytest.fail("went online on its own"))
+    failed = update.reparse(tmp_path / "cache", fetcher=online)
     assert len(failed) == 1 and failed[0].startswith(BAD)
     saved = json.loads((data / "games" / f"{GOOD}.json").read_text(encoding="utf-8"))
-    assert saved["shots"] == ["aaaa01|2|8|jump shot|"]
+    assert saved["shots"] == ["aaaa01|2|1|8|jump shot|"]
+    (data / "games" / f"{GOOD}.json").write_text("{}", encoding="utf-8")
     refusing = FakeFetcher({fetch.pbp_path(BAD): 403, fetch.pbp_path(GOOD): page})
-    monkeypatch.setattr(fetch, "Fetcher", lambda cache_dir, offline: refusing)
     with pytest.raises(requests.HTTPError):
-        update.reparse(tmp_path / "cache", fetch_missing=True)
+        update.reparse(tmp_path / "cache", fetcher=refusing)
+    # A refusal leaves saved games as they were.
+    assert (data / "games" / f"{BAD}.json").read_text(encoding="utf-8") == "{}"

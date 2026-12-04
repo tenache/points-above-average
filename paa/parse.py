@@ -134,7 +134,7 @@ def game(pbp_html, game_id):
             stats = players[pid]
             made = (shot or throw).group(1) == "makes"
             if shot:
-                shots.append(_shot(pid, int(shot.group(2)) if made else 0, " ".join(rest.split()), cell))
+                shots.append(_shot(pid, shot.group(2), made, " ".join(rest.split()), cell))
                 stats["fga"] += 1
                 stats["att"] += 1
                 if made:
@@ -181,10 +181,11 @@ def game(pbp_html, game_id):
     return {"id": game_id, "away": away, "home": home, "players": players, "shots": shots, "unparsed": unparsed}
 
 
-def _shot(shooter, points, text, cell):
-    """One field-goal attempt as "shooter|points|distance|kind|passer".
+def _shot(shooter, value, made, text, cell):
+    """One field-goal attempt as "shooter|value|made|distance|kind|passer".
 
-    points is 0 for a miss; distance is in feet, 0 "at rim", empty when the page doesn't say; kind is
+    value is 2 or 3 whether it went in or not (distance alone can't tell a long two from a three);
+    made is 1 or 0; distance is in feet, 0 "at rim", empty when the page doesn't say; kind is
     the page's words ("jump shot", "layup"...); passer is empty unless the page says "(assist by ...)",
     which it only does on makes. A block names the blocker, never a passer."""
     detail = SHOT_DETAIL.match(text)
@@ -195,7 +196,7 @@ def _shot(shooter, points, text, cell):
         before = link.previous_sibling
         if isinstance(before, str) and before.rstrip().endswith("assist by"):
             passer = _player_id(link)
-    return "|".join((shooter, str(points), distance, kind, passer))
+    return "|".join((shooter, value, str(int(made)), distance, kind, passer))
 
 
 def season_totals(totals_html):
