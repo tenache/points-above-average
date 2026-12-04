@@ -1,9 +1,10 @@
 import json
+import sys
 
 import pytest
 import requests
 
-from paa import fetch, update
+from paa import fetch, parse, update
 from tests.pages import pbp_page, player, totals_page
 
 GOOD, BAD = "202611010HHH", "202611020HHH"
@@ -107,5 +108,47 @@ def test_reparse_can_fetch_the_pages_it_doesnt_have(data, tmp_path, monkeypatch)
     refusing = FakeFetcher({fetch.pbp_path(BAD): 403, fetch.pbp_path(GOOD): page})
     with pytest.raises(requests.HTTPError):
         update.reparse(tmp_path / "cache", fetcher=refusing)
-    # A refusal leaves saved games as they were.
+    # Games before the refusal are kept; a refusal leaves the rest as they were.
+    assert "shots" in json.loads((data / "games" / f"{GOOD}.json").read_text(encoding="utf-8"))
     assert (data / "games" / f"{BAD}.json").read_text(encoding="utf-8") == "{}"
+
+
+def test_reparse_counts_only_its_own_fetches(data, tmp_path):
+    (data / "games").mkdir(parents=True)
+    (data / "games" / f"{GOOD}.json").write_text("{}", encoding="utf-8")
+    page = pbp_page([(1, "11:00.0", "away", f"{player('aaaa01')} makes 2-pt jump shot from 8 ft")])
+    online = FakeFetcher({fetch.pbp_path(GOOD): page})
+    online.requests_made = 5  # the run fetched other pages before
+    lines = []
+    update.reparse(tmp_path / "cache", log=lines.append, fetcher=online)
+    assert "fetched 1 pages that weren't cached" in lines
+
+
+def saved_game(data):
+    (data / "games").mkdir(parents=True)
+    game = parse.game(pbp_page([(1, "11:00.0", "away", f"{player('aaaa01')} makes 2-pt jump shot from 8 ft")]), GOOD)
+    (data / "games" / f"{GOOD}.json").write_text(json.dumps(game), encoding="utf-8")
+    return game
+
+
+def test_plain_reparse_from_the_command_line_never_goes_online(data, tmp_path, monkeypatch):
+    saved_game(data)
+    monkeypatch.setattr(requests.Session, "get", lambda *a, **k: pytest.fail("went online"))
+    monkeypatch.setattr(sys, "argv", ["update", "--no-fetch", "--reparse", "--cache", str(tmp_path / "empty")])
+    with pytest.raises(SystemExit, match=GOOD):
+        update.main()
+
+
+def test_fetch_missing_needs_reparse(monkeypatch):
+    monkeypatch.setattr(sys, "argv", ["update", "--no-fetch", "--fetch-missing", "--cache", "cache"])
+    with pytest.raises(SystemExit):
+        update.main()
+
+
+def test_build_warns_about_games_without_shots(data):
+    game = saved_game(data)
+    del game["shots"]
+    (data / "games" / f"{GOOD}.json").write_text(json.dumps(game), encoding="utf-8")
+    lines = []
+    update.build(log=lines.append)
+    assert any("1 games have no shot list" in line for line in lines)
