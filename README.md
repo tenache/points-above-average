@@ -36,6 +36,8 @@ Basketball-Reference often leaves players out of a EuroLeague box score. The lin
 
 Play-by-play from [Basketball-Reference](https://www.basketball-reference.com/), fetched politely (one request every few seconds, as its `robots.txt` asks) and only once per game. Each game's counts are saved in `data/` (EuroLeague games in `data/euroleague/games/`, from its box scores, fetched after the NBA's).
 
+NBA.com's tracking tables (potential assists, catch-and-shoot and pull-up shooting) can't be fetched automatically, so a person copies them about once a month: [docs/nba-tracking-tables.md](docs/nba-tracking-tables.md).
+
 ## Running it
 
 - `python -m paa.update` fetches the games played since the last run and builds `site/data.json` and `site/euroleague.json`; `--no-fetch` only builds; `--reparse --cache cache` parses every saved game again after a parser fix.
