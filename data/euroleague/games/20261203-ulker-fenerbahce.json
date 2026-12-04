@@ -1,0 +1,196 @@
+{
+ "away": "red-star",
+ "home": "ulker-fenerbahce",
+ "id": "20261203-ulker-fenerbahce",
+ "missing": {},
+ "players": {
+  "chima-moneke-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Chima Moneke",
+   "pts": 13,
+   "team": "red-star"
+  },
+  "christian-koloko-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Christian Koloko",
+   "pts": 7,
+   "team": "red-star"
+  },
+  "david-kramer-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "David Krämer",
+   "pts": 5,
+   "team": "red-star"
+  },
+  "dejan-davidovac-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Dejan Davidovac",
+   "pts": 0,
+   "team": "red-star"
+  },
+  "dwight-powell-1": {
+   "att": 4.640000000000001,
+   "fga": 2,
+   "fta": 6,
+   "name": "Dwight Powell",
+   "pts": 6,
+   "team": "ulker-fenerbahce"
+  },
+  "ebuka-izundu-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Ebuka Izundu",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "ignas-sargiunas-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Ignas Sargiunas",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "jared-butler-1": {
+   "att": 14.64,
+   "fga": 12,
+   "fta": 6,
+   "name": "Jared Butler",
+   "pts": 21,
+   "team": "red-star"
+  },
+  "johnny-juzang-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Johnny Juzang",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "jordan-nwora-1": {
+   "att": 14.76,
+   "fga": 13,
+   "fta": 4,
+   "name": "Jordan Nwora",
+   "pts": 12,
+   "team": "red-star"
+  },
+  "marcus-bingham-jr-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Marcus Bingham Jr.",
+   "pts": 5,
+   "team": "ulker-fenerbahce"
+  },
+  "nick-weiler-babb-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "ognjen-dobric-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Ognjen Dobrić",
+   "pts": 2,
+   "team": "red-star"
+  },
+  "onuralp-bitim-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Onuralp Bitim",
+   "pts": 0,
+   "team": "ulker-fenerbahce"
+  },
+  "patrick-baldwin-jr-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Patrick Baldwin Jr.",
+   "pts": 5,
+   "team": "red-star"
+  },
+  "semi-ojeleye-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Semi Ojeleye",
+   "pts": 6,
+   "team": "red-star"
+  },
+  "sertac-sanli-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Sertac Sanli",
+   "pts": 2,
+   "team": "ulker-fenerbahce"
+  },
+  "shane-larkin-1": {
+   "att": 12.64,
+   "fga": 10,
+   "fta": 6,
+   "name": "Shane Larkin",
+   "pts": 15,
+   "team": "ulker-fenerbahce"
+  },
+  "shavon-shields-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Shavon Shields",
+   "pts": 10,
+   "team": "ulker-fenerbahce"
+  },
+  "talen-horton-tucker-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Talen Horton-Tucker",
+   "pts": 14,
+   "team": "ulker-fenerbahce"
+  },
+  "tyson-carter-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Tyson Carter",
+   "pts": 10,
+   "team": "red-star"
+  },
+  "wade-baldwin-1": {
+   "att": 16.4,
+   "fga": 12,
+   "fta": 10,
+   "name": "Wade Baldwin",
+   "pts": 17,
+   "team": "ulker-fenerbahce"
+  },
+  "will-clyburn-1": {
+   "att": 14.52,
+   "fga": 11,
+   "fta": 8,
+   "name": "Will Clyburn",
+   "pts": 24,
+   "team": "ulker-fenerbahce"
+  }
+ },
+ "teams": {
+  "red-star": "Red Star",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

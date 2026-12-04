@@ -1,0 +1,180 @@
+{
+ "away": "maccabi-tel-aviv",
+ "home": "vitoria",
+ "id": "20261204-vitoria",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "A.J. Lawson",
+   "pts": 3,
+   "team": "vitoria"
+  },
+  "armando-bacot-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Armando Bacot",
+   "pts": 3,
+   "team": "maccabi-tel-aviv"
+  },
+  "bonzie-colson-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Bonzie Colson",
+   "pts": 5,
+   "team": "maccabi-tel-aviv"
+  },
+  "chris-duarte-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Chris Duarte",
+   "pts": 16,
+   "team": "vitoria"
+  },
+  "dj-stewart-jr-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "D.J. Stewart Jr.",
+   "pts": 9,
+   "team": "vitoria"
+  },
+  "gur-lavy-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Gur Lavy",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "jaylen-hoard-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Jaylen Hoard",
+   "pts": 6,
+   "team": "maccabi-tel-aviv"
+  },
+  "jimmy-clark-iii-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Jimmy Clark III",
+   "pts": 11,
+   "team": "maccabi-tel-aviv"
+  },
+  "kamar-baldwin-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Kamar Baldwin",
+   "pts": 9,
+   "team": "maccabi-tel-aviv"
+  },
+  "keaton-wallace-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Keaton Wallace",
+   "pts": 2,
+   "team": "maccabi-tel-aviv"
+  },
+  "kenan-kamenjas-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Kenan Kamenjas",
+   "pts": 3,
+   "team": "vitoria"
+  },
+  "kobi-simmons-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Kobi Simmons",
+   "pts": 10,
+   "team": "vitoria"
+  },
+  "marcio-santos-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Marcio Santos",
+   "pts": 10,
+   "team": "vitoria"
+  },
+  "matteo-spagnolo-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Matteo Spagnolo",
+   "pts": 7,
+   "team": "vitoria"
+  },
+  "oshea-brissett-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Oshea Brissett",
+   "pts": 0,
+   "team": "maccabi-tel-aviv"
+  },
+  "rolands-smits-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Rolands Šmits",
+   "pts": 2,
+   "team": "vitoria"
+  },
+  "roman-sorkin-1": {
+   "att": 12.44,
+   "fga": 12,
+   "fta": 1,
+   "name": "Roman Sorkin",
+   "pts": 16,
+   "team": "maccabi-tel-aviv"
+  },
+  "stefan-joksimovic-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Stefan Joksimovic",
+   "pts": 14,
+   "team": "vitoria"
+  },
+  "tj-leaf-1": {
+   "att": 11.44,
+   "fga": 11,
+   "fta": 1,
+   "name": "T.J. Leaf",
+   "pts": 9,
+   "team": "maccabi-tel-aviv"
+  },
+  "yam-madar-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Yam Madar",
+   "pts": 3,
+   "team": "maccabi-tel-aviv"
+  },
+  "zacharie-perrin-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Zacharie Perrin",
+   "pts": 15,
+   "team": "vitoria"
+  }
+ },
+ "teams": {
+  "maccabi-tel-aviv": "Maccabi",
+  "vitoria": "Baskonia"
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "away": "barcelona",
+ "home": "real-madrid",
+ "id": "20261203-real-madrid",
+ "missing": {
+  "barcelona": {
+   "fga": 6,
+   "fta": 0,
+   "pts": 4
+  }
+ },
+ "players": {
+  "agustin-ubal-1": {
+   "att": 1.44,
+   "fga": 1,
+   "fta": 1,
+   "name": "Agustin Ubal",
+   "pts": 3,
+   "team": "barcelona"
+  },
+  "andres-feliz-1": {
+   "att": 18.0,
+   "fga": 18,
+   "fta": 0,
+   "name": "Andrés Feliz",
+   "pts": 16,
+   "team": "real-madrid"
+  },
+  "chuma-okeke-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Chuma Okeke",
+   "pts": 6,
+   "team": "real-madrid"
+  },
+  "damian-jones-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Damian Jones",
+   "pts": 2,
+   "team": "real-madrid"
+  },
+  "dario-brizuela-1": {
+   "att": 15.0,
+   "fga": 15,
+   "fta": 0,
+   "name": "Darío Brizuela",
+   "pts": 13,
+   "team": "barcelona"
+  },
+  "facu-campazzo-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Facu Campazzo",
+   "pts": 5,
+   "team": "real-madrid"
+  },
+  "gabriele-procida-1": {
+   "att": 10.52,
+   "fga": 7,
+   "fta": 8,
+   "name": "Gabriele Procida",
+   "pts": 12,
+   "team": "real-madrid"
+  },
+  "jaime-pradilla-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Jaime Pradilla",
+   "pts": 11,
+   "team": "real-madrid"
+  },
+  "joel-parra-1": {
+   "att": 9.64,
+   "fga": 7,
+   "fta": 6,
+   "name": "Joel Parra",
+   "pts": 14,
+   "team": "barcelona"
+  },
+  "juan-nunez-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Juan Nunez",
+   "pts": 4,
+   "team": "barcelona"
+  },
+  "justin-minaya-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Justin Minaya",
+   "pts": 0,
+   "team": "barcelona"
+  },
+  "justin-robinson-3": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Justin Robinson",
+   "pts": 10,
+   "team": "barcelona"
+  },
+  "max-shulga-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Max Shulga",
+   "pts": 0,
+   "team": "real-madrid"
+  },
+  "nick-smith-jr-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Nick Smith Jr.",
+   "pts": 5,
+   "team": "real-madrid"
+  },
+  "olek-balcerowski-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Olek Balcerowski",
+   "pts": 10,
+   "team": "barcelona"
+  },
+  "olivier-nkamhoua-1": {
+   "att": 6.640000000000001,
+   "fga": 4,
+   "fta": 6,
+   "name": "Olivier Nkamhoua",
+   "pts": 9,
+   "team": "barcelona"
+  },
+  "sergio-llull-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Sergio Llull",
+   "pts": 8,
+   "team": "real-madrid"
+  },
+  "stanley-umude-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Stanley Umude",
+   "pts": 0,
+   "team": "barcelona"
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 17,
+   "team": "real-madrid"
+  },
+  "tyrese-martin-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 10,
+   "team": "barcelona"
+  },
+  "walter-tavares-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Edy Tavares",
+   "pts": 7,
+   "team": "real-madrid"
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "real-madrid": "Real Madrid"
+ }
+}

@@ -1,0 +1,194 @@
+{
+ "away": "valencia",
+ "home": "anadolu-efes",
+ "id": "20261203-anadolu-efes",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 10,
+   "fta": 4,
+   "pts": 10
+  }
+ },
+ "players": {
+  "alvaro-cardenas-torre-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "armoni-brooks-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Armoni Brooks",
+   "pts": 3,
+   "team": "valencia"
+  },
+  "bruno-fernando-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Bruno Fernando",
+   "pts": 8,
+   "team": "anadolu-efes"
+  },
+  "cameron-payne-1": {
+   "att": 14.88,
+   "fga": 14,
+   "fta": 2,
+   "name": "Cameron Payne",
+   "pts": 13,
+   "team": "anadolu-efes"
+  },
+  "collin-malcolm-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Collin Malcolm",
+   "pts": 16,
+   "team": "anadolu-efes"
+  },
+  "dylan-osetkowski-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Dylan Osetkowski",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "erkan-yilmaz-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Erkan Yilmaz",
+   "pts": 3,
+   "team": "anadolu-efes"
+  },
+  "george-papagiannis-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Georgios Papagiannis",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "gonzalo-corbolan-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Gonzalo Corbolan",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "jasiel-rivero-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Jasiel Rivero",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "jordan-loyd-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Jordan Loyd",
+   "pts": 8,
+   "team": "anadolu-efes"
+  },
+  "josep-puerto-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 10,
+   "team": "valencia"
+  },
+  "kai-jones-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 2,
+   "team": "anadolu-efes"
+  },
+  "kameron-taylor-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Kameron Taylor",
+   "pts": 13,
+   "team": "valencia"
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 5,
+   "team": "valencia"
+  },
+  "matthew-strazel-1": {
+   "att": 10.64,
+   "fga": 8,
+   "fta": 6,
+   "name": "Matthew Strazel",
+   "pts": 10,
+   "team": "anadolu-efes"
+  },
+  "mouhamadou-gueye-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Mouhamadou Gueye",
+   "pts": 1,
+   "team": "valencia"
+  },
+  "neal-sako-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Neal Sako",
+   "pts": 2,
+   "team": "valencia"
+  },
+  "nikola-mirotic-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Nikola Mirotic",
+   "pts": 11,
+   "team": "valencia"
+  },
+  "pj-dozier-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "PJ Dozier",
+   "pts": 0,
+   "team": "anadolu-efes"
+  },
+  "santiago-yusta-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Santiago Yusta",
+   "pts": 6,
+   "team": "anadolu-efes"
+  },
+  "tj-shorts-1": {
+   "att": 18.64,
+   "fga": 16,
+   "fta": 6,
+   "name": "TJ Shorts",
+   "pts": 20,
+   "team": "valencia"
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "valencia": "Valencia"
+ }
+}

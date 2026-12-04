@@ -1,0 +1,188 @@
+{
+ "away": "milano",
+ "home": "hapoel-tel-aviv",
+ "id": "20261203-hapoel-tel-aviv",
+ "missing": {},
+ "players": {
+  "amir-coffey-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Amir Coffey",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "antonio-blakeney-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Antonio Blakeney",
+   "pts": 7,
+   "team": "hapoel-tel-aviv"
+  },
+  "daniel-oturu-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Daniel Oturu",
+   "pts": 12,
+   "team": "hapoel-tel-aviv"
+  },
+  "darius-thompson-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Darius Thompson",
+   "pts": 12,
+   "team": "milano"
+  },
+  "devon-hall-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Devon Hall",
+   "pts": 11,
+   "team": "milano"
+  },
+  "elijah-bryant-1": {
+   "att": 11.4,
+   "fga": 7,
+   "fta": 10,
+   "name": "Elijah Bryant",
+   "pts": 16,
+   "team": "hapoel-tel-aviv"
+  },
+  "eugene-german-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Eugene German",
+   "pts": 0,
+   "team": "hapoel-tel-aviv"
+  },
+  "garrison-mathews-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Garrison Mathews",
+   "pts": 6,
+   "team": "milano"
+  },
+  "giampaolo-ricci-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Giampaolo Ricci",
+   "pts": 3,
+   "team": "milano"
+  },
+  "ishmail-wainright-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Ishmail Wainright",
+   "pts": 6,
+   "team": "hapoel-tel-aviv"
+  },
+  "jacob-toppin-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Jacob Toppin",
+   "pts": 2,
+   "team": "hapoel-tel-aviv"
+  },
+  "jason-burnell-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Jason Burnell",
+   "pts": 2,
+   "team": "milano"
+  },
+  "leandro-bolmaro-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Leandro Bolmaro",
+   "pts": 11,
+   "team": "milano"
+  },
+  "marko-guduric-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Marko Gudurić",
+   "pts": 15,
+   "team": "milano"
+  },
+  "moses-wright-1": {
+   "att": 13.2,
+   "fga": 11,
+   "fta": 5,
+   "name": "Moses Wright",
+   "pts": 19,
+   "team": "milano"
+  },
+  "ousmane-diop-1": {
+   "att": 3.44,
+   "fga": 3,
+   "fta": 1,
+   "name": "Ousmane Diop",
+   "pts": 4,
+   "team": "milano"
+  },
+  "rj-cole-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "R.J. Cole",
+   "pts": 0,
+   "team": "milano"
+  },
+  "stefano-tonut-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Stefano Tonut",
+   "pts": 0,
+   "team": "milano"
+  },
+  "tai-odiase-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Tai Odiase",
+   "pts": 5,
+   "team": "hapoel-tel-aviv"
+  },
+  "tomas-satoransky-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Tomas Satoransky",
+   "pts": 1,
+   "team": "hapoel-tel-aviv"
+  },
+  "vasilije-micic-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Vasilije Micic",
+   "pts": 13,
+   "team": "hapoel-tel-aviv"
+  },
+  "zach-leday-1": {
+   "att": 9.64,
+   "fga": 7,
+   "fta": 6,
+   "name": "Zach LeDay",
+   "pts": 12,
+   "team": "hapoel-tel-aviv"
+  }
+ },
+ "teams": {
+  "hapoel-tel-aviv": "Hapoel",
+  "milano": "Milano"
+ }
+}

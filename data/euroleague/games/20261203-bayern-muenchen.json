@@ -1,0 +1,188 @@
+{
+ "away": "paris-basket",
+ "home": "bayern-muenchen",
+ "id": "20261203-bayern-muenchen",
+ "missing": {},
+ "players": {
+  "alize-johnson-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Alize Johnson",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "allan-dokossi-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Allan Dokossi",
+   "pts": 11,
+   "team": "paris-basket"
+  },
+  "andreas-obst-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Andreas Obst",
+   "pts": 14,
+   "team": "bayern-muenchen"
+  },
+  "austin-wiley-1": {
+   "att": 6.2,
+   "fga": 4,
+   "fta": 5,
+   "name": "Austin Wiley",
+   "pts": 12,
+   "team": "bayern-muenchen"
+  },
+  "duane-washington-jr-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Duane Washington Jr.",
+   "pts": 7,
+   "team": "bayern-muenchen"
+  },
+  "frank-ntilikina-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Frank Ntilikina",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "jared-rhoden-1": {
+   "att": 16.52,
+   "fga": 13,
+   "fta": 8,
+   "name": "Jared Rhoden",
+   "pts": 22,
+   "team": "paris-basket"
+  },
+  "jeremy-morgan-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "joel-ayayi-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Joel Ayayi",
+   "pts": 0,
+   "team": "paris-basket"
+  },
+  "johannes-thiemann-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Johannes Thiemann",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "justinian-jessup-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Justinian Jessup",
+   "pts": 12,
+   "team": "bayern-muenchen"
+  },
+  "leopold-cavaliere-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Leopold Cavaliere",
+   "pts": 1,
+   "team": "paris-basket"
+  },
+  "miles-norris-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Miles Norris",
+   "pts": 9,
+   "team": "bayern-muenchen"
+  },
+  "mouhamed-faye-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Mouhamed Faye",
+   "pts": 6,
+   "team": "paris-basket"
+  },
+  "nadir-hifi-1": {
+   "att": 21.08,
+   "fga": 18,
+   "fta": 7,
+   "name": "Nadir Hifi",
+   "pts": 19,
+   "team": "paris-basket"
+  },
+  "oscar-da-silva-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Oscar Da Silva",
+   "pts": 8,
+   "team": "bayern-muenchen"
+  },
+  "rokas-jokubaitis-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Rokas Jokubaitis",
+   "pts": 9,
+   "team": "bayern-muenchen"
+  },
+  "sebastian-herrera-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Sebastian Herrera",
+   "pts": 3,
+   "team": "paris-basket"
+  },
+  "terry-tarpey-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Terry Tarpey",
+   "pts": 6,
+   "team": "paris-basket"
+  },
+  "tj-warren-1": {
+   "att": 15.76,
+   "fga": 14,
+   "fta": 4,
+   "name": "T.J. Warren",
+   "pts": 16,
+   "team": "paris-basket"
+  },
+  "tobias-brahe-jensen-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Tobias Jensen",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  },
+  "vladimir-lucic-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Vladimir Lucic",
+   "pts": 2,
+   "team": "bayern-muenchen"
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "paris-basket": "Paris"
+ }
+}
