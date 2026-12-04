@@ -1,8 +1,8 @@
 # NBA.com tracking tables: the monthly copy
 
-> **Status:** steps 1–4 work now. Steps 5–6 need the parser, `paa/tracking.py`, which is being added in issue [#22](https://github.com/tenache/points-above-average/issues/22). Until it's merged, stop after step 4.
+> **Status:** the parser, `paa/tracking.py`, is part of pull request [#23](https://github.com/tenache/points-above-average/pull/23). Until it's merged, run step 5 from that branch (`git checkout tracking-guide`).
 
-The assist credit ([#20](https://github.com/tenache/points-above-average/issues/20)) needs to know how often assisted and unassisted jump shots go in. Basketball-Reference's play-by-play can't say, because it never marks an assist on a missed shot. NBA.com's tracking data can, but NBA.com refuses automated requests, so **a person copies three tables from a web browser, about once a month**. It takes 15–25 minutes, and anyone can do it with this page.
+The assist credit ([#20](https://github.com/tenache/points-above-average/issues/20)) needs to know how often assisted and unassisted jump shots go in. Basketball-Reference's play-by-play can't say, because it never marks an assist on a missed shot. NBA.com's tracking data can, but NBA.com refuses automated requests, so **a person copies three tables from a web browser, about once a month**. It took about 30 minutes the first time, for two seasons (six tables); a monthly copy is three tables, about 10–15 minutes. Anyone can do it with this page.
 
 ## When
 
@@ -97,9 +97,9 @@ Do this for each row of the table above, one at a time.
 
    If one is different, change it with its dropdown. The link is meant to set them, but the site sometimes ignores it.
 
-4. **Player pages only: show every player.** Below the table there's a page selector (*Page 1 of …*). Set it to **All**. The table should now have about 400–550 rows; scroll to the bottom to check that it doesn't stop at 50.
+4. **Player pages only: show every player.** Below the table there's a page selector (*Page 1 of 10*, say). Open it and pick **All**, the last option. Scroll to the bottom: the last names should start with Z. If the table stops at 50 rows (names starting with A or B), the page selector is still on page 1, and the parser will refuse the file.
 
-5. **Copy the whole page.** Click on an empty part of the page (not on a link or a button), then press **Ctrl+A** and **Ctrl+C** (on a Mac, **Cmd+A** and **Cmd+C**). It copies menus and other text too; that's fine, the parser finds the table.
+   5. **Copy the whole page.** Click on an empty part of the page (not on a link or a button), then press **Ctrl+A** and **Ctrl+C** (on a Mac, **Cmd+A** and **Cmd+C**). It copies menus and other text too; that's fine, the parser finds the table.
 
 6. **Paste and save.** In the text file, press **Ctrl+V**, then **Ctrl+S**. Close the file.
 
@@ -125,7 +125,7 @@ You should see three files, each bigger than a few KB. A file of 0 bytes means t
 python -m paa.tracking 2026-27
 ```
 
-It reads the three files, checks them, and writes `data/tracking/2026-27.json`. If a check fails, it says which table and why: copy that table again (step 3) and rerun.
+It reads the three files, checks them (30 teams, every player on one page and only once, no impossible numbers), prints the league numbers, and writes `data/tracking/2026-27.json`. If a check fails, it says which table and why: copy that table again (step 3) and rerun.
 
 ### 6. Save them in the repository
 

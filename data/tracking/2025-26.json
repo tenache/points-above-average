@@ -1,0 +1,45 @@
+{
+ "season": "2025-26",
+ "copied": "2026-12-04",
+ "source": "NBA.com stats (tracking), copied by hand; see docs/nba-tracking-tables.md",
+ "passing": {
+  "teams": 30,
+  "team_games": 2460,
+  "ast": 65782,
+  "potential_ast": 117959
+ },
+ "catch_shoot": {
+  "players": 582,
+  "two": {
+   "fgm": 1726,
+   "fga": 3956
+  },
+  "three": {
+   "fgm": 24177,
+   "fga": 65157
+  }
+ },
+ "pull_up": {
+  "players": 582,
+  "two": {
+   "fgm": 11570,
+   "fga": 27198
+  },
+  "three": {
+   "fgm": 8052,
+   "fga": 24360
+  }
+ },
+ "within_player": {
+  "two": {
+   "num": 1073.647857,
+   "den": 1133.163168,
+   "players": 423
+  },
+  "three": {
+   "num": 4767.998038,
+   "den": 5566.048172,
+   "players": 481
+  }
+ }
+}
