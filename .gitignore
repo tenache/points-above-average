@@ -4,3 +4,4 @@ __pycache__/
 cache/
 site/data.json
 site/euroleague.json
+data/tracking/raw/
