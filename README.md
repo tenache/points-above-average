@@ -19,9 +19,34 @@ An **attempt** is a field-goal attempt or a trip to the free-throw line:
 
 The league average is total points over total attempts, across every player this season, counted the same way.
 
+### With assists (NBA)
+
+**PAA with assists** shares each assisted basket between the passer and the shooter ([#20](https://github.com/tenache/points-above-average/issues/20)). For a made, assisted field goal worth `v` points from zone `z`:
+
+- the **passer** gets `f_z × v`, with `f_z = 1 − p_u(z) / p_a(z)`, where `p_a` and `p_u` are the league's FG% on assisted and unassisted shots from that zone;
+- the **shooter** gets `(1 − f_z) × v − L`, `L` being the league's points per attempt;
+- on a miss the shooter gets `−L`, as in PAA, and the passer nothing. Free throws stay with the shooter.
+
+Passer plus shooter is `v − L`, the basket's points above average, so nothing is counted twice: across the league, PAA with assists adds up to the same total as PAA (except passes by a player with no attempts at all, who has no row). Per assisted attempt the passer averages `(p_a − p_u) × v`, the points the pass adds to the shot's chances.
+
+`f` is worked out every build from this season and last season together (`data/seasons/`, `data/tracking/`):
+
+| Zone | Source |
+|---|---|
+| At the rim, 0–3 ft | Play-by-play: a no-intercept fit of each player's attempts on his assisted and unassisted makes (attempts = assisted makes / `p_a` + unassisted makes / `p_u`), one row per player and season. Play-by-play only marks assists on makes, so `p_a` can't be counted directly. |
+| Short twos, 4–9 ft | The same. |
+| Twos from 10 ft | NBA.com tracking: pull-up FG% over catch-and-shoot FG%, each player compared with himself (Mantel–Haenszel), copied by hand ([docs/nba-tracking-tables.md](docs/nba-tracking-tables.md)). On jumpers the play-by-play fit is confounded by who shoots: good pull-up shooters are rarely assisted. |
+| Threes | The same, for threes. |
+
+On 2026-12-04 that gave 22% at the rim, 19% on short twos, 6% on long twos and 14% on threes. A share is never below 0. The leaderboard stays ranked by PAA; PAA with assists is its own column.
+
+- **The fit is unweighted on purpose.** Weighting each player by 1/attempts gives 19% and 15% at the rim and on short twos, but it moves weight to low-volume players, whose make counts are the noisiest, and noise in the makes pulls the fit toward 0. In a simulation with known shares and this data's attempt counts, the unweighted fit came out about 7–10% low (rim .196 for a true .217, short twos .173 for .186) and the weighted fit lower still (.176, .161). Even so, these two are rough: a 95% bootstrap over players gives about 15–28% at the rim and 7–27% on short twos.
+- **No split without last season.** A few weeks of one season fit badly, so the column isn't shown until last season's games are saved (`--past-season`) and a tracking copy exists. When a season ends, run `--past-season` for it before the next season's first build.
+- **Old copies are flagged** in the build log: last season's tracking copy if it was made before its last game, and this season's if it's more than 45 days older than the latest game (not once it's the season's final copy, all teams at 82 games).
+
 ## What the page shows
 
-- **Leaderboard**, ranked by PAA per game: players with at least 5 points per *team* game (his season points over the games his team has played), so a good bench player can be compared with a star, and a player who stops playing drops off: 45 points in game 1 stays on the board for 9 team games.
+- **Leaderboard**, ranked by PAA per game, with PAA with assists per game next to it (NBA): players with at least 5 points per *team* game (his season points over the games his team has played), so a good bench player can be compared with a star, and a player who stops playing drops off: 45 points in game 1 stays on the board for 9 team games.
 - **Versus teammates**: the player's points per attempt minus the rest of his team's.
 - **Last night**: who did especially well and who did badly (ranked by each player's points above average in the game, with his PAA per attempt), among players with at least 10 points in the game.
 - **Scatter plots**: attempts or points per game against PAA per attempt, PAA per game or versus teammates.

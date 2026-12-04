@@ -257,6 +257,7 @@ footer a { color: inherit; }
       <p><b>The league average</b> is every player's points over every player's attempts this season, counted the same way. Last night's numbers use the average through that night, so they don't change later.</p>
       <p><b>Best games</b> ranks every game this season with at least <span class="min-night">10</span> points by its PAA, each against the league average through that night, like last night's.</p>
       <p><b>Total PAA</b> is that running total for the whole season.</p>
+      <p id="about-assist" hidden></p>
       <p><b>Who's on the boards</b>: players with at least <span class="min-season">5</span> points per team game, his season points over the games his team has played. A good bench player qualifies, and a player who stops playing drops off: 45 points in game 1 stays on for <span id="stays-on">9</span> team games.</p>
       <p><b>Versus teammates</b> compares a player with the rest of his team in the games he played, so a player on a bad shooting team doesn't get punished for his teammates, and vice versa. Traded players get one row per team.</p>
       <p class="note" id="check-line"></p>
@@ -447,6 +448,7 @@ function renderLeaders(d) {
   const state = sortable("leaders-table", [
     { label: "Player", left: true, cell: playerLink, sort: "name" },
     { label: "PAA / g", sort: "paa_pg", cell: (r) => `<span class="${cls(r.paa_pg)}">${fmt.signed2(r.paa_pg)}</span>`, title: "Points above average per game: his total PAA over the games he played" },
+    ...(d.assist ? [{ label: "With ast / g", sort: "paa_ast_pg", cell: (r) => `<span class="${cls(r.paa_ast_pg)}">${fmt.signed2(r.paa_ast_pg)}</span>`, title: "PAA per game with assist credit: plus his share of the baskets he assisted, minus his passers' share of his assisted baskets (see How it works)" }] : []),
     { label: "PAA / att", sort: "paa_pa", cell: (r) => `<span class="${cls(r.paa_pa)}">${fmt.signed(r.paa_pa)}</span>`, title: "Points per attempt minus the league's" },
     { label: "Pts / att", sort: "ppa", cell: (r) => fmt.three(r.ppa) },
     { label: "Total PAA", sort: "paa", cell: (r) => `<span class="${cls(r.paa)}">${fmt.signed1(r.paa)}</span>`, title: "Points minus league average × attempts" },
@@ -726,6 +728,25 @@ function setupLeague() {
   $("source-kind").textContent = "box scores";
 }
 
+// How the assist split was found, from the numbers the build used (NBA only).
+function renderAssist(d) {
+  if (!d.assist) return;
+  const z = d.assist.zones;
+  const pct = (v) => `${Math.round(v * 100)}%`;
+  const day = (iso) => new Date(iso + "T12:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+  const copied = Object.entries(d.assist.tracking_copied).map(([season, date]) => `${season} on ${day(date)}`).join(", ");
+  const el = $("about-assist");
+  el.innerHTML = `<b>With assists</b> shares each assisted basket between the passer and the shooter. ` +
+    `The passer gets a part of the basket's points that depends on where the shot was taken, and the shooter keeps the rest, ` +
+    `so the two add up to the basket and nothing is counted twice: added up over every player, PAA with assists comes to the same total as PAA ` +
+    `(only the passes of a player who never took a shot are left out, since he has no row). ` +
+    `The passer's part is 1 − (FG% on unassisted shots ÷ FG% on assisted shots) in that zone, so on average a pass earns what it adds to the shot's chances. ` +
+    `This season and last: at the rim (0–3 ft) ${pct(z.rim.f)}, short twos (4–9 ft) ${pct(z.short.f)}, from Basketball-Reference's play-by-play; ` +
+    `longer twos ${pct(z.long.f)} and threes ${pct(z.three.f)}, from NBA.com's catch-and-shoot against pull-up shooting, each player compared with himself ` +
+    `(copied by hand: ${esc(copied)}). A miss costs the shooter as before, and the passer nothing. The ranking stays on PAA.`;
+  el.hidden = false;
+}
+
 async function start() {
   setupLeague();
   setupTabs();
@@ -745,6 +766,7 @@ async function start() {
   document.querySelectorAll(".min-season").forEach((x) => { x.textContent = DATA.min_pts_per_team_game; });
   document.querySelectorAll(".min-night").forEach((x) => { x.textContent = DATA.min_night_pts; });
   $("stays-on").textContent = Math.floor(45 / DATA.min_pts_per_team_game);
+  renderAssist(DATA);
   renderHeader(DATA);
   renderLeaders(DATA);
   renderGames(DATA);

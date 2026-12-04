@@ -228,3 +228,70 @@ def test_reparse_parses_past_seasons_too(data, tmp_path):
     failed = update.reparse(tmp_path / "cache", log=lines.append,
                             fetcher=FakeFetcher({fetch.pbp_path(past): page, fetch.pbp_path(GOOD): 404}))
     assert len(failed) == 1 and lines[-1] == "parsed 1 of 2 saved games again"
+
+
+def test_the_assist_split_uses_this_season_and_last_and_both_tracking_copies(data, monkeypatch):
+    game = saved_game(data)
+    past = dict(game, id="202601100HHH")
+    (data / "games" / "202601100HHH.json").write_text(json.dumps(past))
+    (data / "games" / "202504200HHH.json").write_text(json.dumps(dict(game, id="202504200HHH")))  # not listed: playoffs
+    (data / "seasons").mkdir()
+    (data / "seasons" / "2026.json").write_text(json.dumps({"season": "2025-26", "regular_season": ["202601100HHH"]}))
+    lines = []
+    page = update.build(log=lines.append)
+    assert page["assist"] is None and "paa_ast" not in page["players"][0]  # no tracking copy yet
+    assert any("no assist split" in line for line in lines)
+    (data / "tracking").mkdir()
+    for season, copied in (("2026-27", "2026-12-04"), ("2025-26", "2026-12-01"), ("2024-25", "2026-12-01")):
+        (data / "tracking" / f"{season}.json").write_text(json.dumps({"season": season, "copied": copied}))
+    seen = {}
+    zones = {z: {"f": 0.1} for z in ("rim", "short", "long", "three")}
+    monkeypatch.setattr(update.stats, "assist_shares", lambda seasons, tracking: seen.update(
+        seasons=[[g["id"] for g in s] for s in seasons], tracking=[t["season"] for t in tracking]) or zones)
+    page = update.build(log=lines.append)
+    assert seen == {"seasons": [[GOOD], ["202601100HHH"]], "tracking": ["2026-27", "2025-26"]}
+    assert page["assist"] == {"zones": zones, "games": {"2026-27": 1, "2025-26": 1},
+                              "tracking_copied": {"2026-27": "2026-12-04", "2025-26": "2026-12-01"}}
+    assert "paa_ast" in page["players"][0]
+
+
+def test_the_assist_split_waits_for_last_season_and_skips_its_missing_games(data, monkeypatch):
+    game = saved_game(data)
+    lines = []
+    assert update.assist_split([game], lines.append) is None
+    assert "run --past-season 2026" in lines[-1]
+    (data / "games" / "202601100HHH.json").write_text(json.dumps(dict(game, id="202601100HHH")))
+    (data / "seasons").mkdir()
+    (data / "seasons" / "2026.json").write_text(json.dumps(
+        {"season": "2025-26", "regular_season": ["202601100HHH", "202601110HHH"]}))  # the second failed
+    seen = {}
+    monkeypatch.setattr(update.stats, "assist_shares", lambda seasons, tracking: seen.update(n=[len(s) for s in seasons]))
+    update.assist_split([game], lines.append)
+    assert seen["n"] == [1, 1] and any("1 listed games aren't saved, e.g. 202601110HHH" in line for line in lines)
+
+
+def test_old_tracking_copies_are_flagged(data, monkeypatch):
+    game = saved_game(data)  # 2026-11-01
+    (data / "games" / "202604120HHH.json").write_text(json.dumps(dict(game, id="202604120HHH")))
+    (data / "seasons").mkdir()
+    (data / "seasons" / "2026.json").write_text(json.dumps({"season": "2025-26", "regular_season": ["202604120HHH"]}))
+    (data / "tracking").mkdir()
+    monkeypatch.setattr(update.stats, "assist_shares", lambda seasons, tracking: None)
+
+    def flagged(this_copied, last_copied):
+        (data / "tracking" / "2026-27.json").write_text(json.dumps({"season": "2026-27", "copied": this_copied}))
+        (data / "tracking" / "2025-26.json").write_text(json.dumps({"season": "2025-26", "copied": last_copied}))
+        lines = []
+        update.assist_split([game], lines.append)
+        return [line.split(" tracking copy")[0] for line in lines if line.startswith("the ")]
+    assert flagged("2026-11-01", "2026-04-12") == []
+    assert flagged("2026-09-17", "2026-04-12") == []  # 45 days
+    assert flagged("2026-09-16", "2026-03-01") == ["the 2026-27", "the 2025-26"]  # 46 days; copied mid-season
+    for fewest, warned in ((19, True), (82, False)):  # a mid-season copy warns; the final one doesn't
+        (data / "tracking" / "2026-27.json").write_text(json.dumps(
+            {"season": "2026-27", "copied": "2027-04-20", "passing": {"fewest_games": fewest}}))
+        lines = []
+        update.assist_split([dict(game, id="202706150HHH")], lines.append)  # the Finals, two months on
+        assert any(line.startswith("the 2026-27") for line in lines) == warned
+    lines = []
+    update.assist_split([], lines.append)  # no games of this season yet, a copy already there: no crash
