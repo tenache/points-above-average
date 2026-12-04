@@ -270,3 +270,22 @@ def test_an_assisted_and_one_keeps_the_field_goal_s_points_and_the_passer():
 
 def test_free_throws_are_not_shots():
     assert shots([(1, "5:00.0", "home", f"{player(H)} makes free throw 1 of 2")]) == []
+
+
+def test_regular_season_stops_at_the_play_in_and_leaves_out_the_cup_final():
+    games = [("20251021a", ""), ("20251210qf", "NBA Cup"), ("20251216final", "NBA Cup"), ("20260101b", ""),
+             ("20260412c", ""), ("20260414p1", "Play-In Game"), ("20260415d", ""), ("20260416p2", "Play-In Game"),
+             ("20260418e", "")]
+    assert parse.regular_season(games) == ["20251021a", "20251210qf", "20260101b", "20260412c"]
+    assert parse.regular_season(games[::-1]) == parse.regular_season(games)  # by date, not page order
+    assert parse.regular_season([("20251021a", ""), ("20251022b", "")]) == ["20251021a", "20251022b"]
+    assert parse.regular_season([("20231209f", "In-Season Tournament"), ("20231210a", "")]) == ["20231210a"]
+
+
+def test_schedule_notes_reads_the_notes_column():
+    page = ('<table id="schedule"><tbody>'
+            '<tr><td><a href="/boxscores/202604140ORL.html">Box Score</a></td><td data-stat="game_remarks">Play-In Game</td></tr>'
+            '<tr><td><a href="/boxscores/202604120ATL.html">Box Score</a></td><td data-stat="game_remarks"></td></tr>'
+            '<tr><td>not played yet</td><td data-stat="game_remarks"></td></tr>'
+            '</tbody></table>')
+    assert parse.schedule_notes(page) == [("202604140ORL", "Play-In Game"), ("202604120ATL", "")]
