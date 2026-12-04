@@ -98,7 +98,9 @@ def assist_split(games, log=print):
         if copy["season"] == season_label(last) and copy["copied"] < through:
             log(f"the {copy['season']} tracking copy is from {copy['copied']}, before its last game ({through}): "
                 "copy it again (docs/nba-tracking-tables.md)")
-        final = copy.get("passing", {}).get("fewest_games") == SEASON_GAMES  # copied after the regular season
+        # Copied after the regular season. A season with a game never made up (a team at 81) would warn all
+        # summer; paa/tracking.py assumes full seasons too (SEASON_GAMES).
+        final = copy.get("passing", {}).get("fewest_games") == SEASON_GAMES
         if copy["season"] == season_label(SEASON_END_YEAR) and not final and date.fromisoformat(through) - date.fromisoformat(
                 copy["copied"]) > timedelta(days=STALE_TRACKING_DAYS):
             log(f"the {copy['season']} tracking copy is from {copy['copied']}, more than {STALE_TRACKING_DAYS} days "
