@@ -733,11 +733,13 @@ function renderAssist(d) {
   if (!d.assist) return;
   const z = d.assist.zones;
   const pct = (v) => `${Math.round(v * 100)}%`;
-  const copied = Object.entries(d.assist.tracking_copied).map(([season, date]) => `${season} on ${date}`).join(", ");
+  const day = (iso) => new Date(iso + "T12:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });
+  const copied = Object.entries(d.assist.tracking_copied).map(([season, date]) => `${season} on ${day(date)}`).join(", ");
   const el = $("about-assist");
   el.innerHTML = `<b>With assists</b> shares each assisted basket between the passer and the shooter. ` +
     `The passer gets a part of the basket's points that depends on where the shot was taken, and the shooter keeps the rest, ` +
-    `so the two add up to the basket and nothing is counted twice: across the league, the column adds up to the same total as PAA. ` +
+    `so the two add up to the basket and nothing is counted twice: added up over every player, PAA with assists comes to the same total as PAA ` +
+    `(only the passes of a player who never took a shot are left out, since he has no row). ` +
     `The passer's part is 1 − (FG% on unassisted shots ÷ FG% on assisted shots) in that zone, so on average a pass earns what it adds to the shot's chances. ` +
     `This season and last: at the rim (0–3 ft) ${pct(z.rim.f)}, short twos (4–9 ft) ${pct(z.short.f)}, from Basketball-Reference's play-by-play; ` +
     `longer twos ${pct(z.long.f)} and threes ${pct(z.three.f)}, from NBA.com's catch-and-shoot against pull-up shooting, each player compared with himself ` +

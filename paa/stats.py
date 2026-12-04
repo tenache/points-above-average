@@ -65,7 +65,10 @@ def regression_share(seasons, zone_name):
     attempts there are his assisted makes / p_a + his unassisted makes / p_u, so a least-squares fit
     (no intercept) of attempts on the two kinds of makes, one row per player and season, gives 1/p_a
     and 1/p_u. Sound at the rim and on short twos; on jumpers who shoots confounds it (good pull-up
-    shooters are rarely assisted), so those zones use NBA.com's tracking instead."""
+    shooters are rarely assisted), so those zones use NBA.com's tracking instead.
+
+    Unweighted on purpose: weighting rows by 1/attempts moves weight to low-volume players, whose
+    make counts are the noisiest, and noise in the makes pulls the fit toward f = 0."""
     rows = defaultdict(lambda: [0, 0, 0])  # (season, player) -> [assisted makes, unassisted makes, attempts]
     for i, games in enumerate(seasons):
         for g in games:
@@ -87,7 +90,8 @@ def regression_share(seasons, zone_name):
         return None
     inv_a, inv_u = (say * suu - suy * sau) / det, (suy * saa - say * sau) / det
     if inv_a <= 0 or inv_u <= 0:
-        return None
+        return None  # no FG% fits: too few shots to say
+
     p_a, p_u = 1 / inv_a, 1 / inv_u
     return {"f": max(0.0, 1 - p_u / p_a), "p_a": p_a, "p_u": p_u, "source": "play-by-play",
             "fga": sum(n for _, _, n in rows.values())}
@@ -101,7 +105,7 @@ def tracking_share(tracking, kind):
     if not den:
         return None
     return {"f": max(0.0, 1 - num / den), "pull_up_over_catch": num / den, "source": "tracking",
-            "players": sum(t["within_player"][kind]["players"] for t in tracking)}
+            "player_seasons": sum(t["within_player"][kind]["players"] for t in tracking)}
 
 
 def assist_shares(seasons, tracking):

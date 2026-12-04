@@ -38,7 +38,11 @@ Passer plus shooter is `v − L`, the basket's points above average, so nothing 
 | Twos from 10 ft | NBA.com tracking: pull-up FG% over catch-and-shoot FG%, each player compared with himself (Mantel–Haenszel), copied by hand ([docs/nba-tracking-tables.md](docs/nba-tracking-tables.md)). On jumpers the play-by-play fit is confounded by who shoots: good pull-up shooters are rarely assisted. |
 | Threes | The same, for threes. |
 
-On 2026-12-04 that gave 22% at the rim, 19% on short twos, 6% on long twos and 14% on threes. A share is never below 0. The leaderboard stays ranked by PAA; PAA with assists is its own column. Without a tracking copy the column isn't shown.
+On 2026-12-04 that gave 22% at the rim, 19% on short twos, 6% on long twos and 14% on threes. A share is never below 0. The leaderboard stays ranked by PAA; PAA with assists is its own column.
+
+- **The fit is unweighted on purpose.** Weighting each player by 1/attempts gives 19% and 15% at the rim and on short twos, but it moves weight to low-volume players, whose make counts are the noisiest, and noise in the makes pulls the fit toward 0. The unweighted fit is also the closest to the published estimates (about +0.25 points per assisted close shot). Even so, these two are rough: a bootstrap over players gives about 15–28% at the rim and 10–25% on short twos.
+- **No split without last season.** A few weeks of one season fit badly, so the column isn't shown until last season's games are saved (`--past-season`) and a tracking copy exists. When a season ends, run `--past-season` for it before the next season's first build.
+- **Old copies are flagged** in the build log: last season's tracking copy if it was made before its last game, and this season's if it's more than 45 days older than the latest game.
 
 ## What the page shows
 

@@ -237,3 +237,24 @@ def test_no_tracking_copy_no_split():
     assert stats.assist_shares([games], []) is None
     shares = stats.assist_shares([games], [tracked((90, 100), (80, 100))])
     assert {z: round(v["f"], 3) for z, v in shares.items()} == {"rim": 0.375, "short": 0.375, "long": 0.1, "three": 0.2}
+
+
+def test_the_regression_never_gives_a_negative_share_or_impossible_fg_pct():
+    # p_a 0.5 under p_u 0.8: f would be negative, so it is 0.
+    def shots(player, assisted, unassisted, attempts):
+        return ([f"{player}|2|1|0|layup|x"] * assisted + [f"{player}|2|1|0|layup|"] * unassisted
+                + [f"{player}|2|0|0|layup|"] * (attempts - assisted - unassisted))
+    share = stats.regression_share([[{"shots": shots("a", 4, 8, 18) + shots("b", 6, 4, 17)}]], "rim")
+    assert share["p_a"] == pytest.approx(0.5) and share["f"] == 0
+    # 1 assisted make in 5 attempts, then 1 + 1 makes in 2: 1/p_a = 5 and 1/p_u = -3 fit exactly. No share.
+    weird = [{"shots": ["a|2|1|0|layup|x"] + ["a|2|0|0|layup|"] * 4 + ["b|2|1|0|layup|x", "b|2|1|0|layup|"]}]
+    assert stats.regression_share([weird], "rim") is None
+
+
+def test_with_assists_per_game_is_over_his_games_not_his_team_s():
+    games = [dict(game("202611010HHH", "AAA", "HHH", {"a": line("AAA", 2, 1), "b": line("AAA", 2, 1)}),
+                  shots=["a|2|1|0|layup|b"]),
+             dict(game("202611020HHH", "AAA", "HHH", {"b": line("AAA", 2, 1)}), shots=[])]
+    _, rows = stats.season(games, shares=SHARES)
+    a = {r["id"]: r for r in rows}["a"]
+    assert (a["gp"], a["team_gp"]) == (1, 2) and a["paa_ast_pg"] == a["paa_ast"]

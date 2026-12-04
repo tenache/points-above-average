@@ -10,7 +10,7 @@
 import argparse
 import json
 import os
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -23,6 +23,7 @@ SEASON_LABEL = "2026-27"
 MONTHS = ["october", "november", "december", "january", "february", "march", "april", "may", "june"]
 MONTH_NUMBERS = [10, 11, 12, 1, 2, 3, 4, 5, 6]
 TEAMS = 30
+STALE_TRACKING_DAYS = 45  # the tracking tables are copied by hand about monthly
 # EuroLeague games score about 0.7 times the NBA's (40 minutes, slower), so its minimums are scaled down.
 EURO_MIN_PTS_PER_TEAM_GAME = 4
 EURO_MIN_NIGHT_PTS = 7
@@ -62,13 +63,19 @@ def season_label(end_year):
     return f"{end_year - 1}-{str(end_year)[2:]}"
 
 
-def load_past_season(end_year):
-    """A past season's regular-season games, from its list in data/seasons/; [] if it isn't saved."""
+def load_past_season(end_year, log=print):
+    """A past season's regular-season games, from its list in data/seasons/; [] if it isn't saved.
+    A listed game whose file is missing (it failed when the season was fetched) is left out, with a line."""
     listed = DATA / "seasons" / f"{end_year}.json"
     if not listed.exists():
         return []
     ids = json.loads(listed.read_text(encoding="utf-8"))["regular_season"]
-    return [json.loads((DATA / "games" / f"{gid}.json").read_text(encoding="utf-8")) for gid in ids]
+    paths = [DATA / "games" / f"{gid}.json" for gid in ids]
+    missing = [path.stem for path in paths if not path.exists()]
+    if missing:
+        log(f"{season_label(end_year)}: {len(missing)} listed games aren't saved, e.g. {missing[0]}: "
+            f"run --past-season {end_year} again")
+    return [json.loads(path.read_text(encoding="utf-8")) for path in paths if path.exists()]
 
 
 def assist_split(games, log=print):
@@ -76,10 +83,24 @@ def assist_split(games, log=print):
     season: their games and their NBA.com tracking copies (docs/nba-tracking-tables.md). For the page:
     the shares and where they came from, or None when a zone can't be worked out yet."""
     last = SEASON_END_YEAR - 1
-    seasons = {SEASON_LABEL: games, season_label(last): load_past_season(last)}
+    past = load_past_season(last, log)
+    if not past:  # this season alone is too few games early on: the split waits for last season's
+        log(f"no assist split: last season's games aren't saved (run --past-season {last})")
+        return None
+    seasons = {season_label(SEASON_END_YEAR): games, season_label(last): past}
     tracking = [json.loads(path.read_text(encoding="utf-8"))
                 for path in (DATA / "tracking" / f"{label}.json" for label in seasons) if path.exists()]
-    shares = stats.assist_shares([g for g in seasons.values() if g], tracking)
+    for copy in tracking:
+        played = seasons[copy["season"]]
+        through = stats.game_date(max(g["id"] for g in played))
+        if copy["season"] == season_label(last) and copy["copied"] < through:
+            log(f"the {copy['season']} tracking copy is from {copy['copied']}, before its last game ({through}): "
+                "copy it again (docs/nba-tracking-tables.md)")
+        if copy["season"] == season_label(SEASON_END_YEAR) and date.fromisoformat(through) - date.fromisoformat(
+                copy["copied"]) > timedelta(days=STALE_TRACKING_DAYS):
+            log(f"the {copy['season']} tracking copy is from {copy['copied']}, more than {STALE_TRACKING_DAYS} days "
+                f"before the latest game ({through}): time for this month's copy (docs/nba-tracking-tables.md)")
+    shares = stats.assist_shares(list(seasons.values()), tracking)
     if shares is None:
         log("no assist split: a zone can't be worked out (is there an NBA.com tracking copy in data/tracking/?)")
         return None

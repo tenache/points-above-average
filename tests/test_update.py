@@ -253,3 +253,37 @@ def test_the_assist_split_uses_this_season_and_last_and_both_tracking_copies(dat
     assert page["assist"] == {"zones": zones, "games": {"2026-27": 1, "2025-26": 1},
                               "tracking_copied": {"2026-27": "2026-12-04", "2025-26": "2026-12-01"}}
     assert "paa_ast" in page["players"][0]
+
+
+def test_the_assist_split_waits_for_last_season_and_skips_its_missing_games(data, monkeypatch):
+    game = saved_game(data)
+    lines = []
+    assert update.assist_split([game], lines.append) is None
+    assert "run --past-season 2026" in lines[-1]
+    (data / "games" / "202601100HHH.json").write_text(json.dumps(dict(game, id="202601100HHH")))
+    (data / "seasons").mkdir()
+    (data / "seasons" / "2026.json").write_text(json.dumps(
+        {"season": "2025-26", "regular_season": ["202601100HHH", "202601110HHH"]}))  # the second failed
+    seen = {}
+    monkeypatch.setattr(update.stats, "assist_shares", lambda seasons, tracking: seen.update(n=[len(s) for s in seasons]))
+    update.assist_split([game], lines.append)
+    assert seen["n"] == [1, 1] and any("1 listed games aren't saved, e.g. 202601110HHH" in line for line in lines)
+
+
+def test_old_tracking_copies_are_flagged(data, monkeypatch):
+    game = saved_game(data)  # 2026-11-01
+    (data / "games" / "202604120HHH.json").write_text(json.dumps(dict(game, id="202604120HHH")))
+    (data / "seasons").mkdir()
+    (data / "seasons" / "2026.json").write_text(json.dumps({"season": "2025-26", "regular_season": ["202604120HHH"]}))
+    (data / "tracking").mkdir()
+    monkeypatch.setattr(update.stats, "assist_shares", lambda seasons, tracking: None)
+
+    def flagged(this_copied, last_copied):
+        (data / "tracking" / "2026-27.json").write_text(json.dumps({"season": "2026-27", "copied": this_copied}))
+        (data / "tracking" / "2025-26.json").write_text(json.dumps({"season": "2025-26", "copied": last_copied}))
+        lines = []
+        update.assist_split([game], lines.append)
+        return [line.split(" tracking copy")[0] for line in lines if line.startswith("the ")]
+    assert flagged("2026-11-01", "2026-04-12") == []
+    assert flagged("2026-09-17", "2026-04-12") == []  # 45 days
+    assert flagged("2026-09-16", "2026-03-01") == ["the 2026-27", "the 2025-26"]  # 46 days; copied mid-season
