@@ -273,10 +273,13 @@ def test_free_throws_are_not_shots():
 
 
 def test_regular_season_stops_at_the_play_in_and_leaves_out_the_cup_final():
-    games = [("a", ""), ("qf", "NBA Cup"), ("final", "NBA Cup"), ("b", ""), ("c", ""),
-             ("p1", "Play-In Game"), ("d", ""), ("p2", "Play-In Game"), ("e", "")]
-    assert parse.regular_season(games) == ["a", "qf", "b", "c"]
-    assert parse.regular_season([("a", ""), ("b", "")]) == ["a", "b"]
+    games = [("20251021a", ""), ("20251210qf", "NBA Cup"), ("20251216final", "NBA Cup"), ("20260101b", ""),
+             ("20260412c", ""), ("20260414p1", "Play-In Game"), ("20260415d", ""), ("20260416p2", "Play-In Game"),
+             ("20260418e", "")]
+    assert parse.regular_season(games) == ["20251021a", "20251210qf", "20260101b", "20260412c"]
+    assert parse.regular_season(games[::-1]) == parse.regular_season(games)  # by date, not page order
+    assert parse.regular_season([("20251021a", ""), ("20251022b", "")]) == ["20251021a", "20251022b"]
+    assert parse.regular_season([("20231209f", "In-Season Tournament"), ("20231210a", "")]) == ["20231210a"]
 
 
 def test_schedule_notes_reads_the_notes_column():

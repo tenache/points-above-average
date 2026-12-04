@@ -15,11 +15,13 @@ from pathlib import Path
 import requests
 
 from . import euroleague, fetch, parse, stats
+from .tracking import SEASON_GAMES
 
 SEASON_END_YEAR = 2027
 SEASON_LABEL = "2026-27"
 MONTHS = ["october", "november", "december", "january", "february", "march", "april", "may", "june"]
 MONTH_NUMBERS = [10, 11, 12, 1, 2, 3, 4, 5, 6]
+TEAMS = 30
 # EuroLeague games score about 0.7 times the NBA's (40 minutes, slower), so its minimums are scaled down.
 EURO_MIN_PTS_PER_TEAM_GAME = 4
 EURO_MIN_NIGHT_PTS = 7
@@ -110,16 +112,19 @@ def fetch_new(fetcher, max_games, log=print):
 
 
 def fetch_past_season(fetcher, end_year, log=print):
-    """Fetch a finished season's regular-season games, once (the cache keeps every page), for the
-    averages that top up with last season (issue #21). Saved in data/games/ next to this season's;
-    load_games only reads this season's."""
+    """Fetch a finished season's regular-season games, once (with --cache, the cache keeps every page),
+    for the averages that top up with last season (issue #21). Saved in data/games/ next to this
+    season's, which is all load_games reads; the season's regular-season ids are listed in
+    data/seasons/<end year>.json, since data/games/ also holds play-in and playoff games of a season
+    that was this season's while it was played."""
     if end_year >= SEASON_END_YEAR:
         raise SystemExit(f"--past-season {end_year}: only a season before {SEASON_END_YEAR} is finished")
     games = []
     for month in MONTHS[:7]:  # October to April; play-in and playoffs start in April
         games += parse.schedule_notes(fetcher.get(fetch.schedule_path(end_year, month)))
     ids = parse.regular_season(games)
-    log(f"{end_year - 1}-{str(end_year)[2:]}: {len(ids)} regular-season games")
+    label = f"{end_year - 1}-{str(end_year)[2:]}"
+    log(f"{label}: {len(ids)} regular-season games")
     games_dir = DATA / "games"
     games_dir.mkdir(parents=True, exist_ok=True)
     failed = []
@@ -132,30 +137,37 @@ def fetch_past_season(fetcher, end_year, log=print):
             if not skippable(error):
                 raise
             failed.append(f"{gid}: {error}")
+    (DATA / "seasons").mkdir(exist_ok=True)
+    write_json(DATA / "seasons" / f"{end_year}.json", {"season": label, "regular_season": ids}, indent=1)
+    return failed + check_past_season(end_year)
+
+
+def check_past_season(end_year):
+    """Every team of a past season has its full regular season saved, counted from the season's id list."""
+    ids = json.loads((DATA / "seasons" / f"{end_year}.json").read_text(encoding="utf-8"))["regular_season"]
     played = {}
     for gid in ids:
-        path = games_dir / f"{gid}.json"
+        path = DATA / "games" / f"{gid}.json"
         if path.exists():
             game = json.loads(path.read_text(encoding="utf-8"))
             for team in (game["away"], game["home"]):
                 played[team] = played.get(team, 0) + 1
-    off = {team: n for team, n in played.items() if n != 82}
-    if off or len(played) != 30:
-        failed.append(f"{end_year}: {len(played)} teams saved, not at 82 games: {off}")
-    return failed
+    off = {team: n for team, n in played.items() if n != SEASON_GAMES}
+    if off or len(played) != TEAMS:
+        return [f"{end_year}: {len(played)} teams saved, not all {TEAMS} at {SEASON_GAMES} games: {off}"]
+    return []
 
 
 def reparse(cache_dir, log=print, fetcher=None):
-    """Parse every saved game again (after a parser fix), from cached pages. Never online, unless given
+    """Parse every saved game again, past seasons too (after a parser fix), from cached pages. Never online, unless given
     an online `fetcher` (the run's own, so its delay holds across everything it fetches): then a page
     not in the cache is fetched politely and cached, as for a new game."""
     fetch_missing = fetcher is not None
     fetcher = fetcher or fetch.Fetcher(cache_dir=cache_dir, offline=True)
     before = fetcher.requests_made
     failed = []
-    for path in sorted((DATA / "games").glob("*.json")):
-        if not this_season(path.stem):
-            continue
+    paths = sorted((DATA / "games").glob("*.json"))
+    for path in paths:
         try:
             save_game(fetcher, path.stem)
         except (ValueError, FileNotFoundError) as error:
@@ -166,7 +178,7 @@ def reparse(cache_dir, log=print, fetcher=None):
             failed.append(f"{path.stem}: {error}")
     if fetch_missing:
         log(f"fetched {fetcher.requests_made - before} pages that weren't cached")
-    log(f"parsed {len(list((DATA / 'games').glob('*.json')))} saved games again")
+    log(f"parsed {len(paths) - len(failed)} of {len(paths)} saved games again")
     return failed
 
 
@@ -348,7 +360,7 @@ def main():
         print(f"{fetcher.requests_made} requests to Basketball-Reference")
     build_both()
     if failed:
-        raise SystemExit(f"{len(failed)} games failed and will be tried again next run: {failed}")
+        raise SystemExit(f"{len(failed)} problems (a game that failed is tried again next run): {failed}")
 
 
 def site_refused(error):

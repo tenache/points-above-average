@@ -166,10 +166,50 @@ def test_a_past_season_is_fetched_once_kept_apart_and_checked(data, monkeypatch)
     fetcher = FakeFetcher({**months, fetch.pbp_path(old): page})
     failed = update.fetch_past_season(fetcher, 2026)
     assert (data / "games" / f"{old}.json").exists() and not (data / "games" / f"{play_in}.json").exists()
-    assert len(failed) == 1 and "not at 82" in failed[0]  # one game is not a season
+    assert len(failed) == 1 and "at 82 games" in failed[0]  # one game is not a season
+    assert json.loads((data / "seasons" / "2026.json").read_text())["regular_season"] == [old]
     assert update.load_games() == []  # this season's pages never see it
     before = fetcher.requests_made
     update.fetch_past_season(fetcher, 2026)
     assert fetcher.requests_made - before == 7  # the schedule again, no game page twice
     with pytest.raises(SystemExit):
         update.fetch_past_season(fetcher, update.SEASON_END_YEAR)
+
+
+def test_a_past_season_needs_every_team_at_82_games_of_its_own(data):
+    games = data / "games"
+    games.mkdir(parents=True)
+    teams = [f"T{i:02}" for i in range(30)]
+    ids = []
+    for day in range(82):  # circle method: every team plays once a day
+        ring = teams[:1] + (teams[1:] * 2)[day % 29:day % 29 + 29]
+        for k in range(15):
+            gid = f"2025{day:04}{k}{ring[k]}"
+            ids.append(gid)
+            (games / f"{gid}.json").write_text(json.dumps({"away": ring[k], "home": ring[29 - k]}))
+    (data / "seasons").mkdir()
+    (data / "seasons" / "2026.json").write_text(json.dumps({"season": "2025-26", "regular_season": ids}))
+    (games / f"{GOOD}.json").write_text(json.dumps({"away": "T00", "home": "T01"}))  # this season's: not counted
+    assert update.check_past_season(2026) == []
+    (games / f"{ids[0]}.json").unlink()
+    assert "2 teams" not in (problem := update.check_past_season(2026)[0]) and "81" in problem
+    for path in games.glob("2025*.json"):  # a team with no games saved at all
+        if "T29" in path.read_text():
+            path.unlink()
+    assert "29 teams" in update.check_past_season(2026)[0]
+    (data / "seasons" / "2026.json").write_text(json.dumps({"season": "2025-26", "regular_season": []}))
+    assert "0 teams" in update.check_past_season(2026)[0]  # no team off 82 is not a season either
+
+
+def test_reparse_parses_past_seasons_too(data, tmp_path):
+    past = "202601100HHH"
+    page = pbp_page([(1, "11:00.0", "away", f"{player('aaaa01')} makes 2-pt jump shot from 8 ft")])
+    (data / "games").mkdir(parents=True)
+    update.save_game(FakeFetcher({fetch.pbp_path(past): page}), past)
+    game = json.loads((data / "games" / f"{past}.json").read_text())
+    del game["shots"]
+    (data / "games" / f"{past}.json").write_text(json.dumps(game))
+    lines = []
+    update.reparse(tmp_path / "cache", log=lines.append, fetcher=FakeFetcher({fetch.pbp_path(past): page}))
+    assert "shots" in json.loads((data / "games" / f"{past}.json").read_text())
+    assert lines[-1] == "parsed 1 of 1 saved games again"

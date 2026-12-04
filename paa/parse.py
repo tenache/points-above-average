@@ -43,12 +43,13 @@ def schedule_notes(schedule_html):
 
 
 def regular_season(games):
-    """The regular-season ids among a whole season's (id, notes), in date order: everything before
-    the first play-in game, without the NBA Cup final (the season's last Cup game, which doesn't count
-    in regular-season stats; the Cup's earlier knockout games do)."""
+    """The regular-season ids among a whole season's (id, notes): everything before the first play-in
+    game by date, without the NBA Cup final (the season's last Cup game, which doesn't count in
+    regular-season stats; the Cup's earlier knockout games do). 2023-24's notes say In-Season Tournament."""
+    games = sorted(games, key=lambda game: game[0][:8])  # ids start with the date; same-day order kept
     first_play_in = next((i for i, (_, notes) in enumerate(games) if "Play-In" in notes), len(games))
     season = games[:first_play_in]
-    cup = [gid for gid, notes in season if "NBA Cup" in notes]
+    cup = [gid for gid, notes in season if "NBA Cup" in notes or "In-Season Tournament" in notes]
     return [gid for gid, _ in season if not cup or gid != cup[-1]]
 
 
