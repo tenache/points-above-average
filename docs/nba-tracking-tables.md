@@ -1,7 +1,5 @@
 # NBA.com tracking tables: the monthly copy
 
-> **Status:** the parser, `paa/tracking.py`, is part of pull request [#23](https://github.com/tenache/points-above-average/pull/23). Until it's merged, run step 5 from that branch (`git checkout tracking-guide`).
-
 The assist credit ([#20](https://github.com/tenache/points-above-average/issues/20)) needs to know how often assisted and unassisted jump shots go in. Basketball-Reference's play-by-play can't say, because it never marks an assist on a missed shot. NBA.com's tracking data can, but NBA.com refuses automated requests, so **a person copies three tables from a web browser, about once a month**. It took about 30 minutes the first time, for two seasons (six tables); a monthly copy is three tables, about 10–15 minutes. Anyone can do it with this page.
 
 ## When
@@ -13,12 +11,15 @@ The assist credit ([#20](https://github.com/tenache/points-above-average/issues/
 ## What you need
 
 - A computer with a web browser (any one; these steps were written on Windows with Chrome).
-- This repository on your computer, and Python 3. If you don't have the repository yet, open a terminal and run:
+- This repository on your computer, and Python 3 with the repository's packages. If you don't have them yet, open a terminal and run:
 
   ```
   git clone https://github.com/tenache/points-above-average.git
   cd points-above-average
+  python -m pip install -r requirements.txt
   ```
+
+  On a Mac, type `python3` wherever this page says `python`.
 
 All commands below are run in a terminal **from the repository folder** (the folder that has `README.md` in it).
 
@@ -99,9 +100,9 @@ Do this for each row of the table above, one at a time.
 
 4. **Player pages only: show every player.** Below the table there's a page selector (*Page 1 of 10*, say). Open it and pick **All**, the last option. Scroll to the bottom: the last names should start with Z. If the table stops at 50 rows (names starting with A or B), the page selector is still on page 1, and the parser will refuse the file.
 
-   5. **Copy the whole page.** Click on an empty part of the page (not on a link or a button), then press **Ctrl+A** and **Ctrl+C** (on a Mac, **Cmd+A** and **Cmd+C**). It copies menus and other text too; that's fine, the parser finds the table.
+5. **Copy the whole page.** Click on an empty part of the page (not on a link or a button), then press **Ctrl+A** and **Ctrl+C** (on a Mac, **Cmd+A** and **Cmd+C**). It copies menus and other text too; that's fine, the parser finds the table.
 
-6. **Paste and save.** In the text file, press **Ctrl+V**, then **Ctrl+S**. Close the file.
+6. **Paste and save.** In the text file, press **Ctrl+V**, then **Ctrl+S** (on a Mac, **Cmd+V** and **Cmd+S**). Close the file. If your editor asks for an encoding, pick UTF-8.
 
 ### 4. Check the files are there
 
@@ -125,7 +126,15 @@ You should see three files, each bigger than a few KB. A file of 0 bytes means t
 python -m paa.tracking 2026-27
 ```
 
-It reads the three files, checks them (30 teams, every player on one page and only once, no impossible numbers), prints the league numbers, and writes `data/tracking/2026-27.json`. If a check fails, it says which table and why: copy that table again (step 3) and rerun.
+It reads the three files, checks them, prints the league numbers, and writes `data/tracking/2026-27.json`. It refuses, and saves nothing, when:
+
+- a file is missing, empty, or not UTF-8;
+- a table is from the wrong page (each table has its own columns), or two tables are in each other's files;
+- a player table is missing pages (50 rows, fewer players than the saved games have, or fewer than the last copy);
+- a table is from another season (games played don't match);
+- one file is more than 3 days older than the others (it wasn't copied again).
+
+The message says which table and why: copy that table again (step 3) and rerun.
 
 ### 6. Save them in the repository
 
@@ -141,6 +150,6 @@ Once the assist credit is live ([#20](https://github.com/tenache/points-above-av
 
 In October, when a new season starts:
 
-1. In every link above, change the season (for example `2026-27` to `2027-28`). The season appears once in each link.
-2. If the season that just ended wasn't copied after its regular season ended, copy its three tables once more now, with its own season in the links and the folder.
-3. Update the two tables on this page to the new seasons, and commit the change.
+1. Set the new season in the app first (`SEASON_END_YEAR` and `SEASON_LABEL` in `paa/update.py`, see the README); the parser refuses a season after the one the app follows.
+2. On this page, replace every `2026-27` with the new season (for example `2027-28`) and every `2025-26` with the season that just ended. That covers the links, the folder names and the commands. Commit the change.
+3. If the season that just ended wasn't copied after its regular season ended, copy its three tables once more now, with its own season in the links and the folder. The parser checks that every team has played 82 games.

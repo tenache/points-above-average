@@ -5,6 +5,8 @@
  "passing": {
   "teams": 30,
   "team_games": 2460,
+  "most_games": 82,
+  "fewest_games": 82,
   "ast": 65782,
   "potential_ast": 117959
  },
