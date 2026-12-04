@@ -4,6 +4,7 @@
     python -m paa.update --no-fetch   # build from data/ only
     python -m paa.update --no-fetch --reparse --cache cache   # parse saved games again, from cached pages
     python -m paa.update --no-fetch --reparse --fetch-missing --cache cache   # same, fetching pages not cached
+    python -m paa.update --no-fetch --past-season 2026 --cache cache   # a finished season's regular season, once
 """
 
 import argparse
@@ -121,7 +122,8 @@ def fetch_past_season(fetcher, end_year, log=print):
         raise SystemExit(f"--past-season {end_year}: only a season before {SEASON_END_YEAR} is finished")
     games = []
     for month in MONTHS[:7]:  # October to April; play-in and playoffs start in April
-        games += parse.schedule_notes(fetcher.get(fetch.schedule_path(end_year, month)))
+        # Never from the cache: a schedule page cached while the season was played misses its later games.
+        games += parse.schedule_notes(fetcher.get(fetch.schedule_path(end_year, month), use_cache=False))
     ids = parse.regular_season(games)
     label = f"{end_year - 1}-{str(end_year)[2:]}"
     log(f"{label}: {len(ids)} regular-season games")
@@ -144,7 +146,10 @@ def fetch_past_season(fetcher, end_year, log=print):
 
 def check_past_season(end_year):
     """Every team of a past season has its full regular season saved, counted from the season's id list."""
-    ids = json.loads((DATA / "seasons" / f"{end_year}.json").read_text(encoding="utf-8"))["regular_season"]
+    listed = DATA / "seasons" / f"{end_year}.json"
+    if not listed.exists():
+        return [f"{end_year}: no regular-season list yet; run --past-season {end_year} once"]
+    ids = json.loads(listed.read_text(encoding="utf-8"))["regular_season"]
     played = {}
     for gid in ids:
         path = DATA / "games" / f"{gid}.json"

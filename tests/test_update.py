@@ -14,9 +14,12 @@ class FakeFetcher:
     def __init__(self, pages):
         self.pages = pages
         self.requests_made = 0
+        self.fresh = set()  # paths asked for with use_cache=False
 
     def get(self, path, use_cache=True):
         self.requests_made += 1
+        if not use_cache:
+            self.fresh.add(path)
         page = self.pages[path]
         if isinstance(page, int):
             response = requests.Response()
@@ -172,6 +175,7 @@ def test_a_past_season_is_fetched_once_kept_apart_and_checked(data, monkeypatch)
     before = fetcher.requests_made
     update.fetch_past_season(fetcher, 2026)
     assert fetcher.requests_made - before == 7  # the schedule again, no game page twice
+    assert set(months) <= fetcher.fresh  # schedule pages never from the cache: one cached mid-season is short
     with pytest.raises(SystemExit):
         update.fetch_past_season(fetcher, update.SEASON_END_YEAR)
 
@@ -191,6 +195,11 @@ def test_a_past_season_needs_every_team_at_82_games_of_its_own(data):
     (data / "seasons" / "2026.json").write_text(json.dumps({"season": "2025-26", "regular_season": ids}))
     (games / f"{GOOD}.json").write_text(json.dumps({"away": "T00", "home": "T01"}))  # this season's: not counted
     assert update.check_past_season(2026) == []
+    (games / "202512160T00.json").write_text(json.dumps({"away": "T00", "home": "T01"}))
+    assert update.check_past_season(2026) == []  # not in the season's list: not counted
+    (data / "seasons" / "2026.json").write_text(json.dumps({"season": "2025-26", "regular_season": ids + ["202512160T00"]}))
+    assert "83" in update.check_past_season(2026)[0]  # a Cup final left in
+    (data / "seasons" / "2026.json").write_text(json.dumps({"season": "2025-26", "regular_season": ids}))
     (games / f"{ids[0]}.json").unlink()
     assert "2 teams" not in (problem := update.check_past_season(2026)[0]) and "81" in problem
     for path in games.glob("2025*.json"):  # a team with no games saved at all
@@ -199,6 +208,8 @@ def test_a_past_season_needs_every_team_at_82_games_of_its_own(data):
     assert "29 teams" in update.check_past_season(2026)[0]
     (data / "seasons" / "2026.json").write_text(json.dumps({"season": "2025-26", "regular_season": []}))
     assert "0 teams" in update.check_past_season(2026)[0]  # no team off 82 is not a season either
+    (data / "seasons" / "2026.json").unlink()
+    assert "run --past-season 2026" in update.check_past_season(2026)[0]
 
 
 def test_reparse_parses_past_seasons_too(data, tmp_path):
@@ -213,3 +224,7 @@ def test_reparse_parses_past_seasons_too(data, tmp_path):
     update.reparse(tmp_path / "cache", log=lines.append, fetcher=FakeFetcher({fetch.pbp_path(past): page}))
     assert "shots" in json.loads((data / "games" / f"{past}.json").read_text())
     assert lines[-1] == "parsed 1 of 1 saved games again"
+    (data / "games" / f"{GOOD}.json").write_text("{}")  # its page is missing: a 404
+    failed = update.reparse(tmp_path / "cache", log=lines.append,
+                            fetcher=FakeFetcher({fetch.pbp_path(past): page, fetch.pbp_path(GOOD): 404}))
+    assert len(failed) == 1 and lines[-1] == "parsed 1 of 2 saved games again"
