@@ -267,7 +267,8 @@ def test_a_night_s_lines_add_up_to_the_season_with_assists():
         shots=["a|2|1|2|layup|b", "b|3|1|24|jump shot|a", "a|2|1|6|floater|b", "c|2|1|14|jump shot|"])
     g2 = dict(game("202611020HHH", "AAA", "HHH", {"a": line("AAA", 2, 2), "b": line("AAA", 2, 1)}),
               shots=["b|2|1|1|dunk|a", "a|2|1|3|layup|", "a|2|0|1|layup|"])
-    games = [g1, g2]
+    g3 = game("202611030HHH", "AAA", "HHH", {"a": line("AAA", 4, 3), "c": line("HHH", 2, 2)})  # no shot list: no credit
+    games = [g1, g2, g3]
     _, season = stats.season(games, shares=SHARES)
     nights = stats.nights(games, shares=SHARES)
     lines = [r for night in nights.values() for r in night["rows"]]
@@ -295,3 +296,24 @@ def test_a_passer_s_game_is_listed_with_assists_when_his_passes_reach_the_minimu
 def test_no_shares_no_assist_fields_on_a_night():
     rows = stats.nights([game("202611010HHH", "AAA", "HHH", {"a": line("AAA", 12, 6)})])["2026-11-01"]["rows"]
     assert not {"paa_ast", "ast_pts", "qualified_ast"} & rows[0].keys()
+
+
+def test_a_pass_in_a_game_he_took_no_shot_in_has_no_line():
+    # The one gap between the lines and the season row: no attempts, no line, so the pass's credit
+    # is only in his season row, and that game's lines don't conserve points.
+    g = dict(game("202611010HHH", "AAA", "HHH", {"s": line("AAA", 2, 1), "p": line("AAA", 0, 0)}),
+             shots=["s|2|1|0|layup|p"])
+    other = game("202611020HHH", "AAA", "HHH", {"p": line("AAA", 2, 2)})
+    _, season = stats.season([g, other], shares=SHARES)
+    nights = stats.nights([g, other], shares=SHARES)
+    assert "p" not in {r["id"] for r in nights["2026-11-01"]["rows"]}
+    assert {r["id"]: r for r in season}["p"]["ast_pts"] == pytest.approx(0.5)
+    assert nights["2026-11-02"]["rows"][0]["ast_pts"] == 0
+
+
+def test_exactly_the_minimum_with_credit_is_listed():
+    # 8 points and 4 assisted rim twos (0.25 × 2 = 0.5 each): exactly 10.
+    g = dict(game("202611010HHH", "AAA", "HHH", {"p": line("AAA", 8, 5), "s": line("AAA", 8, 4)}),
+             shots=["s|2|1|0|layup|p"] * 4)
+    p = {r["id"]: r for r in stats.nights([g], shares=SHARES)["2026-11-01"]["rows"]}["p"]
+    assert (p["qualified"], p["qualified_ast"]) == (False, True)

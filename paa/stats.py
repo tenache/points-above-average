@@ -208,7 +208,8 @@ def nights(games, names=None, min_pts=NIGHT_MIN_PTS, shares=None):
     """{date: rows} with every player's game line, PAA per attempt measured against
     the league average through that date, so a night's numbers never change later.
     With assist shares, each line also has PAA with assists for that game (its credit is the
-    season's own, game by game, so a player's lines add up to his season row), and qualified_ast:
+    season's own, game by game, so a player's lines add up to his season row, except passes in a
+    game where he took no shot: that game has no line), and qualified_ast:
     at least min_pts counting the points his passes earned. The shares are the season's current
     ones, so a past night's PAA with assists moves a little when they're worked out again."""
     names = names or {}
