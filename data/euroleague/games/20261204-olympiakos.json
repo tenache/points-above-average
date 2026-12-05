@@ -1,0 +1,194 @@
+{
+ "away": "villeurbanne",
+ "home": "olympiakos",
+ "id": "20261204-olympiakos",
+ "missing": {
+  "olympiakos": {
+   "fga": 4,
+   "fta": 2,
+   "pts": 9
+  }
+ },
+ "players": {
+  "aleksandar-vezenkov-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Aleksandar Vezenkov",
+   "pts": 14,
+   "team": "olympiakos"
+  },
+  "bodian-massa-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Bodian Massa",
+   "pts": 4,
+   "team": "villeurbanne"
+  },
+  "both-gach-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Both Gach",
+   "pts": 5,
+   "team": "villeurbanne"
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Codi Miller-McIntyre",
+   "pts": 10,
+   "team": "olympiakos"
+  },
+  "david-lighty-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "donta-hall-1": {
+   "att": 8.2,
+   "fga": 6,
+   "fta": 5,
+   "name": "Donta Hall",
+   "pts": 14,
+   "team": "olympiakos"
+  },
+  "edwin-jackson-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Edwin Jackson",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "evan-fournier-1": {
+   "att": 15.2,
+   "fga": 13,
+   "fta": 5,
+   "name": "Evan Fournier",
+   "pts": 18,
+   "team": "olympiakos"
+  },
+  "hugo-besson-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Hugo Besson",
+   "pts": 22,
+   "team": "villeurbanne"
+  },
+  "joel-bolomboy-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Joel Bolomboy",
+   "pts": 7,
+   "team": "villeurbanne"
+  },
+  "kostas-papanikolaou-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Kostas Papanikolaou",
+   "pts": 0,
+   "team": "olympiakos"
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 8,
+   "team": "villeurbanne"
+  },
+  "mbaye-ndiaye-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Mbaye Ndiaye",
+   "pts": 4,
+   "team": "olympiakos"
+  },
+  "nate-sestina-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Nate Sestina",
+   "pts": 2,
+   "team": "villeurbanne"
+  },
+  "nikola-milutinov-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Nikola Milutinov",
+   "pts": 4,
+   "team": "olympiakos"
+  },
+  "omiros-netzipoglou-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Omiros Netzipoglou",
+   "pts": 6,
+   "team": "olympiakos"
+  },
+  "tremont-waters-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Tremont Waters",
+   "pts": 6,
+   "team": "villeurbanne"
+  },
+  "tyrique-jones-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Tyrique Jones",
+   "pts": 6,
+   "team": "olympiakos"
+  },
+  "tyson-ward-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Tyson Ward",
+   "pts": 12,
+   "team": "olympiakos"
+  },
+  "tyty-washington-jr-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Tyty Washington Jr.",
+   "pts": 9,
+   "team": "villeurbanne"
+  },
+  "yohan-bassoumba-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Yohan Bassoumba",
+   "pts": 0,
+   "team": "villeurbanne"
+  },
+  "yves-pons-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Yves Pons",
+   "pts": 10,
+   "team": "villeurbanne"
+  }
+ },
+ "teams": {
+  "olympiakos": "Olympiacos",
+  "villeurbanne": "ASVEL"
+ }
+}

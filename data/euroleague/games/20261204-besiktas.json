@@ -1,0 +1,196 @@
+{
+ "away": "panathinaikos",
+ "home": "besiktas",
+ "id": "20261204-besiktas",
+ "missing": {},
+ "players": {
+  "ante-zizic-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Ante Zizic",
+   "pts": 13,
+   "team": "besiktas"
+  },
+  "brancou-badio-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "conor-morgan-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Conor Morgan",
+   "pts": 3,
+   "team": "besiktas"
+  },
+  "daquan-jeffries-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "DaQuan Jeffries",
+   "pts": 9,
+   "team": "besiktas"
+  },
+  "david-dejulius-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "David DeJulius",
+   "pts": 2,
+   "team": "besiktas"
+  },
+  "devon-dotson-1": {
+   "att": 4.52,
+   "fga": 1,
+   "fta": 8,
+   "name": "Devon Dotson",
+   "pts": 7,
+   "team": "besiktas"
+  },
+  "eugene-omoruyi-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Eugene Omoruyi",
+   "pts": 6,
+   "team": "besiktas"
+  },
+  "guerschon-yabusele-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Guerschon Yabusele",
+   "pts": 0,
+   "team": "panathinaikos"
+  },
+  "isaac-bonga-1": {
+   "att": 6.640000000000001,
+   "fga": 4,
+   "fta": 6,
+   "name": "Isaac Bonga",
+   "pts": 14,
+   "team": "panathinaikos"
+  },
+  "james-birsen-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "James Birsen",
+   "pts": 2,
+   "team": "besiktas"
+  },
+  "jaylen-nowell-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Jaylen Nowell",
+   "pts": 8,
+   "team": "besiktas"
+  },
+  "jerian-grant-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jerian Grant",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "juan-hernangomez-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Juancho Hernangómez",
+   "pts": 3,
+   "team": "panathinaikos"
+  },
+  "kendrick-nunn-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Kendrick Nunn",
+   "pts": 18,
+   "team": "panathinaikos"
+  },
+  "kostas-sloukas-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Kostas Sloukas",
+   "pts": 3,
+   "team": "panathinaikos"
+  },
+  "lonnie-walker-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Lonnie Walker",
+   "pts": 9,
+   "team": "besiktas"
+  },
+  "mady-sissoko-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Mady Sissoko",
+   "pts": 0,
+   "team": "besiktas"
+  },
+  "mathias-lessort-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Mathias Lessort",
+   "pts": 4,
+   "team": "panathinaikos"
+  },
+  "moustapha-fall-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Moustapha Fall",
+   "pts": 2,
+   "team": "panathinaikos"
+  },
+  "nigel-hayes-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Nigel Hayes",
+   "pts": 12,
+   "team": "panathinaikos"
+  },
+  "nikos-rogavopoulos-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Nikos Rogkavopoulos",
+   "pts": 3,
+   "team": "panathinaikos"
+  },
+  "scottie-wilbekin-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Scottie Wilbekin",
+   "pts": 13,
+   "team": "besiktas"
+  },
+  "sylvain-francisco-1": {
+   "att": 15.08,
+   "fga": 12,
+   "fta": 7,
+   "name": "Sylvain Francisco",
+   "pts": 21,
+   "team": "panathinaikos"
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "panathinaikos": "Panathinaikos"
+ }
+}
