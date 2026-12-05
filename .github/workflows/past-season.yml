@@ -1,0 +1,59 @@
+# Fetches a finished season's regular-season games once (issue #31), for research on earlier seasons:
+# Actions → "Fetch a past season" → Run workflow, with the season's end year (2025 for 2024-25).
+# The page doesn't change: it reads this season and last season only. About 80 minutes a season
+# (Basketball-Reference asks for 3 s between requests); if it stops early, the games saved so far
+# are committed, and running it again picks up where it left off.
+name: Fetch a past season
+
+on:
+  workflow_dispatch:
+    inputs:
+      end_year:
+        description: "Season end year (2025 for 2024-25)"
+        required: true
+
+permissions: {}
+
+jobs:
+  fetch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    permissions:
+      contents: write
+    # Same group as the daily update's fetch job, so the two never commit at the same time.
+    concurrency:
+      group: fetch
+      cancel-in-progress: false
+    env:
+      END_YEAR: ${{ inputs.end_year }}
+    steps:
+      - name: Check the input
+        run: |
+          case "$END_YEAR" in
+            20[0-9][0-9]) ;;
+            *) echo "end_year must be a year like 2025, not '$END_YEAR'"; exit 1 ;;
+          esac
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Fetch the season
+        # Capped below the job's limit, so the next step still runs and saves what was fetched.
+        run: timeout 140m python -m paa.update --no-fetch --past-season "$END_YEAR"
+      - name: Save the games fetched so far
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/games data/seasons
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+            exit 0
+          fi
+          label="$((END_YEAR - 1))-${END_YEAR: -2}"
+          git commit -m "Past season $label: regular-season games"
+          git pull --rebase
+          git push
