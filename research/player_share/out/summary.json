@@ -1,0 +1,565 @@
+{
+ "pbp": {
+  "rim": {
+   "players": 225,
+   "home_gap_logit": 0.010349697863315077,
+   "phi": 1.0502863447039432,
+   "plain": {
+    "mu": 0.375,
+    "tau": 0.05293108136301395,
+    "lr_vs_tau0": 3.219082232956893,
+    "mle_at_edge": 0.6266666666666667,
+    "median_kappa": 27.222183139405757,
+    "post_sd_across_players": 0.00928715405657776
+   },
+   "offset": {
+    "mu": 0.445,
+    "tau": 0.3574891063096446,
+    "lr_vs_tau0": 1.9955770664883659,
+    "mle_at_edge": 0.6577777777777778,
+    "median_kappa": 38.707704258415475,
+    "post_sd_across_players": 0.05892644910619704
+   },
+   "offset_vs_plain_mle_corr": 0.32861865230301734,
+   "odd_even_mle_corr": 0.006545376005543684,
+   "odd_even_post_corr": 0.2094534112527923
+  },
+  "short": {
+   "players": 139,
+   "home_gap_logit": 0.009434169709212598,
+   "phi": 1.0774497400087513,
+   "plain": {
+    "mu": 0.445,
+    "tau": 0.013744995965992417,
+    "lr_vs_tau0": 0.01620836081021082,
+    "mle_at_edge": 0.7553956834532374,
+    "median_kappa": 14.953604801258665,
+    "post_sd_across_players": 0.0002730276263296724
+   },
+   "offset": {
+    "mu": 0.375,
+    "tau": 0.4,
+    "lr_vs_tau0": 2.6193197594221687,
+    "mle_at_edge": 0.7985611510791367,
+    "median_kappa": 16.684474657350858,
+    "post_sd_across_players": 0.04825058579232142
+   },
+   "offset_vs_plain_mle_corr": 0.28446079383975087,
+   "odd_even_mle_corr": -0.02112214043418767,
+   "odd_even_post_corr": -0.005581759328643322
+  }
+ },
+ "tracking": {
+  "unmatched": {
+   "2025-26": [],
+   "2026-27": []
+  },
+  "two": {
+   "players": 30,
+   "mu_log_ratio": -0.11641239791582811,
+   "ratio_at_mu": 0.8901080688833493,
+   "league_ratio_today": 0.9416935286435634,
+   "f_today": 0.05830647135643663,
+   "tau_log_ratio": 0.07833781490029937,
+   "tau_log_ratio_upper90": 0.1635,
+   "loglik_gain_vs_tau0": 0.3947698117705869,
+   "median_sampling_sd": 0.20050667150005927,
+   "f_own_quantiles": {
+    "0.05": 0.014179116866752679,
+    "0.25": 0.040628921643222876,
+    "0.5": 0.055460016052396144,
+    "0.75": 0.07567260599535486,
+    "0.95": 0.11331789142204522
+   },
+   "f_own_at_upper_tau_quantiles": {
+    "0.05": -0.0798566439676899,
+    "0.25": 0.0030804558158692985,
+    "0.5": 0.04833122535332712,
+    "0.75": 0.1040431309017538,
+    "0.95": 0.19298113427983882
+   },
+   "f_raw_quantiles": {
+    "0.05": -0.4054522409731746,
+    "0.25": -0.10907414462385606,
+    "0.5": 0.023010640854305986,
+    "0.75": 0.16322561748942677,
+    "0.95": 0.24595250140572433
+   },
+   "simulation": {
+    "tau as estimated": {
+     "tau_true": 0.07833781490029937,
+     "tau_found_mean": 0.04376183997377438,
+     "tau_found_p90": 0.11125638302346606,
+     "corr_post_truth": 0.2982982220450504,
+     "rmse_post": 0.07771945834288342,
+     "rmse_league": 0.08034820986216398,
+     "coverage90": 0.4333333333333333
+    },
+    "tau 0": {
+     "tau_true": 0.0,
+     "tau_found_mean": 0.031428352565180076,
+     "tau_found_p90": 0.08153404513810657,
+     "corr_post_truth": null,
+     "rmse_post": 0.03249345262137126,
+     "rmse_league": 0.02596635865042607,
+     "coverage90": 0.43499999999999994
+    }
+   }
+  },
+  "three": {
+   "players": 238,
+   "mu_log_ratio": -0.13244361795768225,
+   "ratio_at_mu": 0.8759523206947455,
+   "league_ratio_today": 0.8573603749868608,
+   "f_today": 0.1426396250131392,
+   "tau_log_ratio": 0.0,
+   "tau_log_ratio_upper90": 0.0505,
+   "loglik_gain_vs_tau0": -1.1886828588103526e-07,
+   "median_sampling_sd": 0.18615472018739815,
+   "f_own_quantiles": {
+    "0.05": 0.1426396250131392,
+    "0.25": 0.1426396250131392,
+    "0.5": 0.1426396250131392,
+    "0.75": 0.1426396250131392,
+    "0.95": 0.1426396250131392
+   },
+   "f_own_at_upper_tau_quantiles": {
+    "0.05": 0.12293622198089718,
+    "0.25": 0.13588712321603136,
+    "0.5": 0.1438447453683096,
+    "0.75": 0.14966915759114138,
+    "0.95": 0.15852408019642017
+   },
+   "f_raw_quantiles": {
+    "0.05": -0.1920851014584589,
+    "0.25": 0.05533798953231678,
+    "0.5": 0.16239757182380227,
+    "0.75": 0.25542136475426663,
+    "0.95": 0.4032424565349916
+   },
+   "between_seasons": {
+    "players": 65,
+    "corr": -0.003096995168428883,
+    "expected_corr_if_tau_is_real": 0.0
+   },
+   "simulation": {
+    "tau as estimated": {
+     "tau_true": 0.0,
+     "tau_found_mean": 0.007275515408618173,
+     "tau_found_p90": 0.02372506851964343,
+     "corr_post_truth": null,
+     "rmse_post": 0.013979051758561428,
+     "rmse_league": 0.012910015218452286,
+     "coverage90": 0.19978991596638657
+    },
+    "tau 0": {
+     "tau_true": 0.0,
+     "tau_found_mean": 0.00554163904099679,
+     "tau_found_p90": 0.020326501507429897,
+     "corr_post_truth": null,
+     "rmse_post": 0.01594470333950827,
+     "rmse_league": 0.01587705211391738,
+     "coverage90": 0.19915966386554623
+    }
+   }
+  }
+ },
+ "impact": {
+  "2025-26": {
+   "qualified": 268,
+   "abs_delta_pg_median": 0.0012687199891885381,
+   "abs_delta_pg_p90": 0.017691476641146404,
+   "abs_delta_pg_max": 0.3037956274218001,
+   "rank_moves_median": 0.0,
+   "rank_moves_max": 29,
+   "watch": {
+    "Gilgeous-Alexander": {
+     "paa_ast_pg_today": 5.82,
+     "paa_own_pg": 5.79,
+     "rank_today": 1,
+     "rank_own": 1
+    },
+    "Jokic": {
+     "paa_ast_pg_today": 5.74,
+     "paa_own_pg": 5.67,
+     "rank_today": 2,
+     "rank_own": 2
+    },
+    "Antetokounmpo": {
+     "paa_ast_pg_today": 3.3,
+     "paa_own_pg": 3.3,
+     "rank_today": 5,
+     "rank_own": 5
+    },
+    "Curry": {
+     "paa_ast_pg_today": 2.24,
+     "paa_own_pg": 2.24,
+     "rank_today": 14,
+     "rank_own": 14
+    },
+    "Doncic": {
+     "paa_ast_pg_today": 4.1,
+     "paa_own_pg": 4.1,
+     "rank_today": 3,
+     "rank_own": 3
+    },
+    "Wembanyama": {
+     "paa_ast_pg_today": 0.5,
+     "paa_own_pg": 0.46,
+     "rank_today": 81,
+     "rank_own": 83
+    },
+    "Edwards": {
+     "paa_ast_pg_today": 1.54,
+     "paa_own_pg": 1.54,
+     "rank_today": 28,
+     "rank_own": 28
+    },
+    "Gobert": {
+     "paa_ast_pg_today": 0.73,
+     "paa_own_pg": 0.73,
+     "rank_today": 58,
+     "rank_own": 58
+    },
+    "Kennard": {
+     "paa_ast_pg_today": 1.16,
+     "paa_own_pg": 1.16,
+     "rank_today": 37,
+     "rank_own": 37
+    },
+    "D. Robinson": {
+     "paa_ast_pg_today": 0.28,
+     "paa_own_pg": 0.28,
+     "rank_today": 108,
+     "rank_own": 108
+    },
+    "Hauser": {
+     "paa_ast_pg_today": -0.47,
+     "paa_own_pg": -0.47,
+     "rank_today": 191,
+     "rank_own": 191
+    },
+    "Brunson": {
+     "paa_ast_pg_today": 1.65,
+     "paa_own_pg": 1.65,
+     "rank_today": 25,
+     "rank_own": 25
+    },
+    "K. Thompson": {
+     "paa_ast_pg_today": -1.78,
+     "paa_own_pg": -1.78,
+     "rank_today": 263,
+     "rank_own": 263
+    }
+   }
+  },
+  "2026-27": {
+   "qualified": 253,
+   "abs_delta_pg_median": 0.0,
+   "abs_delta_pg_p90": 0.017590125877547408,
+   "abs_delta_pg_max": 0.3772866861423433,
+   "rank_moves_median": 0.0,
+   "rank_moves_max": 20,
+   "watch": {
+    "Curry": {
+     "paa_ast_pg_today": 5.0,
+     "paa_own_pg": 5.0,
+     "rank_today": 1,
+     "rank_own": 1
+    },
+    "Antetokounmpo": {
+     "paa_ast_pg_today": 3.04,
+     "paa_own_pg": 3.03,
+     "rank_today": 6,
+     "rank_own": 6
+    },
+    "Wembanyama": {
+     "paa_ast_pg_today": 1.18,
+     "paa_own_pg": 1.13,
+     "rank_today": 39,
+     "rank_own": 49
+    },
+    "Doncic": {
+     "paa_ast_pg_today": 4.63,
+     "paa_own_pg": 4.63,
+     "rank_today": 2,
+     "rank_own": 2
+    },
+    "Jokic": {
+     "paa_ast_pg_today": 3.02,
+     "paa_own_pg": 2.96,
+     "rank_today": 7,
+     "rank_own": 7
+    },
+    "D. Robinson": {
+     "paa_ast_pg_today": 0.6,
+     "paa_own_pg": 0.6,
+     "rank_today": 80,
+     "rank_own": 80
+    },
+    "Hield": {
+     "paa_ast_pg_today": 1.24,
+     "paa_own_pg": 1.24,
+     "rank_today": 37,
+     "rank_own": 38
+    },
+    "Davis": {
+     "paa_ast_pg_today": -0.38,
+     "paa_own_pg": -0.38,
+     "rank_today": 167,
+     "rank_own": 167
+    },
+    "Kennard": {
+     "paa_ast_pg_today": 0.68,
+     "paa_own_pg": 0.67,
+     "rank_today": 74,
+     "rank_own": 76
+    },
+    "Edwards": {
+     "paa_ast_pg_today": 0.0,
+     "paa_own_pg": 0.0,
+     "rank_today": 129,
+     "rank_own": 129
+    },
+    "Hauser": {
+     "paa_ast_pg_today": -0.04,
+     "paa_own_pg": -0.04,
+     "rank_today": 132,
+     "rank_own": 132
+    },
+    "K. Thompson": {
+     "paa_ast_pg_today": -0.38,
+     "paa_own_pg": -0.39,
+     "rank_today": 168,
+     "rank_own": 169
+    },
+    "Gilgeous-Alexander": {
+     "paa_ast_pg_today": 0.94,
+     "paa_own_pg": 0.89,
+     "rank_today": 58,
+     "rank_own": 59
+    },
+    "Tatum": {
+     "paa_ast_pg_today": 0.41,
+     "paa_own_pg": 0.41,
+     "rank_today": 97,
+     "rank_own": 97
+    },
+    "Gobert": {
+     "paa_ast_pg_today": -1.6,
+     "paa_own_pg": -1.6,
+     "rank_today": 237,
+     "rank_own": 238
+    },
+    "Brunson": {
+     "paa_ast_pg_today": -0.86,
+     "paa_own_pg": -0.87,
+     "rank_today": 206,
+     "rank_own": 205
+    }
+   }
+  }
+ },
+ "impact_at_upper_tau": {
+  "2025-26": {
+   "qualified": 268,
+   "abs_delta_pg_median": 0.02832884134754713,
+   "abs_delta_pg_p90": 0.12990971675798157,
+   "abs_delta_pg_max": 0.5897911136329643,
+   "rank_moves_median": 2.0,
+   "rank_moves_max": 57,
+   "watch": {
+    "Gilgeous-Alexander": {
+     "paa_ast_pg_today": 5.82,
+     "paa_own_pg": 5.75,
+     "rank_today": 1,
+     "rank_own": 1
+    },
+    "Jokic": {
+     "paa_ast_pg_today": 5.74,
+     "paa_own_pg": 5.53,
+     "rank_today": 2,
+     "rank_own": 2
+    },
+    "Antetokounmpo": {
+     "paa_ast_pg_today": 3.3,
+     "paa_own_pg": 3.26,
+     "rank_today": 5,
+     "rank_own": 5
+    },
+    "Curry": {
+     "paa_ast_pg_today": 2.24,
+     "paa_own_pg": 2.49,
+     "rank_today": 14,
+     "rank_own": 11
+    },
+    "Doncic": {
+     "paa_ast_pg_today": 4.1,
+     "paa_own_pg": 4.14,
+     "rank_today": 3,
+     "rank_own": 3
+    },
+    "Wembanyama": {
+     "paa_ast_pg_today": 0.5,
+     "paa_own_pg": 0.36,
+     "rank_today": 81,
+     "rank_own": 95
+    },
+    "Edwards": {
+     "paa_ast_pg_today": 1.54,
+     "paa_own_pg": 1.45,
+     "rank_today": 28,
+     "rank_own": 30
+    },
+    "Gobert": {
+     "paa_ast_pg_today": 0.73,
+     "paa_own_pg": 0.74,
+     "rank_today": 58,
+     "rank_own": 57
+    },
+    "Kennard": {
+     "paa_ast_pg_today": 1.16,
+     "paa_own_pg": 1.17,
+     "rank_today": 37,
+     "rank_own": 37
+    },
+    "D. Robinson": {
+     "paa_ast_pg_today": 0.28,
+     "paa_own_pg": 0.35,
+     "rank_today": 108,
+     "rank_own": 98
+    },
+    "Hauser": {
+     "paa_ast_pg_today": -0.47,
+     "paa_own_pg": -0.44,
+     "rank_today": 191,
+     "rank_own": 190
+    },
+    "Brunson": {
+     "paa_ast_pg_today": 1.65,
+     "paa_own_pg": 1.69,
+     "rank_today": 25,
+     "rank_own": 24
+    },
+    "K. Thompson": {
+     "paa_ast_pg_today": -1.78,
+     "paa_own_pg": -1.69,
+     "rank_today": 263,
+     "rank_own": 262
+    }
+   }
+  },
+  "2026-27": {
+   "qualified": 253,
+   "abs_delta_pg_median": 0.025926001637777807,
+   "abs_delta_pg_p90": 0.13495448145484087,
+   "abs_delta_pg_max": 0.6379836842273136,
+   "rank_moves_median": 2.0,
+   "rank_moves_max": 33,
+   "watch": {
+    "Curry": {
+     "paa_ast_pg_today": 5.0,
+     "paa_own_pg": 5.25,
+     "rank_today": 1,
+     "rank_own": 1
+    },
+    "Antetokounmpo": {
+     "paa_ast_pg_today": 3.04,
+     "paa_own_pg": 2.92,
+     "rank_today": 6,
+     "rank_own": 6
+    },
+    "Wembanyama": {
+     "paa_ast_pg_today": 1.18,
+     "paa_own_pg": 0.99,
+     "rank_today": 39,
+     "rank_own": 53
+    },
+    "Doncic": {
+     "paa_ast_pg_today": 4.63,
+     "paa_own_pg": 4.7,
+     "rank_today": 2,
+     "rank_own": 2
+    },
+    "Jokic": {
+     "paa_ast_pg_today": 3.02,
+     "paa_own_pg": 2.81,
+     "rank_today": 7,
+     "rank_own": 8
+    },
+    "D. Robinson": {
+     "paa_ast_pg_today": 0.6,
+     "paa_own_pg": 0.67,
+     "rank_today": 80,
+     "rank_own": 78
+    },
+    "Hield": {
+     "paa_ast_pg_today": 1.24,
+     "paa_own_pg": 1.15,
+     "rank_today": 37,
+     "rank_own": 47
+    },
+    "Davis": {
+     "paa_ast_pg_today": -0.38,
+     "paa_own_pg": -0.38,
+     "rank_today": 167,
+     "rank_own": 168
+    },
+    "Kennard": {
+     "paa_ast_pg_today": 0.68,
+     "paa_own_pg": 0.7,
+     "rank_today": 74,
+     "rank_own": 73
+    },
+    "Edwards": {
+     "paa_ast_pg_today": 0.0,
+     "paa_own_pg": -0.17,
+     "rank_today": 129,
+     "rank_own": 147
+    },
+    "Hauser": {
+     "paa_ast_pg_today": -0.04,
+     "paa_own_pg": -0.0,
+     "rank_today": 132,
+     "rank_own": 130
+    },
+    "K. Thompson": {
+     "paa_ast_pg_today": -0.38,
+     "paa_own_pg": -0.31,
+     "rank_today": 168,
+     "rank_own": 163
+    },
+    "Gilgeous-Alexander": {
+     "paa_ast_pg_today": 0.94,
+     "paa_own_pg": 0.83,
+     "rank_today": 58,
+     "rank_own": 64
+    },
+    "Tatum": {
+     "paa_ast_pg_today": 0.41,
+     "paa_own_pg": 0.44,
+     "rank_today": 97,
+     "rank_own": 96
+    },
+    "Gobert": {
+     "paa_ast_pg_today": -1.6,
+     "paa_own_pg": -1.61,
+     "rank_today": 237,
+     "rank_own": 238
+    },
+    "Brunson": {
+     "paa_ast_pg_today": -0.86,
+     "paa_own_pg": -0.85,
+     "rank_today": 206,
+     "rank_own": 204
+    }
+   }
+  }
+ },
+ "shares_today": {
+  "rim": 0.217,
+  "short": 0.187,
+  "long": 0.058,
+  "three": 0.143
+ }
+}
