@@ -99,6 +99,22 @@ Per point of excess:
 
   Either way, the next step is the one #27 already names: a **player-specific share**, based on how much better the finisher's assisted shots are than his own unassisted ones per zone, shrunk toward the league. That addresses value; this research addresses volume.
 
+## For the passer/finisher split
+
+Today the passer gets all of an assisted basket's extra value, the *f* per zone, and the finisher keeps only the baseline. These results lean against that.
+
+- **The assisted share is the player's.** How often a player is assisted travels with him (Q1).
+- **Most of a finisher's assisted scoring comes with him.** Only about a third comes out of his teammates' assists (Q2).
+- **A better passing team doesn't make a finisher more efficient.** Q3 finds no effect.
+
+Together, these suggest the extra value of an assisted shot owes something to the finisher, and that the share would fit better per player than league-wide.
+
+The evidence is indirect, though. It is about **how many** of a player's shots are assisted, not **how much** each pass is worth. Q3 also has little power, because a move barely changes how often a player's shots are assisted.
+
+The direct test is still the one #27 names. For each finisher, per zone, compare his assisted and unassisted FG%, shrunk toward the league. The gap is what a pass adds for him, and comparing it with the league's says how much of today's *f* he should keep.
+
+Separately, Q2's composition and FG% parts mean a newcomer lowers his teammates' efficiency. So PAA, which only counts a player's own shots, may overstate some players. That is a different question from the split.
+
 ## Limits
 
 - **Trades aren't random.** Teams trade for fit, and roles and minutes change with no way to see them.
