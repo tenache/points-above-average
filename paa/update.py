@@ -23,6 +23,7 @@ SEASON_LABEL = f"{SEASON_END_YEAR - 1}-{str(SEASON_END_YEAR)[2:]}"  # "2026-27"
 MONTHS = ["october", "november", "december", "january", "february", "march", "april", "may", "june"]
 MONTH_NUMBERS = [10, 11, 12, 1, 2, 3, 4, 5, 6]
 TEAMS = 30
+FIRST_PAST_SEASON = 2022  # 2021-22: the first 82-game season with an April play-in (see fetch_past_season)
 STALE_TRACKING_DAYS = 45  # the tracking tables are copied by hand about monthly
 # EuroLeague games score about 0.7 times the NBA's (40 minutes, slower), so its minimums are scaled down.
 EURO_MIN_PTS_PER_TEAM_GAME = 4
@@ -176,6 +177,10 @@ def fetch_past_season(fetcher, end_year, log=print):
     that was this season's while it was played."""
     if end_year >= SEASON_END_YEAR:
         raise SystemExit(f"--past-season {end_year}: only a season before {SEASON_END_YEAR} is finished")
+    if end_year < FIRST_PAST_SEASON:
+        # Before 2021-22 there was no April play-in to end the regular season by (2020-21: 72 games and a
+        # May play-in; earlier: none), so April playoff games would be listed as regular season.
+        raise SystemExit(f"--past-season {end_year}: seasons before {season_label(FIRST_PAST_SEASON)} aren't supported")
     games = []
     for month in MONTHS[:7]:  # October to April; play-in and playoffs start in April
         # Never from the cache: a schedule page cached while the season was played misses its later games.

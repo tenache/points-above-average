@@ -1,0 +1,77 @@
+# Fetches a finished season's regular-season games once (issue #31), for research on earlier seasons:
+# Actions → "Fetch a past season" → Run workflow, with the season's end year (2025 for 2024-25;
+# 2022, for 2021-22, is the earliest supported). The page doesn't change: it reads this season and last
+# season only. About 90–105 minutes a season (4 s between requests). If it stops early (a network blip,
+# a rate limit: then wait an hour), the games saved so far are committed and running it again picks up
+# where it left off.
+#
+# Run one season at a time, right after the daily update (it runs around 10:00 UTC): this shares its
+# concurrency group, and a group keeps only one waiting run, so a second run queued behind a waiting one
+# cancels it (a daily update cancelled that way means no new page that day).
+#
+# The fetched pages are uploaded as an artifact (cache-<year>, 30 days): unpack it into cache/ before a
+# local --reparse --cache cache, which parses every saved season again.
+name: Fetch a past season
+
+on:
+  workflow_dispatch:
+    inputs:
+      end_year:
+        description: "Season end year (2025 for 2024-25)"
+        required: true
+
+permissions: {}
+
+jobs:
+  fetch:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    permissions:
+      contents: write
+    # Same group as the daily update's fetch job, so the two never commit at the same time.
+    concurrency:
+      group: fetch
+      cancel-in-progress: false
+    env:
+      END_YEAR: ${{ inputs.end_year }}
+    steps:
+      - name: Check the input
+        run: |
+          case "$END_YEAR" in
+            202[2-9]) ;;
+            *) echo "end_year must be a year from 2022 (2021-22) to 2029, like 2025, not '$END_YEAR'"; exit 1 ;;
+          esac
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Fetch the season
+        id: fetch
+        # Capped below the job's limit, so the next steps still run and save what was fetched.
+        run: timeout 140m python -m paa.update --no-fetch --past-season "$END_YEAR" --cache cache
+      - name: Upload the fetched pages
+        if: always() && steps.fetch.outcome != 'skipped'
+        uses: actions/upload-artifact@v7
+        with:
+          name: cache-${{ env.END_YEAR }}
+          path: cache
+          retention-days: 30
+          if-no-files-found: ignore
+      - name: Save the games fetched so far
+        # always(): also after a timeout or a cancel, but not when the input check stopped it before checkout.
+        if: always() && steps.fetch.outcome != 'skipped'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/games data/seasons
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+            exit 0
+          fi
+          label="$((END_YEAR - 1))-${END_YEAR: -2}"
+          git commit -m "Past season $label: regular-season games"
+          git pull --rebase
+          git push

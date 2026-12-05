@@ -312,3 +312,9 @@ def test_build_keeps_a_game_line_for_the_with_assists_view(data, monkeypatch):
     assert set(rows) == {"pass", "shoot"}
     assert (rows["pass"]["qualified"], rows["pass"]["qualified_ast"]) == (False, True)
     assert rows["pass"]["paa_ast"] == pytest.approx(rows["pass"]["paa"] + 6)
+
+
+def test_a_past_season_before_the_play_in_era_is_refused(data):
+    # Issue #31: without an April play-in, the regular season can't be told apart from the playoffs.
+    with pytest.raises(SystemExit, match="aren't supported"):
+        update.fetch_past_season(object(), 2021, log=lambda *_: None)
