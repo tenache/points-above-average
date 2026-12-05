@@ -219,12 +219,14 @@ def movers(games):
         old, new = sorted(top, key=teams.get)
         mid.append((pid, old, new, teams[new]))
     off = []
+    deadline_new = {m[0]: m[2] for m in mid}
     for (pid, s), teams in first.items():
         if s != THIS or (pid, LAST) not in first:
             continue
         before = max(first[(pid, LAST)], key=lambda t: att[(pid, LAST, t)])
         after = max(teams, key=lambda t: att[(pid, THIS, t)])
-        if before != after:
+        # A player traded at the deadline who stayed with his new team is the same move again: left out.
+        if before != after and deadline_new.get(pid) != after:
             off.append((pid, before, after))
     return mid, off
 
@@ -287,6 +289,14 @@ def main():
     summary["league"] = {"before_deadline": lr_pre, "after_deadline": lr_post, LAST: lr_last, THIS: lr_this}
 
     t_last, t_this = tally(by_season[LAST], shares), tally(by_season[THIS], shares)
+    first_team = {}  # (player, season) -> team with most attempts
+    for season_, tl in ((LAST, t_last), (THIS, t_this)):
+        best = {}
+        for (pid, t), r in tl.items():
+            if r["att"] > best.get(pid, (None, -1))[1]:
+                best[pid] = (t, r["att"])
+        for pid, (t, _) in best.items():
+            first_team[(pid, season_)] = t
     main_team = {}
     for (pid, t), r in t_last.items():
         if r["att"] > main_team.get((pid, LAST), (None, -1))[1]:
@@ -331,7 +341,8 @@ def main():
             vals = [did(None) for _ in range(BOOT)]
             out[k] = {"n": len(ok), "movers": est, "stayers": cest, "n_stayers": len(c_ok),
                       "did": (est[0] - cest[0], float(np.percentile(vals, 5)), float(np.percentile(vals, 95))),
-                      "abs_change": float(np.average(np.abs(d), weights=w))}
+                      "abs_change": float(np.average(np.abs(d), weights=w)),
+                      "abs_change_stayers": float(np.average(np.abs(cd), weights=cw))}
         q1[kind] = out
     summary["q1"] = q1
 
@@ -339,9 +350,9 @@ def main():
     # deadline windows, against the net assisted points the roster change brought (arrivals' per team game
     # after, minus departures' per team game before). Zero-sum (assists follow the team): slope −1.
     # Created by the players (assists follow the player): slope 0. Same with assists given by stayers.
-    def team_level(pre_g, post_g, label, drift_pts, drift_ast, traded):
-        """traded: players who changed teams between the windows. Arrivals and departures are only
-        those (a player back from injury isn't an arrival); everyone who played in both windows is a stayer."""
+    def team_level(pre_g, post_g, label, drift_pts, drift_ast, drift_rate, traded):
+        """traded: who counts as an arrival or departure (see the callers); everyone who played for the
+        team in both windows is a stayer. drift_rate: the league's change in assisted points per FGA."""
         a, b = tally(pre_g, shares), tally(post_g, shares)
         ta, tb = team_totals(pre_g), team_totals(post_g)
         out = []
@@ -360,6 +371,19 @@ def main():
             dep_pts = sum(a[(p, t)]["ast_pts"] for p in dep) / ga
             arr_ast = sum(b[(p, t)]["assists"] for p in arr) / gb
             dep_ast = sum(a[(p, t)]["assists"] for p in dep) / ga
+            sum_a = lambda who, k: sum(a[(p, t)][k] for p in who) / ga
+            sum_b = lambda who, k: sum(b[(p, t)][k] for p in who) / gb
+            net_fga = sum_b(arr, "fga") - sum_a(dep, "fga")
+            s_fga_a, s_fga_b = sum_a(stay, "fga"), sum_b(stay, "fga")
+            rate_a = s_pts_a / s_fga_a if s_fga_a else 0.0
+            rate_b = s_pts_b / s_fga_b if s_fga_b else 0.0
+            # Assisted points the roster change brought beyond what the stayers' own rate gives on
+            # those shots: what a finisher adds by being a finisher, not by taking shots.
+            excess = (arr_pts - dep_pts) - net_fga * rate_a
+            # Stayers' assisted points lost beyond their lost shots: the drop in their assisted points
+            # per FGA (league drift out), times their shots after. 1 per unit of excess: the newcomers'
+            # extra assisted scoring came out of the stayers (zero-sum); 0: it was added (follows the player).
+            lost = -(rate_b - rate_a - drift_rate) * s_fga_b
             # what arrivals and departures finished (assisted points) and what they passed (assists made)
             out.append({"window": label, "team": t, "games_before": ga, "games_after": gb,
                         "stayers": len(stay), "arrivals": len(arr), "departures": len(dep),
@@ -368,19 +392,35 @@ def main():
                         "stayers_assists_change": s_ast_b - s_ast_a - drift_ast * (s_ast_a / (ta[t][2] / ga) if ta[t][2] else 0),
                         "team_ast_pts_change": tb[t][1] / gb - ta[t][1] / ga - drift_pts,
                         "team_assists_change": tb[t][2] / gb - ta[t][2] / ga - drift_ast,
-                        "team_pts_change": tb[t][5] / gb - ta[t][5] / ga})
+                        "team_pts_change": tb[t][5] / gb - ta[t][5] / ga,
+                        "net_fga": net_fga, "net_pts": sum_b(arr, "pts") - sum_a(dep, "pts"),
+                        "stayers_fga_change": s_fga_b - s_fga_a,
+                        "stayers_pts_change": sum_b(stay, "pts") - sum_a(stay, "pts"),
+                        "stayers_unast_fgm_change": (sum_b(stay, "fgm") - sum_b(stay, "ast_fgm")) - (sum_a(stay, "fgm") - sum_a(stay, "ast_fgm")),
+                        "excess_ast_pts": excess, "stayers_lost_beyond_volume": lost,
+                        "stayers_rate_before": rate_a, "stayers_fga_after": s_fga_b})
         return out
     tt_pre, tt_post = team_totals(pre_dl), team_totals(post_dl)
     lg = lambda tt, i: sum(v[i] for v in tt.values()) / sum(v[0] for v in tt.values())
-    team_mid = team_level(pre_dl, post_dl, "midseason", lg(tt_post, 1) - lg(tt_pre, 1), lg(tt_post, 2) - lg(tt_pre, 2), moved_mid)
+    rate = lambda tt: sum(v[1] for v in tt.values()) / sum(v[4] for v in tt.values())
+    team_mid = team_level(pre_dl, post_dl, "midseason", lg(tt_post, 1) - lg(tt_pre, 1), lg(tt_post, 2) - lg(tt_pre, 2),
+                          rate(tt_post) - rate(tt_pre), moved_mid)
     ttl, ttt = team_totals(by_season[LAST]), team_totals(by_season[THIS])
-    team_off = team_level(by_season[LAST], by_season[THIS], "offseason", lg(ttt, 1) - lg(ttl, 1), lg(ttt, 2) - lg(ttl, 2),
-                          {m[0] for m in off} | {pid for g in by_season[THIS] for pid in g["players"]} - {pid for g in by_season[LAST] for pid in g["players"]}
-                          | {pid for g in by_season[LAST] for pid in g["players"]} - {pid for g in by_season[THIS] for pid in g["players"]})
+    drifts = (lg(ttt, 1) - lg(ttl, 1), lg(ttt, 2) - lg(ttl, 2), rate(ttt) - rate(ttl))
+    # Offseason, two definitions of who arrived and left. Movers: players on another team in the other
+    # season (a real move). Broad: also rookies, players back from a season out, retirees, and players
+    # who haven't played yet this season.
+    played_last = {pid for g in by_season[LAST] for pid in g["players"]}
+    played_this = {pid for g in by_season[THIS] for pid in g["players"]}
+    off_movers = {pid for (pid, s) in first_team if s == THIS and (pid, LAST) in first_team
+                  and first_team[(pid, s)] != first_team[(pid, LAST)]}
+    team_off = team_level(by_season[LAST], by_season[THIS], "offseason", *drifts, off_movers)
+    team_off_broad = team_level(by_season[LAST], by_season[THIS], "offseason_broad", *drifts,
+                                off_movers | (played_this - played_last) | (played_last - played_this))
     with open(OUT / "teams.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(team_mid[0]))
         w.writeheader()
-        for r in team_mid + team_off:
+        for r in team_mid + team_off + team_off_broad:
             w.writerow({k: (round(v, 3) if isinstance(v, float) else v) for k, v in r.items()})
 
     def slope(rows_, ykey, xkey):
@@ -392,9 +432,42 @@ def main():
         r = float(np.corrcoef(x, y)[0, 1])
         return {"slope": float(b[1]), "lo": float(lo), "hi": float(hi), "corr": r, "teams": len(y),
                 "spread_x": float(np.std(x))}
+    def slope2(rows_, ykey, xkeys):
+        y = np.array([r[ykey] for r in rows_])
+        X = np.column_stack([np.ones(len(rows_))] + [[r[k] for r in rows_] for k in xkeys])
+        w = np.array([harmonic(r["games_before"], r["games_after"]) for r in rows_], float)
+        b = wls(y, X, w)
+        lo, hi = boot_ci(lambda i: wls(y[i], X[i], w[i])[1:], len(y))
+        return {k: (float(b[j + 1]), float(lo[j]), float(hi[j])) for j, k in enumerate(xkeys)}
+
+    def loo(rows_, ykey, xkey):
+        out_ = []
+        for i in range(len(rows_)):
+            rr = rows_[:i] + rows_[i + 1:]
+            y = np.array([r[ykey] for r in rr]); x = np.array([r[xkey] for r in rr])
+            w = np.array([harmonic(r["games_before"], r["games_after"]) for r in rr], float)
+            out_.append(float(wls(y, np.column_stack([np.ones_like(x), x]), w)[1]))
+        return [min(out_), max(out_)]
+
+    def corr(rows_, k1, k2):
+        return float(np.corrcoef([r[k1] for r in rows_], [r[k2] for r in rows_])[0, 1])
+
     q2 = {}
-    for label, tr in (("midseason", team_mid), ("offseason", team_off)):
+    for label, tr in (("midseason", team_mid), ("offseason", team_off), ("offseason_broad", team_off_broad)):
         q2[label] = {
+            "arrivals_per_team": float(np.mean([r["arrivals"] for r in tr])),
+            "departures_per_team": float(np.mean([r["departures"] for r in tr])),
+            "corr_net_ast_pts_net_fga": corr(tr, "net_ast_pts", "net_fga"),
+            # the shot budget: stayers lose shots and points one for one with what newcomers take
+            "stayers_fga_vs_net_fga": slope(tr, "stayers_fga_change", "net_fga"),
+            "stayers_pts_vs_net_pts": slope(tr, "stayers_pts_change", "net_pts"),
+            "team_pts_vs_net_pts": slope(tr, "team_pts_change", "net_pts"),
+            "stayers_unast_fgm_vs_net_ast_pts": slope(tr, "stayers_unast_fgm_change", "net_ast_pts"),
+            "stayers_ast_pts_vs_net_ast_pts_loo": loo(tr, "stayers_ast_pts_change", "net_ast_pts"),
+            # the test without volume: 1 zero-sum, 0 follows the player
+            "lost_beyond_volume_vs_excess": slope(tr, "stayers_lost_beyond_volume", "excess_ast_pts"),
+            # passing: stayers' assists made, against what newcomers finish and what they pass, together
+            "stayers_assists_vs_net_ast_pts_and_net_assists": slope2(tr, "stayers_assists_change", ["net_ast_pts", "net_assists"]),
             # finishing: do stayers lose assisted points when finishers arrive? (−1 zero-sum, 0 created)
             "stayers_ast_pts_vs_net_ast_pts": slope(tr, "stayers_ast_pts_change", "net_ast_pts"),
             # team total assisted points vs net (1 created, 0 zero-sum)
@@ -468,6 +541,13 @@ def main():
             log_, hig = boot_ci(lambda i: wls(y[good][i], Xg[i], w[good][i])[1], int(good.sum()))
             res["good_players"] = {"n": int(good.sum()), "paa_pa_per_team_pass": (float(bg[1]), float(log_), float(hig))}
         q3[kind] = res
+    # regression to the mean for players who didn't move, same specification without team passing
+    for kind, ctrl in (("midseason", mid_stay), ("offseason", stayers)):
+        y = np.array([b["paa_pa"] - a["paa_pa"] for a, b in ctrl]); base = np.array([a["paa_pa"] for a, b in ctrl])
+        w = np.array([harmonic(a["att"], b["att"]) for a, b in ctrl]); base = base - np.average(base)
+        X = np.column_stack([np.ones_like(base), base]); bb = wls(y, X, w)
+        lo, hi = boot_ci(lambda i: wls(y[i], X[i], w[i])[1], len(y))
+        q3[kind]["regression_to_mean_stayers"] = (float(bb[1]), float(lo), float(hi))
     summary["q3"] = q3
 
     # ---- Q4: out of sample. Fit Q1/Q3 relations on midseason, predict the offseason movers.
