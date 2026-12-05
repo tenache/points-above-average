@@ -266,9 +266,10 @@ def build(log=print):
     totals = json.loads(totals_file.read_text(encoding="utf-8")) if totals_file.exists() else {}
     assist = assist_split(games, log)
     league, season_rows = stats.season(games, names, shares=assist and assist["zones"])
-    nights = stats.nights(games, names)
+    nights = stats.nights(games, names, shares=assist and assist["zones"])
     for night in nights.values():
-        night["rows"] = [r for r in night["rows"] if r["qualified"]]
+        # A line is kept for either view: 10+ points, or 10+ counting his passes' credit (with assists).
+        night["rows"] = [r for r in night["rows"] if r["qualified"] or r.get("qualified_ast")]
     problems = stats.check(games, totals) if totals else []
     if problems:
         log(f"{len(problems)} players differ from the official totals, first ones: {problems[:5]}")

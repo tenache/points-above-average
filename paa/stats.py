@@ -204,9 +204,14 @@ def versus_teammates(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME):
     return out
 
 
-def nights(games, names=None, min_pts=NIGHT_MIN_PTS):
+def nights(games, names=None, min_pts=NIGHT_MIN_PTS, shares=None):
     """{date: rows} with every player's game line, PAA per attempt measured against
-    the league average through that date, so a night's numbers never change later."""
+    the league average through that date, so a night's numbers never change later.
+    With assist shares, each line also has PAA with assists for that game (its credit is the
+    season's own, game by game, so a player's lines add up to his season row, except passes in a
+    game where he took no shot: that game has no line), and qualified_ast:
+    at least min_pts counting the points his passes earned. The shares are the season's current
+    ones, so a past night's PAA with assists moves a little when they're worked out again."""
     names = names or {}
     by_date = defaultdict(list)
     for g in games:
@@ -221,6 +226,7 @@ def nights(games, names=None, min_pts=NIGHT_MIN_PTS):
         league = ratio(points, attempts)
         rows = []
         for g in by_date[date]:
+            credit = assist_credit([g], shares) if shares else None
             for pid, p in g["players"].items():
                 if not p["att"]:
                     continue
@@ -230,6 +236,10 @@ def nights(games, names=None, min_pts=NIGHT_MIN_PTS):
                              "opp": opponent, "game": g["id"], "pts": p["pts"], "att": p["att"],
                              "ppa": ppa, "paa_pa": ppa - league, "paa": p["pts"] - league * p["att"],
                              "qualified": p["pts"] >= min_pts})
+                if credit is not None:
+                    got, given = credit.get(pid, (0.0, 0.0))
+                    rows[-1].update(ast_pts=got, paa_ast=rows[-1]["paa"] + got - given,
+                                    qualified_ast=p["pts"] + got >= min_pts)
         rows.sort(key=lambda r: (-r["paa"], r["name"] or r["id"]))
         out[date] = {"league_ppa": league, "rows": rows}
     return out
