@@ -315,7 +315,7 @@ const teamMatch = (team, q) => norm(team) === q || (EURO && q.length >= 3 && nor
 const matches = (r, q) => !q || norm(r.name || r.id).includes(q) || teamMatch(r.team, q);
 
 function sortable(tableId, columns, getRows, opts) {
-  // A table whose headers sort it; opts: {key, dir, page, step, more, rankLabel, onSort, onRender}.
+  // A table whose headers sort it; opts: {key, dir, page, step, more, rankLabel, rankHead, onSort, onRender}.
   // With a step, the button shows that many more rows at a time instead of all of them.
   // A column's dir is its first direction when clicked (default: strings ascending, numbers descending).
   // Rows carry their own .rank (by the table's main measure), so a search keeps real ranks.
@@ -329,7 +329,7 @@ function sortable(tableId, columns, getRows, opts) {
       return state.dir === "asc" ? c : -c;
     });
     const shown = rows.slice(0, state.limit);
-    const head = `<tr><th class="l" title="Rank by ${esc(opts.rankLabel)}">#</th>` + columns.map((c) =>
+    const head = `<tr><th class="l" title="Rank by ${esc(opts.rankLabel)}">${opts.rankHead || "#"}</th>` + columns.map((c) =>
       `<th class="${c.left ? "l" : ""}" ` +
       `${c.sort === state.key ? `aria-sort="${state.dir === "asc" ? "ascending" : "descending"}"` : ""} ` +
       `${c.title ? `title="${esc(c.title)}"` : ""}>${c.sort ? `<button type="button" data-key="${c.sort}">${c.label}</button>` : c.label}</th>`).join("") + "</tr>";
@@ -459,19 +459,20 @@ function renderHeader(d) {
 function renderLeaders(d) {
   const k = MAIN();
   $("leaders-note").textContent = `Players with at least ${d.min_pts_per_team_game} points per team game (his points over his team's games this season). ` +
-    (d.assist ? `Ranked by ${AST ? "PAA with assists" : "PAA"}; the other rank is in its own column. ` : "") + "Click a column to sort.";
+    (d.assist ? `Ranked by ${AST ? "PAA with assists" : "PAA"}; the other rank is next to it. ` : "") + "Click a column to sort.";
   const search = $("leaders-search");
   const qualified = ranked(d.players.filter((r) => r.qualified), "paa_pg", fmt.signed2, "rank_paa");
   if (d.assist) ranked(qualified, "paa_ast_pg", fmt.signed2, "rank_ast");
-  // The # column is the main rank; the other one sits next to its own number.
+  // The first column is the main rank; the other rank sits right next to it.
   qualified.forEach((r) => { r.rank = AST ? r.rank_ast : r.rank_paa; });
   const paa = { label: "PAA / g", sort: "paa_pg", cell: (r) => `<span class="${cls(r.paa_pg)}">${fmt.signed2(r.paa_pg)}</span>`, title: "Points above average per game: his total PAA over the games he played" };
   const ast = { label: "With ast / g", sort: "paa_ast_pg", cell: (r) => `<span class="${cls(r.paa_ast_pg)}">${fmt.signed2(r.paa_ast_pg)}</span>`, title: "PAA per game with assist credit: plus his share of the baskets he assisted, minus his passers' share of his assisted baskets (see How it works)" };
   const otherRank = AST
-    ? { label: "# PAA", sort: "rank_paa", dir: "asc", cell: (r) => `<span class="team">${r.rank_paa}</span>`, title: "Rank by PAA per game" }
-    : { label: "# ast", sort: "rank_ast", dir: "asc", cell: (r) => `<span class="team">${r.rank_ast}</span>`, title: "Rank by PAA per game with assists" };
-  const main = !d.assist ? [paa] : AST ? [ast, paa, otherRank] : [paa, ast, otherRank];
+    ? { label: "# PAA", left: true, sort: "rank_paa", dir: "asc", cell: (r) => `<span class="team">${r.rank_paa}</span>`, title: "Rank by PAA per game" }
+    : { label: "# ast", left: true, sort: "rank_ast", dir: "asc", cell: (r) => `<span class="team">${r.rank_ast}</span>`, title: "Rank by PAA per game with assists" };
+  const main = !d.assist ? [paa] : AST ? [ast, paa] : [paa, ast];
   const state = sortable("leaders-table", [
+    ...(d.assist ? [otherRank] : []),
     { label: "Player", left: true, cell: playerLink, sort: "name" },
     ...main,
     { label: "PAA / att", sort: "paa_pa", cell: (r) => `<span class="${cls(r.paa_pa)}">${fmt.signed(r.paa_pa)}</span>`, title: "Points per attempt minus the league's" },
@@ -482,6 +483,7 @@ function renderLeaders(d) {
     { label: "Games", sort: "gp", cell: (r) => `${r.gp} <span class="team">of ${r.team_gp}</span>`, title: "Games he played, of his team's games" },
   ], () => qualified.filter((r) => matches(r, norm(search.value.trim()))),
   { key: k.pg, dir: "desc", page: 25, more: "leaders-more", rankLabel: AST ? "PAA per game with assists" : "PAA per game",
+    rankHead: !d.assist ? "#" : AST ? "# ast" : "# PAA",
     onSort: () => sync(document.querySelector("#leaders .seg"), state, k.pg) });
   search.addEventListener("input", state.render);
   segmented(document.querySelector("#leaders .seg"), state, k.pg);
