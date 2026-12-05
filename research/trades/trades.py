@@ -25,7 +25,7 @@ from paa import stats
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 OUT = Path(__file__).resolve().parent / "out"
-# Team-level midseason windows per season (end year): games before the deadline week, and games once the
+# Team-level midseason windows per season (end year): games before the deadline (cut the day before it), and games once the
 # deadline's arrivals had debuted (a week after the deadline).
 DEADLINES = {2024: ("20240207", "20240216"), 2025: ("20250205", "20250214"), 2026: ("20260204", "20260212")}
 MIN_ATT_BEFORE, MIN_ATT_AFTER_MID, MIN_ATT_AFTER_OFF = 100, 100, 60

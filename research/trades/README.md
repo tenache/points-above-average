@@ -1,6 +1,6 @@
 # What players who changed teams say about assist credit (#27, #31)
 
-`python3 -m research.trades.trades` from the repo root writes `out/movers.csv` (each mover, before and after), `out/teams.csv` (each team in each window) and `out/summary.json` (every number below). Nothing here changes the page. Part one was #30. This part (#31) adds 2023-24 and 2024-25 and tests that can tell the answers to Q2 apart.
+`python3 -m research.trades.trades` from the repo root writes `out/movers.csv` (each mover, before and after), `out/teams.csv` (each team in each window) and `out/summary.json` (every number below). `python3 -m research.trades.null_check` reruns it in a simulated world where assists follow the player exactly, and writes `out/null.json`. Nothing here changes the page. Part one was #30. This part (#31) adds 2023-24 and 2024-25 and tests that can tell the answers to Q2 apart.
 
 ## Data
 
@@ -58,7 +58,8 @@ Per point of excess:
 | of which FG% | 0.21 [−0.19, 0.66] | −0.01 [−0.16, 0.17] | 0.04 [−0.10, 0.20] |
 | **of which assisted share** | **−0.01 [−0.33, 0.30]** | **0.33 [0.18, 0.54]** | **0.26 [0.13, 0.43]** |
 
-- **The total is not the answer.** In a simulated world where every player keeps his own assisted share exactly (`null_check.py`, 20 runs), the total still reads NULL_TOTAL, because of composition and FG%. The assisted-share part reads NULL_AST there, so it is the part to read.
+- **The total is not the answer.** In a simulated world where every player keeps his own assisted share exactly (`null_check.py`, 20 runs), the total still reads 0.21 pooled (0.44 midseason, 0.15 offseason), because of composition and FG%. The assisted-share part reads about 0 there: −0.00, with 90% of runs between −0.08 and +0.05 (offseason between −0.12 and +0.06). So it is the part to read, and the real 0.26 (offseason 0.33) is far outside what chance gives. Midseason the real −0.01 is inside the null runs.
+- **The team-total share is no anchor either.** In the null world it reads 0.61, not 1. The real 0.35 is below that, which fits some of the newcomers' assisted scoring coming out of teammates.
 - **By window, the assisted-share part:**
   - all three offseasons: 0.21, 0.25 and 0.35, each interval excluding 0;
   - all three midseasons: about 0.
@@ -104,6 +105,6 @@ Per point of excess:
 - **Per game, not per possession.** Pace and missed games add noise.
 - **The excess depends on the other stint.** Newcomers with few shots there are shrunk heavily toward the league, so their excess counts for little.
 - **Swaps put one player in two teams' rows.** His stint is the instrument for one team and the realized excess for the other, so the team-level intervals are slightly too narrow.
-- **Muddled midseason roster changes.** Players traded twice, and arrivals before the deadline week, blur the team windows.
+- **Muddled midseason roster changes.** Players traded twice, and arrivals before the deadline, blur the team windows.
 - **The offseason window into 2026-27 is short** (at most about 21 games). It weighs about 40% as much as the other windows.
 - **Thirty teams per window.** The intervals account for that.
