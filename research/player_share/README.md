@@ -15,7 +15,7 @@ Nothing here changes the page.
 
 - **Rim and short twos (play-by-play):** a per-player share can be estimated only in principle. It would need a player's pass share to swing a lot from game to game; in real games it barely moves. The estimate also isn't robust to anything else that moves FG% from game to game.
   - **Simulation:** at the swings the real games show, a player's own estimate is *worse* than giving everyone the true league value. Its intervals and its spread between players can't be trusted.
-  - **Real games, rim:** players' estimates repeat between halves of their games, but only when pooled the way the plain fit pools them. Pooled near the top of the grid (μ 0.375, τ 0.05), the correlation is 0.71 odd vs even and 0.59 first two seasons vs last two. Pooled near the league's (μ 0.20, τ 0.08), it's 0.18 and 0.13.
+  - **Real games, rim:** players' estimates repeat between halves of their games, but only when pooled the way the plain fit pools them. Pooled near the top of the grid (μ 0.375, τ 0.05), the correlation is 0.61 odd vs even and 0.60 first two seasons vs last two. Pooled near the league's (μ 0.20, τ 0.08), it's 0.18 and 0.13.
     - Even where they repeat, the estimates span only 0.36 to 0.38.
     - Allowing for each game's opponent and home/away doesn't remove the repeat under the same pooling (0.54 across seasons).
     - Nothing in the simulation repeats like this (at most 0.18). Where it comes from is unexplained, and it isn't a measured pass value.
@@ -99,7 +99,7 @@ What the table says:
 | Same two checks on maximum-likelihood f | 0.06 / 0.01, 0.02 / −0.10 | 0.02 / −0.02, 0.00 / 0.01 |
 | Plain vs with offsets, posterior means (maximum-likelihood f) | 0.52 (0.33) | 0.51 (0.28) |
 | Estimates vs assisted share, plain / with offsets | 0.33 / 0.23 | −0.01 / 0.03 |
-| Same prior on both fits (seasons check): plain-fit prior μ 0.375, τ 0.05, plain / with offsets | 0.60 / 0.54 | 0.08 / −0.06 |
+| Same prior on both fits (seasons check): each zone's plain-fit prior (rim μ 0.375, τ 0.05; short μ 0.445, τ 0.01), plain / with offsets | 0.60 / 0.54 | 0.08 / −0.06 |
 | Same, prior μ 0.20, τ 0.08 | 0.13 / 0.03 | 0.05 / 0.04 |
 | Today's league f (regression across players) | 0.217 | 0.187 |
 
@@ -107,7 +107,7 @@ What the table says:
 - **Something per player repeats at the rim, but only under the plain fit's pooling.**
   - **Where the drop comes from:** the drop from plain to offsets (0.59 to 0.09 across seasons) is the pooling's doing, not the offsets'. With the same prior on both fits, it's 0.60 vs 0.54. With a prior near the league's, it's 0.13 vs 0.03.
   - **Why the offsets can't remove it:** home and away are half and half for everyone, and over a season players meet much the same mix of defences, so the offsets can't remove a per-player effect that holds across seasons.
-  - **What repeats:** how each player's profile slopes near f ≈ 0.375–0.4, where that prior sits. Nothing in the simulation repeats like this (at most 0.18).
+  - **What repeats:** most likely how each player's profile slopes near f ≈ 0.375–0.4, where that prior sits. Nothing in the simulation repeats like this (at most 0.18).
   - **It isn't a measured pass value:** it spans 0.02 of f, and it follows the assisted share (0.33), which the simulation shows the model does by itself (up to 0.19). Its origin is unexplained.
 - **The pooled μ hits the cap (0.445) in two of the four fits** and jumps between fits, as in the "lineups" and "hot nights" rows. It is no evidence that the league's f is too low: that number comes from the regression across players, a different source of information, and this model can't check it.
 - **About the offsets (selection):** each game gets the opponent's FG% allowed in the zone that season (leaving the game out), plus half the league's home/away gap.
