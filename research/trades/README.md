@@ -1,102 +1,93 @@
-# What players who changed teams say about assist credit (#27)
+# What players who changed teams say about assist credit (#27, #31)
 
-`python3 -m research.trades.trades` from the repo root writes `out/movers.csv` (each mover, before and after), `out/teams.csv` (each team, before and after its roster changed) and `out/summary.json` (every number below). Nothing here changes the page.
+`python3 -m research.trades.trades` from the repo root writes `out/movers.csv` (each mover, before and after), `out/teams.csv` (each team in each window) and `out/summary.json` (every number below). Nothing here changes the page. Part one was #30. This part (#31) adds 2023-24 and 2024-25 and tests that can tell the answers to Q2 apart.
 
 ## Data
 
-- **Seasons:** play-by-play for all of 2025-26 and 2026-27 through 4 Dec. There are no minutes or lineups, so everything is per game, per team game or per attempt.
-- **Midseason movers:** 31 players who played for two teams in 2025-26 with at least 100 attempts on each. Most moved at the 5 Feb deadline.
-- **Offseason movers:** 68 players whose main team changed between seasons, with at least 100 attempts before and 60 after. "After" is at most about 21 games.
-  - A deadline mover who stayed with his new team isn't counted again here; that left out 9.
-  - 14 players are in both groups, so the two aren't independent.
-- **Comparison groups:** players who didn't move. For the midseason, the same team all season, before vs after the deadline (228 players). For the offseason, the same team in both seasons (201 players).
-- **Intervals:** 90% bootstrap intervals in brackets.
+- **Seasons:** play-by-play for 2023-24, 2024-25 and 2025-26 (1,230 regular-season games each), and 2026-27 through 4 Dec (325). There are no minutes or lineups, so everything is per game, per team game or per attempt.
+- **Six windows.** Midseason in each of the three full seasons (around the February deadline), and the three offseasons in between.
+- **Movers:** **94 midseason** moves (at least 100 attempts on each team) and **240 offseason** moves (100 before, 60 after). A deadline mover who stayed with his new team isn't counted again in the offseason. 76 players appear in more than one move.
+- **Comparison groups:** players who didn't move, in the same windows. 668 midseason and 694 offseason.
+- **Intervals:** 90% bootstrap intervals in brackets, resampling players (or teams for team-level results), so a player or team in several windows is resampled as one.
 
 ## Q1. How do a mover's numbers change? More or fewer assisted points?
 
-**No detectable difference from players who stayed.** Each figure is the movers' change minus the change for players who stayed:
+**Per shot, the same as players who stayed. Per game, a little fewer after an offseason move, because he shoots less.** Each figure is the movers' change minus the change for players who stayed in the same window:
 
 | | Midseason | Offseason |
 |---|---|---|
-| Assisted share of his makes | −0.012 [−0.032, +0.009] | −0.010 [−0.034, +0.015] |
-| Assisted points per 100 FGA | −2.2 [−5.5, +1.0] | −1.5 [−5.1, +2.3] |
-| What the split charges him, per game | −0.03 [−0.13, +0.07] | −0.05 [−0.13, +0.03] |
-| PAA per attempt | −0.006 [−0.034, +0.022] | −0.007 [−0.034, +0.020] |
+| Assisted share of his makes | −0.013 [−0.028, +0.003] | +0.001 [−0.011, +0.013] |
+| Assisted points per 100 FGA | −1.9 [−3.9, +0.1] | +0.0 [−1.5, +1.6] |
+| Assisted points per game | −0.21 [−0.60, +0.17] | **−0.37 [−0.63, −0.11]** |
+| What the split charges him, per game | −0.02 [−0.08, +0.05] | **−0.06 [−0.10, −0.02]** |
+| PAA per attempt | −0.007 [−0.023, +0.012] | −0.006 [−0.015, +0.004] |
 
-- **A player's assisted share is his own.** Before vs after a move it correlates 0.94 (midseason) and 0.77 (offseason). Players who stayed correlate 0.85 from one season to the next. Where his points come from (spot-up finisher or shot creator) travels with him.
-- **Individual changes are mostly noise.** A player's assisted points per game change by about 1.6 on average, and players who stayed change just as much (1.55 midseason, 1.66 offseason). Cases like Vučević (13.0 a game at Chicago, 7.4 at Boston) are within that range.
+- **The offseason drop per game is shot volume, not passing.** Per 100 FGA nothing changes, so a new team gives him fewer shots, not fewer assisted ones.
+- **His assisted share mostly travels with him.** Before vs after a move it correlates 0.82 (midseason) and 0.78 (offseason). Players who stayed correlate 0.89 and 0.87, so a new team changes it a little, but most of it is the player.
+- **Individual swings are mostly noise.** Assisted points per game move about 1.7 for movers and 1.4 for players who stayed. Vučević's 13.0 → 7.4 → 3.4 is at the far end.
 
 ## Q2. Do his teammates get more assists, or fewer? Does it track his assisted points?
 
-**Unclear.** The obvious test is dominated by shot volume, and the tests that remove shot volume don't settle it.
+**About 40% of the extra assisted scoring a finisher brings comes out of his teammates. The rest is new to the team.**
 
-**The obvious test.** For each team (30 per window), the net assisted points per game its moves brought in (arrivals' after, minus departures' before), against the change in its other players' assisted points:
+**Why the obvious test doesn't work.** A team has a fixed number of shots. Newcomers' shots come out of their teammates', and so do their assisted points. Across the 180 team windows:
+- net assisted points brought in correlates 0.93 with net FGA;
+- other players' FGA falls 0.53 per net FGA;
+- other players' assisted points fall 0.47 per net assisted point.
 
-| Slope against net | Midseason | Offseason |
-|---|---|---|
-| Other players' assisted points | −1.06 [−1.43, −0.77] | −0.49 [−0.75, −0.21] |
-| Team total assisted points | +0.07 [−0.28, +0.34] | **+0.22 [+0.08, +0.35]** |
+That's the shot budget, whatever assists do.
 
-- **This mostly measures shots, not assists.** Net assisted points correlates 0.93 and 0.89 with the net FGA the newcomers take. The same pattern appears without assists in it:
-  - other players' FGA against net FGA: −0.91 midseason, −0.74 offseason;
-  - other players' points against net points: −1.08 and −0.68;
-  - team points against net points: −0.11 and +0.05.
+**The test.** For each team in each window:
 
-  Newcomers' shots come out of their teammates' shots, because a team has only so many each game. That says nothing about whether a finisher creates assists.
-- **Both main hypotheses predict a flat total, since shots are zero-sum.** "Assisted points are set by the team" predicts it. So does "each player keeps his own assisted rate" (Q1 says he does), with team totals moving only by how assisted the newcomers are compared with the players they replace.
-- **The offseason team total does rise** (+0.22). The interval excludes 0, but the midseason doesn't repeat it.
+1. **Excess:** what the newcomers (traded in, minus traded out) bring in assisted points beyond what the existing players' own assisted rate gives on the same shots. This is what a finisher adds by being a finisher, not by shooting.
+   - **Each newcomer's rate comes from his other stint:** for an arrival, his previous team; for a departure, his next one. His luck in this window isn't counted twice.
+   - **It is shrunk** toward the league by 50 FGA.
+2. **Loss beyond volume:** how far the existing players' assisted points per FGA fall, times their shots.
+3. **The split:** the share of the excess that came out of them (zero-sum) and the share added to the team total (it follows the player).
+   - The excess from another stint is a noisy measure of what the newcomers really brought: it predicts 0.75 of the realized excess. So both shares are measured against the realized excess, using the other-stint one only to predict it (an instrument). That removes the shrinkage the noise causes.
 
-**A test without shot volume.**
-- **Setup:** "excess" is the assisted points newcomers bring beyond what the existing players' own rate would give on the same shots. It is set against how much the existing players' assisted points per FGA drop, scaled to their shots.
-- **How to read it:** 1 means the newcomers' extra assisted scoring came out of their teammates (zero-sum). 0 means it was added on top (it follows the player).
-- **Midseason:** +0.03 [−0.84, +0.79]. This is uninformative.
-- **Offseason:** +0.13 [−0.18, +0.49]. It leans toward "follows the player", but loosely. It counts the same-window luck on both sides, and an earlier variant of this test pointed to about half.
+| | Midseason (90) | Offseason (90) | All (180) |
+|---|---|---|---|
+| Share taken from teammates | 0.53 [0.09, 0.99] | 0.41 [0.15, 0.73] | **0.43 [0.19, 0.71]** |
+| Share added to the team | 0.44 [−0.15, 0.94] | 0.31 [−0.21, 0.72] | **0.34 [−0.09, 0.70]** |
 
-**Teammates' passing.** The other players make fewer assists when newcomers arrive, but that comes from the newcomers' own passing, not their finishing. With both in the fit:
-- per net assist the newcomers make: −0.65 midseason and −0.74 offseason;
-- per net assisted point they finish: −0.10 [−0.35, +0.14] midseason and +0.08 [−0.10, +0.24] offseason.
-
-Passers displace passers. Whether finishers make their teammates pass more can't be seen.
-
-**Per player.** Each mover alone (his new teammates' assisted points with him vs before he arrived) is too noisy: −0.29 [−1.57, +0.89].
-
-**Who counts as an arrival matters.** The offseason figures above count only real moves.
-- **Broad definition:** also counting rookies, players back from a season out and players who haven't played yet this season, the slope on other players' assisted points is −0.80, and the test without volume gives +0.28 [−0.04, +0.66].
-- **Leaving one team out at a time:** the slope stays between −1.14 and −0.94 midseason, and between −0.61 and −0.40 offseason.
+- **The two shares don't have to add to 1.** Other roster changes and players returning from injury aren't in the excess.
+- **Window by window, the share taken from teammates** (before the instrument correction) runs from 0.11 to 0.54. All six are positive, and the pooled result doesn't hinge on any one window.
+- **Rim finishers don't look different the way #27 suggested.** Newcomers who take at least 40% of their shots at the rim are 15% of movers. Their excess comes out of teammates **more** than other finishers': 0.95 [0.26, 1.52] per point, against 0.26 [0.07, 0.46], before the correction. Their excess varies little between teams (an SD of 0.6 assisted points per game, against 2.1 for the rest), so this is suggestive at most. It points the opposite way from "lob threats create assists".
+- **Teammates' passing.** Teammates make fewer assists when newcomers arrive, but because of the newcomers' own passing (−0.63 per net assist they make), not their finishing (+0.06 [−0.03, +0.14] per net assisted point).
 
 ## Q3. Does a good player get better on a team that passes more?
 
-**Not that we can detect.**
+**No.**
 
-- **Team passing** here is the assisted share of his teammates' makes. His own shots are left out, but his assists to them are in. A move changes it by about 5–6 percentage points (one standard deviation: 5.3 midseason, 5.9 offseason).
-- **PAA per attempt:** per standard deviation of team passing, +0.006 [−0.014, +0.034] midseason and +0.002 [−0.020, +0.019] offseason.
-- **For players above the movers' average before the move:**
-  - midseason: +0.010 [−0.013, +0.045], from 16 players;
-  - offseason: +0.024 [−0.005, +0.046], from 32 players. That is close but doesn't repeat midseason.
-  - For scale, a player's PAA per attempt changes by 0.07–0.09 a year whether he moves or not.
-- **His assisted share** rises with team passing midseason, +0.025 [+0.009, +0.048] per standard deviation, but not offseason, −0.007 [−0.028, +0.016].
-- **Regression to the mean is strong:** about half of a player's PAA per attempt above or below the average disappears. For movers it's −0.49 midseason and −0.55 offseason. For players who stayed it's similar, −0.44 and −0.40, so most of what looks like a move effect is noise.
+- **Team passing** here is the assisted share of his teammates' makes (his own shots left out). A move changes it by about 5.4 percentage points (one standard deviation).
+- **PAA per attempt,** per standard deviation of team passing:
+  - all moves: +0.004 [−0.004, +0.012];
+  - midseason: −0.002 [−0.018, +0.014];
+  - offseason: +0.005 [−0.003, +0.015].
+- **For players above the movers' average before the move,** the extra effect is +0.001 [−0.015, +0.017]. Nothing.
+- **His assisted share** rises with team passing midseason (+0.020 [+0.006, +0.034] per standard deviation) but **falls** offseason (−0.013 [−0.025, −0.000]). No stable effect.
+- **Regression to the mean explains most of what happens:**
+  - movers lose about 45–50% of their PAA per attempt above or below average (−0.50 midseason, −0.44 offseason);
+  - players who stayed lose about 41%.
 
 ## Q4. Can it be extrapolated? How?
 
-- **The team-passing effects show no sign of carrying over.**
-  - **The test:** fitted on the midseason moves, then used to predict the offseason movers' changes.
-  - **Result:** they predict worse than a flat average. Skill is −0.15 for assisted share, −0.07 for PAA per attempt and −0.12 for assisted points per 100 FGA, and predicted and observed changes correlate slightly negatively.
-  - **Caveat:** the test has little power. Even if the midseason slope were right, the best possible skill would be about 0.09.
-- **The one result that does generalize is about the player.** His assisted share travels with him (Q1), and a move changes his numbers no more than a new season does. Anything based on a player's own profile carries over; anything based on his team so far doesn't.
-- **For #27's question** ("would his teammates get as many assists without that finisher?"), two seasons of moves don't answer it.
-  - The test without shot volume leans slightly toward finishers bringing their assisted points with them, rather than taking them from teammates.
-  - The interval runs from none to about half coming from teammates, and the midseason sample can't tell.
-  - That doesn't justify changing the charge, and it doesn't confirm the current one either.
-- **What would:**
-  1. **More moves.** 2024-25 and earlier would roughly double or triple the movers. This test is the one that most needs them.
-  2. **Rates from outside the window.** Each newcomer's assisted rate taken from his other stint, so that luck isn't counted twice.
-- **What moves can't test:** #27's other concern, the **value** of a pass to an elite finisher, who makes more of those shots unassisted than an average player. That needs a player-specific share: the finisher's own unassisted FG% per zone, shrunk toward the league.
+- **The team-passing effects don't carry over.** Fitted on the midseason moves, they predict the offseason ones no better than a flat average: skill −0.10 for assisted share, 0.00 for PAA per attempt. Leaving out one window at a time and predicting it, skill is below zero in all six windows for both measures.
+- **The Q2 result does hold up.** It is positive in all six windows, similar midseason and offseason, and its interval excludes 0 in both kinds and pooled. In general:
+  - **A finisher's assisted points are partly his own and partly the team's.** Roughly 40% would have gone to his teammates as assisted points anyway; the rest exist because he's there (his shots are the kind that get assisted). This interval is wide (0.19–0.71).
+  - **What it means for #27's question** ("would his teammates get as many assists without him?"): partly, about 40%. So assists are neither purely a team property (that would be 100%) nor purely the finisher's (0%).
+- **How it could feed the split,** with the caveat that this is a judgment call, not something the data decides:
+  - **Today** the passer gets a share *f* of every assisted basket's value, and the finisher is charged it.
+  - **One reading:** the "created" ~60% of a finisher's assisted volume exists partly because of the finisher, so the passer's claim on it is weaker. That would argue for a smaller charge on heavily-assisted finishers, not on everyone.
+  - **The other reading:** a pass is a pass whoever receives it, and the volume finding says nothing about each pass's value.
+  - **Either way,** the clean next step is the one #27 already names: a **player-specific share**, based on how much better the finisher's assisted shots are than his own unassisted ones per zone, shrunk toward the league. That addresses value; this research addresses volume.
 
 ## Limits
 
 - **Trades aren't random.** Teams trade for fit, and roles and minutes change with no way to see them.
 - **Per game, not per possession.** Pace and missed games add noise.
-- **Short offseason window.** At most about 21 games so far, and the two windows share 14 players.
-- **Muddled midseason roster changes.** Six players were on three or more teams in 2025-26. Eight movers whose second team started before 4 Feb count as existing players at team level.
-- **Thirty teams per window.** The intervals already account for that.
+- **The excess depends on the other stint.** Newcomers with few shots there are shrunk heavily toward the league, so their excess counts for little. Players with no other stint (traded players who barely played) are left out of it.
+- **Muddled midseason roster changes.** Players traded twice, and arrivals before the deadline week, blur the team windows.
+- **The offseason window into 2026-27 is short** (at most about 21 games).
+- **Thirty teams per window.** The intervals account for that.

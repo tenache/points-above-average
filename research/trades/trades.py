@@ -463,6 +463,27 @@ def main():
             "stayers_assists_vs_net_ast_pts_and_net_assists": fit(tr, "stayers_assists_change", ["net_ast_pts", "net_assists"]),
             "spread_excess": round(float(np.std([r["excess"] for r in tr])), 3),
         }
+    # The out-of-window excess is a noisy measure of what the newcomers really brought (their rate in the
+    # other stint isn't their rate here), which shrinks every slope on it by the same factor. Using it as an
+    # instrument for the realized excess (same window) undoes that: the share of the newcomers' extra
+    # assisted scoring that came out of the stayers is (lost ~ excess) / (realized ~ excess).
+    def iv(tr):
+        rows_ = [r for r in tr]
+        y_lost = np.array([r["lost_beyond_volume"] for r in rows_]); y_team = np.array([r["team_ast_pts_change"] for r in rows_])
+        x_real = np.array([r["excess_same"] for r in rows_])
+        wins = sorted({r["window"] for r in rows_})
+        Z = np.column_stack([[r["excess"] for r in rows_]] + [[float(r["window"] == wn) for r in rows_] for wn in wins])
+        w = np.array([r["w"] for r in rows_])
+        def est(i):
+            first = wls(x_real[i], Z[i], w[i])[0]
+            return np.array([wls(y_lost[i], Z[i], w[i])[0] / first, wls(y_team[i], Z[i], w[i])[0] / first, first])
+        e = est(np.arange(len(rows_)))
+        lo, hi = boot(est, [r["team"] for r in rows_])
+        return {"first_stage": [round(float(e[2]), 3), round(float(lo[2]), 3), round(float(hi[2]), 3)],
+                "share_from_teammates": [round(float(e[0]), 3), round(float(lo[0]), 3), round(float(hi[0]), 3)],
+                "share_added_to_team": [round(float(e[1]), 3), round(float(lo[1]), 3), round(float(hi[1]), 3)]}
+    for kind in ("midseason", "offseason", "all"):
+        q2[kind]["iv"] = iv([r for r in team_rows if kind == "all" or r["kind"] == kind])
     # out of sample: one window at a time, its own slope, and the slope of all the others
     q2["by_window"] = {}
     for wn in summary["windows"]:
