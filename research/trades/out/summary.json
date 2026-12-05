@@ -1,1015 +1,710 @@
 {
+ "seasons": {
+  "2025-26": 1230,
+  "2026-27": 325
+ },
  "shares": {
   "rim": 0.217,
   "short": 0.187,
   "long": 0.058,
   "three": 0.143
  },
- "league_ppa": {
-  "2025-26": 1.1605,
-  "2026-27": 1.1438
- },
+ "windows": [
+  "mid 2025-26",
+  "off 2025-26→2026-27"
+ ],
  "movers": {
+  "mid 2025-26": 31,
+  "off 2025-26→2026-27": 68
+ },
+ "movers_total": {
   "midseason": 31,
   "offseason": 68
  },
- "league": {
-  "before_deadline": {
-   "ast_pts_per_tg": 64.52058432934928,
-   "ast_share": 0.6352022598511419,
-   "ppa": 1.1566153969505433
-  },
-  "after_deadline": {
-   "ast_pts_per_tg": 65.47946859903382,
-   "ast_share": 0.6415855752718946,
-   "ppa": 1.1668768287158895
-  },
-  "2025-26": {
-   "ast_pts_per_tg": 64.84308943089431,
-   "ast_share": 0.6372557567303128,
-   "ppa": 1.1605018297586032
-  },
-  "2026-27": {
-   "ast_pts_per_tg": 64.07384615384615,
-   "ast_share": 0.6530456659297096,
-   "ppa": 1.14380603928835
-  }
- },
+ "players_in_more_than_one_move": 9,
  "q1": {
   "midseason": {
    "paa_pa": {
     "n": 31,
-    "movers": [
-     0.006709305774017714,
-     -0.018139509341189956,
-     0.03295379793377515
+    "movers_minus_stayers": [
+     -0.0059,
+     -0.0309,
+     0.0209
     ],
-    "stayers": [
-     0.012623182672167806,
-     0.00195808671236896,
-     0.023393381900919816
-    ],
-    "n_stayers": 228,
-    "did": [
-     -0.005913876898150092,
-     -0.03403083296571937,
-     0.021506074617729173
-    ],
-    "abs_change": 0.07259458986118832,
-    "abs_change_stayers": 0.07738975307584296
-   },
-   "paa_pg": {
-    "n": 31,
-    "movers": [
-     0.012291863816095002,
-     -0.2187187558665135,
-     0.2610805011565158
-    ],
-    "stayers": [
-     0.09277636008114121,
-     -0.05338247764138037,
-     0.2415254985244632
-    ],
-    "n_stayers": 228,
-    "did": [
-     -0.08048449626504621,
-     -0.3595703914903225,
-     0.21598427049396493
-    ],
-    "abs_change": 0.617612850836249,
-    "abs_change_stayers": 0.9608726525091168
+    "abs_change_movers": 0.0726,
+    "abs_change_stayers": 0.0774
    },
    "ast_share": {
     "n": 31,
-    "movers": [
-     -0.009926122090301399,
-     -0.028661286879578873,
-     0.007890812374631628
+    "movers_minus_stayers": [
+     -0.0116,
+     -0.0297,
+     0.0059
     ],
-    "stayers": [
-     0.001637447175797441,
-     -0.007042223103372025,
-     0.01018047151022441
-    ],
-    "n_stayers": 228,
-    "did": [
-     -0.01156356926609884,
-     -0.031814469494177156,
-     0.008687238128204917
-    ],
-    "abs_change": 0.04758185210523684,
-    "abs_change_stayers": 0.06125306788568377
+    "abs_change_movers": 0.0476,
+    "abs_change_stayers": 0.0613
    },
    "ast_pts_per100": {
     "n": 31,
-    "movers": [
-     -1.048743587875058,
-     -4.203998985263886,
-     1.8628955617484193
+    "movers_minus_stayers": [
+     -2.2298,
+     -5.1131,
+     0.7844
     ],
-    "stayers": [
-     1.1810468163173546,
-     -0.20859452491098568,
-     2.4775783751299776
-    ],
-    "n_stayers": 228,
-    "did": [
-     -2.2297904041924124,
-     -5.4658990049616545,
-     0.9614883565234228
-    ],
-    "abs_change": 8.524685746529293,
-    "abs_change_stayers": 9.731634071351056
+    "abs_change_movers": 8.5247,
+    "abs_change_stayers": 9.7316
    },
    "ast_pts_pg": {
     "n": 31,
-    "movers": [
-     0.15890258485310013,
-     -0.4358643479415905,
-     0.7969299006421517
+    "movers_minus_stayers": [
+     -0.1903,
+     -0.811,
+     0.451
     ],
-    "stayers": [
-     0.3491885008853716,
-     0.13390100979200856,
-     0.5614849384131677
-    ],
-    "n_stayers": 228,
-    "did": [
-     -0.1902859160322715,
-     -0.8451561653662767,
-     0.4929028932316609
-    ],
-    "abs_change": 1.68570806354728,
-    "abs_change_stayers": 1.5507897792707488
+    "abs_change_movers": 1.6857,
+    "abs_change_stayers": 1.5508
    },
    "charge_pg": {
     "n": 31,
-    "movers": [
-     0.040843503542752575,
-     -0.047631993923077924,
-     0.1389839876771322
+    "movers_minus_stayers": [
+     -0.0323,
+     -0.1226,
+     0.0607
     ],
-    "stayers": [
-     0.0731143918340563,
-     0.03576403823848052,
-     0.11002857714428176
-    ],
-    "n_stayers": 228,
-    "did": [
-     -0.03227088829130372,
-     -0.1325994579705112,
-     0.06664364295064922
-    ],
-    "abs_change": 0.23989804615092233,
-    "abs_change_stayers": 0.2563938592370607
+    "abs_change_movers": 0.2399,
+    "abs_change_stayers": 0.2564
    },
    "credit_pg": {
     "n": 31,
-    "movers": [
-     -0.019020831600293768,
-     -0.12613899144639368,
-     0.09388519978478232
+    "movers_minus_stayers": [
+     -0.0635,
+     -0.1707,
+     0.0502
     ],
-    "stayers": [
-     0.04444158824188836,
-     0.004566649312171173,
-     0.08491115379119156
-    ],
-    "n_stayers": 228,
-    "did": [
-     -0.06346241984218212,
-     -0.17948487194686183,
-     0.055462718497957544
-    ],
-    "abs_change": 0.27827342982806574,
-    "abs_change_stayers": 0.26088820570989024
+    "abs_change_movers": 0.2783,
+    "abs_change_stayers": 0.2609
    },
    "ast_share_rim": {
     "n": 31,
-    "movers": [
-     -0.015120867023842712,
-     -0.045138650739988295,
-     0.013118799168044145
+    "movers_minus_stayers": [
+     -0.0263,
+     -0.0563,
+     0.0024
     ],
-    "stayers": [
-     0.011194498100415973,
-     -0.0022361291827689977,
-     0.025102992177033448
-    ],
-    "n_stayers": 228,
-    "did": [
-     -0.026315365124258687,
-     -0.05912956618898497,
-     0.006778082903027583
-    ],
-    "abs_change": 0.07782623273040012,
-    "abs_change_stayers": 0.09194579063440102
+    "abs_change_movers": 0.0778,
+    "abs_change_stayers": 0.0919
    },
    "ast_share_short": {
     "n": 31,
-    "movers": [
-     0.03920891211606688,
-     -0.008656069593944674,
-     0.08768306658793366
+    "movers_minus_stayers": [
+     0.0167,
+     -0.0321,
+     0.0664
     ],
-    "stayers": [
-     0.02248379447978381,
-     0.0024854331659278917,
-     0.0420270682816211
-    ],
-    "n_stayers": 225,
-    "did": [
-     0.016725117636283066,
-     -0.03548080871582465,
-     0.06920837076586649
-    ],
-    "abs_change": 0.1342232156581837,
-    "abs_change_stayers": 0.1348578561695113
+    "abs_change_movers": 0.1342,
+    "abs_change_stayers": 0.1349
    },
    "ast_share_long": {
     "n": 30,
-    "movers": [
-     -0.0598498558705945,
-     -0.11753935415583838,
-     0.0009554433655176158
+    "movers_minus_stayers": [
+     -0.0621,
+     -0.1219,
+     -0.0023
     ],
-    "stayers": [
-     0.002230199050004456,
-     -0.021983693751449835,
-     0.02637373966432681
-    ],
-    "n_stayers": 211,
-    "did": [
-     -0.062080054920598954,
-     -0.12808989282906658,
-     0.003170757426959761
-    ],
-    "abs_change": 0.16968457320389493,
-    "abs_change_stayers": 0.15671618113848163
+    "abs_change_movers": 0.1697,
+    "abs_change_stayers": 0.1567
    },
    "ast_share_three": {
     "n": 31,
-    "movers": [
-     -0.010367330080293965,
-     -0.03474773897249655,
-     0.01172027505983077
+    "movers_minus_stayers": [
+     -0.002,
+     -0.0253,
+     0.0208
     ],
-    "stayers": [
-     -0.008322910238604287,
-     -0.01891577218157231,
-     0.0028449058409460303
-    ],
-    "n_stayers": 209,
-    "did": [
-     -0.0020444198416896785,
-     -0.028501730893335114,
-     0.024903214396258446
-    ],
-    "abs_change": 0.055734426035010935,
-    "abs_change_stayers": 0.06273681537247139
+    "abs_change_movers": 0.0557,
+    "abs_change_stayers": 0.0627
    },
    "fg_rim": {
     "n": 31,
-    "movers": [
-     0.02633282373267153,
-     -0.003045958591785229,
-     0.05650718421824458
+    "movers_minus_stayers": [
+     0.025,
+     -0.0049,
+     0.0556
     ],
-    "stayers": [
-     0.0013295512211557742,
-     -0.00834720402434848,
-     0.011175260501699648
-    ],
-    "n_stayers": 228,
-    "did": [
-     0.025003272511515753,
-     -0.005335849616433994,
-     0.057178700279304405
-    ],
-    "abs_change": 0.07345728544229807,
-    "abs_change_stayers": 0.06818633101469354
+    "abs_change_movers": 0.0735,
+    "abs_change_stayers": 0.0682
    },
    "fg_three": {
     "n": 31,
-    "movers": [
-     -0.005203222407218564,
-     -0.02707520456366966,
-     0.016792036383373347
+    "movers_minus_stayers": [
+     -0.0082,
+     -0.0308,
+     0.0132
     ],
-    "stayers": [
-     0.0029760023426610356,
-     -0.008995693375546265,
-     0.016462654810981324
-    ],
-    "n_stayers": 219,
-    "did": [
-     -0.0081792247498796,
-     -0.03417492295410215,
-     0.016167033285829295
-    ],
-    "abs_change": 0.052776976533534414,
-    "abs_change_stayers": 0.05811617947153049
+    "abs_change_movers": 0.0528,
+    "abs_change_stayers": 0.0581
    }
   },
   "offseason": {
    "paa_pa": {
     "n": 68,
-    "movers": [
-     -0.010671566403870882,
-     -0.034960427713784305,
-     0.012892813389923626
+    "movers_minus_stayers": [
+     -0.007,
+     -0.0311,
+     0.0172
     ],
-    "stayers": [
-     -0.0037158052414966217,
-     -0.016439643603502967,
-     0.008537101159515737
-    ],
-    "n_stayers": 201,
-    "did": [
-     -0.006955761162374259,
-     -0.03384453737346945,
-     0.020071380001830823
-    ],
-    "abs_change": 0.09238515323657202,
-    "abs_change_stayers": 0.08397647496564067
-   },
-   "paa_pg": {
-    "n": 68,
-    "movers": [
-     -0.08357939046672415,
-     -0.371859722850712,
-     0.1915047621064989
-    ],
-    "stayers": [
-     -0.0040873120332982574,
-     -0.19562398107681092,
-     0.17808001459037
-    ],
-    "n_stayers": 201,
-    "did": [
-     -0.07949207843342589,
-     -0.42657285208418266,
-     0.251389890513982
-    ],
-    "abs_change": 0.8963028495328954,
-    "abs_change_stayers": 1.0102658439918435
+    "abs_change_movers": 0.0924,
+    "abs_change_stayers": 0.084
    },
    "ast_share": {
     "n": 68,
-    "movers": [
-     0.024566554411160377,
-     0.0024052090632138354,
-     0.04641158768323274
+    "movers_minus_stayers": [
+     -0.0099,
+     -0.0316,
+     0.0124
     ],
-    "stayers": [
-     0.034503369780429546,
-     0.024429724281411182,
-     0.0443472355592789
-    ],
-    "n_stayers": 201,
-    "did": [
-     -0.009936815369269169,
-     -0.03398271647532134,
-     0.015016253481967671
-    ],
-    "abs_change": 0.0839536155175045,
-    "abs_change_stayers": 0.07057857800307295
+    "abs_change_movers": 0.084,
+    "abs_change_stayers": 0.0706
    },
    "ast_pts_per100": {
     "n": 68,
-    "movers": [
-     0.8588378608047937,
-     -2.679788507642184,
-     4.365518882636129
+    "movers_minus_stayers": [
+     -1.4626,
+     -4.7804,
+     1.9854
     ],
-    "stayers": [
-     2.321463719935098,
-     0.7530693570767117,
-     3.8774661429593644
-    ],
-    "n_stayers": 201,
-    "did": [
-     -1.462625859130304,
-     -5.142167235883825,
-     2.2703067271974735
-    ],
-    "abs_change": 14.265396117237684,
-    "abs_change_stayers": 10.628769763942547
+    "abs_change_movers": 14.2654,
+    "abs_change_stayers": 10.6288
    },
    "ast_pts_pg": {
     "n": 68,
-    "movers": [
-     -0.31832891058217866,
-     -0.7643733407765023,
-     0.13667689483545273
+    "movers_minus_stayers": [
+     -0.3963,
+     -0.8491,
+     0.0472
     ],
-    "stayers": [
-     0.07794395948324775,
-     -0.1977609577617875,
-     0.3634152303039177
-    ],
-    "n_stayers": 201,
-    "did": [
-     -0.39627287006542644,
-     -0.9448833111861336,
-     0.11852767641291141
-    ],
-    "abs_change": 1.6531591515427386,
-    "abs_change_stayers": 1.661807875792515
+    "abs_change_movers": 1.6532,
+    "abs_change_stayers": 1.6618
    },
    "charge_pg": {
     "n": 68,
-    "movers": [
-     -0.04586242729116171,
-     -0.1209545164166285,
-     0.019949599490424495
+    "movers_minus_stayers": [
+     -0.0515,
+     -0.1211,
+     0.0154
     ],
-    "stayers": [
-     0.005633522097819072,
-     -0.037893040160851245,
-     0.04752210639076967
-    ],
-    "n_stayers": 201,
-    "did": [
-     -0.051495949388980784,
-     -0.13236970650450458,
-     0.02765027266084978
-    ],
-    "abs_change": 0.2575534784745236,
-    "abs_change_stayers": 0.26547763686381576
+    "abs_change_movers": 0.2576,
+    "abs_change_stayers": 0.2655
    },
    "credit_pg": {
     "n": 68,
-    "movers": [
-     -0.11599325008796166,
-     -0.18768801832260434,
-     -0.043574729703389124
+    "movers_minus_stayers": [
+     -0.0671,
+     -0.1426,
+     0.0056
     ],
-    "stayers": [
-     -0.04888579351710486,
-     -0.10357730714677078,
-     0.00980502797740226
-    ],
-    "n_stayers": 201,
-    "did": [
-     -0.06710745657085679,
-     -0.1652691304833097,
-     0.024836381384000888
-    ],
-    "abs_change": 0.27006219132490894,
-    "abs_change_stayers": 0.29885971715748005
+    "abs_change_movers": 0.2701,
+    "abs_change_stayers": 0.2989
    },
    "ast_share_rim": {
     "n": 68,
-    "movers": [
-     0.02523750494738809,
-     -0.01088125750335081,
-     0.060815542274127506
+    "movers_minus_stayers": [
+     -0.0093,
+     -0.0442,
+     0.0276
     ],
-    "stayers": [
-     0.0344955698589953,
-     0.017029262385528484,
-     0.05180784312718224
-    ],
-    "n_stayers": 201,
-    "did": [
-     -0.009258064911607213,
-     -0.04900460030639417,
-     0.030049736834655533
-    ],
-    "abs_change": 0.1260831968358684,
-    "abs_change_stayers": 0.11769601288456333
+    "abs_change_movers": 0.1261,
+    "abs_change_stayers": 0.1177
    },
    "ast_share_short": {
     "n": 66,
-    "movers": [
-     -0.005341197461771099,
-     -0.045780428208983565,
-     0.03586901345605681
+    "movers_minus_stayers": [
+     -0.0376,
+     -0.0782,
+     0.0028
     ],
-    "stayers": [
-     0.03229871243905177,
-     0.009426865138277726,
-     0.05547367623724658
-    ],
-    "n_stayers": 194,
-    "did": [
-     -0.03763990990082287,
-     -0.08298800860946413,
-     0.00954484143904499
-    ],
-    "abs_change": 0.14396563832448875,
-    "abs_change_stayers": 0.14339285297249318
+    "abs_change_movers": 0.144,
+    "abs_change_stayers": 0.1434
    },
    "ast_share_long": {
     "n": 59,
-    "movers": [
-     0.024590094541543806,
-     -0.03987688552815898,
-     0.0918040614625568
+    "movers_minus_stayers": [
+     -0.0184,
+     -0.0822,
+     0.0479
     ],
-    "stayers": [
-     0.04295259824862664,
-     0.02222420976659916,
-     0.06308792373782357
-    ],
-    "n_stayers": 181,
-    "did": [
-     -0.018362503707082835,
-     -0.08581892374698546,
-     0.05179625323826984
-    ],
-    "abs_change": 0.20779547768835627,
-    "abs_change_stayers": 0.12843637046831152
+    "abs_change_movers": 0.2078,
+    "abs_change_stayers": 0.1284
    },
    "ast_share_three": {
     "n": 64,
-    "movers": [
-     0.016852262133539617,
-     -0.005589526936201316,
-     0.04255418647288177
+    "movers_minus_stayers": [
+     -0.0045,
+     -0.0273,
+     0.0208
     ],
-    "stayers": [
-     0.021381634349398007,
-     0.010310771114572822,
-     0.03225495511600511
-    ],
-    "n_stayers": 187,
-    "did": [
-     -0.0045293722158583904,
-     -0.030237886955764466,
-     0.02385826540931833
-    ],
-    "abs_change": 0.06752026243479234,
-    "abs_change_stayers": 0.06344321022760459
+    "abs_change_movers": 0.0675,
+    "abs_change_stayers": 0.0634
    },
    "fg_rim": {
     "n": 68,
-    "movers": [
-     -0.007116802281605393,
-     -0.028399940812977007,
-     0.014205061767692533
+    "movers_minus_stayers": [
+     0.0078,
+     -0.0128,
+     0.0308
     ],
-    "stayers": [
-     -0.014919455999667328,
-     -0.026477904029311015,
-     -0.0030606643304297515
-    ],
-    "n_stayers": 201,
-    "did": [
-     0.007802653718061935,
-     -0.01691202117369467,
-     0.03323925173115213
-    ],
-    "abs_change": 0.08865387195038803,
-    "abs_change_stayers": 0.07528152863386299
+    "abs_change_movers": 0.0887,
+    "abs_change_stayers": 0.0753
    },
    "fg_three": {
     "n": 65,
-    "movers": [
-     -0.019714618933838843,
-     -0.045541485534528414,
-     0.0019562646676325977
+    "movers_minus_stayers": [
+     -0.0207,
+     -0.0465,
+     0.0012
     ],
-    "stayers": [
-     0.001005479595604543,
-     -0.009821180878849945,
-     0.012024783801636171
-    ],
-    "n_stayers": 191,
-    "did": [
-     -0.020720098529443384,
-     -0.04976141975223171,
-     0.0035411104825269477
-    ],
-    "abs_change": 0.07357154428016496,
-    "abs_change_stayers": 0.060419056503094835
+    "abs_change_movers": 0.0736,
+    "abs_change_stayers": 0.0604
+   }
+  },
+  "persistence": {
+   "midseason": {
+    "movers_ast_share": 0.936,
+    "stayers_ast_share": 0.874,
+    "movers_paa_pa": 0.611,
+    "stayers_paa_pa": 0.498,
+    "n_movers": 31,
+    "n_stayers": 228
+   },
+   "offseason": {
+    "movers_ast_share": 0.767,
+    "stayers_ast_share": 0.851,
+    "movers_paa_pa": 0.323,
+    "stayers_paa_pa": 0.425,
+    "n_movers": 68,
+    "n_stayers": 201
    }
   }
  },
- "q2_team": {
+ "q2": {
   "midseason": {
-   "arrivals_per_team": 2.1333333333333333,
-   "departures_per_team": 2.4,
-   "corr_net_ast_pts_net_fga": 0.9274268312739957,
+   "team_windows": 30,
+   "corr_net_ast_pts_net_fga": 0.927,
    "stayers_fga_vs_net_fga": {
-    "slope": -0.9149230353314215,
-    "lo": -1.226468772620495,
-    "hi": -0.6328989214733053,
-    "corr": -0.7542356783089207,
-    "teams": 30,
-    "spread_x": 6.721227524518094
+    "net_fga": [
+     -0.915,
+     -1.216,
+     -0.647
+    ],
+    "n": 30
    },
-   "stayers_pts_vs_net_pts": {
-    "slope": -1.0828277865649234,
-    "lo": -1.40067117931717,
-    "hi": -0.8046608658355412,
-    "corr": -0.7870248181070149,
-    "teams": 30,
-    "spread_x": 8.570724207250217
+   "stayers_ast_pts_vs_net_ast_pts": {
+    "net_ast_pts": [
+     -1.057,
+     -1.435,
+     -0.761
+    ],
+    "n": 30
    },
-   "team_pts_vs_net_pts": {
-    "slope": -0.10978164292293857,
-    "lo": -0.2016630068042502,
-    "hi": -0.02583617563931618,
-    "corr": -0.30617134415506325,
-    "teams": 30,
-    "spread_x": 8.570724207250217
+   "team_ast_pts_vs_excess": {
+    "excess": [
+     0.705,
+     -0.229,
+     1.502
+    ],
+    "n": 30
    },
-   "stayers_unast_fgm_vs_net_ast_pts": {
-    "slope": -0.34238110582966164,
-    "lo": -0.46080818030904497,
-    "hi": -0.1902042577020389,
-    "corr": -0.6555987726130638,
-    "teams": 30,
-    "spread_x": 4.551818224766072
-   },
-   "stayers_ast_pts_vs_net_ast_pts_loo": [
-    -1.1369945143568454,
-    -0.9379926124523162
-   ],
    "lost_beyond_volume_vs_excess": {
-    "slope": 0.026027367120709355,
-    "lo": -0.8383998537888026,
-    "hi": 0.7884655733002306,
-    "corr": 0.006401604201968665,
-    "teams": 30,
-    "spread_x": 1.8305370002333727
+    "excess": [
+     0.297,
+     -0.617,
+     1.19
+    ],
+    "n": 30
+   },
+   "lost_beyond_volume_vs_excess_same_window": {
+    "excess_same": [
+     0.026,
+     -0.902,
+     0.793
+    ],
+    "n": 30
+   },
+   "team_ast_pts_vs_excess_rim_and_other": {
+    "excess_rim": [
+     -3.858,
+     -12.285,
+     2.5
+    ],
+    "excess_other": [
+     0.663,
+     -0.349,
+     1.546
+    ],
+    "n": 30
+   },
+   "lost_beyond_volume_vs_excess_rim_and_other": {
+    "excess_rim": [
+     4.72,
+     -2.048,
+     12.5
+    ],
+    "excess_other": [
+     0.338,
+     -0.59,
+     1.401
+    ],
+    "n": 30
    },
    "stayers_assists_vs_net_ast_pts_and_net_assists": {
     "net_ast_pts": [
-     -0.09626157151620626,
-     -0.3471503104149936,
-     0.13544455236595848
+     -0.096,
+     -0.35,
+     0.134
     ],
     "net_assists": [
-     -0.6455702153907805,
-     -0.9868717166097558,
-     -0.11281518173841613
-    ]
+     -0.646,
+     -0.993,
+     -0.161
+    ],
+    "n": 30
    },
-   "stayers_ast_pts_vs_net_ast_pts": {
-    "slope": -1.056731944219407,
-    "lo": -1.431899254022651,
-    "hi": -0.7677363777544686,
-    "corr": -0.6439399467714024,
-    "teams": 30,
-    "spread_x": 4.551818224766072
-   },
-   "team_ast_pts_vs_net_ast_pts": {
-    "slope": 0.06888964419326998,
-    "lo": -0.27813728199975657,
-    "hi": 0.3432319072390964,
-    "corr": 0.06393206360554402,
-    "teams": 30,
-    "spread_x": 4.551818224766072
-   },
-   "stayers_assists_vs_net_ast_pts": {
-    "slope": -0.3954411284800822,
-    "lo": -0.5675242574491364,
-    "hi": -0.25035617695802886,
-    "corr": -0.5691287485831737,
-    "teams": 30,
-    "spread_x": 4.551818224766072
-   },
-   "team_assists_vs_net_assists": {
-    "slope": 0.011438242649657772,
-    "lo": -0.15731527808554754,
-    "hi": 0.25176985712704975,
-    "corr": 0.01356029657781236,
-    "teams": 30,
-    "spread_x": 2.692277151160697
-   }
+   "spread_excess": 1.682
   },
   "offseason": {
-   "arrivals_per_team": 3.8333333333333335,
-   "departures_per_team": 5.2,
-   "corr_net_ast_pts_net_fga": 0.891784029637405,
+   "team_windows": 30,
+   "corr_net_ast_pts_net_fga": 0.905,
    "stayers_fga_vs_net_fga": {
-    "slope": -0.741698994228271,
-    "lo": -0.9069605621510861,
-    "hi": -0.5291430014503817,
-    "corr": -0.7726914650338129,
-    "teams": 30,
-    "spread_x": 9.251031358258178
+    "net_fga": [
+     -0.622,
+     -0.837,
+     -0.372
+    ],
+    "n": 30
    },
-   "stayers_pts_vs_net_pts": {
-    "slope": -0.6804416518904916,
-    "lo": -0.8438868363564729,
-    "hi": -0.47172338528493346,
-    "corr": -0.7630046555687766,
-    "teams": 30,
-    "spread_x": 12.652446931214119
+   "stayers_ast_pts_vs_net_ast_pts": {
+    "net_ast_pts": [
+     -0.394,
+     -0.652,
+     -0.096
+    ],
+    "n": 30
    },
-   "team_pts_vs_net_pts": {
-    "slope": 0.053875840182796966,
-    "lo": -0.019547539445520314,
-    "hi": 0.12586265191462445,
-    "corr": 0.18689451845791344,
-    "teams": 30,
-    "spread_x": 12.652446931214119
+   "team_ast_pts_vs_excess": {
+    "excess": [
+     -0.18,
+     -0.812,
+     0.538
+    ],
+    "n": 30
    },
-   "stayers_unast_fgm_vs_net_ast_pts": {
-    "slope": -0.19927539985332993,
-    "lo": -0.2698911233841524,
-    "hi": -0.14084495406269343,
-    "corr": -0.6401474367226258,
-    "teams": 30,
-    "spread_x": 7.036630312967713
-   },
-   "stayers_ast_pts_vs_net_ast_pts_loo": [
-    -0.6139808260628712,
-    -0.3996254174221259
-   ],
    "lost_beyond_volume_vs_excess": {
-    "slope": 0.13359958147030196,
-    "lo": -0.1796567662436302,
-    "hi": 0.4924835264625659,
-    "corr": 0.1205658157926594,
-    "teams": 30,
-    "spread_x": 3.5318111617006376
+    "excess": [
+     0.537,
+     0.086,
+     1.096
+    ],
+    "n": 30
+   },
+   "lost_beyond_volume_vs_excess_same_window": {
+    "excess_same": [
+     0.13,
+     -0.21,
+     0.547
+    ],
+    "n": 30
+   },
+   "team_ast_pts_vs_excess_rim_and_other": {
+    "excess_rim": [
+     -1.835,
+     -3.367,
+     0.214
+    ],
+    "excess_other": [
+     -0.115,
+     -0.702,
+     0.629
+    ],
+    "n": 30
+   },
+   "lost_beyond_volume_vs_excess_rim_and_other": {
+    "excess_rim": [
+     1.328,
+     0.32,
+     3.013
+    ],
+    "excess_other": [
+     0.505,
+     0.045,
+     1.123
+    ],
+    "n": 30
    },
    "stayers_assists_vs_net_ast_pts_and_net_assists": {
     "net_ast_pts": [
-     0.08428757624831817,
-     -0.1034322339859488,
-     0.23928960173530778
+     0.087,
+     -0.077,
+     0.228
     ],
     "net_assists": [
-     -0.7436325338034062,
-     -1.1793611828095754,
-     -0.29389833871446963
-    ]
+     -0.532,
+     -0.95,
+     -0.033
+    ],
+    "n": 30
+   },
+   "spread_excess": 2.534
+  },
+  "all": {
+   "team_windows": 60,
+   "corr_net_ast_pts_net_fga": 0.908,
+   "stayers_fga_vs_net_fga": {
+    "net_fga": [
+     -0.735,
+     -0.88,
+     -0.579
+    ],
+    "n": 60
    },
    "stayers_ast_pts_vs_net_ast_pts": {
-    "slope": -0.49047018018658634,
-    "lo": -0.7477849186964394,
-    "hi": -0.2090255941996032,
-    "corr": -0.5228805834720658,
-    "teams": 30,
-    "spread_x": 7.036630312967713
+    "net_ast_pts": [
+     -0.593,
+     -0.818,
+     -0.373
+    ],
+    "n": 60
    },
-   "team_ast_pts_vs_net_ast_pts": {
-    "slope": 0.21622105183465484,
-    "lo": 0.08019052040464743,
-    "hi": 0.3545898082672997,
-    "corr": 0.3645042595796711,
-    "teams": 30,
-    "spread_x": 7.036630312967713
+   "team_ast_pts_vs_excess": {
+    "excess": [
+     0.099,
+     -0.457,
+     0.735
+    ],
+    "n": 60
    },
-   "stayers_assists_vs_net_ast_pts": {
-    "slope": -0.12154743692109347,
-    "lo": -0.2794743550954107,
-    "hi": -0.011816509125182721,
-    "corr": -0.3189973169280644,
-    "teams": 30,
-    "spread_x": 7.036630312967713
+   "lost_beyond_volume_vs_excess": {
+    "excess": [
+     0.461,
+     -0.018,
+     0.897
+    ],
+    "n": 60
    },
-   "team_assists_vs_net_assists": {
-    "slope": 0.2367024506000331,
-    "lo": 0.0547329780830698,
-    "hi": 0.4186443393454464,
-    "corr": 0.36725791398870666,
-    "teams": 30,
-    "spread_x": 2.6376095693933093
+   "lost_beyond_volume_vs_excess_same_window": {
+    "excess_same": [
+     0.104,
+     -0.232,
+     0.48
+    ],
+    "n": 60
+   },
+   "team_ast_pts_vs_excess_rim_and_other": {
+    "excess_rim": [
+     -1.937,
+     -3.784,
+     0.191
+    ],
+    "excess_other": [
+     0.147,
+     -0.308,
+     0.757
+    ],
+    "n": 60
+   },
+   "lost_beyond_volume_vs_excess_rim_and_other": {
+    "excess_rim": [
+     1.591,
+     0.46,
+     3.54
+    ],
+    "excess_other": [
+     0.434,
+     -0.022,
+     0.862
+    ],
+    "n": 60
+   },
+   "stayers_assists_vs_net_ast_pts_and_net_assists": {
+    "net_ast_pts": [
+     0.067,
+     -0.062,
+     0.176
+    ],
+    "net_assists": [
+     -0.699,
+     -0.94,
+     -0.412
+    ],
+    "n": 60
+   },
+   "spread_excess": 2.167
+  },
+  "by_window": {
+   "mid 2025-26": {
+    "team_ast_pts_vs_excess": [
+     0.705,
+     -0.216,
+     1.484
+    ],
+    "lost_beyond_volume_vs_excess": [
+     0.297,
+     -0.544,
+     1.239
+    ],
+    "others_team_ast_pts_vs_excess": [
+     -0.18,
+     -0.794,
+     0.576
+    ]
+   },
+   "off 2025-26→2026-27": {
+    "team_ast_pts_vs_excess": [
+     -0.18,
+     -0.836,
+     0.548
+    ],
+    "lost_beyond_volume_vs_excess": [
+     0.537,
+     0.066,
+     1.125
+    ],
+    "others_team_ast_pts_vs_excess": [
+     0.705,
+     -0.2,
+     1.517
+    ]
    }
   },
-  "offseason_broad": {
-   "arrivals_per_team": 6.2,
-   "departures_per_team": 11.3,
-   "corr_net_ast_pts_net_fga": 0.8992029602324718,
-   "stayers_fga_vs_net_fga": {
-    "slope": -0.9672982927021009,
-    "lo": -1.0769311757691131,
-    "hi": -0.8711828547118478,
-    "corr": -0.9648924463401424,
-    "teams": 30,
-    "spread_x": 8.802402600282388
-   },
-   "stayers_pts_vs_net_pts": {
-    "slope": -0.9037276936236052,
-    "lo": -0.9955658080299978,
-    "hi": -0.8037025657288352,
-    "corr": -0.9348007771694286,
-    "teams": 30,
-    "spread_x": 11.626440208988774
-   },
-   "team_pts_vs_net_pts": {
-    "slope": 0.05159540391172005,
-    "lo": -0.037915858724958285,
-    "hi": 0.1361402394813428,
-    "corr": 0.16876031698111305,
-    "teams": 30,
-    "spread_x": 11.626440208988774
-   },
-   "stayers_unast_fgm_vs_net_ast_pts": {
-    "slope": -0.24177821812773087,
-    "lo": -0.3278952670774926,
-    "hi": -0.1763524699339643,
-    "corr": -0.7087955699036533,
-    "teams": 30,
-    "spread_x": 6.440561916689525
-   },
-   "stayers_ast_pts_vs_net_ast_pts_loo": [
-    -0.8438129750389172,
-    -0.7440312891813233
-   ],
-   "lost_beyond_volume_vs_excess": {
-    "slope": 0.282759877047864,
-    "lo": -0.04346892081180543,
-    "hi": 0.6632805904495461,
-    "corr": 0.2244088680175975,
-    "teams": 30,
-    "spread_x": 3.1070434861186826
-   },
-   "stayers_assists_vs_net_ast_pts_and_net_assists": {
-    "net_ast_pts": [
-     0.02191976577304605,
-     -0.07128948044127624,
-     0.12092535555101754
-    ],
-    "net_assists": [
-     -0.7864007330748013,
-     -1.0584796621246606,
-     -0.5482238875967496
-    ]
-   },
-   "stayers_ast_pts_vs_net_ast_pts": {
-    "slope": -0.798741347534667,
-    "lo": -0.9621485923986866,
-    "hi": -0.619475640393069,
-    "corr": -0.7841783621039624,
-    "teams": 30,
-    "spread_x": 6.440561916689525
-   },
-   "team_ast_pts_vs_net_ast_pts": {
-    "slope": 0.15913241618970891,
-    "lo": 0.007079304660059036,
-    "hi": 0.32742597475311286,
-    "corr": 0.24401958823845685,
-    "teams": 30,
-    "spread_x": 6.440561916689525
-   },
-   "stayers_assists_vs_net_ast_pts": {
-    "slope": -0.2012366998353618,
-    "lo": -0.31035542919197323,
-    "hi": -0.10870208613015611,
-    "corr": -0.4830098239517301,
-    "teams": 30,
-    "spread_x": 6.440561916689525
-   },
-   "team_assists_vs_net_assists": {
-    "slope": 0.21869392629788187,
-    "lo": 0.02583434542364395,
-    "hi": 0.3657814039411197,
-    "corr": 0.35515932067157624,
-    "teams": 30,
-    "spread_x": 2.759186542139008
-   }
-  }
- },
- "q2_mover": {
-  "n": 31,
-  "slope": -0.29025144215006715,
-  "lo": -1.5172974436306674,
-  "hi": 0.9232414150377397,
-  "corr": -0.06385922830899678
+  "rim_finisher_threshold": 0.4
  },
  "q3": {
   "midseason": {
    "n": 31,
-   "paa_pa_per_team_pass": [
-    0.1108727568825888,
-    -0.2659572095122585,
-    0.6427842223160787
+   "sd_team_pass_change": 0.0532,
+   "paa_pa_per_sd": [
+    0.0059,
+    -0.0143,
+    0.034
    ],
    "regression_to_mean": [
-    -0.49076674393276387,
-    -0.6605573093531568,
-    -0.3339385991756841
+    -0.491,
+    -0.656,
+    -0.328
    ],
-   "ast_share_per_team_pass": [
-    0.4769933882648782,
-    0.1746408444256509,
-    0.9016988013297828
+   "ast_share_per_sd": [
+    0.0254,
+    0.0097,
+    0.0465
    ],
-   "spread_team_pass": 0.053195971260099985,
-   "good_players": {
-    "n": 16,
-    "paa_pa_per_team_pass": [
-     0.1788841916919504,
-     -0.2374684573590023,
-     0.8411136644266113
-    ]
-   },
+   "paa_pa_per_sd_extra_for_good": [
+    0.0062,
+    -0.0694,
+    0.0642
+   ],
    "regression_to_mean_stayers": [
-    -0.44390258338186256,
-    -0.5513923624048004,
-    -0.33691976152550335
+    -0.444,
+    -0.554,
+    -0.337
    ]
   },
   "offseason": {
    "n": 68,
-   "paa_pa_per_team_pass": [
-    0.03220500637272072,
-    -0.3285630807310568,
-    0.3256385401518606
+   "sd_team_pass_change": 0.0593,
+   "paa_pa_per_sd": [
+    0.0019,
+    -0.0198,
+    0.019
    ],
    "regression_to_mean": [
-    -0.5493054810978589,
-    -0.7908861407216362,
-    -0.3618625469788027
+    -0.549,
+    -0.794,
+    -0.375
    ],
-   "ast_share_per_team_pass": [
-    -0.12201307334292308,
-    -0.466152677355577,
-    0.26405699768286595
+   "ast_share_per_sd": [
+    -0.0072,
+    -0.027,
+    0.0154
    ],
-   "spread_team_pass": 0.05930650556029929,
-   "good_players": {
-    "n": 32,
-    "paa_pa_per_team_pass": [
-     0.4019767213939447,
-     -0.08798446097529633,
-     0.773232655255303
-    ]
-   },
+   "paa_pa_per_sd_extra_for_good": [
+    0.0275,
+    -0.01,
+    0.0641
+   ],
    "regression_to_mean_stayers": [
-    -0.4010877476805569,
-    -0.5475316099780568,
-    -0.24952802289283188
+    -0.401,
+    -0.553,
+    -0.249
    ]
   },
-  "both": {
+  "all": {
    "n": 99,
-   "paa_pa_per_team_pass": [
-    0.05027317271304869,
-    -0.20915668784139707,
-    0.2888379883560718
+   "sd_team_pass_change": 0.0595,
+   "paa_pa_per_sd": [
+    0.003,
+    -0.0129,
+    0.0173
    ],
    "regression_to_mean": [
-    -0.5266523959198247,
-    -0.6716709361484404,
-    -0.4029613034187266
+    -0.527,
+    -0.673,
+    -0.411
    ],
-   "ast_share_per_team_pass": [
-    0.048468440614467756,
-    -0.22678857618066708,
-    0.3487582718496297
+   "ast_share_per_sd": [
+    0.0029,
+    -0.0132,
+    0.0204
    ],
-   "spread_team_pass": 0.05953505731822011,
-   "good_players": {
-    "n": 50,
-    "paa_pa_per_team_pass": [
-     0.16787535107503643,
-     -0.20735544565336603,
-     0.5360880513156828
-    ]
-   }
+   "paa_pa_per_sd_extra_for_good": [
+    0.0122,
+    -0.018,
+    0.0424
+   ]
   }
  },
  "q4": {
-  "ast_share": {
-   "slope_mid": 0.4575163619749421,
-   "mse_model": 0.011124516800656065,
-   "mse_mean_only": 0.009669528882871195,
-   "skill": -0.1504714382064949,
-   "corr_pred_obs": -0.057964283543716244
+  "mid_to_off": {
+   "d_ast_share": {
+    "skill": -0.15,
+    "corr": -0.058,
+    "n_test": 68
+   },
+   "d_paa_pa": {
+    "skill": -0.074,
+    "corr": -0.069,
+    "n_test": 68
+   }
   },
-  "paa_pa": {
-   "slope_mid": 0.30271378215312583,
-   "mse_model": 0.016597041413566847,
-   "mse_mean_only": 0.015447086653998748,
-   "skill": -0.07444476653275034,
-   "corr_pred_obs": -0.06924717234954274
-  },
-  "ast_pts_per100": {
-   "slope_mid": 71.82381578305713,
-   "mse_model": 303.5525331228204,
-   "mse_mean_only": 270.331179538478,
-   "skill": -0.12289131294828604,
-   "corr_pred_obs": -0.13923342476963474
-  },
-  "persistence_midseason": {
-   "ast_share_corr": 0.9361565446154371,
-   "paa_pa_corr": 0.6114891272532356,
-   "n": 31
-  },
-  "persistence_offseason": {
-   "ast_share_corr": 0.7673416630328421,
-   "paa_pa_corr": 0.3229472221200311,
-   "n": 68
-  },
-  "persistence_stayers_offseason": {
-   "ast_share_corr": 0.8511247748080357,
-   "paa_pa_corr": 0.42460085208332554,
-   "n": 201
+  "leave_one_window_out": {
+   "mid 2025-26": {
+    "d_ast_share": {
+     "skill": -0.531,
+     "corr": -0.353,
+     "n_test": 31
+    },
+    "d_paa_pa": {
+     "skill": -0.038,
+     "corr": -0.23,
+     "n_test": 31
+    }
+   },
+   "off 2025-26→2026-27": {
+    "d_ast_share": {
+     "skill": -0.15,
+     "corr": -0.058,
+     "n_test": 68
+    },
+    "d_paa_pa": {
+     "skill": -0.074,
+     "corr": -0.069,
+     "n_test": 68
+    }
+   }
   }
  },
  "spotlight": [
   {
-   "kind": "midseason",
-   "name": "Nikola Vu\u010devi\u0107",
+   "window": "mid 2025-26",
+   "name": "Nikola Vučević",
    "old": "CHI",
    "new": "BOS",
    "gp_before": 48,
@@ -1019,15 +714,11 @@
    "ast_share_before": 0.82,
    "ast_share_after": 0.82,
    "paa_pa_before": 0.005,
-   "paa_pa_after": -0.113,
-   "charge_pg_before": 2.037,
-   "charge_pg_after": 1.181,
-   "team_pass_before": 0.667,
-   "team_pass_after": 0.619
+   "paa_pa_after": -0.113
   },
   {
-   "kind": "offseason",
-   "name": "Nikola Vu\u010devi\u0107",
+   "window": "off 2025-26→2026-27",
+   "name": "Nikola Vučević",
    "old": "CHI",
    "new": "ORL",
    "gp_before": 48,
@@ -1037,14 +728,10 @@
    "ast_share_before": 0.82,
    "ast_share_after": 0.828,
    "paa_pa_before": 0.005,
-   "paa_pa_after": -0.103,
-   "charge_pg_before": 2.037,
-   "charge_pg_after": 0.528,
-   "team_pass_before": 0.667,
-   "team_pass_after": 0.687
+   "paa_pa_after": -0.103
   },
   {
-   "kind": "offseason",
+   "window": "off 2025-26→2026-27",
    "name": "Norman Powell",
    "old": "MIA",
    "new": "CHI",
@@ -1055,14 +742,10 @@
    "ast_share_before": 0.684,
    "ast_share_after": 0.64,
    "paa_pa_before": 0.066,
-   "paa_pa_after": 0.028,
-   "charge_pg_before": 1.883,
-   "charge_pg_after": 1.643,
-   "team_pass_before": 0.656,
-   "team_pass_after": 0.681
+   "paa_pa_after": 0.028
   },
   {
-   "kind": "offseason",
+   "window": "off 2025-26→2026-27",
    "name": "Santi Aldama",
    "old": "MEM",
    "new": "DAL",
@@ -1073,14 +756,10 @@
    "ast_share_before": 0.86,
    "ast_share_after": 0.808,
    "paa_pa_before": -0.007,
-   "paa_pa_after": 0.066,
-   "charge_pg_before": 1.736,
-   "charge_pg_after": 0.693,
-   "team_pass_before": 0.675,
-   "team_pass_after": 0.652
+   "paa_pa_after": 0.066
   },
   {
-   "kind": "offseason",
+   "window": "off 2025-26→2026-27",
    "name": "Tyler Herro",
    "old": "MIA",
    "new": "MIL",
@@ -1091,14 +770,10 @@
    "ast_share_before": 0.583,
    "ast_share_after": 0.525,
    "paa_pa_before": 0.039,
-   "paa_pa_after": 0.04,
-   "charge_pg_before": 1.532,
-   "charge_pg_after": 1.508,
-   "team_pass_before": 0.672,
-   "team_pass_after": 0.669
+   "paa_pa_after": 0.04
   },
   {
-   "kind": "offseason",
+   "window": "off 2025-26→2026-27",
    "name": "Giannis Antetokounmpo",
    "old": "MIL",
    "new": "MIA",
@@ -1109,14 +784,10 @@
    "ast_share_before": 0.491,
    "ast_share_after": 0.568,
    "paa_pa_before": 0.156,
-   "paa_pa_after": 0.151,
-   "charge_pg_before": 2.107,
-   "charge_pg_after": 2.355,
-   "team_pass_before": 0.693,
-   "team_pass_after": 0.746
+   "paa_pa_after": 0.151
   },
   {
-   "kind": "offseason",
+   "window": "off 2025-26→2026-27",
    "name": "Jerami Grant",
    "old": "POR",
    "new": "MEM",
@@ -1127,14 +798,10 @@
    "ast_share_before": 0.68,
    "ast_share_after": 0.764,
    "paa_pa_before": 0.055,
-   "paa_pa_after": 0.083,
-   "charge_pg_before": 1.626,
-   "charge_pg_after": 1.15,
-   "team_pass_before": 0.609,
-   "team_pass_after": 0.667
+   "paa_pa_after": 0.083
   },
   {
-   "kind": "offseason",
+   "window": "off 2025-26→2026-27",
    "name": "Bobby Portis",
    "old": "MIL",
    "new": "MIA",
@@ -1145,14 +812,10 @@
    "ast_share_before": 0.757,
    "ast_share_after": 0.776,
    "paa_pa_before": 0.01,
-   "paa_pa_after": -0.181,
-   "charge_pg_before": 1.4,
-   "charge_pg_after": 0.763,
-   "team_pass_before": 0.612,
-   "team_pass_after": 0.691
+   "paa_pa_after": -0.181
   },
   {
-   "kind": "offseason",
+   "window": "off 2025-26→2026-27",
    "name": "Anthony Davis",
    "old": "DAL",
    "new": "WAS",
@@ -1163,14 +826,10 @@
    "ast_share_before": 0.58,
    "ast_share_after": 0.624,
    "paa_pa_before": -0.062,
-   "paa_pa_after": 0.045,
-   "charge_pg_before": 1.761,
-   "charge_pg_after": 2.187,
-   "team_pass_before": 0.597,
-   "team_pass_after": 0.611
+   "paa_pa_after": 0.045
   },
   {
-   "kind": "offseason",
+   "window": "off 2025-26→2026-27",
    "name": "Brandon Ingram",
    "old": "TOR",
    "new": "LAC",
@@ -1181,15 +840,11 @@
    "ast_share_before": 0.536,
    "ast_share_after": 0.607,
    "paa_pa_before": -0.021,
-   "paa_pa_after": -0.292,
-   "charge_pg_before": 1.404,
-   "charge_pg_after": 1.051,
-   "team_pass_before": 0.717,
-   "team_pass_after": 0.712
+   "paa_pa_after": -0.292
   },
   {
-   "kind": "midseason",
-   "name": "K. Porzi\u0146\u0123is",
+   "window": "mid 2025-26",
+   "name": "K. Porziņģis",
    "old": "ATL",
    "new": "GSW",
    "gp_before": 17,
@@ -1199,14 +854,10 @@
    "ast_share_before": 0.74,
    "ast_share_after": 0.636,
    "paa_pa_before": 0.01,
-   "paa_pa_after": -0.034,
-   "charge_pg_before": 1.507,
-   "charge_pg_after": 1.266,
-   "team_pass_before": 0.702,
-   "team_pass_after": 0.717
+   "paa_pa_after": -0.034
   },
   {
-   "kind": "offseason",
+   "window": "off 2025-26→2026-27",
    "name": "Klay Thompson",
    "old": "DAL",
    "new": "MIA",
@@ -1217,65 +868,7 @@
    "ast_share_before": 0.895,
    "ast_share_after": 0.939,
    "paa_pa_before": -0.088,
-   "paa_pa_after": 0.048,
-   "charge_pg_before": 1.409,
-   "charge_pg_after": 1.799,
-   "team_pass_before": 0.572,
-   "team_pass_after": 0.658
-  },
-  {
-   "kind": "offseason",
-   "name": "Tim Hardaway Jr.",
-   "old": "DEN",
-   "new": "MIA",
-   "gp_before": 80,
-   "gp_after": 13,
-   "ast_pts_pg_before": 9.925,
-   "ast_pts_pg_after": 2.846,
-   "ast_share_before": 0.853,
-   "ast_share_after": 0.875,
-   "paa_pa_before": 0.09,
-   "paa_pa_after": -0.387,
-   "charge_pg_before": 1.419,
-   "charge_pg_after": 0.458,
-   "team_pass_before": 0.646,
-   "team_pass_after": 0.692
-  },
-  {
-   "kind": "offseason",
-   "name": "Miles Bridges",
-   "old": "CHO",
-   "new": "PHO",
-   "gp_before": 77,
-   "gp_after": 21,
-   "ast_pts_pg_before": 9.831,
-   "ast_pts_pg_after": 9.19,
-   "ast_share_before": 0.647,
-   "ast_share_after": 0.711,
-   "paa_pa_before": -0.027,
-   "paa_pa_after": 0.017,
-   "charge_pg_before": 1.651,
-   "charge_pg_after": 1.548,
-   "team_pass_before": 0.64,
-   "team_pass_after": 0.63
-  },
-  {
-   "kind": "offseason",
-   "name": "John Collins",
-   "old": "LAC",
-   "new": "DET",
-   "gp_before": 69,
-   "gp_after": 21,
-   "ast_pts_pg_before": 9.58,
-   "ast_pts_pg_after": 8.762,
-   "ast_share_before": 0.786,
-   "ast_share_after": 0.835,
-   "paa_pa_before": 0.137,
-   "paa_pa_after": 0.073,
-   "charge_pg_before": 1.593,
-   "charge_pg_after": 1.507,
-   "team_pass_before": 0.561,
-   "team_pass_after": 0.676
+   "paa_pa_after": 0.048
   }
  ]
 }
