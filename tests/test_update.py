@@ -295,3 +295,20 @@ def test_old_tracking_copies_are_flagged(data, monkeypatch):
         assert any(line.startswith("the 2026-27") for line in lines) == warned
     lines = []
     update.assist_split([], lines.append)  # no games of this season yet, a copy already there: no crash
+
+
+def test_build_keeps_a_game_line_for_the_with_assists_view(data, monkeypatch):
+    # Issue #28: a 6-point game whose passes bring it to 10 is kept (for the with-assists view only),
+    # a 6-point game without them isn't.
+    game = saved_game(data)
+    p = lambda team, pts, att: dict(parse.new_player(), team=team, pts=pts, att=att, fga=att, name="")
+    game["players"] = {"pass": p("AAA", 6, 4), "shoot": p("AAA", 30, 10), "quiet": p("HHH", 6, 4)}
+    game["shots"] = ["shoot|3|1|25|jump shot|pass"] * 10
+    (data / "games" / f"{GOOD}.json").write_text(json.dumps(game), encoding="utf-8")
+    zones = {z: {"f": 0.2} for z in ("rim", "short", "long", "three")}
+    monkeypatch.setattr(update, "assist_split", lambda games, log=print: {"zones": zones})
+    page = update.build(log=lambda *_: None)
+    rows = {r["id"]: r for r in page["nights"]["2026-11-01"]["rows"]}
+    assert set(rows) == {"pass", "shoot"}
+    assert (rows["pass"]["qualified"], rows["pass"]["qualified_ast"]) == (False, True)
+    assert rows["pass"]["paa_ast"] == pytest.approx(rows["pass"]["paa"] + 6)
