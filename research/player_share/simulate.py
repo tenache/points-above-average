@@ -44,6 +44,14 @@ def phi(n, a, u):
     return float(((a - m * q) ** 2).sum()), float((m * q * (1 - q)).sum())
 
 
+def phi_fg(n, a, u):
+    """The same for FG% (makes among shots, game to game): more than 1 means hot and cold nights, or
+    anything else that moves his FG% from game to game. Needs no model and no f, like phi."""
+    m = a + u
+    q = m.sum() / max(n.sum(), 1)
+    return float(((m - n * q) ** 2).sum()), float((n * q * (1 - q)).sum())
+
+
 def fit_one(args):
     n, a, u = args
     prof, _ = model.profile(model.Player(n, a, u))
@@ -57,22 +65,27 @@ def fit_all(rows, pool):
 def scenario(players, spec, rng, pool):
     tau = spec.get("tau", TAU)
     truth, rows, halves = [], [], ([], [])
-    num = den = 0.0
+    num = den = num_fg = den_fg = 0.0
+    ast_share = []
     for r in players:
         n, a, u = (np.asarray(r[k]) for k in ("n", "a", "u"))
         made = a.sum() + u.sum()
         fg = made / n.sum()
         ast = a.sum() / made
         f = float(np.clip(rng.normal(MU, tau), -0.2, 0.42))
-        # p_a and pi so that his FG% and assisted share come out about right at this f.
-        pa = min(fg / (ast + (1 - ast) * (1 - f)) * (1 + 0.0), 0.97)
+        # p_a and pi so that his FG% and assisted share come out right at this f:
+        # fg = pi p_a + (1 - pi) p_a (1 - f) and ast = pi p_a / fg give p_a = fg (ast + (1 - ast) / (1 - f)).
+        pa = min(fg * (ast + (1 - ast) / (1 - f)), 0.97)
         pi = ast * fg / pa
+        ast_share.append(ast)
         sa, su = model.simulate(n, f, pa, min(max(pi, 0.02), 0.98), spec["kappa"], rng, spec.get("shift_sd", 0.0),
                                 spec.get("pi_shift", 0.0), spec.get("hot_sd", 0.0))
         truth.append(f)
         rows.append((n, sa, su))
         x, y = phi(n, sa, su)
         num, den = num + x, den + y
+        x, y = phi_fg(n, sa, su)
+        num_fg, den_fg = num_fg + x, den_fg + y
         idx = np.arange(len(n))
         for h in (0, 1):
             halves[h].append((n[idx % 2 == h], sa[idx % 2 == h], su[idx % 2 == h]))
@@ -88,12 +101,16 @@ def scenario(players, spec, rng, pool):
     mles = np.array([model.mle(p)[0] for p in prof])
     return {
         "players": len(players), "true_mu": MU, "true_tau": tau,
-        "phi": num / den,
+        "phi": num / den, "phi_fg": num_fg / den_fg,
         "mu": pooled["mu"], "tau": pooled["tau"], "lr_vs_tau0": pooled["lr_vs_tau0"],
         "corr_post_truth": float(np.corrcoef(mean, truth)[0, 1]) if np.std(mean) > 0 and tau > 0 else None,
         "rmse_post": float(np.sqrt(((mean - truth) ** 2).mean())),
-        "rmse_league": float(np.sqrt(((pooled["mu"] - truth) ** 2).mean())),
-        "coverage90": float(((lo <= truth) & (truth <= hi)).mean()),
+        "rmse_fitted_mu": float(np.sqrt(((pooled["mu"] - truth) ** 2).mean())),
+        "rmse_true_mu": float(np.sqrt(((MU - truth) ** 2).mean())),
+        # With no true spread every interval is judged on one value, so coverage says little there.
+        "coverage90": float(((lo <= truth) & (truth <= hi)).mean()) if tau > 0 else None,
+        # True f is drawn apart from the assisted share, so any link here is the model's own doing.
+        "corr_post_assisted_share": float(np.corrcoef(mean, ast_share)[0, 1]) if np.std(mean) > 0 else None,
         "width90": float((hi - lo).mean()),
         "mle_at_edge": float(np.isin(mles, [model.FINE[0], model.FINE[-1]]).mean()),
         "split_half_corr": None if split is None else float(split),

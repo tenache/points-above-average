@@ -27,6 +27,7 @@ from scipy.optimize import minimize
 
 from paa import stats, tracking
 from research.player_share import data, model
+from research.player_share.simulate import phi, phi_fg
 from research.trades import trades
 
 OUT = Path(__file__).resolve().parent / "out"
@@ -58,6 +59,17 @@ def fit_players(rows, pool):
     return np.array([r[0] for r in res]), [r[1] for r in res]
 
 
+MIN_HALF = 100  # shots in the zone in each half, for a player to be in a split check
+
+
+def quantiles(x):
+    return {q: float(np.quantile(x, q)) for q in (0.05, 0.25, 0.5, 0.75, 0.95)}
+
+
+def corr(x, y):
+    return float(np.corrcoef(x, y)[0, 1]) if min(np.std(x), np.std(y)) > 1e-9 else None
+
+
 def pbp(by, pool):
     """The model on real games: overdispersion, pooled mu and tau, per-player estimates, and the checks."""
     zc = data.counts(by)
@@ -67,13 +79,12 @@ def pbp(by, pool):
     for z, players in el.items():
         pids = sorted(players)
         res = {"players": len(pids), "home_gap_logit": gaps[z]}
-        num = den = 0.0
+        sums = np.zeros(4)
         for pid in pids:
             n, a, u, _ = data.arrays(players[pid])
-            from research.player_share.simulate import phi
-            x, y = phi(n, a, u)
-            num, den = num + x, den + y
-        res["phi"] = num / den
+            sums += (*phi(n, a, u), *phi_fg(n, a, u))
+        res["phi"], res["phi_fg"] = sums[0] / sums[1], sums[2] / sums[3]
+        ast = np.array([sum(players[p]["a"]) / max(sum(players[p]["a"]) + sum(players[p]["u"]), 1) for p in pids])
         fits = {}
         for label, with_c in (("plain", False), ("offset", True)):
             rows = []
@@ -86,37 +97,46 @@ def pbp(by, pool):
             mles = [model.mle(p) for p in prof]
             fits[label] = (e, mean, lo, hi, mles, nuis)
             res[label] = {"mu": e["mu"], "tau": e["tau"], "lr_vs_tau0": e["lr_vs_tau0"],
+                          "mu_at_grid_cap": e["mu"] >= 0.44, "tau_at_grid_cap": e["tau"] >= model.TAUS[-1] - 1e-9,
                           "mle_at_edge": float(np.mean([m[0] in (model.FINE[0], model.FINE[-1]) for m in mles])),
                           "median_kappa": float(np.median([q["kappa"] for q in nuis])),
-                          "post_sd_across_players": float(np.std(mean))}
+                          "post_quantiles": quantiles(mean), "mle_quantiles": quantiles([m[0] for m in mles]),
+                          "corr_post_assisted_share": corr(mean, ast)}
         # Does the offset move players? (the selection check)
-        res["offset_vs_plain_mle_corr"] = float(np.corrcoef([m[0] for m in fits["plain"][4]],
-                                                            [m[0] for m in fits["offset"][4]])[0, 1])
-        # Odd vs even games, each half pooled on its own.
-        halves = []
-        for h in (0, 1):
-            rows = []
-            for pid in pids:
-                idx = np.arange(len(players[pid]["n"]))
-                n, a, u, c = data.arrays(players[pid], idx[idx % 2 == h])
-                rows.append((n, a, u, c))
-            prof, _ = fit_players(rows, pool)
-            halves.append(prof)
-        mle_h = [np.array([model.mle(p)[0] for p in prof]) for prof in halves]
-        res["odd_even_mle_corr"] = float(np.corrcoef(*mle_h)[0, 1])
-        post_h = [model.summarise(model.eb(p)["post"])[0] for p in halves]
-        res["odd_even_post_corr"] = (float(np.corrcoef(*post_h)[0, 1])
-                                     if min(np.std(p) for p in post_h) > 1e-9 else None)
+        res["plain_vs_offset"] = {"mle_corr": corr([m[0] for m in fits["plain"][4]], [m[0] for m in fits["offset"][4]]),
+                                  "post_corr": corr(fits["plain"][1], fits["offset"][1])}
+        # Each player fitted on two halves of his games, each half pooled on its own: odd vs even games
+        # (neighbouring games, same role, on both sides) and the first two seasons vs the last two.
+        splits = {"odd_even": lambda r, i: i % 2,
+                  "seasons": lambda r, i: (np.asarray(r["season"]) >= 2026).astype(int)}
+        for split, side in splits.items():
+            for label, with_c in (("plain", False), ("offset", True)):
+                keep, halves = [], ([], [])
+                for pid in pids:
+                    r = players[pid]
+                    idx = np.arange(len(r["n"]))
+                    h = side(r, idx)
+                    if min(np.asarray(r["n"])[h == k].sum() for k in (0, 1)) < MIN_HALF:
+                        continue
+                    keep.append(pid)
+                    for k in (0, 1):
+                        n, a, u, c = data.arrays(r, idx[h == k])
+                        halves[k].append((n, a, u, c if with_c else None))
+                profs = [fit_players(rows, pool)[0] for rows in halves]
+                mle_h = [[model.mle(p)[0] for p in prof] for prof in profs]
+                post_h = [model.summarise(model.eb(prof)["post"])[0] for prof in profs]
+                res[f"{split}_{label}"] = {"players": len(keep), "mle_corr": corr(*mle_h), "post_corr": corr(*post_h)}
         out[z] = res
         e, mean, lo, hi, mles, nuis = fits["offset"]
         for i, pid in enumerate(pids):
             r = players[pid]
             rows_csv.append({"zone": z, "player": pid, "games": len(r["n"]), "fga": int(sum(r["n"])),
                              "fg": round((sum(r["a"]) + sum(r["u"])) / sum(r["n"]), 3),
-                             "assisted_share_of_makes": round(sum(r["a"]) / max(sum(r["a"]) + sum(r["u"]), 1), 3),
+                             "assisted_share_of_makes": round(float(ast[i]), 3),
                              "f_mle": mles[i][0], "f_mle_lo90": mles[i][1], "f_mle_hi90": mles[i][2],
                              "f_post": round(float(mean[i]), 3), "f_post_lo90": float(lo[i]),
-                             "f_post_hi90": float(hi[i]), "kappa": round(nuis[i]["kappa"], 1)})
+                             "f_post_hi90": float(hi[i]), "f_post_plain": round(float(fits["plain"][1][i]), 3),
+                             "kappa": round(nuis[i]["kappa"], 1)})
     return out, rows_csv
 
 
@@ -126,10 +146,6 @@ def _key(name):
     s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower().replace(".", "").replace("'", "")
     t = [x for x in s.split() if x not in ("jr", "sr", "ii", "iii", "iv")]
     return t[0][0], " ".join(t[1:])
-
-
-def _full(name):
-    return " ".join(_key(name)[1:]) + "|" + unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
 
 
 def match(rows, games, names):
@@ -144,7 +160,7 @@ def match(rows, games, names):
             short[_key(p["name"])].add(pid)
             teams[pid].add(p["team"])
             gp[pid] += 1
-    out, missed = {}, []
+    out, missed, loose = {}, [], []
     for r in rows:
         name = r["PLAYER"]
         plain = re.sub(r"[^a-z ]", "", unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower())
@@ -156,15 +172,19 @@ def match(rows, games, names):
             if len(cand) > 1:
                 want = int(r["GP"])
                 cand = {min(cand, key=lambda p: abs(gp[p] - want))}
+                pick = next(iter(cand))
+                if abs(gp[pick] - want) > 3:
+                    loose.append(f"{name} -> {pick} ({gp[pick]} games here, {want} on NBA.com)")
         if cand:
             out[name] = next(iter(cand))
         else:
             missed.append(name)
-    return out, missed
+    return out, missed + loose
 
 
 def tracking_counts(by, names):
-    """{kind: {player: {season: [catch made, catch att, pull made, pull att]}}} and the names not matched."""
+    """{kind: {player: {season: [catch made, catch att, pull made, pull att]}}} and the names not matched
+    (or matched only loosely, by games played)."""
     out = {k: defaultdict(dict) for k in KINDS}
     missed = {}
     for season, end in TRACKING_SEASONS.items():
@@ -215,8 +235,8 @@ def shrink(r, v, mu, tau):
 
 
 def tau_upper(r, v, level=1.353):
-    """The largest tau whose profile log-likelihood (mu maximised) is within `level` of the best:
-    a one-sided 95% (two-sided 90%) likelihood bound on the true spread."""
+    """The largest tau whose profile log-likelihood (mu maximised) is within `level` of the best: an upper
+    likelihood bound on the true spread, about one-sided 95% (the best tau can sit on 0, a boundary)."""
     def prof(tau):
         s = tau ** 2 + v
         mu = np.sum(r / s) / np.sum(1 / s)
@@ -242,7 +262,11 @@ def tracking_part(by, names, league):
         post_hi, _ = shrink(r, v, mu, tau_hi)
         own_hi[KINDS[kind]] = dict(zip(pids, 1 - R * np.exp(post_hi - mu)))
         k = {"players": len(pids), "mu_log_ratio": mu, "ratio_at_mu": float(np.exp(mu)),
-             "league_ratio_today": R, "f_today": f_today, "tau_log_ratio": tau, "tau_log_ratio_upper90": tau_hi, "loglik_gain_vs_tau0": gain,
+             "league_ratio_today": R, "f_today": f_today, "tau_log_ratio": tau, "tau_log_ratio_upper": tau_hi, "loglik_gain_vs_tau0": gain,
+             # True f if the spread were at its upper bound (5th and 95th percentile), against what shrunk
+             # estimates at that spread could show (f_own_at_upper_tau_quantiles).
+             "true_f_at_upper_tau_5_95": [float(1 - R * np.exp(1.645 * tau_hi)), float(1 - R * np.exp(-1.645 * tau_hi))],
+             "median_shrink_weight_at_upper_tau": float(np.median((1 / v) / (1 / v + 1 / tau_hi ** 2))) if tau_hi else 0.0,
              "median_sampling_sd": float(np.median(np.sqrt(v))),
              "f_own_quantiles": {q: float(np.quantile(f_own, q)) for q in (0.05, 0.25, 0.5, 0.75, 0.95)},
              "f_own_at_upper_tau_quantiles": {q: float(np.quantile(1 - R * np.exp(post_hi - mu), q)) for q in (0.05, 0.25, 0.5, 0.75, 0.95)},
@@ -253,8 +277,12 @@ def tracking_part(by, names, league):
         if len(both) >= 10:
             r1, v1 = log_ratio(*np.array([players[p]["2025-26"] for p in both]).T)
             r2, v2 = log_ratio(*np.array([players[p]["2026-27"] for p in both]).T)
-            k["between_seasons"] = {"players": len(both), "corr": float(np.corrcoef(r1, r2)[0, 1]),
-                                    "expected_corr_if_tau_is_real": float(tau ** 2 / np.sqrt((tau ** 2 + v1.mean()) * (tau ** 2 + v2.mean())))}
+            k["between_seasons"] = {
+                "players": len(both), "corr": float(np.corrcoef(r1, r2)[0, 1]),
+                # The correlation if the spread were at its upper bound, and the noise in a correlation of this
+                # many players: when the first is well inside the second, the check can't tell the two apart.
+                "expected_corr_at_upper_tau": float(tau_hi ** 2 / np.sqrt((tau_hi ** 2 + v1.mean()) * (tau_hi ** 2 + v2.mean()))),
+                "corr_se_if_no_spread": float(1 / np.sqrt(len(both) - 1))}
         k["simulation"] = simulate_tracking(np.array([pooled[p] for p in pids]), mu, tau)
         res[kind] = k
         for i, p in enumerate(pids):
@@ -281,14 +309,18 @@ def simulate_tracking(c, mu, tau, reps=20):
             cm, um = RNG.binomial(c[:, 1], pc), RNG.binomial(c[:, 3], pu)
             r, v = log_ratio(cm, c[:, 1], um, c[:, 3])
             m, tt, gain, post, sd = eb_normal(r, v)
-            cover = np.mean(np.abs(post - truth) <= 1.645 * sd)
+            # With tau found to be 0 the intervals have no width, so coverage counts only runs where it isn't.
+            cover = np.mean(np.abs(post - truth) <= 1.645 * sd) if tt else np.nan
             got.append((tt, np.corrcoef(post, truth)[0, 1] if t and np.std(post) > 0 else np.nan,
-                        np.sqrt(np.mean((post - truth) ** 2)), np.sqrt(np.mean((m - truth) ** 2)), cover))
+                        np.sqrt(np.mean((post - truth) ** 2)), np.sqrt(np.mean((m - truth) ** 2)),
+                        np.sqrt(np.mean((mu - truth) ** 2)), cover))
         g = np.array(got, dtype=float)
         out[label] = {"tau_true": t, "tau_found_mean": float(g[:, 0].mean()), "tau_found_p90": float(np.quantile(g[:, 0], 0.9)),
                       "corr_post_truth": None if not t else float(np.nanmean(g[:, 1])),
-                      "rmse_post": float(g[:, 2].mean()), "rmse_league": float(g[:, 3].mean()),
-                      "coverage90": float(g[:, 4].mean())}
+                      "rmse_post": float(g[:, 2].mean()), "rmse_fitted_mu": float(g[:, 3].mean()),
+                      "rmse_true_mu": float(g[:, 4].mean()), "share_of_runs_tau_found_0": float(np.mean(g[:, 0] == 0)),
+                      "coverage90_when_tau_found": (None if not t or np.all(np.isnan(g[:, 5]))
+                                                    else float(np.nanmean(g[:, 5])))}
     return out
 
 
@@ -303,46 +335,73 @@ def credit(games, shares, own):
             z = stats.zone(value, distance)
             if made != "1" or not passer or z is None:
                 continue
-            f = own.get(z, {}).get(shooter, shares[z]["f"])
+            f = max(0.0, own.get(z, {}).get(shooter, shares[z]["f"]))  # floored at 0, as the page's f is
             c = f * int(value)
             out[passer][0] += c
             out[shooter][1] += c
     return out
 
 
-def impact(by, tracking_json, own, names):
-    """PAA with assists per game, today's shares vs each finisher's own (long twos and threes only),
-    for last season and this one so far. Shares come from the two seasons, as the page works them out."""
-    ends = sorted(by)[-2:]
-    shares = stats.assist_shares([by[e] for e in ends], tracking_json)
-    out, rows_csv = {}, []
-    for end in ends:
-        games = by[end]
-        league, rows = stats.season(games, names, shares=shares)
-        mine = credit(games, shares, own)
-        q = [r for r in rows if r["qualified"]]
-        for r in q:
-            got, given = mine.get(r["id"], (0.0, 0.0))
-            r["paa_own_pg"] = (r["paa"] + got - given) / r["gp"]
-            r["delta_pg"] = r["paa_own_pg"] - r["paa_ast_pg"]
-        rank_today = {r["id"]: i for i, r in enumerate(sorted(q, key=lambda r: -r["paa_ast_pg"]), 1)}
-        rank_own = {r["id"]: i for i, r in enumerate(sorted(q, key=lambda r: -r["paa_own_pg"]), 1)}
+def ranked(games, names, shares, own):
+    """Qualified season rows with PAA with assists per game today and with `own` shares, and both ranks."""
+    _, rows = stats.season(games, names, shares=shares)
+    mine = credit(games, shares, own)
+    q = [r for r in rows if r["qualified"]]
+    for r in q:
+        got, given = mine.get(r["id"], (0.0, 0.0))
+        r["paa_own_pg"] = (r["paa"] + got - given) / r["gp"]
+        r["delta_pg"] = r["paa_own_pg"] - r["paa_ast_pg"]
+    today = {r["id"]: i for i, r in enumerate(sorted(q, key=lambda r: -r["paa_ast_pg"]), 1)}
+    theirs = {r["id"]: i for i, r in enumerate(sorted(q, key=lambda r: -r["paa_own_pg"]), 1)}
+    for r in q:
+        r["rank_today"], r["rank_own"] = today[r["id"]], theirs[r["id"]]
+    return q
+
+
+def impact(by, shares, own, names):
+    """PAA with assists per game, today's shares vs each finisher's own (long twos and threes only), for last
+    season and this one so far. Returns aggregates (committed) and per-player results (kept local: they come
+    from each player's NBA.com tracking ratio, and only league numbers from those tables go in git)."""
+    public, local, rows_csv = {}, {}, []
+    for end in sorted(by)[-2:]:
+        q = ranked(by[end], names, shares, own)
         d = np.array([r["delta_pg"] for r in q])
-        out[trades.label(end)] = {
+        moves = [abs(r["rank_today"] - r["rank_own"]) for r in q]
+        public[trades.label(end)] = {
             "qualified": len(q), "abs_delta_pg_median": float(np.median(np.abs(d))),
             "abs_delta_pg_p90": float(np.quantile(np.abs(d), 0.9)), "abs_delta_pg_max": float(np.abs(d).max()),
-            "rank_moves_median": float(np.median([abs(rank_today[i] - rank_own[i]) for i in rank_today])),
-            "rank_moves_max": int(max(abs(rank_today[i] - rank_own[i]) for i in rank_today)),
-            "watch": {WATCH[r["id"]]: {"paa_ast_pg_today": round(r["paa_ast_pg"], 2), "paa_own_pg": round(r["paa_own_pg"], 2),
-                                       "rank_today": rank_today[r["id"]], "rank_own": rank_own[r["id"]]}
-                      for r in q if r["id"] in WATCH},
-        }
+            "rank_moves_median": float(np.median(moves)), "rank_moves_max": int(max(moves))}
+
+        def row(r):
+            return {"name": r["name"], "paa_ast_pg_today": round(r["paa_ast_pg"], 2), "paa_own_pg": round(r["paa_own_pg"], 2),
+                    "rank_today": r["rank_today"], "rank_own": r["rank_own"]}
+        local[trades.label(end)] = {
+            "watch": {WATCH[r["id"]]: row(r) for r in q if r["id"] in WATCH},
+            "keeps_more": [row(r) for r in sorted(q, key=lambda r: -r["delta_pg"])[:10]],
+            "keeps_less": [row(r) for r in sorted(q, key=lambda r: r["delta_pg"])[:10]]}
         for r in q:
             rows_csv.append({"season": trades.label(end), "player": r["id"], "name": r["name"], "gp": r["gp"],
                              "paa_pg": round(r["paa_pg"], 3), "paa_ast_pg_today": round(r["paa_ast_pg"], 3),
                              "paa_own_pg": round(r["paa_own_pg"], 3), "delta_pg": round(r["delta_pg"], 3),
-                             "rank_today": rank_today[r["id"]], "rank_own": rank_own[r["id"]]})
-    return out, shares, rows_csv
+                             "rank_today": r["rank_today"], "rank_own": r["rank_own"]})
+    return public, local, rows_csv
+
+
+def rim_at_stake(by, shares, names, values=(0.10, 0.30)):
+    """What is at stake at the rim and on short twos for the watched players: their PAA with assists per
+    game and rank if their own f there were each of `values` instead of the league's (play-by-play only)."""
+    out = {}
+    for end in sorted(by)[-2:]:
+        season = {}
+        for v in values:
+            own = {z: {pid: v for pid in WATCH} for z in data.PBP_ZONES}
+            for r in ranked(by[end], names, shares, own):
+                if r["id"] in WATCH:
+                    w = season.setdefault(WATCH[r["id"]], {"today": round(r["paa_ast_pg"], 2), "rank_today": r["rank_today"]})
+                    w[f"f_{v:.2f}"] = round(r["paa_own_pg"], 2)
+                    w[f"rank_{v:.2f}"] = r["rank_own"]
+        out[trades.label(end)] = season
+    return out
 
 
 def write_csv(path, rows):
@@ -356,21 +415,22 @@ def main():
     by, tracking_json, _ = trades.load()
     names = json.loads((trades.DATA / "players.json").read_text(encoding="utf-8"))
     OUT.mkdir(exist_ok=True)
-    summary = {}
+    summary, local = {}, {}
     with ProcessPoolExecutor() as pool:
         summary["pbp"], rows = pbp(by, pool)
     write_csv(OUT / "pbp_players.csv", rows)
-    ends = sorted(by)[-2:]
-    shares = stats.assist_shares([by[e] for e in ends], tracking_json)
+    shares = stats.assist_shares([by[e] for e in sorted(by)[-2:]], tracking_json)  # as the page works them out
+    summary["shares_today"] = {z: round(s["f"], 3) for z, s in shares.items()}
+    summary["rim_at_stake"] = rim_at_stake(by, shares, names)
     summary["tracking"], rows, own, own_hi = tracking_part(by, names, shares)
     write_csv(OUT / "tracking_players.csv", rows)
-    summary["impact"], shares, rows = impact(by, tracking_json, own, names)
+    summary["impact"], local["impact"], rows = impact(by, shares, own, names)
     write_csv(OUT / "impact.csv", rows)
-    # The most the data allows: each player's tracking ratio shrunk with tau at its upper bound.
-    summary["impact_at_upper_tau"], _, rows = impact(by, tracking_json, own_hi, names)
+    # Each player's tracking ratio shrunk with tau at its upper bound: the most the estimates could move.
+    summary["impact_at_upper_tau"], local["impact_at_upper_tau"], rows = impact(by, shares, own_hi, names)
     write_csv(OUT / "impact_at_upper_tau.csv", rows)
-    summary["shares_today"] = {z: round(s["f"], 3) for z, s in shares.items()}
     (OUT / "summary.json").write_text(json.dumps(summary, indent=1, default=float), encoding="utf-8")
+    (OUT / "local.json").write_text(json.dumps(local, indent=1, default=float, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(summary, indent=1, default=float))
 
 
