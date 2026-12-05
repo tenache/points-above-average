@@ -105,6 +105,28 @@ def tally(games, shares):
     return out
 
 
+def ztally(games):
+    """{(player, team, zone): [FGA, made, assisted made]}; a two without a distance is its own zone."""
+    out = defaultdict(lambda: [0, 0, 0])
+    for g in games:
+        team_of = {pid: p["team"] for pid, p in g["players"].items()}
+        for shot in g["shots"]:
+            shooter, value, made, distance, _, passer = shot.split("|")
+            t = team_of.get(shooter)
+            if t is None:
+                continue
+            z = stats.zone(value, distance) or ("three" if value == "3" else "two_unk")
+            r = out[(shooter, t, z)]
+            r[0] += 1
+            if made == "1":
+                r[1] += 1
+                r[2] += bool(passer)
+    return out
+
+
+ZONE_VALUE = {"rim": 2, "short": 2, "long": 2, "three": 3, "two_unk": 2}
+
+
 def team_totals(games):
     """{team: [team games, assisted points, assists, made FG, FGA, points]}."""
     out = defaultdict(lambda: [0, 0, 0, 0, 0, 0])
@@ -259,8 +281,9 @@ def build_windows(by):
         for (pid, s), _ in first.items():
             if s != s1 or (pid, s0) not in first:
                 continue
-            before, after = main[(pid, s0)], main[(pid, s1)]
-            if before != after and deadline_new.get((pid, s0)) != after:
+            # A deadline mover's "before" is the team he finished the season with, not the one he left.
+            before, after = deadline_new.get((pid, s0), main[(pid, s0)]), main[(pid, s1)]
+            if before != after:
                 moves.append((pid, before, after, None))
         windows.append({"name": f"off {label(s0)}→{label(s1)}", "kind": "offseason", "pre": by[s0], "post": by[s1],
                         "team_pre": by[s0], "team_post": by[s1], "season_pre": s0, "season_post": s1, "moves": moves})
@@ -379,6 +402,7 @@ def main():
     team_rows = []
     for w in windows:
         a, b = tally(w["team_pre"], shares), tally(w["team_post"], shares)
+        za, zb = ztally(w["team_pre"]), ztally(w["team_post"])
         ta, tb = team_totals(w["team_pre"]), team_totals(w["team_post"])
         d_pts, d_ast, d_rate = per_tg(tb, 1) - per_tg(ta, 1), per_tg(tb, 2) - per_tg(ta, 2), ast_rate(tb) - ast_rate(ta)
         league_rate = {"pre": ast_rate(ta), "post": ast_rate(tb)}
@@ -422,6 +446,27 @@ def main():
                     v = (fga * r_ - fga * rate_a) * (1 if side == "arr" else -1)
                     pred["all"] += v
                     pred["rim" if (rim or 0) >= RIM_FINISHER else "other"] += v
+            # Split the stayers' loss beyond volume exactly into three parts, per player and zone:
+            # composition (which stayers shoot, and from where), their FG% per zone, and their assisted
+            # share per zone. Only the last is about how often their shots are assisted.
+            pooled = defaultdict(lambda: [0, 0, 0])  # stayers' own counts per zone, before: a fallback
+            for (p, tt, z), c in za.items():
+                if tt == t and p in stay:
+                    for i in range(3):
+                        pooled[z][i] += c[i]
+            comp = fgp = asp = 0.0
+            for (p, tt, z), cb in zb.items():
+                if tt != t or p not in stay:
+                    continue
+                ca, F = za.get((p, t, z), [0, 0, 0]), pooled[z]
+                fg_a = ca[1] / ca[0] if ca[0] else (F[1] / F[0] if F[0] else 0.0)
+                as_a = ca[2] / ca[1] if ca[1] else (F[2] / F[1] if F[1] else 0.0)
+                fg_b = cb[1] / cb[0]
+                as_b = cb[2] / cb[1] if cb[1] else as_a
+                fga, v = cb[0] / gb, ZONE_VALUE[z]
+                comp += fga * v * fg_a * as_a
+                fgp += fga * v * (fg_b - fg_a) * as_a
+                asp += fga * v * fg_b * (as_b - as_a)
             team_rows.append({
                 "window": w["name"], "kind": w["kind"], "team": t, "w": harmonic(ga, gb),
                 "stayers": len(stay), "arrivals": len(arr), "departures": len(dep), "no_other_stint": missing,
@@ -436,7 +481,9 @@ def main():
                 "excess_same": net_ast - net_fga * rate_a,
                 "excess": pred["all"], "excess_rim": pred["rim"], "excess_other": pred["other"],
                 # stayers' assisted points lost beyond their lost shots
-                "lost_beyond_volume": -(rate_b - rate_a - d_rate) * s_fga_b})
+                "lost_beyond_volume": -(rate_b - rate_a - d_rate) * s_fga_b,
+                "lost_composition": rate_a * s_fga_b - comp, "lost_fg": -fgp,
+                "lost_ast_share": -asp + d_rate * s_fga_b})
     with open(OUT / "teams.csv", "w", newline="", encoding="utf-8") as f:
         wr = csv.DictWriter(f, fieldnames=list(team_rows[0]))
         wr.writeheader()
@@ -460,6 +507,8 @@ def main():
             # rim finishers vs everyone else
             "team_ast_pts_vs_excess_rim_and_other": fit(tr, "team_ast_pts_change", ["excess_rim", "excess_other"]),
             "lost_beyond_volume_vs_excess_rim_and_other": fit(tr, "lost_beyond_volume", ["excess_rim", "excess_other"]),
+            "lost_parts_vs_excess_rim_and_other": {k: fit(tr, k, ["excess_rim", "excess_other"])
+                                                   for k in ("lost_composition", "lost_fg", "lost_ast_share")},
             "stayers_assists_vs_net_ast_pts_and_net_assists": fit(tr, "stayers_assists_change", ["net_ast_pts", "net_assists"]),
             "spread_excess": round(float(np.std([r["excess"] for r in tr])), 3),
         }
@@ -467,21 +516,23 @@ def main():
     # other stint isn't their rate here), which shrinks every slope on it by the same factor. Using it as an
     # instrument for the realized excess (same window) undoes that: the share of the newcomers' extra
     # assisted scoring that came out of the stayers is (lost ~ excess) / (realized ~ excess).
+    IV_Y = {"share_from_teammates": "lost_beyond_volume", "of_which_composition": "lost_composition",
+            "of_which_fg": "lost_fg", "of_which_assisted_share": "lost_ast_share", "share_added_to_team": "team_ast_pts_change"}
+
     def iv(tr):
-        rows_ = [r for r in tr]
-        y_lost = np.array([r["lost_beyond_volume"] for r in rows_]); y_team = np.array([r["team_ast_pts_change"] for r in rows_])
+        rows_ = list(tr)
         x_real = np.array([r["excess_same"] for r in rows_])
+        ys = [np.array([r[k] for r in rows_]) for k in IV_Y.values()]
         wins = sorted({r["window"] for r in rows_})
         Z = np.column_stack([[r["excess"] for r in rows_]] + [[float(r["window"] == wn) for r in rows_] for wn in wins])
         w = np.array([r["w"] for r in rows_])
         def est(i):
             first = wls(x_real[i], Z[i], w[i])[0]
-            return np.array([wls(y_lost[i], Z[i], w[i])[0] / first, wls(y_team[i], Z[i], w[i])[0] / first, first])
+            return np.array([wls(y[i], Z[i], w[i])[0] / first for y in ys] + [first])
         e = est(np.arange(len(rows_)))
         lo, hi = boot(est, [r["team"] for r in rows_])
-        return {"first_stage": [round(float(e[2]), 3), round(float(lo[2]), 3), round(float(hi[2]), 3)],
-                "share_from_teammates": [round(float(e[0]), 3), round(float(lo[0]), 3), round(float(hi[0]), 3)],
-                "share_added_to_team": [round(float(e[1]), 3), round(float(lo[1]), 3), round(float(hi[1]), 3)]}
+        trio = lambda j: [round(float(e[j]), 3), round(float(lo[j]), 3), round(float(hi[j]), 3)]
+        return {k: trio(j) for j, k in enumerate(IV_Y)} | {"first_stage": trio(len(IV_Y))}
     for kind in ("midseason", "offseason", "all"):
         q2[kind]["iv"] = iv([r for r in team_rows if kind == "all" or r["kind"] == kind])
     # out of sample: one window at a time, its own slope, and the slope of all the others
@@ -490,6 +541,7 @@ def main():
         tr = [r for r in team_rows if r["window"] == wn]
         rest = [r for r in team_rows if r["window"] != wn]
         q2["by_window"][wn] = {"team_ast_pts_vs_excess": fit(tr, "team_ast_pts_change", ["excess"])["excess"],
+                               "lost_ast_share_vs_excess": fit(tr, "lost_ast_share", ["excess"])["excess"],
                                "lost_beyond_volume_vs_excess": fit(tr, "lost_beyond_volume", ["excess"])["excess"],
                                "others_team_ast_pts_vs_excess": fit(rest, "team_ast_pts_change", ["excess"])["excess"] if rest else None}
     q2["rim_finisher_threshold"] = RIM_FINISHER

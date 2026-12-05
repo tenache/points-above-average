@@ -23,15 +23,15 @@
   "mid 2023-24": 28,
   "mid 2024-25": 35,
   "mid 2025-26": 31,
-  "off 2023-24→2024-25": 83,
-  "off 2024-25→2025-26": 89,
-  "off 2025-26→2026-27": 68
+  "off 2023-24→2024-25": 76,
+  "off 2024-25→2025-26": 86,
+  "off 2025-26→2026-27": 66
  },
  "movers_total": {
   "midseason": 94,
-  "offseason": 240
+  "offseason": 228
  },
- "players_in_more_than_one_move": 76,
+ "players_in_more_than_one_move": 72,
  "q1": {
   "midseason": {
    "paa_pa": {
@@ -157,121 +157,121 @@
   },
   "offseason": {
    "paa_pa": {
-    "n": 240,
+    "n": 228,
     "movers_minus_stayers": [
-     -0.0055,
-     -0.0146,
-     0.0041
+     -0.0058,
+     -0.0149,
+     0.0038
     ],
-    "abs_change_movers": 0.0682,
+    "abs_change_movers": 0.0672,
     "abs_change_stayers": 0.0622
    },
    "ast_share": {
-    "n": 240,
+    "n": 228,
     "movers_minus_stayers": [
-     0.0009,
-     -0.0113,
-     0.0126
+     0.0007,
+     -0.0122,
+     0.0122
     ],
-    "abs_change_movers": 0.0771,
+    "abs_change_movers": 0.077,
     "abs_change_stayers": 0.0553
    },
    "ast_pts_per100": {
-    "n": 240,
+    "n": 228,
     "movers_minus_stayers": [
-     0.0415,
-     -1.529,
-     1.6233
+     -0.0096,
+     -1.6367,
+     1.6265
     ],
-    "abs_change_movers": 11.4451,
+    "abs_change_movers": 11.5081,
     "abs_change_stayers": 8.0253
    },
    "ast_pts_pg": {
-    "n": 240,
+    "n": 228,
     "movers_minus_stayers": [
-     -0.3746,
-     -0.6269,
-     -0.1116
+     -0.3836,
+     -0.6441,
+     -0.1058
     ],
-    "abs_change_movers": 1.6844,
+    "abs_change_movers": 1.6912,
     "abs_change_stayers": 1.3672
    },
    "charge_pg": {
-    "n": 240,
+    "n": 228,
     "movers_minus_stayers": [
-     -0.0609,
-     -0.0997,
-     -0.0226
+     -0.0642,
+     -0.1052,
+     -0.0212
     ],
-    "abs_change_movers": 0.2675,
+    "abs_change_movers": 0.2703,
     "abs_change_stayers": 0.2222
    },
    "credit_pg": {
-    "n": 240,
+    "n": 228,
     "movers_minus_stayers": [
-     -0.0741,
-     -0.1311,
-     -0.0218
+     -0.0618,
+     -0.1154,
+     -0.0075
     ],
-    "abs_change_movers": 0.3176,
+    "abs_change_movers": 0.3078,
     "abs_change_stayers": 0.2698
    },
    "ast_share_rim": {
-    "n": 240,
+    "n": 228,
     "movers_minus_stayers": [
-     -0.0015,
-     -0.0168,
-     0.014
+     -0.0038,
+     -0.019,
+     0.0119
     ],
-    "abs_change_movers": 0.1041,
+    "abs_change_movers": 0.1031,
     "abs_change_stayers": 0.0816
    },
    "ast_share_short": {
-    "n": 233,
+    "n": 223,
     "movers_minus_stayers": [
-     -0.0041,
-     -0.0243,
+     -0.0034,
+     -0.0242,
      0.0165
     ],
-    "abs_change_movers": 0.1299,
+    "abs_change_movers": 0.1286,
     "abs_change_stayers": 0.1087
    },
    "ast_share_long": {
-    "n": 224,
+    "n": 211,
     "movers_minus_stayers": [
-     0.0101,
-     -0.0123,
-     0.0314
+     0.0111,
+     -0.0107,
+     0.0327
     ],
-    "abs_change_movers": 0.1525,
+    "abs_change_movers": 0.148,
     "abs_change_stayers": 0.1189
    },
    "ast_share_three": {
-    "n": 226,
+    "n": 215,
     "movers_minus_stayers": [
-     0.0021,
-     -0.0112,
-     0.0145
+     0.0015,
+     -0.012,
+     0.0144
     ],
-    "abs_change_movers": 0.0687,
+    "abs_change_movers": 0.0672,
     "abs_change_stayers": 0.0572
    },
    "fg_rim": {
-    "n": 240,
+    "n": 228,
     "movers_minus_stayers": [
-     -0.004,
-     -0.0129,
-     0.0051
+     -0.0048,
+     -0.0144,
+     0.0045
     ],
-    "abs_change_movers": 0.0669,
+    "abs_change_movers": 0.0662,
     "abs_change_stayers": 0.0523
    },
    "fg_three": {
-    "n": 234,
+    "n": 223,
     "movers_minus_stayers": [
-     -0.0022,
-     -0.014,
-     0.0116
+     0.0,
+     -0.012,
+     0.0134
     ],
     "abs_change_movers": 0.0557,
     "abs_change_stayers": 0.0429
@@ -287,11 +287,11 @@
     "n_stayers": 668
    },
    "offseason": {
-    "movers_ast_share": 0.781,
+    "movers_ast_share": 0.779,
     "stayers_ast_share": 0.87,
-    "movers_paa_pa": 0.421,
+    "movers_paa_pa": 0.399,
     "stayers_paa_pa": 0.52,
-    "n_movers": 240,
+    "n_movers": 228,
     "n_stayers": 694
    }
   }
@@ -303,15 +303,15 @@
    "stayers_fga_vs_net_fga": {
     "net_fga": [
      -0.722,
-     -0.862,
-     -0.555
+     -0.858,
+     -0.553
     ],
     "n": 90
    },
    "stayers_ast_pts_vs_net_ast_pts": {
     "net_ast_pts": [
      -0.666,
-     -0.854,
+     -0.857,
      -0.486
     ],
     "n": 90
@@ -319,82 +319,138 @@
    "team_ast_pts_vs_excess": {
     "excess": [
      0.318,
-     -0.08,
-     0.796
+     -0.092,
+     0.791
     ],
     "n": 90
    },
    "lost_beyond_volume_vs_excess": {
     "excess": [
      0.382,
-     0.061,
-     0.629
+     0.046,
+     0.619
     ],
     "n": 90
    },
    "lost_beyond_volume_vs_excess_same_window": {
     "excess_same": [
      0.326,
-     -0.043,
-     0.645
+     -0.047,
+     0.639
     ],
     "n": 90
    },
    "team_ast_pts_vs_excess_rim_and_other": {
     "excess_rim": [
      -0.942,
-     -3.368,
-     0.41
+     -3.465,
+     0.419
     ],
     "excess_other": [
      0.379,
-     -0.003,
-     0.835
+     -0.008,
+     0.834
     ],
     "n": 90
    },
    "lost_beyond_volume_vs_excess_rim_and_other": {
     "excess_rim": [
      1.324,
-     -0.482,
-     4.319
+     -0.502,
+     4.308
     ],
     "excess_other": [
      0.337,
-     0.015,
-     0.587
+     0.014,
+     0.583
     ],
     "n": 90
+   },
+   "lost_parts_vs_excess_rim_and_other": {
+    "lost_composition": {
+     "excess_rim": [
+      -0.049,
+      -1.088,
+      0.791
+     ],
+     "excess_other": [
+      0.251,
+      -0.096,
+      0.524
+     ],
+     "n": 90
+    },
+    "lost_fg": {
+     "excess_rim": [
+      1.364,
+      0.196,
+      3.239
+     ],
+     "excess_other": [
+      0.097,
+      -0.172,
+      0.388
+     ],
+     "n": 90
+    },
+    "lost_ast_share": {
+     "excess_rim": [
+      0.009,
+      -0.715,
+      1.605
+     ],
+     "excess_other": [
+      -0.011,
+      -0.251,
+      0.197
+     ],
+     "n": 90
+    }
    },
    "stayers_assists_vs_net_ast_pts_and_net_assists": {
     "net_ast_pts": [
      0.041,
      -0.116,
-     0.165
+     0.164
     ],
     "net_assists": [
      -0.666,
-     -0.89,
-     -0.363
+     -0.891,
+     -0.357
     ],
     "n": 90
    },
    "spread_excess": 1.801,
    "iv": {
-    "first_stage": [
-     0.726,
-     0.565,
-     0.906
-    ],
     "share_from_teammates": [
      0.527,
-     0.085,
-     0.993
+     0.041,
+     0.991
+    ],
+    "of_which_composition": [
+     0.327,
+     -0.115,
+     0.737
+    ],
+    "of_which_fg": [
+     0.214,
+     -0.186,
+     0.657
+    ],
+    "of_which_assisted_share": [
+     -0.014,
+     -0.327,
+     0.304
     ],
     "share_added_to_team": [
      0.438,
      -0.153,
-     0.936
+     0.957
+    ],
+    "first_stage": [
+     0.726,
+     0.569,
+     0.917
     ]
    }
   },
@@ -403,99 +459,155 @@
    "corr_net_ast_pts_net_fga": 0.927,
    "stayers_fga_vs_net_fga": {
     "net_fga": [
-     -0.466,
-     -0.628,
-     -0.303
+     -0.459,
+     -0.62,
+     -0.301
     ],
     "n": 90
    },
    "stayers_ast_pts_vs_net_ast_pts": {
     "net_ast_pts": [
-     -0.411,
-     -0.584,
-     -0.25
+     -0.407,
+     -0.578,
+     -0.241
     ],
     "n": 90
    },
    "team_ast_pts_vs_excess": {
     "excess": [
-     0.236,
-     -0.159,
-     0.56
+     0.241,
+     -0.16,
+     0.559
     ],
     "n": 90
    },
    "lost_beyond_volume_vs_excess": {
     "excess": [
-     0.307,
-     0.116,
-     0.544
+     0.293,
+     0.103,
+     0.519
     ],
     "n": 90
    },
    "lost_beyond_volume_vs_excess_same_window": {
     "excess_same": [
-     0.145,
-     -0.019,
-     0.311
+     0.146,
+     -0.014,
+     0.314
     ],
     "n": 90
    },
    "team_ast_pts_vs_excess_rim_and_other": {
     "excess_rim": [
-     -0.5,
-     -1.644,
-     0.845
+     -0.522,
+     -1.661,
+     0.883
     ],
     "excess_other": [
-     0.328,
-     0.0,
-     0.602
+     0.327,
+     0.017,
+     0.59
     ],
     "n": 90
    },
    "lost_beyond_volume_vs_excess_rim_and_other": {
     "excess_rim": [
-     0.898,
-     0.236,
-     1.435
+     0.936,
+     0.275,
+     1.481
     ],
     "excess_other": [
-     0.234,
-     0.047,
-     0.467
+     0.22,
+     0.046,
+     0.444
     ],
     "n": 90
+   },
+   "lost_parts_vs_excess_rim_and_other": {
+    "lost_composition": {
+     "excess_rim": [
+      0.321,
+      -0.135,
+      0.803
+     ],
+     "excess_other": [
+      0.025,
+      -0.105,
+      0.162
+     ],
+     "n": 90
+    },
+    "lost_fg": {
+     "excess_rim": [
+      0.474,
+      -0.078,
+      0.901
+     ],
+     "excess_other": [
+      -0.061,
+      -0.163,
+      0.048
+     ],
+     "n": 90
+    },
+    "lost_ast_share": {
+     "excess_rim": [
+      0.142,
+      -0.39,
+      0.669
+     ],
+     "excess_other": [
+      0.256,
+      0.136,
+      0.389
+     ],
+     "n": 90
+    }
    },
    "stayers_assists_vs_net_ast_pts_and_net_assists": {
     "net_ast_pts": [
-     0.061,
-     -0.046,
-     0.166
+     0.063,
+     -0.044,
+     0.167
     ],
     "net_assists": [
-     -0.603,
-     -0.896,
-     -0.231
+     -0.604,
+     -0.895,
+     -0.218
     ],
     "n": 90
    },
-   "spread_excess": 2.579,
+   "spread_excess": 2.598,
    "iv": {
-    "first_stage": [
-     0.752,
-     0.612,
-     0.899
-    ],
     "share_from_teammates": [
-     0.409,
-     0.151,
-     0.727
+     0.395,
+     0.136,
+     0.721
+    ],
+    "of_which_composition": [
+     0.074,
+     -0.092,
+     0.216
+    ],
+    "of_which_fg": [
+     -0.009,
+     -0.163,
+     0.173
+    ],
+    "of_which_assisted_share": [
+     0.329,
+     0.176,
+     0.542
     ],
     "share_added_to_team": [
-     0.314,
-     -0.21,
-     0.724
+     0.325,
+     -0.217,
+     0.74
+    ],
+    "first_stage": [
+     0.741,
+     0.609,
+     0.887
     ]
    }
   },
@@ -504,99 +616,155 @@
    "corr_net_ast_pts_net_fga": 0.931,
    "stayers_fga_vs_net_fga": {
     "net_fga": [
-     -0.527,
-     -0.662,
-     -0.391
+     -0.521,
+     -0.658,
+     -0.384
     ],
     "n": 180
    },
    "stayers_ast_pts_vs_net_ast_pts": {
     "net_ast_pts": [
-     -0.472,
-     -0.624,
-     -0.335
+     -0.468,
+     -0.614,
+     -0.325
     ],
     "n": 180
    },
    "team_ast_pts_vs_excess": {
     "excess": [
-     0.253,
-     -0.051,
-     0.528
+     0.257,
+     -0.064,
+     0.536
     ],
     "n": 180
    },
    "lost_beyond_volume_vs_excess": {
     "excess": [
-     0.323,
-     0.143,
-     0.534
+     0.311,
+     0.13,
+     0.522
     ],
     "n": 180
    },
    "lost_beyond_volume_vs_excess_same_window": {
     "excess_same": [
-     0.182,
-     0.034,
-     0.332
+     0.183,
+     0.037,
+     0.338
     ],
     "n": 180
    },
    "team_ast_pts_vs_excess_rim_and_other": {
     "excess_rim": [
-     -0.556,
-     -1.612,
-     0.629
+     -0.575,
+     -1.647,
+     0.57
     ],
     "excess_other": [
-     0.34,
-     0.067,
-     0.582
+     0.339,
+     0.08,
+     0.576
     ],
     "n": 180
    },
    "lost_beyond_volume_vs_excess_rim_and_other": {
     "excess_rim": [
-     0.945,
-     0.257,
-     1.521
+     0.98,
+     0.245,
+     1.547
     ],
     "excess_other": [
-     0.255,
-     0.071,
-     0.457
+     0.244,
+     0.073,
+     0.443
     ],
     "n": 180
+   },
+   "lost_parts_vs_excess_rim_and_other": {
+    "lost_composition": {
+     "excess_rim": [
+      0.268,
+      -0.142,
+      0.704
+     ],
+     "excess_other": [
+      0.075,
+      -0.068,
+      0.217
+     ],
+     "n": 180
+    },
+    "lost_fg": {
+     "excess_rim": [
+      0.578,
+      0.142,
+      0.935
+     ],
+     "excess_other": [
+      -0.029,
+      -0.12,
+      0.075
+     ],
+     "n": 180
+    },
+    "lost_ast_share": {
+     "excess_rim": [
+      0.134,
+      -0.375,
+      0.623
+     ],
+     "excess_other": [
+      0.199,
+      0.092,
+      0.312
+     ],
+     "n": 180
+    }
    },
    "stayers_assists_vs_net_ast_pts_and_net_assists": {
     "net_ast_pts": [
-     0.058,
-     -0.031,
-     0.143
+     0.06,
+     -0.03,
+     0.142
     ],
     "net_assists": [
-     -0.626,
-     -0.848,
-     -0.37
+     -0.627,
+     -0.843,
+     -0.368
     ],
     "n": 180
    },
-   "spread_excess": 2.227,
+   "spread_excess": 2.236,
    "iv": {
-    "first_stage": [
-     0.747,
-     0.635,
-     0.867
-    ],
     "share_from_teammates": [
-     0.432,
-     0.186,
-     0.712
+     0.421,
+     0.179,
+     0.705
+    ],
+    "of_which_composition": [
+     0.125,
+     -0.033,
+     0.282
+    ],
+    "of_which_fg": [
+     0.035,
+     -0.099,
+     0.202
+    ],
+    "of_which_assisted_share": [
+     0.261,
+     0.125,
+     0.425
     ],
     "share_added_to_team": [
-     0.339,
-     -0.088,
-     0.701
+     0.348,
+     -0.085,
+     0.698
+    ],
+    "first_stage": [
+     0.738,
+     0.628,
+     0.851
     ]
    }
   },
@@ -604,103 +772,133 @@
    "mid 2023-24": {
     "team_ast_pts_vs_excess": [
      0.034,
-     -0.615,
-     1.361
+     -0.639,
+     1.374
+    ],
+    "lost_ast_share_vs_excess": [
+     -0.003,
+     -0.649,
+     0.313
     ],
     "lost_beyond_volume_vs_excess": [
      0.449,
-     -0.304,
-     0.857
+     -0.31,
+     0.86
     ],
     "others_team_ast_pts_vs_excess": [
-     0.272,
-     -0.095,
-     0.575
+     0.276,
+     -0.097,
+     0.576
     ]
    },
    "mid 2024-25": {
     "team_ast_pts_vs_excess": [
      0.313,
-     -0.029,
-     0.786
+     -0.022,
+     0.773
+    ],
+    "lost_ast_share_vs_excess": [
+     0.004,
+     -0.369,
+     0.304
     ],
     "lost_beyond_volume_vs_excess": [
      0.378,
-     -0.175,
-     0.871
+     -0.147,
+     0.862
     ],
     "others_team_ast_pts_vs_excess": [
-     0.249,
-     -0.102,
-     0.545
+     0.253,
+     -0.073,
+     0.552
     ]
    },
    "mid 2025-26": {
     "team_ast_pts_vs_excess": [
      0.705,
-     -0.199,
-     1.502
+     -0.189,
+     1.49
+    ],
+    "lost_ast_share_vs_excess": [
+     -0.034,
+     -0.633,
+     0.544
     ],
     "lost_beyond_volume_vs_excess": [
      0.297,
-     -0.574,
-     1.227
+     -0.593,
+     1.184
     ],
     "others_team_ast_pts_vs_excess": [
-     0.224,
-     -0.086,
-     0.502
+     0.228,
+     -0.101,
+     0.499
     ]
    },
    "off 2023-24→2024-25": {
     "team_ast_pts_vs_excess": [
-     0.656,
-     0.198,
-     1.042
+     0.625,
+     0.213,
+     0.995
+    ],
+    "lost_ast_share_vs_excess": [
+     0.206,
+     0.045,
+     0.412
     ],
     "lost_beyond_volume_vs_excess": [
-     0.384,
-     0.18,
-     0.643
+     0.347,
+     0.14,
+     0.599
     ],
     "others_team_ast_pts_vs_excess": [
-     0.021,
-     -0.314,
-     0.367
+     0.023,
+     -0.299,
+     0.383
     ]
    },
    "off 2024-25→2025-26": {
     "team_ast_pts_vs_excess": [
-     -0.095,
-     -0.708,
-     0.351
+     -0.082,
+     -0.69,
+     0.364
+    ],
+    "lost_ast_share_vs_excess": [
+     0.251,
+     0.046,
+     0.534
     ],
     "lost_beyond_volume_vs_excess": [
-     0.111,
-     -0.235,
-     0.554
+     0.093,
+     -0.243,
+     0.54
     ],
     "others_team_ast_pts_vs_excess": [
-     0.4,
-     0.103,
-     0.682
+     0.391,
+     0.084,
+     0.662
     ]
    },
    "off 2025-26→2026-27": {
     "team_ast_pts_vs_excess": [
-     -0.18,
-     -0.836,
-     0.565
+     -0.214,
+     -0.869,
+     0.502
+    ],
+    "lost_ast_share_vs_excess": [
+     0.348,
+     0.15,
+     0.549
     ],
     "lost_beyond_volume_vs_excess": [
-     0.537,
-     0.069,
-     1.116
+     0.577,
+     0.079,
+     1.152
     ],
     "others_team_ast_pts_vs_excess": [
-     0.319,
-     -0.017,
-     0.602
+     0.324,
+     -0.001,
+     0.595
     ]
    }
   },
@@ -712,168 +910,168 @@
    "sd_team_pass_change": 0.0502,
    "paa_pa_per_sd": [
     -0.0024,
-    -0.018,
-    0.0134
+    -0.0176,
+    0.0143
    ],
    "regression_to_mean": [
     -0.498,
     -0.695,
-    -0.304
+    -0.309
    ],
    "ast_share_per_sd": [
     0.0199,
-    0.0064,
-    0.0352
+    0.0063,
+    0.0358
    ],
    "paa_pa_per_sd_extra_for_good": [
     -0.0196,
     -0.0495,
-    0.0196
+    0.0198
    ],
    "regression_to_mean_stayers": [
     -0.416,
-    -0.479,
-    -0.355
+    -0.478,
+    -0.354
    ]
   },
   "offseason": {
-   "n": 240,
-   "sd_team_pass_change": 0.0547,
+   "n": 228,
+   "sd_team_pass_change": 0.0539,
    "paa_pa_per_sd": [
-    0.0054,
-    -0.003,
-    0.0148
+    0.0039,
+    -0.0047,
+    0.0135
    ],
    "regression_to_mean": [
-    -0.436,
-    -0.538,
-    -0.336
+    -0.453,
+    -0.567,
+    -0.342
    ],
    "ast_share_per_sd": [
-    -0.0126,
-    -0.0246,
-    -0.0008
+    -0.0107,
+    -0.0236,
+    0.001
    ],
    "paa_pa_per_sd_extra_for_good": [
-    0.006,
-    -0.0116,
-    0.0257
+    0.0068,
+    -0.0112,
+    0.0279
    ],
    "regression_to_mean_stayers": [
     -0.406,
-    -0.469,
-    -0.348
+    -0.471,
+    -0.349
    ]
   },
   "all": {
-   "n": 334,
-   "sd_team_pass_change": 0.0542,
+   "n": 322,
+   "sd_team_pass_change": 0.0537,
    "paa_pa_per_sd": [
-    0.0036,
-    -0.0043,
-    0.0122
+    0.0024,
+    -0.0055,
+    0.0108
    ],
    "regression_to_mean": [
-    -0.452,
-    -0.544,
-    -0.364
+    -0.465,
+    -0.561,
+    -0.372
    ],
    "ast_share_per_sd": [
-    -0.0049,
-    -0.0154,
-    0.0054
+    -0.0033,
+    -0.0138,
+    0.0073
    ],
    "paa_pa_per_sd_extra_for_good": [
-    0.0006,
+    0.0014,
     -0.0144,
-    0.0173
+    0.0195
    ]
   }
  },
  "q4": {
   "mid_to_off": {
    "d_ast_share": {
-    "skill": -0.103,
-    "corr": -0.041,
-    "n_test": 240
+    "skill": -0.098,
+    "corr": -0.023,
+    "n_test": 228
    },
    "d_paa_pa": {
-    "skill": 0.001,
-    "corr": 0.032,
-    "n_test": 240
+    "skill": 0.0,
+    "corr": -0.002,
+    "n_test": 228
    }
   },
   "leave_one_window_out": {
    "mid 2023-24": {
     "d_ast_share": {
-     "skill": -0.06,
+     "skill": -0.052,
      "corr": -0.223,
      "n_test": 28
     },
     "d_paa_pa": {
-     "skill": -0.026,
+     "skill": -0.025,
      "corr": -0.041,
      "n_test": 28
     }
    },
    "mid 2024-25": {
     "d_ast_share": {
-     "skill": -0.071,
+     "skill": -0.062,
      "corr": -0.261,
      "n_test": 35
     },
     "d_paa_pa": {
-     "skill": -0.028,
+     "skill": -0.025,
      "corr": -0.161,
      "n_test": 35
     }
    },
    "mid 2025-26": {
     "d_ast_share": {
-     "skill": -0.122,
+     "skill": -0.091,
      "corr": -0.353,
      "n_test": 31
     },
     "d_paa_pa": {
-     "skill": -0.005,
+     "skill": -0.009,
      "corr": 0.23,
      "n_test": 31
     }
    },
    "off 2023-24→2024-25": {
     "d_ast_share": {
-     "skill": -0.049,
-     "corr": 0.172,
-     "n_test": 83
+     "skill": -0.08,
+     "corr": -0.11,
+     "n_test": 76
     },
     "d_paa_pa": {
      "skill": -0.016,
-     "corr": 0.056,
-     "n_test": 83
+     "corr": -0.053,
+     "n_test": 76
     }
    },
    "off 2024-25→2025-26": {
     "d_ast_share": {
-     "skill": -0.057,
-     "corr": 0.02,
-     "n_test": 89
+     "skill": -0.064,
+     "corr": 0.034,
+     "n_test": 86
     },
     "d_paa_pa": {
-     "skill": -0.005,
-     "corr": 0.133,
-     "n_test": 89
+     "skill": -0.006,
+     "corr": 0.129,
+     "n_test": 86
     }
    },
    "off 2025-26→2026-27": {
     "d_ast_share": {
-     "skill": -0.092,
-     "corr": 0.058,
-     "n_test": 68
+     "skill": -0.058,
+     "corr": 0.07,
+     "n_test": 66
     },
     "d_paa_pa": {
-     "skill": -0.012,
-     "corr": -0.069,
-     "n_test": 68
+     "skill": -0.014,
+     "corr": -0.083,
+     "n_test": 66
     }
    }
   }
@@ -948,20 +1146,6 @@
    "ast_share_after": 0.82,
    "paa_pa_before": 0.005,
    "paa_pa_after": -0.113
-  },
-  {
-   "window": "off 2025-26→2026-27",
-   "name": "Nikola Vučević",
-   "old": "CHI",
-   "new": "ORL",
-   "gp_before": 48,
-   "gp_after": 17,
-   "ast_pts_pg_before": 13.042,
-   "ast_pts_pg_after": 3.412,
-   "ast_share_before": 0.82,
-   "ast_share_after": 0.828,
-   "paa_pa_before": 0.005,
-   "paa_pa_after": -0.103
   },
   {
    "window": "off 2024-25→2025-26",
@@ -1046,6 +1230,20 @@
    "ast_share_after": 0.695,
    "paa_pa_before": 0.077,
    "paa_pa_after": 0.103
+  },
+  {
+   "window": "off 2023-24→2024-25",
+   "name": "D. DiVincenzo",
+   "old": "NYK",
+   "new": "MIN",
+   "gp_before": 81,
+   "gp_after": 62,
+   "ast_pts_pg_before": 12.173,
+   "ast_pts_pg_after": 8.613,
+   "ast_share_before": 0.816,
+   "ast_share_after": 0.772,
+   "paa_pa_before": 0.038,
+   "paa_pa_after": 0.009
   }
  ]
 }
