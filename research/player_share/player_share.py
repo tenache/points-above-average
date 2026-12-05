@@ -110,6 +110,7 @@ def pbp(by, pool):
         splits = {"odd_even": lambda r, i: i % 2,
                   "seasons": lambda r, i: (np.asarray(r["season"]) >= 2026).astype(int)}
         for split, side in splits.items():
+            split_profs = {}
             for label, with_c in (("plain", False), ("offset", True)):
                 keep, halves = [], ([], [])
                 for pid in pids:
@@ -126,6 +127,15 @@ def pbp(by, pool):
                 mle_h = [[model.mle(p)[0] for p in prof] for prof in profs]
                 post_h = [model.summarise(model.eb(prof)["post"])[0] for prof in profs]
                 res[f"{split}_{label}"] = {"players": len(keep), "mle_corr": corr(*mle_h), "post_corr": corr(*post_h)}
+                split_profs[label] = profs
+            # The same prior on both fits, so a change between plain and offsets isn't the pooling's doing:
+            # each full fit's pooled (mu, tau), and one near the league's.
+            priors = {"plain_fit_prior": (res["plain"]["mu"], res["plain"]["tau"]),
+                      "offset_fit_prior": (res["offset"]["mu"], res["offset"]["tau"]), "prior_0.20_0.08": (0.20, 0.08)}
+            res[f"{split}_same_prior"] = {
+                name: {label: corr(*[model.summarise(model.posterior(p, mu, max(tau, 0.005)))[0] for p in profs])
+                       for label, profs in split_profs.items()}
+                for name, (mu, tau) in priors.items()}
         out[z] = res
         e, mean, lo, hi, mles, nuis = fits["offset"]
         for i, pid in enumerate(pids):
@@ -179,14 +189,14 @@ def match(rows, games, names):
             out[name] = next(iter(cand))
         else:
             missed.append(name)
-    return out, missed + loose
+    return out, missed, loose
 
 
 def tracking_counts(by, names):
     """{kind: {player: {season: [catch made, catch att, pull made, pull att]}}} and the names not matched
     (or matched only loosely, by games played)."""
     out = {k: defaultdict(dict) for k in KINDS}
-    missed = {}
+    missed, loose = {}, {}
     for season, end in TRACKING_SEASONS.items():
         folder = RAW / season
         texts = {f: (folder / f).read_text(encoding="utf-8") for f in ("player-catch-shoot.txt", "player-pull-up.txt")}
@@ -194,13 +204,13 @@ def tracking_counts(by, names):
         pull = tracking.players(texts["player-pull-up.txt"], "player-pull-up.txt")
         rows = tracking.read_table(texts["player-catch-shoot.txt"], "player-catch-shoot.txt")
         rows += [r for r in tracking.read_table(texts["player-pull-up.txt"], "player-pull-up.txt") if r["PLAYER"] not in catch]
-        ids, missed[season] = match(rows, by[end], names)
+        ids, missed[season], loose[season] = match(rows, by[end], names)
         for name, pid in ids.items():
             for kind in KINDS:
                 cm, ca = catch.get(name, {kind: (0, 0)})[kind]
                 um, ua = pull.get(name, {kind: (0, 0)})[kind]
                 out[kind][pid][season] = [cm, ca, um, ua]
-    return out, missed
+    return out, missed, loose
 
 
 def log_ratio(cm, ca, um, ua):
@@ -247,8 +257,8 @@ def tau_upper(r, v, level=1.353):
 
 
 def tracking_part(by, names, league):
-    counts, missed = tracking_counts(by, names)
-    res, rows_csv, own, own_hi = {"unmatched": missed}, [], {}, {}
+    counts, missed, loose = tracking_counts(by, names)
+    res, rows_csv, own, own_hi = {"unmatched": missed, "matched_by_games_played_only": loose}, [], {}, {}
     for kind, players in counts.items():
         pooled = {pid: np.sum(list(s.values()), axis=0) for pid, s in players.items()}
         pids = sorted(p for p, c in pooled.items() if c[1] >= MIN_TRK and c[3] >= MIN_TRK)

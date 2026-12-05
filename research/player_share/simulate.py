@@ -108,7 +108,8 @@ def scenario(players, spec, rng, pool):
         "rmse_fitted_mu": float(np.sqrt(((pooled["mu"] - truth) ** 2).mean())),
         "rmse_true_mu": float(np.sqrt(((MU - truth) ** 2).mean())),
         # With no true spread every interval is judged on one value, so coverage says little there.
-        "coverage90": float(((lo <= truth) & (truth <= hi)).mean()) if tau > 0 else None,
+        # With no true spread, or none found (zero-width intervals), coverage says little.
+        "coverage90": float(((lo <= truth) & (truth <= hi)).mean()) if tau > 0 and pooled["tau"] > 0 else None,
         # True f is drawn apart from the assisted share, so any link here is the model's own doing.
         "corr_post_assisted_share": float(np.corrcoef(mean, ast_share)[0, 1]) if np.std(mean) > 0 else None,
         "width90": float((hi - lo).mean()),

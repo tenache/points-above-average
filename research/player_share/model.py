@@ -153,6 +153,14 @@ def eb(profiles):
     return {"mu": float(mu), "tau": float(tau), "lr_vs_tau0": float(best[0] - at_zero), "post": post}
 
 
+def posterior(profiles, mu, tau):
+    """Posteriors on FINE under a given prior Normal(mu, tau^2), for comparing fits under one prior."""
+    L = np.asarray(profiles)
+    lik = np.exp(L - L.max(axis=1, keepdims=True))
+    post = lik * np.exp(-0.5 * ((FINE - mu) / tau) ** 2)
+    return post / post.sum(axis=1, keepdims=True)
+
+
 def summarise(post):
     """Posterior mean and 90% interval for each row of posteriors on FINE."""
     cdf = np.cumsum(post, axis=1)

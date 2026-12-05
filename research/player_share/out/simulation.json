@@ -51,7 +51,7 @@
    "rmse_post": 0.08191308211188618,
    "rmse_fitted_mu": 0.08191308211188618,
    "rmse_true_mu": 0.07491764024814258,
-   "coverage90": 0.0,
+   "coverage90": null,
    "corr_post_assisted_share": null,
    "width90": 0.0,
    "mle_at_edge": 0.3288888888888889,

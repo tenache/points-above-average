@@ -15,12 +15,15 @@ Nothing here changes the page.
 
 - **Rim and short twos (play-by-play):** a per-player share can be estimated only in principle. It would need a player's pass share to swing a lot from game to game; in real games it barely moves. The estimate also isn't robust to anything else that moves FG% from game to game.
   - **Simulation:** at the swings the real games show, a player's own estimate is *worse* than giving everyone the true league value. Its intervals and its spread between players can't be trusted.
-  - **Real games, rim:** players' estimates do repeat between halves of their games (0.71 odd vs even, 0.59 first two seasons vs last two). But they span only 0.36 to 0.38. They mostly stop repeating once each game's opponent and home/away are allowed for (0.21 and 0.09). So what repeats is small and tied to the schedule, not a measured pass value.
+  - **Real games, rim:** players' estimates repeat between halves of their games, but only when pooled the way the plain fit pools them. Pooled near the top of the grid (μ 0.375, τ 0.05), the correlation is 0.71 odd vs even and 0.59 first two seasons vs last two. Pooled near the league's (μ 0.20, τ 0.08), it's 0.18 and 0.13.
+    - Even where they repeat, the estimates span only 0.36 to 0.38.
+    - Allowing for each game's opponent and home/away doesn't remove the repeat under the same pooling (0.54 across seasons).
+    - Nothing in the simulation repeats like this (at most 0.18). Where it comes from is unexplained, and it isn't a measured pass value.
   - **Real games, short twos:** nothing repeats in any fit.
 - **Threes (tracking):** no spread between players shows above sampling noise, but the check is weak.
   - **Best estimate:** the true spread is 0.
   - **Upper bound:** true f could run from 0.07 to 0.21 across players (league 0.143).
-  - **What estimates could show:** even at that bound, a player's own estimate would barely move from the league's (0.12 to 0.16), because each player's shots are too few.
+  - **What estimates could show:** even at that bound, 90% of players' own estimates would stay between 0.12 and 0.16, because each player's shots are too few.
   - **The season-to-season check can't tell the two cases apart:** it would read about 0.06 at the bound, against noise of 0.13 with 65 players.
 - **Long twos (tracking):** only 30 players take enough catch-and-shoot twos, and there's no evidence of spread.
 - **What it would change on the page:** with each player's own shrunk share on long twos and threes, the median qualified player moves 0.00 PAA per game, and 90% move less than 0.02. Shrunk at the upper bound instead, 90% move less than 0.12 and the median rank moves 2 places.
@@ -71,14 +74,14 @@ Short twos do the same or worse:
 What the table says:
 
 - **The code works:** when π swings wildly (κ 3), it recovers μ = 0.20, ranks players somewhat (0.52), and its own estimates beat the league value, a little (0.067 vs 0.077). On one made-up player with 3,000 games at κ 3, the profile peaks sharply at the true f. At κ 30 it doesn't.
-- **At κ 10 and above,** a player's own estimate is worse than the true league value. μ and τ land almost anywhere, and they also jump between runs of the same scenario with different random draws.
+- **At κ 10 and above,** a player's own estimate is worse than the true league value. μ and τ land almost anywhere.
 - **"Lineups"** means games with more passes also bring better shots: z ~ N(0, 1) moves logit π by 0.5z and both FG% by 0.15z. It pushes μ to 0.34, and only 12% of the 90% intervals hold the truth.
 - **"Hot nights"** means FG% moves from game to game for reasons unrelated to passing (logit sd 0.25). It pushes μ to 0.28.
 - **With no true spread,** the method still finds τ = 0.13.
 - **The model links its estimates to a player's assisted share** (up to 0.19) even though the true f was drawn without any such link.
 - **Which rows look real:**
   - The real games' φ (1.05) is lower than κ 30's, so the real pass share moves less than in any row where the model works.
-  - Their φ_fg (1.05) is above the 1.00 of the plain rows and close to "lineups" and "hot nights". So the real games do have game-to-game FG% swings, and those are what bias the model.
+  - Their φ_fg (1.05) is above the 1.00 of the plain rows and close to "lineups" and "hot nights". So the real games do have game-to-game FG% swings, which the simulation shows can bias the model.
 
 ### Real games
 
@@ -96,14 +99,16 @@ What the table says:
 | Same two checks on maximum-likelihood f | 0.06 / 0.01, 0.02 / −0.10 | 0.02 / −0.02, 0.00 / 0.01 |
 | Plain vs with offsets, posterior means (maximum-likelihood f) | 0.52 (0.33) | 0.51 (0.28) |
 | Estimates vs assisted share, plain / with offsets | 0.33 / 0.23 | −0.01 / 0.03 |
+| Same prior on both fits (seasons check): plain-fit prior μ 0.375, τ 0.05, plain / with offsets | 0.60 / 0.54 | 0.08 / −0.06 |
+| Same, prior μ 0.20, τ 0.08 | 0.13 / 0.03 | 0.05 / 0.04 |
 | Today's league f (regression across players) | 0.217 | 0.187 |
 
 - **The checks:** each split fits each half on its own, with its own pooling. "Odd vs even" keeps neighbouring games (same role, same teammates) on both sides. "Seasons" doesn't, so it's the stricter check.
-- **Something per player repeats at the rim in the plain fit,** but:
-  - it spans 0.02 of f;
-  - it follows the assisted share (0.33), which the simulation shows the model does by itself (up to 0.19);
-  - most of it goes once the opponent and home/away are allowed for (0.59 → 0.09 across seasons).
-  It isn't a measured pass value.
+- **Something per player repeats at the rim, but only under the plain fit's pooling.**
+  - **Where the drop comes from:** the drop from plain to offsets (0.59 to 0.09 across seasons) is the pooling's doing, not the offsets'. With the same prior on both fits, it's 0.60 vs 0.54. With a prior near the league's, it's 0.13 vs 0.03.
+  - **Why the offsets can't remove it:** home and away are half and half for everyone, and over a season players meet much the same mix of defences, so the offsets can't remove a per-player effect that holds across seasons.
+  - **What repeats:** how each player's profile slopes near f ≈ 0.375–0.4, where that prior sits. Nothing in the simulation repeats like this (at most 0.18).
+  - **It isn't a measured pass value:** it spans 0.02 of f, and it follows the assisted share (0.33), which the simulation shows the model does by itself (up to 0.19). Its origin is unexplained.
 - **The pooled μ hits the cap (0.445) in two of the four fits** and jumps between fits, as in the "lineups" and "hot nights" rows. It is no evidence that the league's f is too low: that number comes from the regression across players, a different source of information, and this model can't check it.
 - **About the offsets (selection):** each game gets the opponent's FG% allowed in the zone that season (leaving the game out), plus half the league's home/away gap.
   - **What they absorb:** FG% allowed partly reflects how many assisted shots a defence gives up (more passes, at the higher p_a). So the offsets absorb some of the very swing the model learns from, as well as opponent quality.
@@ -116,11 +121,11 @@ What the table says:
 - **The ratio:** each player's pull-up FG% over his catch-and-shoot FG%, from the raw tables in `data/tracking/raw/` (2025-26 and 2026-27 so far), summed over both seasons.
 - **Who's in:** players with at least 30 attempts of each kind.
 - **The page's league value** is the same ratio pooled within players (`paa/tracking.py`). Here each player's log ratio is shrunk toward the league's: log ratio_i ~ Normal(μ, τ² + his sampling variance), μ and τ by maximum likelihood.
-- **His own f** is 1 − (today's league ratio) × e^(his shrunk log ratio − μ), so it averages to today's f. It is floored at 0, as the page's f is.
+- **His own f** is 1 − (today's league ratio) × e^(his shrunk log ratio − μ), so it averages to today's f. The credit uses it floored at 0, as the page's f is; the table below shows it before the floor.
 - **The upper bound on τ** is the largest τ within 1.35 log-likelihood of the best, about a one-sided 95% bound.
 - **Matching names:**
   - NBA.com names are matched to Basketball-Reference ids by full name (`data/players.json`), then by initial, surname and team (NBA.com's CHA, BKN and PHX are CHO, BRK and PHO), then by games played.
-  - No name went unmatched in either season, and no match needed games played to differ by more than 3 (any that did would be listed in `summary.json`).
+  - No name went unmatched in either season, and no match needed games played to differ by more than 3 (any that did would be listed under `matched_by_games_played_only` in `summary.json`).
 
 | | Threes | Long twos |
 |---|---|---|
@@ -135,7 +140,7 @@ What the table says:
 - **Threes:**
   - **No spread shows:** the raw ratios spread no more than sampling noise alone gives. A simulation with the real attempts and no true spread finds a spread of at most 0.024 in 90% of runs, so the method doesn't invent one.
   - **A real spread can't be ruled out:** the most it can be still allows true f from 0.07 to 0.21.
-  - **It couldn't be measured anyway:** at that spread, each player's own ratio would get only 7% of the weight, so no player's estimate would move more than about 0.02 from the league's. The season-to-season check has no power to tell these cases apart.
+  - **It couldn't be measured anyway:** at that spread, each player's own ratio would get only 7% of the weight, so 90% of players' estimates would stay within about 0.02 of the league's (the extremes are 0.09 and 0.18). The season-to-season check has no power to tell these cases apart.
 - **Long twos:**
   - **The estimate:** a spread of 0.08 is the best guess, but the likelihood gain over no spread is only 0.4, so it's no evidence.
   - **The simulation:** with the real attempts and a true spread of 0.08, it finds no spread in 45% of runs. The shrunk values correlate 0.30 with the truth, and their error is 0.078, the same as the league value's.
