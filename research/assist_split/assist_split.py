@@ -6,12 +6,14 @@ missing is the answer. Run from the repo root:
 
     python -m research.assist_split.assist_split sim-plan  # the simulation #37 planned (before anything else)
     python -m research.assist_split.assist_split sim       # the harder one the review asked for
+    python -m research.assist_split.assist_split sim-grid  # the harder one's estimates over a grid of true α
     python -m research.assist_split.assist_split placebo   # absences moved to random games
     python -m research.assist_split.assist_split real      # the real fit, its checks and what it means
 
 Each part writes its own file in out/. Nothing here changes the page."""
 
 import json
+import os
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -30,6 +32,8 @@ SIM_REPS = 100
 SIM_BOOT = 500
 PLACEBO_REPS = 200
 ALPHA_GRID = np.round(np.arange(-0.5, 2.001, 0.05), 2)
+TRUE_GRID = np.round(np.arange(0.0, 2.001, 0.1), 2)  # true α for the interval by inversion
+GRID_REPS = 500
 DROP_LAST = 15  # games at the end of each finished season left out in that check
 SEED = 37
 
@@ -238,6 +242,27 @@ def _task(args):
     return sim_once(_ST, *args)
 
 
+def _grid_task(args):
+    alpha, b_att, b_paa, seed = args
+    _, fake, y = sim_world(_ST, alpha, b_att, b_paa, np.random.default_rng(seed))
+    b = model.Fit(y, _ST.sums(_ST.fold_values(fake)), _ST.Z, _ST.group, _ST.cluster).b
+    return float(alpha_of(b)), float(b[1])
+
+
+def pool(workers):
+    """Worker processes with one maths thread each: twelve multi-threaded workers mostly wait on each
+    other. Workers start fresh (spawned), so they read these before loading numpy."""
+    for var in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
+        os.environ[var] = "1"
+    from concurrent.futures import ProcessPoolExecutor
+    return ProcessPoolExecutor(workers, initializer=_init)
+
+
+def real_b(st):
+    """The real fit's coefficients, the truth in the harder simulations."""
+    return model.Fit(st.tg["y"].astype(float), st.sums(st.fold_values(st.vals(MAIN))), st.Z, st.group, st.cluster).b
+
+
 def calibration(st, b_att, b_paa):
     """Regressing the true values of the absent players on their shrunk ones, in one simulated league:
     slopes near 1 mean the shrinkage is calibrated (the cross terms should be near 0)."""
@@ -254,13 +279,11 @@ def simulate(st, reps=SIM_REPS, alphas=TRUE_ALPHAS, boot=SIM_BOOT, workers=12):
     per-game deviations, their luck in the team's PAA and residuals kept within franchises (sim_world).
     Each league is fitted twice: as the real fit does (levels per fold) and with levels per team-season,
     which lets a player's luck reach both his values and his team's level, to show what the folds are for."""
-    from concurrent.futures import ProcessPoolExecutor
-
-    real = model.Fit(st.tg["y"].astype(float), st.sums(st.fold_values(st.vals(MAIN))), st.Z, st.group, st.cluster).b
+    real = real_b(st)
     b_att, b_paa = float(real[0]), float(real[1])
     tasks = [(a, b_att, b_paa, SEED * 1000 + 100 * i + k, boot) for i, a in enumerate(alphas) for k in range(reps)]
-    with ProcessPoolExecutor(workers, initializer=_init) as pool:
-        results = list(pool.map(_task, tasks))
+    with pool(workers) as p:
+        results = list(p.map(_task, tasks))
     out = {}
     for i, a in enumerate(alphas):
         res = results[i * reps:(i + 1) * reps]
@@ -281,6 +304,26 @@ def simulate(st, reps=SIM_REPS, alphas=TRUE_ALPHAS, boot=SIM_BOOT, workers=12):
     return {"reps": reps, "boot": boot, "true_b_att": round(b_att, 4), "true_b_paa": round(b_paa, 4),
             "luck_slope": round(sim_parts(st)["luck_slope"], 3), "calibration": calibration(st, b_att, b_paa),
             "alphas": out}
+
+
+def simulate_grid(st, reps=GRID_REPS, grid=TRUE_GRID, workers=12):
+    """The harder simulation's point estimates (no bootstrap) at each true α on a grid, for the interval
+    by inversion (inverted() below): the true values whose middle 90% of estimates holds the real one."""
+    real = real_b(st)
+    b_att, b_paa = float(real[0]), float(real[1])
+    tasks = [(float(a), b_att, b_paa, SEED * 100_000 + 1000 * i + k) for i, a in enumerate(grid) for k in range(reps)]
+    with pool(workers) as p:
+        results = list(p.map(_grid_task, tasks, chunksize=20))
+    out = {}
+    for i, a in enumerate(grid):
+        res = results[i * reps:(i + 1) * reps]
+        est = np.array([r[0] for r in res])
+        out[f"{a:.1f}"] = {"median": round(float(np.median(est)), 3), "mean": round(float(est.mean()), 3),
+                           "p5_p95": [round(float(x), 3) for x in np.percentile(est, [5, 95])],
+                           "b_paa_mean": round(float(np.mean([r[1] for r in res])), 3),
+                           "estimates": [round(float(x), 4) for x in est]}
+        print(a, {k: v for k, v in out[f"{a:.1f}"].items() if k != "estimates"}, flush=True)
+    return {"reps": reps, "true_b_att": round(b_att, 4), "true_b_paa": round(b_paa, 4), "alphas": out}
 
 
 # ---------------------------------------------------------------- placebo
@@ -465,9 +508,10 @@ def parts(st, fv, y, rng, masks):
         i_paa, i_net = 3 * i + 1, 3 * i + 2
         a = np.percentile(draws[:, i_net] / draws[:, i_paa], [5, 95])
         lo, hi = np.percentile(draws[:, i_paa], [5, 95])
+        n_lo, n_hi = np.percentile(draws[:, i_net], [5, 95])
         out[name] = {"absences": int(m.sum()), "att": round(float(fit.b[3 * i]), 3),
                      "paa": [round(float(fit.b[i_paa]), 3), round(float(lo), 3), round(float(hi), 3)],
-                     "net": round(float(fit.b[i_net]), 3),
+                     "net": [round(float(fit.b[i_net]), 3), round(float(n_lo), 3), round(float(n_hi), 3)],
                      "alpha_net": [round(float(fit.b[i_net] / fit.b[i_paa]), 3), *[round(float(x), 3) for x in a]]}
     return out
 
@@ -510,18 +554,61 @@ def carry_over(st, min_first=30, min_next=20):
     return out
 
 
-def calibrated(est):
-    """Not in #37's plan: the main estimate corrected with the harder simulation (the real fit's
-    coefficients as the truth) at the nearest true α: its median error taken off, and a 90% interval from
-    the spread of its estimates, since the bootstrap intervals covered less than 90%."""
-    sim = json.loads((OUT / "simulation_hard.json").read_text(encoding="utf-8"))["alphas"]
-    near = min(sim, key=lambda a: abs(float(a) - est))
-    s = sim[near]
-    bias = s["median"] - float(near)
-    centre = est - bias
-    lo, hi = np.array(s["p5_p95"]) - s["median"]
-    return {"from_true_alpha": float(near), "bias": round(bias, 3), "estimate": round(centre, 3),
-            "interval90": [round(centre + lo, 3), round(centre + hi, 3)]}
+def inverted(est):
+    """Not in #37's plan: a 90% interval by inverting the harder simulation (simulation_grid.json). The
+    true α whose middle 90% of estimates (5th to 95th percentile, interpolated between grid points)
+    holds the real estimate; and how often each true α gives an estimate at least as high."""
+    sim = json.loads((OUT / "simulation_grid.json").read_text(encoding="utf-8"))["alphas"]
+    grid = np.array([float(a) for a in sim])
+    p5, p95 = (np.array([sim[a]["p5_p95"][j] for a in sim]) for j in (0, 1))
+    fine = np.round(np.arange(grid[0], grid[-1] + 1e-9, 0.01), 2)
+    ok = fine[(np.interp(fine, grid, p5) <= est) & (est <= np.interp(fine, grid, p95))]
+    return {"estimate": round(float(est), 3), "interval90": [float(ok.min()), float(ok.max())],
+            "at_grid_edge": bool(ok.min() == grid[0] or ok.max() == grid[-1]),
+            "share_at_least_estimate": {a: round(float(np.mean(np.array(s["estimates"]) >= est)), 3)
+                                        for a, s in sim.items()}}
+
+
+def calibration_real(st, fv):
+    """Are the shrunk values calibrated on the real data, not only in the simulation (where true values
+    come from the shrinkage's own model)? Each tracked player game's values regressed on the player's
+    shrunk values for its fold (from his other folds): per game played, and with each player-season
+    weighted by its absences, all of them or one kind at a time. Slopes near 1 (cross terms near 0) mean
+    calibrated. Also the weighted map itself, E[values | shrunk], for recalibrated()."""
+    tracked = st.ps_rows >= 0
+    ps, x = st.ps_rows[tracked], st.vals(MAIN)[tracked]
+    est = fv[ps, st.pg["fold"][tracked]]
+    games = np.bincount(ps, minlength=len(st.ps)).astype(float)
+
+    def fit(w, idx=slice(None)):
+        X = np.column_stack([np.ones(len(est[idx])), est[idx]]) * np.sqrt(w[idx])[:, None]
+        return np.linalg.lstsq(X, x[idx] * np.sqrt(w[idx])[:, None], rcond=None)[0]
+
+    def weight(pairs):
+        return (np.bincount(pairs[:, 1], minlength=len(st.ps)) / np.maximum(games, 1))[ps]
+
+    w_all = weight(st.pairs)
+    out = {"rows_shrunk_cols_values": list(MAIN), "per_game": np.round(fit(np.ones(len(est)))[1:], 3).tolist()}
+    C = fit(w_all)
+    out["by_absences"] = np.round(C[1:], 3).tolist()
+    rng = np.random.default_rng(SEED + 6)
+    u = np.unique(ps)
+    rows_of = np.split(np.argsort(ps, kind="stable"), np.cumsum(np.bincount(ps, minlength=len(st.ps)))[:-1])
+    draws = []
+    for _ in range(200):  # resampling player-seasons
+        idx = np.concatenate([rows_of[p] for p in rng.choice(u, len(u))])
+        draws.append(np.diag(fit(w_all, idx)[1:]))
+    out["by_absences_diag_p5_p95"] = np.round(np.percentile(draws, [5, 95], axis=0), 3).tolist()
+    out["by_kind_diag"] = {k: np.round(np.diag(fit(weight(st.pairs[st.kind == k]))[1:]), 3).tolist()
+                           for k in ("inside", "moved", "edge")}
+    return out, C
+
+
+def recalibrated(st, fv, C, rng):
+    """Robustness (review of #38): the main fit with each shrunk value replaced by E[values | shrunk]
+    from calibration_real(), weighted by absences. The interval doesn't count the map's own noise."""
+    v = C[0] + fv @ C[1:]
+    return summarise(model.Fit(st.tg["y"].astype(float), st.sums(v), st.Z, st.group, st.cluster), rng, list(MAIN))
 
 
 def impact(st, alpha):
@@ -582,10 +669,13 @@ def real(st):
     out["carry_over"] = carry_over(st)
     out["spells"] = spells(st)
     out["kinds"] = kinds(st)
-    out["main_calibrated"] = calibrated(out["main"]["alpha_net"][0])
+    fv = st.fold_values(st.vals(MAIN))
+    out["calibration_real"], C = calibration_real(st, fv)
+    out["recalibrated"] = recalibrated(st, fv, C, rng)
+    out["main_inverted"] = inverted(out["main"]["alpha_net"][0])
     # Not in #37's plan: the estimate rounds to 1 (no change), so what's at stake is shown at the
-    # corrected interval's low end.
-    out["impact"] = {"corrected_low_end": impact(st, out["main_calibrated"]["interval90"][0])}
+    # low end of the interval by inversion.
+    out["impact"] = {"inverted_low_end": impact(st, out["main_inverted"]["interval90"][0])}
     print(json.dumps(out, indent=1, default=float))
     return out
 
@@ -603,6 +693,8 @@ def main(parts):
         write("simulation.json", simulate_plan(st))
     if "sim" in parts:
         write("simulation_hard.json", simulate(st))
+    if "sim-grid" in parts:
+        write("simulation_grid.json", simulate_grid(st))
     if "placebo" in parts:
         write("placebo.json", placebos(st))
     if "real" in parts:
@@ -610,4 +702,4 @@ def main(parts):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1:] or ["sim-plan", "sim", "placebo", "real"])
+    main(sys.argv[1:] or ["sim-plan", "sim", "sim-grid", "placebo", "real"])
