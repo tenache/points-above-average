@@ -439,12 +439,12 @@ function renderHeader(d) {
   const astCount = (r) => AST && r.ast != null ? `, ${plural(r.ast, "assist")}` : "";
   // And the leader's tile his points, attempts and assists a game.
   const perGame = (r) => AST && r.ast_pg != null
-    ? `: ${r.ppg.toFixed(1)} points on ${r.apg.toFixed(1)} attempts and ${r.ast_pg.toFixed(1)} assists a game` : "";
+    ? `. Per game: ${r.ppg.toFixed(1)} points on ${r.apg.toFixed(1)} attempts, ${r.ast_pg.toFixed(1)} assists` : "";
   $("season-line").textContent = `${d.season} season, ${d.games} games so far.`;
   $("tiles").innerHTML = [
     ["League average", `${fmt.three(d.league_ppa)}<div class="note">points per attempt</div>`],
-    ["Top of the league", leader ? `${esc(leader.name)} <span class="${cls(leader[k.pg])}">${fmt.signed2(leader[k.pg])}</span><div class="note">a game${AST ? ` with assists (PAA ${fmt.signed2(leader.paa_pg)})${perGame(leader)}` : ` (${fmt.signed(leader.paa_pa)} per attempt)`}, ${plural(leader.gp, "game")} of his team's ${leader.team_gp}</div>` : "—"],
-    [nightLabel(d.last_night, true), night ? `${esc(night.name)} <span class="${cls(night[k.game])}">${fmt.signed1(night[k.game])}</span><div class="note">points above average${AST ? " with assists" : ""}: ${night.pts} points on ${attempts(night.att)}${astCount(night)} (${fmt.signed(night.paa_pa)} per attempt${astNote(night, "paa")})</div>` : "—"],
+    ["Top of the league", leader ? `${esc(leader.name)} <span class="${cls(leader[k.pg])}">${fmt.signed2(leader[k.pg])}</span><div class="note">a game${AST ? ` with assists (PAA ${fmt.signed2(leader.paa_pg)})` : ` (${fmt.signed(leader.paa_pa)} per attempt)`}, ${plural(leader.gp, "game")} of his team's ${leader.team_gp}${perGame(leader)}</div>` : "—"],
+    [nightLabel(d.last_night, true), night ? `${esc(night.name)} <span class="${cls(night[k.game])}">${fmt.signed1(night[k.game])}</span><div class="note">points above average${AST ? " with assists" : ""}: ${night.pts} points on ${attempts(night.att)} (${fmt.signed(night.paa_pa)} per attempt${astNote(night, "paa")})${astCount(night)}</div>` : "—"],
     ["Best game this season", best && best[k.game] > 0 ? `${esc(best.name || best.id)} <span class="${cls(best[k.game])}">${fmt.signed1(best[k.game])}</span><div class="note">points above average${AST ? " with assists" : ""}: ${best.pts} points on ${attempts(best.att)}${astCount(best)}${astNote(best, "paa")}, vs ${esc(best.opp)} on ${shortDate(best.date)}</div>` : "—"],
   ].map(([label, value]) => `<div class="tile"><div class="label">${label}</div><div class="value" style="font-size:${label === "League average" ? 24 : 18}px">${value}</div></div>`).join("");
   $("through").textContent = `Games through ${shortDate(d.last_night)}.`;
@@ -814,7 +814,7 @@ function renderAssist(d) {
     `longer twos ${pct(z.long.f)} and threes ${pct(z.three.f)}, from NBA.com's catch-and-shoot against pull-up shooting, each player compared with himself ` +
     `(copied by hand: ${esc(copied)}). A miss costs the shooter as before, and the passer nothing. ` +
     `<b>Without assists / With assists</b> at the top picks which of the two ranks the page (the leaderboard, the tiles, last night and best games); both numbers and both ranks stay on the leaderboard. ` +
-    `With assists, the tiles also give his assists, counted from Basketball-Reference's play-by-play (every made basket it says he assisted), so they can differ by one now and then from the box score. ` +
+    `With assists, the tiles also give his assists, counted from Basketball-Reference's play-by-play (every made basket it says he assisted), so a player's count may differ slightly from the box score (over the season they match NBA.com's team totals within 0.1%). ` +
     `With assists, a game is listed when his points plus his passes' share reach ${d.min_night_pts}. ` +
     `A game's PAA with assists uses this season's current shares, so unlike PAA it can move a little when they're worked out again.`;
   el.hidden = false;
