@@ -131,6 +131,18 @@ def assist_credit(games, shares):
     return out
 
 
+def assists(games):
+    """{player: assists}: his passes that led to a made field goal, as the play-by-play names them.
+    Every assisted make counts, with or without a distance (assist_credit skips those)."""
+    out = defaultdict(int)
+    for g in games:
+        for shot in g.get("shots", ()):
+            _, _, made, _, _, passer = shot.split("|")
+            if made == "1" and passer:
+                out[passer] += 1
+    return out
+
+
 def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None):
     """One row per player for the season, sorted by PAA per game (best first). With assist shares,
     each row also has PAA with assists: his PAA, plus what his passes earned, minus his passers' part
@@ -138,6 +150,7 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None)
     names = names or {}
     league = league_average(games)
     credit = assist_credit(games, shares) if shares else None
+    passes = assists(games) if shares else None
     played = stint_team_games(games)
     rows = {}
     for g in sorted(games, key=lambda g: g["id"]):
@@ -166,6 +179,8 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None)
             row["ast_pts"] = got
             row["paa_ast"] = row["paa"] + got - given
             row["paa_ast_pg"] = row["paa_ast"] / row["gp"]
+            row["ast"] = passes.get(row["id"], 0)
+            row["ast_pg"] = row["ast"] / row["gp"]
         out.append(row)
     out.sort(key=lambda r: -r["paa_pg"])
     return league, out
@@ -227,6 +242,7 @@ def nights(games, names=None, min_pts=NIGHT_MIN_PTS, shares=None):
         rows = []
         for g in by_date[date]:
             credit = assist_credit([g], shares) if shares else None
+            passes = assists([g]) if shares else None
             for pid, p in g["players"].items():
                 if not p["att"]:
                     continue
@@ -239,7 +255,7 @@ def nights(games, names=None, min_pts=NIGHT_MIN_PTS, shares=None):
                 if credit is not None:
                     got, given = credit.get(pid, (0.0, 0.0))
                     rows[-1].update(ast_pts=got, paa_ast=rows[-1]["paa"] + got - given,
-                                    qualified_ast=p["pts"] + got >= min_pts)
+                                    qualified_ast=p["pts"] + got >= min_pts, ast=passes.get(pid, 0))
         rows.sort(key=lambda r: (-r["paa"], r["name"] or r["id"]))
         out[date] = {"league_ppa": league, "rows": rows}
     return out

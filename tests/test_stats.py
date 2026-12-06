@@ -317,3 +317,24 @@ def test_exactly_the_minimum_with_credit_is_listed():
              shots=["s|2|1|0|layup|p"] * 4)
     p = {r["id"]: r for r in stats.nights([g], shares=SHARES)["2026-11-01"]["rows"]}["p"]
     assert (p["qualified"], p["qualified_ast"]) == (False, True)
+
+
+def test_assists_count_every_assisted_make_even_without_a_distance():
+    # p assists a layup, a three and a dunk with no distance (not split, still an assist); a miss
+    # naming him doesn't count, and an unassisted make has no passer.
+    shots = ["s|2|1|0|layup|p", "s|2|0|0|layup|p", "s|3|1|25|jump shot|p", "s|2|1||dunk|p", "p|2|1|15|jump shot|"]
+    g = dict(game("202611010HHH", "AAA", "HHH", {
+        "s": line("AAA", 7, 4), "p": line("AAA", 2, 1), "rest": line("HHH", 3, 4)}), shots=shots)
+    assert stats.assists([g]) == {"p": 3}
+    _, rows = stats.season([g, game("202611020HHH", "AAA", "HHH", {"p": line("AAA", 2, 2)})], shares=SHARES)
+    p = {r["id"]: r for r in rows}["p"]
+    assert (p["ast"], p["ast_pg"]) == (3, 1.5)
+    rows = {r["id"]: r for r in stats.nights([g], shares=SHARES)["2026-11-01"]["rows"]}
+    assert (rows["p"]["ast"], rows["s"]["ast"], rows["rest"]["ast"]) == (3, 0, 0)
+
+
+def test_no_shares_no_assist_counts():
+    g = dict(game("202611010HHH", "AAA", "HHH", {"s": line("AAA", 2, 1), "p": line("AAA", 0, 1)}), shots=["s|2|1|0|layup|p"])
+    _, rows = stats.season([g])
+    assert all("ast" not in r for r in rows)
+    assert all("ast" not in r for r in stats.nights([g])["2026-11-01"]["rows"])
