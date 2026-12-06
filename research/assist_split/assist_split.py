@@ -614,7 +614,7 @@ def recalibrated(st, fv, C, rng):
 def impact(st, alpha):
     """PAA with assists per game at α (rounded to 0.05 and kept within 0–1) against today's α = 1, for
     the last two seasons: how the qualified players' ranks move, and the players #34 watched."""
-    a = float(min(max(round(alpha / 0.05) * 0.05, 0.0), 1.0))
+    a = float(min(max(round(round(alpha / 0.05) * 0.05, 2), 0.0), 1.0))
     out = {"alpha_used": a}
     for end in sorted(st.by)[-2:]:
         rows = {}

@@ -1,11 +1,43 @@
 # How much of the pass's extra value should the passer get? (#37)
 
+## In plain words
+
+**The question.** Jokić passes, Gordon dunks: 2 points. Part of that basket is down to the pass, because assisted shots go in more often than unassisted ones. `f` measures how much more. At the rim `f` is 0.217, so about 0.43 of the 2 points comes from the pass. Today the page gives Jokić all 0.43 and Gordon the rest. How much of that slice should the passer get? Call his share `α`:
+- **`α = 1`** is today's page.
+- **`α = 0`** gives the whole slice to the shooter, which is plain PAA.
+
+**Why it's hard to test.** However you split the slice, the team's total doesn't change, so a game where everyone plays can't tell you. It only shows when a player is missing. If passers are worth more than their own shooting says, a team without its passer should do worse than his shooting alone predicts.
+
+**How it was tested.**
+- **The data:** 8,034 team games, with 27,058 cases of a regular player missing.
+- **The comparison:** in each of those games, how much worse the team scored, against what each `α` says the missing player was worth.
+- **Two safeguards:**
+  - A player's value for a game comes only from his other games, so a lucky night isn't counted twice.
+  - Values based on few games get pulled toward the average.
+
+**Checks that the method works.**
+- **Made-up seasons with a known answer:** the method lands near it, though with a wide spread.
+- **Absences moved to random games:** the method finds nothing, as it should.
+
+**The answer.**
+- **The best guess is about 1:** the passer gets about all of the slice.
+- **The data only narrow it down to between about a third and one and a half** (0.37 to 1.53).
+- **Today's "all of it" is inside that range, so the page stays as it is.**
+- **"None of it" isn't inside it.** If passers really earned nothing extra, a result this high would turn up less than 1% of the time.
+
+**What it can't tell you.**
+- **Whether the passer should get half of the slice or all of it.**
+- **The cleanest cases lean a little lower.** For players out injured or resting, it's about 0.7 to 0.9, and 1 is still inside their range.
+
+## How to run it
+
 From the repo root:
 
 - `python -m research.assist_split.assist_split sim-plan` writes `out/simulation.json` (the simulation #37 planned);
-- `... sim` writes `out/simulation_hard.json` (the harder one the review asked for, about 40 minutes on 12 cores);
+- `... sim` writes `out/simulation_hard.json` (the harder one the review asked for);
+- `... sim-grid` writes `out/simulation_grid.json` (the harder one's estimates over a grid of true `α`, about 2 minutes on 12 cores);
 - `... placebo` writes `out/placebo.json`;
-- `... real` writes `out/summary.json` (it reads `simulation_hard.json` for the corrected interval).
+- `... real` writes `out/summary.json` (it reads `simulation_grid.json` for the interval by inversion).
 
 Nothing here changes the page.
 
@@ -35,15 +67,22 @@ The best `α` is the one whose player values best predict how a team scores (tea
 
 ## The answer
 
-**Consistent with today's split, but the data can't place `α` finely. The page stays at `α = 1`.**
+**Consistent with today's split. The data narrow `α` to about 0.37 to 1.53, and the page stays at `α = 1`.**
 
-- **The estimate is about 1:** 1.04, 90% interval 0.65 to 1.85. Corrected with the harder simulation (not in #37's plan, see *Departures*), it's 1.08, with an interval of **0.65 to 2.18**.
-- **#37's rule keeps the page, two ways:**
-  - At the real signal strength, the simulation's 90% intervals are 1.2 to 1.3 wide. #37's bar for "can't tell" was wider than 1, so the answer is "can't tell", and the page stays at `α = 1`.
-  - The real interval includes 1, which on its own also keeps the page.
-- **What the data can say:** giving the shooter all of it (`α = 0`, plain PAA) fits badly, **in the game-to-game test**. In the harder simulation with a true `α` of 0, 95% of the estimates came out below 0.57; the real one is 1.04. The between-seasons test can't rule it out.
-- **What they can't say:** whether the passer should get half of it or all of it. With a true `α` of 0.5, the simulation's estimates spread from 0.11 to 1.47.
-- **The cleanest absences read a little lower.** Absences inside a player's stint (injury, rest) give 0.88 (0.50 to 1.62) with the other kinds in the same fit, and 0.73 (0.44 to 1.19) on their own. Both include 1 (see *Kinds of absence*).
+- **The estimate:** 1.04, with a bootstrap 90% interval of 0.65 to 1.85.
+- **The interval by inversion** (not in #37's plan, see *Departures*): the true values of `α` whose middle 90% of estimates in the harder simulation holds 1.04 run from **0.37 to 1.53**.
+  - It sits lower than the bootstrap interval because the estimates are skewed right.
+  - For example, a true `α` of 0.5 gives an estimate of 1.04 or more 9% of the time.
+- **#37's rule, as written, keeps the page.**
+  - Its power check was the planned simulation. That simulation's intervals were 0.54 to 0.66 wide, inside the bar of 1, so the check passed.
+  - The real interval includes 1, so the page stays at `α = 1`.
+- **The harder simulation would trigger #37's "can't tell" bar:** its intervals are 1.2 to 1.3 wide. Under that reading the page stays too.
+- **"Can't tell" here doesn't mean that 0 and 1 look alike.**
+  - In the harder simulation, a true `α` of 0 gives an estimate of 1.04 or more in 0.6% of leagues. So plain PAA fits badly **in this game-to-game test**. The between-seasons test can't rule it out.
+  - What the data can't do is choose between about a third and all of it.
+- **The robustness fits read a little lower,** and all of them include 1:
+  - values recalibrated on the real data: 0.93 (0.61 to 1.63);
+  - absences inside a player's stint: 0.88 with the other kinds in the same fit, 0.73 on their own (see *Kinds of absence*).
 
 ## Data
 
@@ -52,9 +91,9 @@ The best `α` is the one whose player values best predict how a team scores (tea
 - **Played:** a player played a game if the play-by-play names him in it (any play, or a substitution). There are no minutes, so everything is per game.
 - **Tracked players:** at least 10 games for a team in a season, and at least 6 attempts per game there. That gives 1,129 player-seasons.
 - **Absent:** a tracked player is absent from every game of that team and season he doesn't play in. That gives 27,058 absences, and 7,049 team games have at least one. They come in three kinds:
-  - **inside his stint** (11,484), between his first and last game for the team: injury, rest;
-  - **moved** (8,922), before he joined or after he left, in a season where he played for another team: trades, mostly;
-  - **other edges** (6,652), before his first game or after his last without another team: signings, waivers, injuries at the start or end of the season.
+  - **inside his stint** (11,484): between his first and last game for the team, so injury or rest;
+  - **moved** (8,922): before he joined or after he left, in a season where he played for another team, so trades mostly;
+  - **other edges** (6,652): before his first game or after his last, without another team, so signings, waivers, or injuries at the start or end of the season.
 
 ## Method
 
@@ -70,7 +109,13 @@ The best `α` is the one whose player values best predict how a team scores (tea
 
    Without it, noise would shrink `b_paa` more than `b_net` (PAA is much noisier from game to game), and inflate `α`.
 
-   The harder simulation checks that the shrunk values are calibrated: regressing the absent players' true values on their shrunk ones gives slopes of 0.97 to 1.02, with cross terms within ±0.06 (`simulation_hard.json`, `calibration`).
+   **They're calibrated for most players, but shrunk too little for the fringe players behind edge absences.**
+   - **In the harder simulation:** regressing the absent players' true values on their shrunk ones gives slopes of 0.97 to 1.02, with cross terms within ±0.07 (`simulation_hard.json`, `calibration`). That holds almost by construction, since the simulation draws true values from the shrinkage's own model.
+   - **On the real data** (`summary.json`, `calibration_real`): each player game's values are regressed on the player's shrunk values for its fold.
+     - Per game played, the slopes are 1.00, 0.98 and 1.01 for attempts, PAA and NET.
+     - Weighted by absences, PAA's slope is **0.88 (0.79 to 0.96)**, and NET's is 1.01.
+     - By kind of absence, PAA's slope is 1.01 inside a stint, 0.82 for moved players and **0.58 at other edges**.
+   - **The fix:** refitting with each value replaced by what the real data say it predicts gives `α` 0.93 (see *Results*).
 4. **Intervals:** 90%, bootstrapping teams (franchises, all seasons together).
 
 ## Checks
@@ -89,18 +134,24 @@ The best `α` is the one whose player values best predict how a team scores (tea
 | 0.5 | 0.57 | 0.29 to 0.93 | 77% | 0.54 | excludes 0 in 95% |
 | 1 | 1.10 (median 1.06) | 0.85 to 1.53 | 87% | 0.66 | excludes 0 in 100% |
 
-**It's easier than the real data.** The real fit's `b_paa` is 0.57, not 1. `α` is a ratio over `b_paa`, so at the real signal its spread is nearly twice as large. Players' luck never reaches team PAA in it, so it can't show what the folds are for. Its noise is normal, and shuffled across all teams.
+**It's easier than the real data in four ways:**
+- The real fit's `b_paa` is 0.57, not 1. `α` is a ratio over `b_paa`, so at the real signal its spread is nearly twice as large.
+- Players' luck never reaches team PAA in it, so it can't show what the folds are for.
+- Its noise is normal.
+- The noise is shuffled across all teams.
 
-### The harder simulation (`out/simulation_hard.json`)
+### The harder simulation (`out/simulation_hard.json`, `out/simulation_grid.json`)
 
 Added in review, after the real number was known. It differs from the planned one in four ways:
 
 - **The real fit's coefficients are the truth:** `b_att` 0.063, `b_paa` 0.573.
 - **Per-game values** are each player's true values plus one of his own real per-game deviations, drawn at random, so their shape is the real one, not a normal.
-- **Luck reaches team PAA:** the team's PAA in a game moves with the luck of the players who play it, at the real slope (1.03 points of team PAA per point of a present player's PAA above his season mean).
-- **Leftover noise** is shuffled within each franchise, and scaled up for the parameters the fit uses (and down so the total spread stays the real one).
+- **Luck reaches team PAA.** The team's PAA in a game moves with the PAA luck of the players who play it, at the real slope: 1.03 points of team PAA per point of a present player's PAA above his season mean.
+  - It leaves out NET luck. On the real data a present player's NET above his mean moves team PAA too, since his assist credit comes with his teammates' makes.
+  - The per-fold fit can't be reached by luck either way. But the simulated leak below inflates only `b_paa`, while the real placebo inflates `b_net` too.
+- **Leftover noise** is shuffled within each franchise. It's scaled up for the parameters the fit uses, and down so the total spread stays the real one.
 
-Each league is fitted twice: as the real fit does (levels per fold) and with levels per team-season. Again 100 leagues for each `α`.
+Each league is fitted twice: as the real fit does (levels per fold) and with levels per team-season. Again 100 leagues for each `α`, each with a bootstrap interval:
 
 | True `α` | Mean (median) | 90% of estimates | Covers the truth | Interval width | Rules out the other end | `b_paa` (truth 0.57) |
 |---|---|---|---|---|---|---|
@@ -108,10 +159,26 @@ Each league is fitted twice: as the real fit does (levels per fold) and with lev
 | 0.5 | 0.62 (0.53) | 0.11 to 1.47 | 91% | 1.23 | excludes 0 in 46%, 1 in 30% | 0.50 |
 | 1 | 1.08 (0.97) | 0.54 to 2.07 | 91% | 1.30 | excludes 0 in 94% | 0.57 |
 
-- **The method still finds the truth on average,** but the intervals are about twice as wide as in the planned simulation, and wider than #37's bar of 1.
-- **The corrected interval** (`summary.json`, `main_calibrated`) takes the real estimate, removes the simulation's median error at the nearest true `α` (−0.035 at 1), and spans the spread of its estimates there. That gives 1.08 (0.65 to 2.18).
+- **The method finds the truth in the median.** The mean runs high, because the estimates are skewed right.
+- **The intervals are about twice as wide** as in the planned simulation, and wider than #37's bar of 1.
 
-**Levels per team-season leak, as expected.** In the same leagues, with levels per team-season instead of per fold:
+**The interval by inversion** (`simulation_grid.json`): the same harder simulation at each true `α` from 0 to 2, in steps of 0.1, with 500 leagues each and point estimates only.
+
+| True `α` | Median estimate | 90% of estimates | Estimates of 1.04 or more |
+|---|---|---|---|
+| 0 | 0.05 | −0.54 to 0.52 | 0.6% |
+| 0.3 | 0.34 | −0.11 to 0.86 | 2.2% |
+| 0.4 | 0.45 | −0.01 to 1.15 | 6.6% |
+| 0.5 | 0.58 | 0.11 to 1.19 | 9.4% |
+| 1 | 1.07 | 0.56 to 1.93 | 54% |
+| 1.5 | 1.59 | 1.02 to 2.99 | 94% |
+| 1.6 | 1.69 | 1.10 to 3.00 | 97% |
+| 2 | 2.13 | 1.43 to 4.11 | 99.6% |
+
+- **How it works:** it keeps every true `α` whose 90% range holds the real 1.04, interpolating between grid points. That gives **0.37 to 1.53** (`summary.json`, `main_inverted`).
+- **Why it's lower than the bootstrap interval:** the estimates are skewed right, so the possible truths stretch further below 1.04 than above it.
+
+**Levels per team-season leak, as expected.** In the same 100 leagues per `α`, with levels per team-season instead of per fold:
 
 | True `α` | `b_paa` (truth 0.57) | Median `α` |
 |---|---|---|
@@ -135,26 +202,37 @@ Each player's absences are moved to random games of the same team and season (sa
 
 ### In what order these were run
 
-- **Round 1** (the first commit, 9caaec2): the planned simulation and the first placebo were run before the real fit, but they're all in one commit, so the history can't show the order.
-- **Round 2** (review): the harder simulation and both placebos are in commit 3edf92d, before the real fit was rerun (the next commit). The real number was known by then, from round 1.
+Only the commit order is shown.
+
+- **First version** (9caaec2): the planned simulation and the first placebo were run before the real fit. But they're all in one commit, so the history can't show the order.
+- **After review round 1:**
+  - The harder simulation and both placebos were committed (3edf92d) before the real fit's new output (1c03cc8).
+  - The rerun was probably started before that commit.
+  - The real number was known from the first version anyway.
+- **After review round 2:** the grid simulation was committed (29f197e) before the real fit was rerun. Its output is in the next commit.
 
 ## Results
 
 | Fit | `b_paa` | `b_net` | `α` |
 |---|---|---|---|
 | **Main** | 0.57 (0.28 to 0.89) | 0.60 (0.38 to 0.83) | **1.04 (0.65 to 1.85)** |
+| Values recalibrated on the real data (see *Method*; the interval leaves out the calibration's own noise) | 0.66 (0.33 to 1.01) | 0.61 | 0.93 (0.61 to 1.63) |
 | Levels per half season (absorbs drift within a season) | 0.61 | 0.59 | 0.96 (0.54 to 1.85) |
 | Last 15 games of each finished season left out (tanking, rest) | 0.73 | 0.84 | 1.15 (0.79 to 1.86) |
 | Values from the player's previous season | 0.38 (−0.05 to 0.79) | 0.59 | 1.57 (−1.68 to 5.54) |
 | Levels per team-season (leaks, see *Checks*; for scale only) | 0.92 (0.67 to 1.19) | 0.71 | 0.77 (0.55 to 1.06) |
 
-- **The robustness fits agree.** The previous-season one is too wide to say anything: only 71% of the absences are by players tracked the season before (the rest get that season's average), and roles change.
+- **The robustness fits agree.** The previous-season one is too wide to say anything:
+  - only 71% of the absences are by players tracked the season before (the rest get that season's average);
+  - roles change from one season to the next.
 - **Team-season levels give 0.77,** in line with what the harder simulation says the leak does to a true `α` of 1 (it reads 0.65 there).
-- **The prediction curve is the same fit, shown as how much it explains.** Hold out one season at a time, fit `b_att`, `b_paa` and `b_net` on the rest, and fit the levels, opponents, home and rest on the held-out season's own games. Absences then explain:
-  - 1.25% of the team-game variance left after those, at `α = 1`;
-  - 1.06% at `α = 0`.
-
-  The best `α` is 1.1, and the curve is nearly flat from 0.75 to 1.5. Only the absence coefficients are out of sample, so this isn't independent agreement, and the gap between the two has no interval.
+- **The prediction curve is the same fit, shown as how much it explains.**
+  - **How:** hold out one season at a time. On the other seasons, fit `b_att` and one coefficient on `PAA + α × NET`, for each `α`. The levels, opponents, home and rest are fitted on the held-out season's own games.
+  - **What absences explain,** as a share of the team-game variance left after those:
+    - 1.25% at `α = 1`;
+    - 1.06% at `α = 0`.
+  - **The best `α` is 1.1,** and the curve is nearly flat from 0.75 to 1.5.
+  - **Not independent agreement:** only the absence coefficients are out of sample, and the gap between the two shares has no interval.
 
 ### Kinds of absence (exploratory, not in #37's plan)
 
@@ -162,14 +240,20 @@ Each kind with its own coefficients, in one fit:
 
 | Kind | Absences | `b_paa` | `b_net` | `α` |
 |---|---|---|---|---|
-| Inside his stint | 11,484 | 0.71 (0.37 to 1.04) | 0.62 | 0.88 (0.50 to 1.62) |
-| Moved | 8,922 | −0.02 (−0.63 to 0.61) | 0.88 | meaningless (`b_paa` ≈ 0) |
-| Other edges | 6,652 | 0.39 (−0.38 to 1.10) | 0.35 | 0.89 (−3.74 to 5.49) |
+| Inside his stint | 11,484 | 0.71 (0.37 to 1.04) | 0.62 (0.35 to 0.91) | 0.88 (0.50 to 1.62) |
+| Moved | 8,922 | −0.02 (−0.63 to 0.61) | 0.88 (0.31 to 1.49) | meaningless (`b_paa` ≈ 0) |
+| Other edges | 6,652 | 0.39 (−0.38 to 1.10) | 0.35 (−0.06 to 0.89) | 0.89 (−3.74 to 5.49) |
 
-And the absences inside a stint alone, the others left out: `b_paa` 0.86 (0.52 to 1.20), `b_net` 0.62 (0.37 to 0.91), **`α` 0.73 (0.44 to 1.19)**.
+**The absences inside a stint on their own,** with the others left out:
+- `b_paa` 0.86 (0.52 to 1.20);
+- `b_net` 0.62 (0.37 to 0.91);
+- **`α` 0.73 (0.44 to 1.19)**.
 
-- **The main 1.04 blends kinds that behave differently.** When a player was traded, his team loses none of his PAA (it got someone back), but loses most of his NET. Why is unclear. That pulls the pooled `α` up.
-- **The cleanest absences, injury and rest, read 0.73 to 0.88.** Both intervals include 1, so the decision doesn't change.
+- **The main 1.04 blends kinds that behave differently.**
+  - When a player was traded, his team loses about none of his PAA, within a wide range. But it loses most of his NET. Why is unclear.
+  - That pulls the pooled `α` up.
+- **At other edges, `b_paa` of 0.39 is pulled down** by values that are too spread out for those players (calibration slope 0.58, see *Method*). So the real figure is likely higher.
+- **The cleanest absences, injury and rest, read 0.73 to 0.88.** Their values are calibrated (slope 1.01). Both intervals include 1, so the decision doesn't change.
 
 ### Spells (exploratory, not in #37's plan)
 
@@ -211,35 +295,52 @@ A weaker second test, planned in #37:
 | As planned (a level per season) | 0.61 (0.50 to 0.74) | 0.14 (−0.18 to 0.49) | 0.23 (−0.29 to 0.79) |
 | With a level per franchise too (not in #37's plan) | 0.28 (0.04 to 0.53) | 0.21 (−0.21 to 0.66) | 0.76 (−1.03 to 3.33) |
 
-- **The planned fit excludes 1, but it doesn't hold up.** About half of its `b_paa` is lasting differences between franchises: good teams stay good, and their players have good PAA. With a level per franchise, only changes within a franchise count, and the interval runs from −1 to 3.3.
-- **The values aren't shrunk here,** which *Method* says biases `α`. A correction for that noise, run in review (not in this repo), pushed the planned fit's `α` lower still.
-- **A passer's NET isn't mainly his team's.** For players with one team in each of two seasons (`summary.json`, `carry_over`), NET carries over almost as well for the 114 who moved as for the 524 who stayed: correlation 0.82 against 0.89, slope 0.85 against 0.92. PAA carries over less well for both (correlation 0.60 and 0.61).
-- **#31** (`research/trades/README.md`) leaned against `α = 1`: a finisher's assisted scoring mostly comes with him, and his effect on teammates' assists showed up only after offseason moves. That was about **how many** of a player's shots are assisted, not **what each pass is worth**. The main test's range (0.65 to 2.18) includes values below 1, as #31's lean would suggest, so the two don't conflict. Neither settles it.
+- **The planned fit excludes 1, but it doesn't hold up.**
+  - About half of its `b_paa` is lasting differences between franchises: good teams stay good, and their players have good PAA.
+  - With a level per franchise, only changes within a franchise count, and the interval runs from −1 to 3.3.
+- **The values aren't shrunk here,** which *Method* says tends to inflate `α`.
+- **A passer's NET isn't mainly his team's.** Take players with one team in each of two seasons (`summary.json`, `carry_over`):
+  - NET carries over almost as well for the 114 who moved as for the 524 who stayed: correlation 0.82 against 0.89, slope 0.85 against 0.92.
+  - PAA carries over less well for both (correlation 0.60 and 0.61).
+- **#31** (`research/trades/README.md`) leaned against `α = 1`.
+  - Its finding: a finisher's assisted scoring mostly comes with him, and his effect on teammates' assists showed up only after offseason moves.
+  - That was about **how many** of a player's shots are assisted, not **what each pass is worth**.
+  - The main test's range (0.37 to 1.53) includes values below 1, as #31's lean would suggest, so the two don't conflict. Neither settles it.
 
 ## What would change at a lower `α`
 
-PAA with assists per game, for qualified players, at `α` = 0.65 (the corrected interval's low end) against today's `α = 1`. #37 asked for this at the estimate, but 1.04 rounds to 1, which changes nothing, so it's shown at the low end instead. Full lists are in `out/summary.json`, `impact`.
+PAA with assists per game, for qualified players, at `α` = 0.35 against today's `α = 1`. 0.35 is the low end of the interval by inversion, rounded to 0.05. #37 asked for this at the estimate, but 1.04 rounds to 1, which changes nothing, so it's shown at the low end instead. Full lists are in `out/summary.json`, `impact`.
 
 | | 2025-26 | 2026-27 |
 |---|---|---|
-| Median rank move | 13 | 10 |
-| Median change per game | 0.19 | 0.19 |
-| Wembanyama | 81st → 48th | 39th → 19th |
-| Davis | | 167th → 123rd |
-| Giddey | 17th → 37th | 34th → 105th |
-| Trae Young | | 8th → 17th |
+| Median rank move | 25 | 19 |
+| Median change per game | 0.36 | 0.35 |
+| Wembanyama | 81st → 27th | 39th → 10th |
+| Davis | | 167th → 95th |
+| Cunningham | 15th → 117th | 15th → 72nd |
+| Giddey | 17th → 116th | 34th → 193rd |
+| Trae Young | | 8th → 56th |
 
 ## Departures from #37
 
-- **The harder simulation and the corrected interval.** Both were added in review, after the real number was known. #37's own simulation set `b_paa` = 1, about twice the real signal.
-- **Coverage.** #37 asked for intervals covering the truth about 90% of the time. The planned simulation's covered 77% to 87%, a miss at `α` = 0.5. The harder one's covered 82% to 91%, a miss at `α` = 0.
-- **The impact** is shown at the corrected interval's low end, not at the estimate, since the estimate rounds to 1.
-- **Exploratory parts,** none simulated: zones, spells, kinds of absence, team-season levels, carry-over, and franchise levels between seasons.
-- **The order of the checks** can't be seen in round 1's history (see *Checks*).
+- **The harder simulation and the interval by inversion** were added in review, after the real number was known. #37's own simulation set `b_paa` = 1, about twice the real signal.
+  - The first corrected interval after review round 1 (1.08, 0.65 to 2.18) applied the simulation's spread the wrong way round. It's gone.
+- **#37's width bar.** #37 applied it to its own simulation, which passed. Applied to the harder one, it would say "can't tell". The page stays either way.
+- **Coverage.** #37 asked for intervals covering the truth about 90% of the time.
+  - The planned simulation fell short at every `α`: 83%, 77% and 87%.
+  - The harder one fell short at `α` = 0 (82%), and was on target at 0.5 and 1 (91%).
+- **The impact** is shown at the low end of the interval by inversion, not at the estimate, since the estimate rounds to 1.
+- **Exploratory parts:**
+  - zones, spells, kinds of absence, team-season levels, carry-over, franchise levels between seasons, and the real-data calibration with its recalibrated fit;
+  - only team-season levels were simulated, in the harder simulation.
+- **The order of the checks** shows only in the commits (see *Checks*).
 
 ## Other things the fit says (not #37's question)
 
-- **A team loses only part of a missing player's PAA:** 0.57 on average, but that blends the kinds of absence. It's about 0.7 to 0.86 for injury and rest, 0.4 at other edges, and about 0 when he was traded, since the team got a player back.
+- **A team loses only part of a missing player's PAA:** 0.57 on average, but that blends the kinds of absence.
+  - For injury and rest, it's about 0.7 to 0.86.
+  - At other edges, it's 0.4, pulled down by values that are too spread out there.
+  - When he was traded, it's about 0, within a wide range, since the team got a player back.
 
   That's about PAA itself, not the split, and it affects every player alike. A separate issue if it's worth following.
 - **His attempts are replaced by worse ones:** 0.063 points per attempt below average (`b_att`, 0.048 to 0.077).
@@ -252,6 +353,10 @@ PAA with assists per game, for qualified players, at `α` = 0.65 (the corrected 
   - Folds are random games, so levels per fold don't absorb drift within a season. Half-season levels do, and barely move `α`.
   - The last 15 games of each season (tanking) are left out in another check, which doesn't move `α` much either.
   - One `b_paa` and one `b_net` cover all kinds of absence, which behave differently (see *Kinds of absence*).
+- **Fringe players' values are shrunk too little** (see *Method*). The recalibrated fit corrects for it on average.
 - **`f` is today's,** worked out from the last two seasons, for all four.
-- **The simulations** keep each player's true values fixed for the season (no role changes), and model a missing player's replacement only through `b_att`.
+- **The simulations have gaps:**
+  - they keep each player's true values fixed for the season (no role changes);
+  - they model a missing player's replacement only through `b_att`;
+  - they leave out NET luck.
 - **Absences mostly come from long spells** (65% are in spells over 10 games), and those say the least about `α`.
