@@ -251,11 +251,12 @@ def _grid_task(args):
 
 def pool(workers):
     """Worker processes with one maths thread each: twelve multi-threaded workers mostly wait on each
-    other. Workers start fresh (spawned), so they read these before loading numpy."""
+    other. Workers are spawned (start fresh), so they read these before loading numpy."""
+    import multiprocessing
+    from concurrent.futures import ProcessPoolExecutor
     for var in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
         os.environ[var] = "1"
-    from concurrent.futures import ProcessPoolExecutor
-    return ProcessPoolExecutor(workers, initializer=_init)
+    return ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("spawn"), initializer=_init)
 
 
 def real_b(st):
@@ -563,6 +564,8 @@ def inverted(est):
     p5, p95 = (np.array([sim[a]["p5_p95"][j] for a in sim]) for j in (0, 1))
     fine = np.round(np.arange(grid[0], grid[-1] + 1e-9, 0.01), 2)
     ok = fine[(np.interp(fine, grid, p5) <= est) & (est <= np.interp(fine, grid, p95))]
+    if not len(ok):
+        return None  # no true α on the grid gives an estimate like this one
     return {"estimate": round(float(est), 3), "interval90": [float(ok.min()), float(ok.max())],
             "at_grid_edge": bool(ok.min() == grid[0] or ok.max() == grid[-1]),
             "share_at_least_estimate": {a: round(float(np.mean(np.array(s["estimates"]) >= est)), 3)

@@ -21,9 +21,9 @@
 
 **The answer.**
 - **The best guess is about 1:** the passer gets about all of the slice.
-- **The data only narrow it down to between about a third and one and a half** (0.37 to 1.53).
+- **The data only narrow it down roughly:** to somewhere between about 0.4 and 1.9, depending on the method. (Above 1 would mean a pass is worth even more than `f` says; #37's rule keeps any change between 0 and 1.)
 - **Today's "all of it" is inside that range, so the page stays as it is.**
-- **"None of it" isn't inside it.** If passers really earned nothing extra, a result this high would turn up less than 1% of the time.
+- **"None of it" isn't inside it.** If passers really earned nothing extra, a result this high would turn up only a few times in a hundred at most. That's in this game-to-game test; the weaker season-to-season test can't rule it out.
 
 **What it can't tell you.**
 - **Whether the passer should get half of the slice or all of it.**
@@ -67,12 +67,13 @@ The best `α` is the one whose player values best predict how a team scores (tea
 
 ## The answer
 
-**Consistent with today's split. The data narrow `α` to about 0.37 to 1.53, and the page stays at `α = 1`.**
+**Consistent with today's split. The data narrow `α` only roughly, to about 0.4 to 1.9 depending on the method, and the page stays at `α = 1`.**
 
 - **The estimate:** 1.04, with a bootstrap 90% interval of 0.65 to 1.85.
 - **The interval by inversion** (not in #37's plan, see *Departures*): the true values of `α` whose middle 90% of estimates in the harder simulation holds 1.04 run from **0.37 to 1.53**.
   - It sits lower than the bootstrap interval because the estimates are skewed right.
   - For example, a true `α` of 0.5 gives an estimate of 1.04 or more 9% of the time.
+  - It holds `b_paa` fixed at 0.573. At other values inside `b_paa`'s own interval it moves: about 0.2 to 1.65 at 0.45, and 0.51 to 1.42 at 0.70. Fieller's interval, which allows for `b_paa`'s uncertainty, gives 0.66 to 1.94 (review round 3). Simulation noise moves the low end too (0.37 to 0.43).
 - **#37's rule, as written, keeps the page.**
   - Its power check was the planned simulation. That simulation's intervals were 0.54 to 0.66 wide, inside the bar of 1, so the check passed.
   - The real interval includes 1, so the page stays at `α = 1`.
@@ -115,7 +116,7 @@ The best `α` is the one whose player values best predict how a team scores (tea
      - Per game played, the slopes are 1.00, 0.98 and 1.01 for attempts, PAA and NET.
      - Weighted by absences, PAA's slope is **0.88 (0.79 to 0.96)**, and NET's is 1.01.
      - By kind of absence, PAA's slope is 1.01 inside a stint, 0.82 for moved players and **0.58 at other edges**.
-   - **The fix:** refitting with each value replaced by what the real data say it predicts gives `α` 0.93 (see *Results*).
+   - **A robustness fit:** refitting with each value replaced by what the real data say it predicts gives `α` 0.93 (see *Results*).
 4. **Intervals:** 90%, bootstrapping teams (franchises, all seasons together).
 
 ## Checks
@@ -225,7 +226,7 @@ Only the commit order is shown.
 - **The robustness fits agree.** The previous-season one is too wide to say anything:
   - only 71% of the absences are by players tracked the season before (the rest get that season's average);
   - roles change from one season to the next.
-- **Team-season levels give 0.77,** in line with what the harder simulation says the leak does to a true `α` of 1 (it reads 0.65 there).
+- **Team-season levels give 0.77,** in the direction the harder simulation says the leak goes (a true 1 reads 0.65 there; the two aren't like for like, since the simulation leaves out NET luck).
 - **The prediction curve is the same fit, shown as how much it explains.**
   - **How:** hold out one season at a time. On the other seasons, fit `b_att` and one coefficient on `PAA + α × NET`, for each `α`. The levels, opponents, home and rest are fitted on the held-out season's own games.
   - **What absences explain,** as a share of the team-game variance left after those:
@@ -305,7 +306,7 @@ A weaker second test, planned in #37:
 - **#31** (`research/trades/README.md`) leaned against `α = 1`.
   - Its finding: a finisher's assisted scoring mostly comes with him, and his effect on teammates' assists showed up only after offseason moves.
   - That was about **how many** of a player's shots are assisted, not **what each pass is worth**.
-  - The main test's range (0.37 to 1.53) includes values below 1, as #31's lean would suggest, so the two don't conflict. Neither settles it.
+  - The main test's range (about 0.4 to 1.9) includes values below 1, as #31's lean would suggest, so the two don't conflict. Neither settles it.
 
 ## What would change at a lower `α`
 
