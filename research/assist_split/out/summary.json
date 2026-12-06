@@ -1,0 +1,1022 @@
+{
+ "shares_today": {
+  "rim": 0.217,
+  "short": 0.187,
+  "long": 0.058,
+  "three": 0.143
+ },
+ "data": {
+  "team_games": 8034,
+  "tracked_player_seasons": 1129,
+  "absences": 27058,
+  "team_games_with_an_absence": 7049,
+  "seasons": {
+   "2023-24": 2460,
+   "2024-25": 2460,
+   "2025-26": 2460,
+   "2026-27": 654
+  }
+ },
+ "main": {
+  "att": [
+   0.063,
+   0.048,
+   0.077
+  ],
+  "paa": [
+   0.573,
+   0.28,
+   0.892
+  ],
+  "net": [
+   0.596,
+   0.377,
+   0.825
+  ],
+  "alpha_net": [
+   1.04,
+   0.649,
+   1.846
+  ],
+  "rows": 8034,
+  "resid_sd": 10.8
+ },
+ "team_season_levels": {
+  "att": [
+   0.057,
+   0.043,
+   0.073
+  ],
+  "paa": [
+   0.923,
+   0.674,
+   1.191
+  ],
+  "net": [
+   0.713,
+   0.504,
+   0.945
+  ],
+  "alpha_net": [
+   0.772,
+   0.549,
+   1.059
+  ],
+  "rows": 8034,
+  "resid_sd": 11.14
+ },
+ "half_season_levels": {
+  "att": [
+   0.066,
+   0.049,
+   0.082
+  ],
+  "paa": [
+   0.612,
+   0.298,
+   0.94
+  ],
+  "net": [
+   0.59,
+   0.332,
+   0.871
+  ],
+  "alpha_net": [
+   0.963,
+   0.542,
+   1.846
+  ],
+  "rows": 8034,
+  "resid_sd": 10.38
+ },
+ "without_last_15": {
+  "att": [
+   0.057,
+   0.038,
+   0.079
+  ],
+  "paa": [
+   0.733,
+   0.403,
+   1.072
+  ],
+  "net": [
+   0.839,
+   0.562,
+   1.115
+  ],
+  "alpha_net": [
+   1.145,
+   0.792,
+   1.864
+  ],
+  "rows": 6684,
+  "resid_sd": 10.64
+ },
+ "previous_season_values": {
+  "att": [
+   0.06,
+   0.044,
+   0.078
+  ],
+  "paa": [
+   0.377,
+   -0.05,
+   0.788
+  ],
+  "net": [
+   0.591,
+   0.281,
+   0.898
+  ],
+  "alpha_net": [
+   1.567,
+   -1.677,
+   5.535
+  ],
+  "rows": 5574,
+  "resid_sd": 11.13,
+  "absences_with_previous_season": 0.709
+ },
+ "passing_and_finishing": {
+  "att": [
+   0.072,
+   -0.022,
+   0.163
+  ],
+  "paa": [
+   0.596,
+   0.266,
+   0.902
+  ],
+  "a": [
+   0.569,
+   0.179,
+   0.955
+  ],
+  "c": [
+   -0.666,
+   -1.329,
+   0.016
+  ],
+  "alpha_a": [
+   0.955,
+   0.27,
+   2.519
+  ],
+  "alpha_c": [
+   1.118,
+   -0.004,
+   2.242
+  ],
+  "rows": 8034,
+  "resid_sd": 10.8
+ },
+ "by_zone": {
+  "att": [
+   0.063,
+   0.048,
+   0.077
+  ],
+  "paa": [
+   0.711,
+   0.383,
+   1.027
+  ],
+  "net_in": [
+   0.988,
+   0.617,
+   1.385
+  ],
+  "net_out": [
+   0.044,
+   -0.521,
+   0.599
+  ],
+  "alpha_net_in": [
+   1.39,
+   0.964,
+   2.154
+  ],
+  "alpha_net_out": [
+   0.061,
+   -0.743,
+   1.109
+  ],
+  "rows": 8034,
+  "resid_sd": 10.8
+ },
+ "prediction": {
+  "r2_by_alpha": {
+   "-0.50": 0.00976,
+   "-0.45": 0.00979,
+   "-0.40": 0.00983,
+   "-0.35": 0.00988,
+   "-0.30": 0.00994,
+   "-0.25": 0.01001,
+   "-0.20": 0.0101,
+   "-0.15": 0.0102,
+   "-0.10": 0.01031,
+   "-0.05": 0.01043,
+   "0.00": 0.01057,
+   "0.05": 0.01072,
+   "0.10": 0.01087,
+   "0.15": 0.01103,
+   "0.20": 0.01119,
+   "0.25": 0.01134,
+   "0.30": 0.0115,
+   "0.35": 0.01164,
+   "0.40": 0.01178,
+   "0.45": 0.01191,
+   "0.50": 0.01202,
+   "0.55": 0.01212,
+   "0.60": 0.01221,
+   "0.65": 0.01228,
+   "0.70": 0.01235,
+   "0.75": 0.0124,
+   "0.80": 0.01244,
+   "0.85": 0.01247,
+   "0.90": 0.0125,
+   "0.95": 0.01251,
+   "1.00": 0.01252,
+   "1.05": 0.01253,
+   "1.10": 0.01253,
+   "1.15": 0.01253,
+   "1.20": 0.01252,
+   "1.25": 0.01251,
+   "1.30": 0.0125,
+   "1.35": 0.01249,
+   "1.40": 0.01247,
+   "1.45": 0.01246,
+   "1.50": 0.01244,
+   "1.55": 0.01242,
+   "1.60": 0.01241,
+   "1.65": 0.01239,
+   "1.70": 0.01237,
+   "1.75": 0.01235,
+   "1.80": 0.01234,
+   "1.85": 0.01232,
+   "1.90": 0.0123,
+   "1.95": 0.01228,
+   "2.00": 0.01227
+  },
+  "best_alpha": 1.1,
+  "r2_best": 0.01253,
+  "r2_alpha_0": 0.01057,
+  "r2_alpha_1": 0.01252
+ },
+ "between_seasons": {
+  "team_seasons": 90,
+  "att": [
+   0.119,
+   0.07,
+   0.165
+  ],
+  "paa": [
+   0.606,
+   0.497,
+   0.737
+  ],
+  "net": [
+   0.14,
+   -0.179,
+   0.493
+  ],
+  "new": [
+   0.186,
+   -0.741,
+   0.998
+  ],
+  "alpha_net": [
+   0.231,
+   -0.288,
+   0.789
+  ]
+ },
+ "between_seasons_franchise_levels": {
+  "team_seasons": 90,
+  "att": [
+   0.119,
+   0.074,
+   0.163
+  ],
+  "paa": [
+   0.281,
+   0.039,
+   0.53
+  ],
+  "net": [
+   0.214,
+   -0.209,
+   0.662
+  ],
+  "new": [
+   0.336,
+   -0.49,
+   1.168
+  ],
+  "alpha_net": [
+   0.76,
+   -1.028,
+   3.327
+  ]
+ },
+ "carry_over": {
+  "stayed": {
+   "players": 524,
+   "att": {
+    "corr": 0.901,
+    "slope": 0.888
+   },
+   "paa": {
+    "corr": 0.605,
+    "slope": 0.628
+   },
+   "net": {
+    "corr": 0.893,
+    "slope": 0.922
+   }
+  },
+  "moved": {
+   "players": 114,
+   "att": {
+    "corr": 0.79,
+    "slope": 0.781
+   },
+   "paa": {
+    "corr": 0.6,
+    "slope": 0.687
+   },
+   "net": {
+    "corr": 0.823,
+    "slope": 0.853
+   }
+  }
+ },
+ "spells": {
+  "split_at_3": {
+   "up_to_3": {
+    "absences": 5079,
+    "att": 0.056,
+    "paa": [
+     0.796,
+     0.339,
+     1.241
+    ],
+    "net": [
+     0.717,
+     0.332,
+     1.129
+    ],
+    "alpha_net": [
+     0.9,
+     0.385,
+     2.065
+    ]
+   },
+   "over_3": {
+    "absences": 21979,
+    "att": 0.066,
+    "paa": [
+     0.467,
+     0.091,
+     0.873
+    ],
+    "net": [
+     0.536,
+     0.264,
+     0.833
+    ],
+    "alpha_net": [
+     1.149,
+     0.487,
+     3.261
+    ]
+   }
+  },
+  "split_at_10": {
+   "up_to_10": {
+    "absences": 9486,
+    "att": 0.06,
+    "paa": [
+     0.777,
+     0.443,
+     1.108
+    ],
+    "net": [
+     0.841,
+     0.538,
+     1.171
+    ],
+    "alpha_net": [
+     1.082,
+     0.719,
+     1.84
+    ]
+   },
+   "over_10": {
+    "absences": 17572,
+    "att": 0.065,
+    "paa": [
+     0.309,
+     -0.177,
+     0.756
+    ],
+    "net": [
+     0.209,
+     -0.219,
+     0.633
+    ],
+    "alpha_net": [
+     0.679,
+     -3.13,
+     5.006
+    ]
+   }
+  }
+ },
+ "kinds": {
+  "joint": {
+   "inside": {
+    "absences": 11484,
+    "att": 0.068,
+    "paa": [
+     0.708,
+     0.371,
+     1.04
+    ],
+    "net": [
+     0.621,
+     0.346,
+     0.909
+    ],
+    "alpha_net": [
+     0.877,
+     0.503,
+     1.616
+    ]
+   },
+   "moved": {
+    "absences": 8922,
+    "att": 0.006,
+    "paa": [
+     -0.023,
+     -0.629,
+     0.606
+    ],
+    "net": [
+     0.878,
+     0.313,
+     1.485
+    ],
+    "alpha_net": [
+     -37.405,
+     -17.235,
+     21.092
+    ]
+   },
+   "edge": {
+    "absences": 6652,
+    "att": 0.065,
+    "paa": [
+     0.392,
+     -0.382,
+     1.099
+    ],
+    "net": [
+     0.348,
+     -0.058,
+     0.889
+    ],
+    "alpha_net": [
+     0.89,
+     -3.743,
+     5.494
+    ]
+   }
+  },
+  "inside_alone": {
+   "att": [
+    0.047,
+    0.029,
+    0.066
+   ],
+   "paa": [
+    0.858,
+    0.517,
+    1.198
+   ],
+   "net": [
+    0.622,
+    0.368,
+    0.908
+   ],
+   "alpha_net": [
+    0.725,
+    0.438,
+    1.185
+   ],
+   "rows": 8034,
+   "resid_sd": 10.82
+  }
+ },
+ "calibration_real": {
+  "rows_shrunk_cols_values": [
+   "att",
+   "paa",
+   "net"
+  ],
+  "per_game": [
+   [
+    1.002,
+    0.003,
+    -0.0
+   ],
+   [
+    -0.023,
+    0.978,
+    0.009
+   ],
+   [
+    0.003,
+    0.026,
+    1.014
+   ]
+  ],
+  "by_absences": [
+   [
+    0.995,
+    0.001,
+    0.001
+   ],
+   [
+    -0.031,
+    0.876,
+    0.012
+   ],
+   [
+    0.016,
+    -0.044,
+    1.012
+   ]
+  ],
+  "by_absences_diag_p5_p95": [
+   [
+    0.988,
+    0.791,
+    1.001
+   ],
+   [
+    1.002,
+    0.962,
+    1.022
+   ]
+  ],
+  "by_kind_diag": {
+   "inside": [
+    1.005,
+    1.008,
+    1.013
+   ],
+   "moved": [
+    0.987,
+    0.82,
+    1.006
+   ],
+   "edge": [
+    0.978,
+    0.581,
+    1.017
+   ]
+  }
+ },
+ "recalibrated": {
+  "att": [
+   0.064,
+   0.049,
+   0.079
+  ],
+  "paa": [
+   0.658,
+   0.329,
+   1.01
+  ],
+  "net": [
+   0.614,
+   0.398,
+   0.855
+  ],
+  "alpha_net": [
+   0.934,
+   0.613,
+   1.626
+  ],
+  "rows": 8034,
+  "resid_sd": 10.8
+ },
+ "main_inverted": {
+  "estimate": 1.04,
+  "interval90": [
+   0.37,
+   1.53
+  ],
+  "at_grid_edge": false,
+  "share_at_least_estimate": {
+   "0.0": 0.006,
+   "0.1": 0.002,
+   "0.2": 0.014,
+   "0.3": 0.022,
+   "0.4": 0.066,
+   "0.5": 0.094,
+   "0.6": 0.126,
+   "0.7": 0.232,
+   "0.8": 0.332,
+   "0.9": 0.39,
+   "1.0": 0.544,
+   "1.1": 0.654,
+   "1.2": 0.748,
+   "1.3": 0.822,
+   "1.4": 0.894,
+   "1.5": 0.944,
+   "1.6": 0.968,
+   "1.7": 0.98,
+   "1.8": 0.992,
+   "1.9": 0.996,
+   "2.0": 0.996
+  }
+ },
+ "impact": {
+  "inverted_low_end": {
+   "alpha_used": 0.35,
+   "2025-26": {
+    "qualified": 268,
+    "rank_moves_median": 25.0,
+    "rank_moves_max": 146,
+    "abs_change_pg_median": 0.358,
+    "abs_change_pg_p90": 0.804,
+    "watch": {
+     "Wembanyama": {
+      "name": "Victor Wembanyama",
+      "today": 0.5,
+      "rank_today": 81,
+      "at_alpha": 1.22,
+      "rank_at_alpha": 27
+     },
+     "Jokic": {
+      "name": "Nikola Joki\u0107",
+      "today": 5.74,
+      "rank_today": 2,
+      "at_alpha": 4.36,
+      "rank_at_alpha": 2
+     },
+     "Gilgeous-Alexander": {
+      "name": "Shai Gilgeous-Alexander",
+      "today": 5.82,
+      "rank_today": 1,
+      "at_alpha": 4.56,
+      "rank_at_alpha": 1
+     },
+     "Antetokounmpo": {
+      "name": "Giannis Antetokounmpo",
+      "today": 3.3,
+      "rank_today": 5,
+      "at_alpha": 3.27,
+      "rank_at_alpha": 3
+     },
+     "Doncic": {
+      "name": "Luka Don\u010di\u0107",
+      "today": 4.1,
+      "rank_today": 3,
+      "at_alpha": 2.68,
+      "rank_at_alpha": 4
+     },
+     "Curry": {
+      "name": "Stephen Curry",
+      "today": 2.24,
+      "rank_today": 14,
+      "at_alpha": 2.35,
+      "rank_at_alpha": 6
+     },
+     "Edwards": {
+      "name": "Anthony Edwards",
+      "today": 1.54,
+      "rank_today": 28,
+      "at_alpha": 1.57,
+      "rank_at_alpha": 15
+     },
+     "Brunson": {
+      "name": "Jalen Brunson",
+      "today": 1.65,
+      "rank_today": 25,
+      "at_alpha": 0.57,
+      "rank_at_alpha": 71
+     },
+     "Gobert": {
+      "name": "Rudy Gobert",
+      "today": 0.73,
+      "rank_today": 58,
+      "at_alpha": 1.11,
+      "rank_at_alpha": 33
+     },
+     "Hauser": {
+      "name": "Sam Hauser",
+      "today": -0.47,
+      "rank_today": 191,
+      "at_alpha": -0.07,
+      "rank_at_alpha": 156
+     },
+     "D. Robinson": {
+      "name": "Duncan Robinson",
+      "today": 0.28,
+      "rank_today": 108,
+      "at_alpha": 0.74,
+      "rank_at_alpha": 57
+     },
+     "Kennard": {
+      "name": "Luke Kennard",
+      "today": 1.16,
+      "rank_today": 37,
+      "at_alpha": 1.22,
+      "rank_at_alpha": 28
+     },
+     "K. Thompson": {
+      "name": "Klay Thompson",
+      "today": -1.78,
+      "rank_today": 263,
+      "at_alpha": -1.24,
+      "rank_at_alpha": 252
+     }
+    },
+    "gain_most": [
+     {
+      "name": "Lauri Markkanen",
+      "today": -0.81,
+      "rank_today": 227,
+      "at_alpha": 0.48,
+      "rank_at_alpha": 81
+     },
+     {
+      "name": "Deandre Ayton",
+      "today": 0.38,
+      "rank_today": 95,
+      "at_alpha": 1.26,
+      "rank_at_alpha": 26
+     },
+     {
+      "name": "Jarrett Allen",
+      "today": 0.65,
+      "rank_today": 69,
+      "at_alpha": 1.45,
+      "rank_at_alpha": 21
+     },
+     {
+      "name": "Jalen Duren",
+      "today": 1.87,
+      "rank_today": 18,
+      "at_alpha": 2.66,
+      "rank_at_alpha": 5
+     },
+     {
+      "name": "John Collins",
+      "today": 0.24,
+      "rank_today": 112,
+      "at_alpha": 1.01,
+      "rank_at_alpha": 39
+     }
+    ],
+    "lose_most": [
+     {
+      "name": "Cade Cunningham",
+      "today": 2.17,
+      "rank_today": 15,
+      "at_alpha": 0.23,
+      "rank_at_alpha": 117
+     },
+     {
+      "name": "Josh Giddey",
+      "today": 1.91,
+      "rank_today": 17,
+      "at_alpha": 0.23,
+      "rank_at_alpha": 116
+     },
+     {
+      "name": "James Harden",
+      "today": 3.62,
+      "rank_today": 4,
+      "at_alpha": 2.03,
+      "rank_at_alpha": 11
+     },
+     {
+      "name": "Luka Don\u010di\u0107",
+      "today": 4.1,
+      "rank_today": 3,
+      "at_alpha": 2.68,
+      "rank_at_alpha": 4
+     },
+     {
+      "name": "Isaiah Collier",
+      "today": 1.84,
+      "rank_today": 19,
+      "at_alpha": 0.43,
+      "rank_at_alpha": 86
+     }
+    ]
+   },
+   "2026-27": {
+    "qualified": 253,
+    "rank_moves_median": 19.0,
+    "rank_moves_max": 159,
+    "abs_change_pg_median": 0.349,
+    "abs_change_pg_p90": 0.824,
+    "watch": {
+     "Wembanyama": {
+      "name": "Victor Wembanyama",
+      "today": 1.18,
+      "rank_today": 39,
+      "at_alpha": 2.31,
+      "rank_at_alpha": 10
+     },
+     "Davis": {
+      "name": "Anthony Davis",
+      "today": -0.38,
+      "rank_today": 167,
+      "at_alpha": 0.47,
+      "rank_at_alpha": 95
+     },
+     "Jokic": {
+      "name": "Nikola Joki\u0107",
+      "today": 3.02,
+      "rank_today": 7,
+      "at_alpha": 2.16,
+      "rank_at_alpha": 13
+     },
+     "Gilgeous-Alexander": {
+      "name": "Shai Gilgeous-Alexander",
+      "today": 0.94,
+      "rank_today": 58,
+      "at_alpha": 0.28,
+      "rank_at_alpha": 111
+     },
+     "Antetokounmpo": {
+      "name": "Giannis Antetokounmpo",
+      "today": 3.04,
+      "rank_today": 6,
+      "at_alpha": 3.21,
+      "rank_at_alpha": 4
+     },
+     "Doncic": {
+      "name": "Luka Don\u010di\u0107",
+      "today": 4.63,
+      "rank_today": 2,
+      "at_alpha": 3.3,
+      "rank_at_alpha": 3
+     },
+     "Curry": {
+      "name": "Stephen Curry",
+      "today": 5.0,
+      "rank_today": 1,
+      "at_alpha": 5.24,
+      "rank_at_alpha": 1
+     },
+     "Edwards": {
+      "name": "Anthony Edwards",
+      "today": 0.0,
+      "rank_today": 129,
+      "at_alpha": 0.45,
+      "rank_at_alpha": 96
+     },
+     "Tatum": {
+      "name": "Jayson Tatum",
+      "today": 0.41,
+      "rank_today": 97,
+      "at_alpha": -0.47,
+      "rank_at_alpha": 180
+     },
+     "Brunson": {
+      "name": "Jalen Brunson",
+      "today": -0.86,
+      "rank_today": 206,
+      "at_alpha": -1.49,
+      "rank_at_alpha": 235
+     },
+     "Gobert": {
+      "name": "Rudy Gobert",
+      "today": -1.6,
+      "rank_today": 237,
+      "at_alpha": -1.5,
+      "rank_at_alpha": 236
+     },
+     "Hauser": {
+      "name": "Sam Hauser",
+      "today": -0.04,
+      "rank_today": 132,
+      "at_alpha": 0.38,
+      "rank_at_alpha": 102
+     },
+     "D. Robinson": {
+      "name": "Duncan Robinson",
+      "today": 0.6,
+      "rank_today": 80,
+      "at_alpha": 1.3,
+      "rank_at_alpha": 38
+     },
+     "Hield": {
+      "name": "Buddy Hield",
+      "today": 1.24,
+      "rank_today": 37,
+      "at_alpha": 1.5,
+      "rank_at_alpha": 25
+     },
+     "Kennard": {
+      "name": "Luke Kennard",
+      "today": 0.68,
+      "rank_today": 74,
+      "at_alpha": 0.8,
+      "rank_at_alpha": 68
+     },
+     "K. Thompson": {
+      "name": "Klay Thompson",
+      "today": -0.38,
+      "rank_today": 168,
+      "at_alpha": 0.25,
+      "rank_at_alpha": 116
+     }
+    },
+    "gain_most": [
+     {
+      "name": "Victor Wembanyama",
+      "today": 1.18,
+      "rank_today": 39,
+      "at_alpha": 2.31,
+      "rank_at_alpha": 10
+     },
+     {
+      "name": "Tristan Da Silva",
+      "today": 0.59,
+      "rank_today": 81,
+      "at_alpha": 1.55,
+      "rank_at_alpha": 24
+     },
+     {
+      "name": "Michael Porter Jr.",
+      "today": 0.1,
+      "rank_today": 122,
+      "at_alpha": 1.01,
+      "rank_at_alpha": 55
+     },
+     {
+      "name": "Anthony Davis",
+      "today": -0.38,
+      "rank_today": 167,
+      "at_alpha": 0.47,
+      "rank_at_alpha": 95
+     },
+     {
+      "name": "Lauri Markkanen",
+      "today": -1.74,
+      "rank_today": 243,
+      "at_alpha": -0.9,
+      "rank_at_alpha": 211
+     }
+    ],
+    "lose_most": [
+     {
+      "name": "Josh Giddey",
+      "today": 1.39,
+      "rank_today": 34,
+      "at_alpha": -0.58,
+      "rank_at_alpha": 193
+     },
+     {
+      "name": "Trae Young",
+      "today": 2.82,
+      "rank_today": 8,
+      "at_alpha": 1.0,
+      "rank_at_alpha": 56
+     },
+     {
+      "name": "Cade Cunningham",
+      "today": 2.3,
+      "rank_today": 15,
+      "at_alpha": 0.73,
+      "rank_at_alpha": 72
+     },
+     {
+      "name": "Andrew Nembhard",
+      "today": 1.18,
+      "rank_today": 41,
+      "at_alpha": -0.24,
+      "rank_at_alpha": 157
+     },
+     {
+      "name": "Luka Don\u010di\u0107",
+      "today": 4.63,
+      "rank_today": 2,
+      "at_alpha": 3.3,
+      "rank_at_alpha": 3
+     }
+    ]
+   }
+  }
+ }
+}
