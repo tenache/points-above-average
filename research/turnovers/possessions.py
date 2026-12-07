@@ -47,6 +47,7 @@ def events(pbp_html):
                 out.append((period, left, team, "drb", None))
             elif text.startswith("Offensive rebound"):
                 out.append((period, left, team, "orb", None))
+            # Foul rows never say "makes" or "misses"; the guard only keeps a player named "Makes" safe.
             elif (shot := FIELD_GOAL.search(text)) and " foul" not in text:
                 out.append((period, left, team, "fg", int(shot.group(2)) if shot.group(1) == "makes" else 0))
             elif throw := FREE_THROW.search(text):
@@ -83,6 +84,10 @@ def possessions(game_events):
             if current:
                 out.append(tuple(current))
             current, pending, last_period = None, None, period
+        if kind == "ft" and detail[3] not in ("", "technical") and pending and current and team != current[0]:
+            # Flagrant or clear-path free throws for the team that was just scored on: the ball has passed.
+            hand_over(other[current[0]], "score", *pending)
+            pending = None
         if kind == "ft" and detail[3]:
             # The ball doesn't change hands. Technical points aren't the possession's (anyone can
             # shoot them); flagrant and clear-path points are. A rebound after a miss is a formality.

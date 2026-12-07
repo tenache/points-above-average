@@ -3,24 +3,24 @@
  "games_read_exactly": 3000,
  "points_per_possession": {
   "dead": {
-   "true": 1.1533,
-   "found": 1.1533,
-   "possessions": 85077
+   "true": 1.1471,
+   "found": 1.1471,
+   "possessions": 84637
   },
   "drb": {
-   "true": 1.1892,
-   "found": 1.1892,
-   "possessions": 445519
+   "true": 1.1911,
+   "found": 1.1911,
+   "possessions": 446088
   },
   "score": {
-   "true": 1.1494,
-   "found": 1.1494,
-   "possessions": 660213
+   "true": 1.1658,
+   "found": 1.1658,
+   "possessions": 660835
   },
   "steal": {
-   "true": 1.2918,
-   "found": 1.2918,
-   "possessions": 104090
+   "true": 1.2943,
+   "found": 1.2943,
+   "possessions": 103691
   }
  }
 }

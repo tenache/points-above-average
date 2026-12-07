@@ -64,10 +64,11 @@ def game(rng):
     other = {"away": "home", "home": "away"}
     events, truth = [], []
     for period in range(1, 5):
-        left, team, start = 720.0, rng.choice(["away", "home"]), "period"
+        left, team, start, bonus = 720.0, rng.choice(["away", "home"]), "period", 0
         while left > 0:
             plays, points, end = _play(rng, start)
-            truth.append((team, start, period, left, points))
+            truth.append((team, start, period, left, points + bonus))
+            bonus = 0
             for index, (kind, detail) in enumerate(plays):
                 if kind == "formality":  # the page writes it as either team's rebound
                     events.append((period, left, other[team], "drb", None) if rng.random() < 0.3
@@ -101,6 +102,9 @@ def game(rng):
                 start = "steal" if plays[-1][1] else "dead"
             else:
                 start = "score"
+                if rng.random() < 0.02:  # a flagrant on the inbound: the new offense shoots and keeps the ball
+                    bonus = rng.random() < 0.8
+                    events.append((period, left, other[team], "ft", (bonus, 1, 1, "flagrant")))
             team = other[team]
     return events, truth
 
