@@ -59,13 +59,16 @@ def events(pbp_html):
     return out, final
 
 
-def possessions(game_events):
+def possessions(game_events, plays=False):
     """Possessions as (team, start kind, period, seconds left at the start, points).
 
     Start kinds: "steal", "dead" (any other turnover), "drb", "score" (the other team scored),
     "period", "unknown" (a team acted without the ball: the reader lost track, e.g. a jump ball).
     The ball changes hands on a made field goal (once any and-one free throw at the same
-    time has been taken), a made last free throw, a defensive rebound or a turnover."""
+    time has been taken), a made last free throw, a defensive rebound or a turnover.
+
+    With plays=True (#45), an offensive rebound also starts a new play for the same team (start
+    "orb"), except the formality after a missed non-last free throw."""
     other = {"away": "home", "home": "away"}
     out = []
     current = None  # [team, start, period, left, points]
@@ -128,6 +131,8 @@ def possessions(game_events):
         elif kind == "orb":
             if team != current[0]:
                 hand_over(team, "unknown", period, left)
+            elif plays and not rebound_formality:
+                hand_over(team, "orb", period, left)
         elif kind == "to":
             if team == current[0]:
                 hand_over(other[team], "steal" if detail else "dead", period, left)

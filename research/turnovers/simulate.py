@@ -60,14 +60,20 @@ def _play(rng, start):
 
 
 def game(rng):
-    """Events and the true possessions (team, start, period, seconds left, points) of one game."""
+    """Events, the true possessions (team, start, period, seconds left, points) of one game, and its
+    true plays (#45: an offensive rebound, not the free-throw formality, starts a new play)."""
     other = {"away": "home", "home": "away"}
-    events, truth = [], []
+    events, truth, plays_truth = [], [], []
+
+    def add(points):
+        truth[-1] = truth[-1][:4] + (truth[-1][4] + points,)
+        plays_truth[-1] = plays_truth[-1][:4] + (plays_truth[-1][4] + points,)
     for period in range(1, 5):
         left, team, start, bonus = 720.0, rng.choice(["away", "home"]), "period", 0
         while left > 0:
             plays, points, end = _play(rng, start)
-            truth.append((team, start, period, left, points + bonus))
+            truth.append((team, start, period, left, bonus))
+            plays_truth.append((team, start, period, left, bonus))
             bonus = 0
             for index, (kind, detail) in enumerate(plays):
                 if kind == "formality":  # the page writes it as either team's rebound
@@ -76,9 +82,15 @@ def game(rng):
                     continue
                 left = max(0.0, left - (0 if kind == "ft" else rng.uniform(2, 9)))
                 events.append((period, left, team, kind, detail))
+                if kind == "orb":
+                    plays_truth.append((team, "orb", period, left, 0))
+                add(detail if kind == "fg" else detail[0] if kind == "ft" else 0)
                 # Extras only after a miss mid-possession: after a make or the last play, they would be
                 # ambiguous on a real page too (an and-one, or the next possession).
-                roll = rng.random() if index < len(plays) - 1 and kind == "fg" and not detail else 1
+                # Not right before an offensive rebound either: after a missed technical or clear-path
+                # free throw, that rebound would read as the free throw's formality.
+                roll = (rng.random() if index < len(plays) - 1 and kind == "fg" and not detail
+                        and plays[index + 1][0] != "orb" else 1)
                 if roll < 0.01:  # a technical free throw for the defense: not this possession's
                     events.append((period, left, other[team], "ft", (True, 1, 1, "technical")))
                 elif roll < 0.015:  # the offense misses a technical, written as the defense's rebound
@@ -89,7 +101,7 @@ def game(rng):
                 elif roll < 0.023:  # clear path: the offense scores and keeps the ball
                     made = rng.random() < 0.8
                     events.append((period, left, team, "ft", (made, 1, 1, "clear path")))
-                    truth[-1] = truth[-1][:4] + (truth[-1][4] + made,)
+                    add(made)
             if left <= 0:
                 break
             if end == "miss":
@@ -106,16 +118,17 @@ def game(rng):
                     bonus = rng.random() < 0.8
                     events.append((period, left, other[team], "ft", (bonus, 1, 1, "flagrant")))
             team = other[team]
-    return events, truth
+    return events, truth, plays_truth
 
 
-def run(games=3000, seed=1):
+def run(games=3000, seed=1, plays=False):
     rng = random.Random(seed)
     found, true = {}, {}
     exact = 0
     for _ in range(games):
-        events, truth = game(rng)
-        got = possessions(events)
+        events, truth, plays_truth = game(rng)
+        truth = plays_truth if plays else truth
+        got = possessions(events, plays=plays)
         exact += [p for p in got if counted(p)] == [t for t in truth if counted(t)]
         for source, store in ((got, found), (truth, true)):
             for p in source:
@@ -127,7 +140,7 @@ def run(games=3000, seed=1):
                                              "found": round(found[k][1] / found[k][0], 4),
                                              "possessions": found[k][0]} for k in sorted(true)}}
     OUT.mkdir(exist_ok=True)
-    (OUT / "simulation.json").write_text(json.dumps(result, indent=1))
+    (OUT / ("simulation_plays.json" if plays else "simulation.json")).write_text(json.dumps(result, indent=1))
     return result
 
 
