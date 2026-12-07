@@ -8,6 +8,7 @@ No metric replaces watching the game.
 Stats inform the eye test; the eye test informs the stats.
 Volume and efficiency together, never one alone.
 A metric that finds hidden gems is good. One whose gems aren't gems is bad.
+A metric can't prove itself: try to check it against something outside it.
 Prediction is a check, not the goal: we're fans, not investors.
 
 ## How
