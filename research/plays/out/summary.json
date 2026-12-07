@@ -1,0 +1,245 @@
+{
+ "all": {
+  "league": {
+   "reader_turnovers": 45386,
+   "points": 355019,
+   "team_turnovers": 2268,
+   "plays_with_2_or_more": 50,
+   "no_attempt: lost track": 327,
+   "no_attempt: made lone free throw": 268,
+   "no_attempt: period ends": 6913,
+   "play_points": 355740,
+   "unknown": 334,
+   "player_turnovers": 43118,
+   "turnovers_without_the_ball": 67,
+   "attempts": 306825,
+   "plays": 359573,
+   "no_attempt: other": 58,
+   "points_per_play": 0.9893,
+   "points_per_attempt": 1.1571,
+   "points_per_attempt_or_turnover": 1.008,
+   "attempts_plus_turnovers": 352211,
+   "plays_over_attempts_plus_turnovers": 1.0209
+  },
+  "turnovers": {
+   "games": 1552,
+   "possessions": {
+    "steal": 24990,
+    "dead": 18226,
+    "drb": 104081,
+    "score": 146928
+   },
+   "ppp_steal": [
+    1.1712,
+    1.1582,
+    1.1859
+   ],
+   "ppp_dead": [
+    0.9822,
+    0.9655,
+    0.9983
+   ],
+   "ppp_drb": [
+    1.0228,
+    1.0152,
+    1.0301
+   ],
+   "ppp_score": [
+    0.9708,
+    0.9648,
+    0.9769
+   ],
+   "baseline": [
+    0.9923,
+    0.9874,
+    0.9968
+   ],
+   "extra_steal": [
+    0.1788,
+    0.1657,
+    0.194
+   ],
+   "extra_dead": [
+    -0.0102,
+    -0.0274,
+    0.0067
+   ],
+   "extra_any": [
+    0.0991,
+    0.0874,
+    0.1115
+   ],
+   "steal_minus_dead": [
+    0.189,
+    0.1685,
+    0.2108
+   ]
+  },
+  "orb_plays": [
+   42992,
+   45170
+  ]
+ },
+ "2025-26": {
+  "league": {
+   "reader_turnovers": 35652,
+   "points": 282870,
+   "team_turnovers": 1757,
+   "plays_with_2_or_more": 44,
+   "no_attempt: lost track": 248,
+   "no_attempt: made lone free throw": 188,
+   "no_attempt: period ends": 5499,
+   "play_points": 283458,
+   "unknown": 253,
+   "player_turnovers": 33895,
+   "turnovers_without_the_ball": 39,
+   "attempts": 243748,
+   "plays": 285233,
+   "no_attempt: other": 40,
+   "points_per_play": 0.9938,
+   "points_per_attempt": 1.1605,
+   "points_per_attempt_or_turnover": 1.0124,
+   "attempts_plus_turnovers": 279400,
+   "plays_over_attempts_plus_turnovers": 1.0209
+  },
+  "turnovers": {
+   "games": 1230,
+   "possessions": {
+    "steal": 19921,
+    "dead": 14045,
+    "drb": 82671,
+    "score": 117206
+   },
+   "ppp_steal": [
+    1.1785,
+    1.1633,
+    1.1937
+   ],
+   "ppp_dead": [
+    0.9877,
+    0.9682,
+    1.0065
+   ],
+   "ppp_drb": [
+    1.0256,
+    1.0167,
+    1.0337
+   ],
+   "ppp_score": [
+    0.9744,
+    0.968,
+    0.9809
+   ],
+   "baseline": [
+    0.9955,
+    0.9898,
+    1.001
+   ],
+   "extra_steal": [
+    0.183,
+    0.1669,
+    0.1989
+   ],
+   "extra_dead": [
+    -0.0079,
+    -0.0283,
+    0.0123
+   ],
+   "extra_any": [
+    0.1041,
+    0.0909,
+    0.1177
+   ],
+   "steal_minus_dead": [
+    0.1908,
+    0.1677,
+    0.2156
+   ]
+  },
+  "orb_plays": [
+   33681,
+   35670
+  ]
+ },
+ "2026-27": {
+  "league": {
+   "reader_turnovers": 9734,
+   "points": 72149,
+   "team_turnovers": 511,
+   "plays_with_2_or_more": 6,
+   "no_attempt: lost track": 79,
+   "no_attempt: made lone free throw": 80,
+   "no_attempt: period ends": 1414,
+   "play_points": 72282,
+   "unknown": 81,
+   "player_turnovers": 9223,
+   "turnovers_without_the_ball": 28,
+   "attempts": 63077,
+   "plays": 74340,
+   "no_attempt: other": 18,
+   "points_per_play": 0.9723,
+   "points_per_attempt": 1.1438,
+   "points_per_attempt_or_turnover": 0.9909,
+   "attempts_plus_turnovers": 72811,
+   "plays_over_attempts_plus_turnovers": 1.021
+  },
+  "turnovers": {
+   "games": 322,
+   "possessions": {
+    "steal": 5069,
+    "dead": 4181,
+    "drb": 21410,
+    "score": 29722
+   },
+   "ppp_steal": [
+    1.1424,
+    1.1143,
+    1.1716
+   ],
+   "ppp_dead": [
+    0.9636,
+    0.9309,
+    0.9976
+   ],
+   "ppp_drb": [
+    1.0121,
+    0.9952,
+    1.0275
+   ],
+   "ppp_score": [
+    0.9566,
+    0.9425,
+    0.9698
+   ],
+   "baseline": [
+    0.9798,
+    0.9684,
+    0.9895
+   ],
+   "extra_steal": [
+    0.1626,
+    0.1314,
+    0.194
+   ],
+   "extra_dead": [
+    -0.0162,
+    -0.0519,
+    0.0207
+   ],
+   "extra_any": [
+    0.0818,
+    0.0576,
+    0.1102
+   ],
+   "steal_minus_dead": [
+    0.1788,
+    0.136,
+    0.2258
+   ]
+  },
+  "orb_plays": [
+   9311,
+   9500
+  ]
+ }
+}
