@@ -3,7 +3,8 @@
 There's no play-by-play for the EuroLeague there, so free-throw trips can't be counted:
 an attempt is estimated as FGA + 0.44 × FTA, the estimate Basketball-Reference uses for
 true shooting. Technical free throws can't be told apart either, so they count as the
-shooter's own. The stats themselves are the NBA's (paa/stats.py).
+shooter's own. Box scores don't say which turnovers were steals, so every turnover costs the
+same (stats.STEAL_EXTRA is the NBA's alone). The stats themselves are the NBA's (paa/stats.py).
 """
 
 import re
@@ -107,15 +108,17 @@ def game(box_html, game_id):
         table = _table(soup, table_id)
         if table is None:
             raise ValueError(f"{game_id}: no box score for {team}")
-        lines = []  # (pid, name, minutes, {fga, fta, pts})
+        lines = []  # (pid, name, minutes, {fga, fta, pts}, turnovers)
         for row in table.select("tbody tr"):
             link = row.find("a", href=PLAYER_HREF)
             if link is None:
                 continue
             line = {stat: _number(row, stat) for stat in ("fga", "fta", "pts")}
+            # Turnovers aren't checked against the team totals, which also hold team turnovers.
+            tov = _number(row, "tov")
             cell = row.find(attrs={"data-stat": "mp"})
             minutes = cell.get("csk", "") if cell is not None else ""
-            lines.append((PLAYER_HREF.match(link["href"]).group(1), link.get_text(strip=True), minutes, line))
+            lines.append((PLAYER_HREF.match(link["href"]).group(1), link.get_text(strip=True), minutes, line, tov))
         totals_row = table.select_one("tfoot tr")
         if totals_row is None:
             raise ValueError(f"{game_id}: no team totals for {team}")
@@ -125,7 +128,7 @@ def game(box_html, game_id):
                              f"the final score says {score[0] if score else None}")
 
         def gap_of(kept):
-            return {stat: official[stat] - sum(line[stat] for *_, line in kept) for stat in official}
+            return {stat: official[stat] - sum(line[stat] for _, _, _, line, _ in kept) for stat in official}
 
         gap = gap_of(lines)
         if any(v < 0 for v in gap.values()):
@@ -147,11 +150,11 @@ def game(box_html, game_id):
         if any(gap.values()):
             missing[team] = gap
         played = 0
-        for pid, name, minutes, line in lines:
+        for pid, name, minutes, line, tov in lines:
             if minutes in ("", "0") and not any(line.values()):
                 continue  # on the bench all game: not a game played
             played += 1
-            players[pid] = {"team": team, "name": name, **line,
+            players[pid] = {"team": team, "name": name, **line, "tov": tov,
                             "att": line["fga"] + TRIPS_PER_FTA * line["fta"]}
         if played < MIN_PLAYERS:
             raise ValueError(f"{game_id}: only {played} players read for {team}")

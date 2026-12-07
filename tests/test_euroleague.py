@@ -17,15 +17,17 @@ def team_link(slug, name):
 
 
 def box_table(table_id, lines, totals=None):
-    """lines: (slug, name, minutes csk, fga, fta, pts). Shipped inside a comment, as on the site."""
+    """lines: (slug, name, minutes csk, fga, fta, pts), with turnovers as a 7th value (0 if left out).
+    Shipped inside a comment, as on the site. The team's turnovers are its players' plus 2 team turnovers."""
     rows = "".join(
         f'<tr><th data-stat="player"><a href="/international/players/{slug}.html">{name}</a></th>'
         f'<td data-stat="mp" csk="{csk}">x</td><td data-stat="fga">{fga}</td>'
-        f'<td data-stat="fta">{fta}</td><td data-stat="pts">{pts}</td></tr>'
-        for slug, name, csk, fga, fta, pts in lines)
+        f'<td data-stat="fta">{fta}</td><td data-stat="tov">{tov[0] if tov else 0}</td><td data-stat="pts">{pts}</td></tr>'
+        for slug, name, csk, fga, fta, pts, *tov in lines)
     fga, fta, pts = totals or [sum(line[i] for line in lines) for i in (3, 4, 5)]
+    team_tov = sum(line[6] for line in lines if len(line) > 6) + 2
     foot = (f'<tfoot><tr><th data-stat="player">Team Totals</th><td data-stat="fga">{fga}</td>'
-            f'<td data-stat="fta">{fta}</td><td data-stat="pts">{pts}</td></tr></tfoot>')
+            f'<td data-stat="fta">{fta}</td><td data-stat="tov">{team_tov}</td><td data-stat="pts">{pts}</td></tr></tfoot>')
     return f'<!--<table id="{table_id}"><tbody>{rows}</tbody>{foot}</table>-->'
 
 
@@ -57,6 +59,15 @@ def test_attempts_are_estimated_from_free_throws():
     assert micic["att"] == pytest.approx(8 + 0.44 * 5)
     assert game["away"] == "hapoel-tel-aviv" and game["home"] == "olympiakos"
     assert game["teams"] == {"hapoel-tel-aviv": "Hapoel", "olympiakos": "Olympiacos"}
+    assert game["missing"] == {}
+
+
+def test_turnovers_are_read_and_not_checked_against_the_team_totals():
+    # The team totals hold 2 team turnovers more than the players' lines: nothing is missing.
+    away = [AWAY[0][:6] + (3,)] + AWAY[1:]
+    game = euroleague.game(box_page(away, HOME), GID)
+    assert game["players"]["vasilije-micic-1"]["tov"] == 3
+    assert game["players"]["a-bench-0"]["tov"] == 0 and "stl_tov" not in game["players"]["a-bench-0"]
     assert game["missing"] == {}
 
 
@@ -181,7 +192,7 @@ def test_build_writes_euroleague_json_with_team_names(data):
     assert teams["vasilije-micic-1"] == "Hapoel" and teams["evan-fournier-1"] == "Olympiacos"
     night = saved["nights"]["2026-11-25"]["rows"]
     assert {(r["team"], r["opp"]) for r in night} == {("Hapoel", "Olympiacos"), ("Olympiacos", "Hapoel")}
-    assert page["league_ppa"] == pytest.approx(41 / (12 + 0.44 * 5 + 20 + 0.44 * 8))
+    assert page["league_ppp"] == pytest.approx(41 / (12 + 0.44 * 5 + 20 + 0.44 * 8))
     assert saved["check"] == {"players_checked": 0, "mismatches": [], "team_games": 2, "incomplete": 0, "missing_pts": 0}
 
 

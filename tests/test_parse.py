@@ -221,10 +221,10 @@ def test_schedule_lists_only_played_games():
 
 
 def test_traded_players_keep_the_combined_row_and_the_latest_team():
-    html = totals_page([(A, "Ann A", "2TM", 10, 100, 20, 120), (A, "Ann A", "BOS", 6, 60, 10, 70),
+    html = totals_page([(A, "Ann A", "2TM", 10, 100, 20, 120, 7), (A, "Ann A", "BOS", 6, 60, 10, 70),
                         (A, "Ann A", "NYK", 4, 40, 10, 50), (B, "Bo B", "MIA", 3, 9, 0, 8)])
     totals = parse.season_totals(html)
-    assert totals[A] == {"name": "Ann A", "team": "NYK", "g": 10, "fga": 100, "fta": 20, "pts": 120}
+    assert totals[A] == {"name": "Ann A", "team": "NYK", "g": 10, "fga": 100, "fta": 20, "tov": 7, "pts": 120}
     assert totals[B]["team"] == "MIA"
 
 
@@ -289,3 +289,17 @@ def test_schedule_notes_reads_the_notes_column():
             '<tr><td>not played yet</td><td data-stat="game_remarks"></td></tr>'
             '</tbody></table>')
     assert parse.schedule_notes(page) == [("202604140ORL", "Play-In Game"), ("202604120ATL", "")]
+
+
+def test_turnovers_are_his_and_steals_are_marked():
+    p = counts([
+        (1, "11:00.0", "away", f"Turnover by {player(A)} (bad pass; steal by {player(H)})"),
+        (1, "10:00.0", "away", f"Turnover by {player(A)} (offensive foul)"),
+        (1, "9:00.0", "away", f"Turnover by {player(B)} (lost ball; steal by {player(H)})"),
+        (1, "8:00.0", "away", "Turnover by Team (shot clock)"),
+        (1, "7:00.0", "home", f"{player(H)} makes 2-pt layup at rim"),
+    ])
+    assert (p[A]["tov"], p[A]["stl_tov"], p[A]["att"], p[A]["team"]) == (2, 1, 0, "AAA")
+    assert (p[B]["tov"], p[B]["stl_tov"]) == (1, 1)
+    assert (p[H]["tov"], p[H]["stl_tov"]) == (0, 0)  # the stealer isn't charged
+    assert sum(x["tov"] for x in p.values()) == 3  # the team turnover belongs to no player

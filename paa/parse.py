@@ -60,7 +60,7 @@ def _player_id(link):
 
 def new_player():
     return {"team": None, "pts": 0, "att": 0, "fga": 0, "fgm2": 0, "fgm3": 0,
-            "trips": 0, "fta": 0, "ftm": 0, "other_fta": 0, "other_ftm": 0, "name": None}
+            "trips": 0, "fta": 0, "ftm": 0, "other_fta": 0, "other_ftm": 0, "tov": 0, "stl_tov": 0, "name": None}
 
 
 def game(pbp_html, game_id):
@@ -139,6 +139,13 @@ def game(pbp_html, game_id):
                 continue
             if lowered.startswith("turnover"):
                 made_by = None  # a foul drawn after this can't make an and-one; one already drawn stands
+                # "Turnover by <player> (bad pass; steal by <player>)": his turnover, in his team's column.
+                # A team turnover (shot clock, 8 seconds) names no player first and belongs to no one.
+                if lowered.startswith("turnover by"):
+                    pid = vote(link, team, 1)
+                    players[pid]["tov"] += 1
+                    players[pid]["stl_tov"] += "steal by" in lowered
+                continue
             # Everyone else named first in a column plays for that team (shooter, rebounder,
             # turnover...), and so do both players in a substitution.
             same_team = cell.find_all("a", href=PLAYER_HREF)[:2] if "enters the game for" in text else []
@@ -225,7 +232,7 @@ def _shot(shooter, value, made, text, cell):
 
 
 def season_totals(totals_html):
-    """Names and official totals per player: {pid: {name, team, g, fga, fta, pts}}.
+    """Names and official totals per player: {pid: {name, team, g, fga, fta, tov, pts}}.
 
     Players traded mid-season have one row per team plus a combined row (2TM, 3TM...)
     listed first; the combined row is the one kept, with the latest team.
@@ -259,5 +266,5 @@ def season_totals(totals_html):
             continue
         out[pid] = {"name": name_cell.find("a").get_text(strip=True), "team": team,
                     "g": number("games"), "fga": number("fga"), "fta": number("fta"),
-                    "pts": number("pts")}
+                    "tov": number("tov"), "pts": number("pts")}
     return out

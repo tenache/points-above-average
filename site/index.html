@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Points Above Average</title>
-<meta name="description" content="NBA and EuroLeague players' points per attempt compared with the league average, updated every morning.">
+<meta name="description" content="NBA and EuroLeague players' points per play compared with the league average, updated every morning.">
 <style>
 :root {
   color-scheme: light;
@@ -153,7 +153,7 @@ footer a { color: inherit; }
     <a href="./" data-assists="0">Without assists</a>
     <a href="./?assists=1" data-assists="1">With assists</a>
   </div>
-  <p class="lede">How many more points a player scores per game than an average <span class="league-name">NBA</span> shooter would on the same attempts. <span id="attempt-line">An attempt is a shot, or one trip to the free-throw line.</span> <span id="season-line"></span></p>
+  <p class="lede">How many more points a player scores per game than an average <span class="league-name">NBA</span> player would on the same plays. <span id="attempt-line">A play is a shot, one trip to the free-throw line, or a turnover.</span> <span id="season-line"></span></p>
 
   <div class="tiles" id="tiles"></div>
 
@@ -236,11 +236,11 @@ footer a { color: inherit; }
       <p class="note">Each dot is a player. Hover or tap a dot for details; type a name to find someone.</p>
       <div class="controls">
         <label>Across <select id="sx">
-          <option value="apg">Attempts per game</option>
+          <option value="plays_pg">Plays per game</option>
           <option value="ppg">Points per game</option>
         </select></label>
         <label>Up <select id="sy">
-          <option value="paa_pa">PAA per attempt (vs the league)</option>
+          <option value="paa_pp">PAA per play (vs the league)</option>
           <option value="paa_pg">PAA per game (vs the league)</option>
           <option value="diff">Versus his teammates</option>
         </select></label>
@@ -255,10 +255,11 @@ footer a { color: inherit; }
   <section id="about" role="tabpanel" aria-labelledby="tab-about">
     <div class="card">
       <h2>How it works</h2>
-      <p><b>PAA per game</b>, the leaderboard's main number (or PAA with assists per game, with the toggle on NBA), is the running total (points − league average × attempts) over the games he played. It rewards volume and efficiency together: a great shooter who shoots a lot piles it up, a star who shoots a lot at a below-average rate goes negative. Last night's <b>PAA</b> is the same number for one game.</p>
-      <p><b>PAA per attempt</b> = the player's points per attempt − the league's points per attempt. Positive is better than average. If the league scores 1 point per attempt, a made 2 is +1, and a made 2 followed by a miss is 0.</p>
-      <p id="about-attempt"><b>An attempt</b> is a field-goal attempt or one trip to the free-throw line: two or three free throws in a trip count as one attempt, so 2 of 2 from the line is worth the same as a made 2. An and-one is one attempt (the free throw adds a point to the shot). Technical and flagrant free throws are left out, points included. Turnovers don't count.</p>
-      <p><b>The league average</b> is every player's points over every player's attempts this season, counted the same way. Last night's numbers use the average through that night, so they don't change later (PAA with assists aside, see below).</p>
+      <p><b>PAA per game</b>, the leaderboard's main number (or PAA with assists per game, with the toggle on NBA), is the running total (points − league average × plays, and a little more for each steal he gave up) over the games he played. It rewards volume and efficiency together: a great shooter who shoots a lot piles it up, a star who shoots a lot at a below-average rate, or loses the ball a lot, goes negative. Last night's <b>PAA</b> is the same number for one game.</p>
+      <p><b>PAA per play</b> = his PAA over his plays. Positive is better than average. If the league scores 1 point per play, a made 2 is +1, a made 2 followed by a miss is 0, and a turnover is −1.</p>
+      <p id="about-attempt"><b>A play</b> ends with a field-goal attempt, a trip to the free-throw line or a turnover; an offensive rebound starts a new one, so every shot is its own play. Two or three free throws in a trip are one play, so 2 of 2 from the line is worth the same as a made 2. An and-one is one play (the free throw adds a point to the shot). Technical and flagrant free throws are left out, points included. Team turnovers (shot clock, 8 seconds) belong to no player and are left out.</p>
+      <p id="about-turnover"><b>A turnover</b> costs the league average, like a miss. <b>A steal</b> costs <span class="steal-extra">0.18</span> points more: the other team's next play scores that much more after a steal than after a dead ball, a defensive rebound or a basket (measured on every play since 2025-26, <a href="https://github.com/tenache/points-above-average/tree/main/research/plays">research</a>).</p>
+      <p><b>The league average</b> is every player's points over every player's plays this season, counted the same way, with the steals' extra taken out of the points first, so the whole league's PAA adds up to 0. Last night's numbers use the average through that night, so they don't change later (PAA with assists aside, see below).</p>
       <p><b>Best games</b> ranks every game this season with at least <span class="min-night">10</span> points by its PAA (or PAA with assists, with the toggle), each against the league average through that night, like last night's.</p>
       <p><b>Total PAA</b> is that running total for the whole season.</p>
       <p id="about-assist" hidden></p>
@@ -296,7 +297,7 @@ const fmt = {
   three: (v) => v.toFixed(3),
   one: (v) => v.toFixed(1),
   int: (v) => String(Math.round(v)),
-  // EuroLeague attempts are estimated (FGA + 0.44 × FTA), so they aren't whole numbers.
+  // EuroLeague attempts, and so plays, are estimated (FGA + 0.44 × FTA), so they aren't whole numbers.
   att: (v) => Number.isInteger(v) ? String(v) : v.toFixed(1),
 };
 function signedFixed(v, digits) {
@@ -305,7 +306,7 @@ function signedFixed(v, digits) {
   return (v > 0 ? "+" : "−") + text;
 }
 const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
-const attempts = (n) => `${fmt.att(n)} attempt${n === 1 ? "" : "s"}`;
+const playsText = (n) => `${fmt.att(n)} play${n === 1 ? "" : "s"}`;
 const cls = (v) => (v > 0 ? "pos" : v < 0 ? "neg" : "");
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const playerLink = (r) => `<a href="${playerUrl(r.id)}" target="_blank" rel="noopener">${esc(r.name || r.id)}</a><span class="team">${esc(r.team)}</span>`;
@@ -437,15 +438,15 @@ function renderHeader(d) {
   const astNote = (r, key) => AST ? `, PAA ${fmt.signed1(r[key])}` : "";
   // With assists, a game's tile also gives his assists that night, a number everyone reads at a glance.
   const astCount = (r) => AST && r.ast != null ? `, ${plural(r.ast, "assist")}` : "";
-  // And the leader's tile his points, attempts and assists a game.
+  // And the leader's tile his points, plays and assists a game.
   const perGame = (r) => AST && r.ast_pg != null
-    ? `. Per game: ${r.ppg.toFixed(1)} points on ${r.apg.toFixed(1)} attempts, ${r.ast_pg.toFixed(1)} assists` : "";
+    ? `. Per game: ${r.ppg.toFixed(1)} points on ${r.plays_pg.toFixed(1)} plays, ${r.ast_pg.toFixed(1)} assists` : "";
   $("season-line").textContent = `${d.season} season, ${d.games} games so far.`;
   $("tiles").innerHTML = [
-    ["League average", `${fmt.three(d.league_ppa)}<div class="note">points per attempt</div>`],
-    ["Top of the league", leader ? `${esc(leader.name)} <span class="${cls(leader[k.pg])}">${fmt.signed2(leader[k.pg])}</span><div class="note">a game${AST ? ` with assists (PAA ${fmt.signed2(leader.paa_pg)})` : ` (${fmt.signed(leader.paa_pa)} per attempt)`}, ${plural(leader.gp, "game")} of his team's ${leader.team_gp}${perGame(leader)}</div>` : "—"],
-    [nightLabel(d.last_night, true), night ? `${esc(night.name)} <span class="${cls(night[k.game])}">${fmt.signed1(night[k.game])}</span><div class="note">points above average${AST ? " with assists" : ""}: ${night.pts} points on ${attempts(night.att)} (${fmt.signed(night.paa_pa)} per attempt${astNote(night, "paa")})${astCount(night)}</div>` : "—"],
-    ["Best game this season", best && best[k.game] > 0 ? `${esc(best.name || best.id)} <span class="${cls(best[k.game])}">${fmt.signed1(best[k.game])}</span><div class="note">points above average${AST ? " with assists" : ""}: ${best.pts} points on ${attempts(best.att)}${astCount(best)}${astNote(best, "paa")}, vs ${esc(best.opp)} on ${shortDate(best.date)}</div>` : "—"],
+    ["League average", `${fmt.three(d.league_ppp)}<div class="note">points per play</div>`],
+    ["Top of the league", leader ? `${esc(leader.name)} <span class="${cls(leader[k.pg])}">${fmt.signed2(leader[k.pg])}</span><div class="note">a game${AST ? ` with assists (PAA ${fmt.signed2(leader.paa_pg)})` : ` (${fmt.signed(leader.paa_pp)} per play)`}, ${plural(leader.gp, "game")} of his team's ${leader.team_gp}${perGame(leader)}</div>` : "—"],
+    [nightLabel(d.last_night, true), night ? `${esc(night.name)} <span class="${cls(night[k.game])}">${fmt.signed1(night[k.game])}</span><div class="note">points above average${AST ? " with assists" : ""}: ${night.pts} points on ${playsText(night.plays)} (${fmt.signed(night.paa_pp)} per play${astNote(night, "paa")})${astCount(night)}</div>` : "—"],
+    ["Best game this season", best && best[k.game] > 0 ? `${esc(best.name || best.id)} <span class="${cls(best[k.game])}">${fmt.signed1(best[k.game])}</span><div class="note">points above average${AST ? " with assists" : ""}: ${best.pts} points on ${playsText(best.plays)}${astCount(best)}${astNote(best, "paa")}, vs ${esc(best.opp)} on ${shortDate(best.date)}</div>` : "—"],
   ].map(([label, value]) => `<div class="tile"><div class="label">${label}</div><div class="value" style="font-size:${label === "League average" ? 24 : 18}px">${value}</div></div>`).join("");
   $("through").textContent = `Games through ${shortDate(d.last_night)}.`;
   $("updated").textContent = `Updated ${new Date(d.updated).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}.`;
@@ -457,7 +458,7 @@ function renderHeader(d) {
     : c.players_checked
     ? (c.mismatches.length
       ? `Check: ${c.mismatches.length} of ${c.players_checked} players differ slightly from Basketball-Reference's own season totals (its play-by-play and box scores don't always agree, and a game can reach one before the other).`
-      : `Check: shot, free-throw and point totals match Basketball-Reference's season totals for all ${c.players_checked} players.`)
+      : `Check: shot, free-throw, turnover and point totals match Basketball-Reference's season totals for all ${c.players_checked} players.`)
     : "";
 }
 
@@ -480,11 +481,12 @@ function renderLeaders(d) {
     ...(d.assist ? [otherRank] : []),
     { label: "Player", left: true, cell: playerLink, sort: "name" },
     ...main,
-    { label: "PAA / att", sort: "paa_pa", cell: (r) => `<span class="${cls(r.paa_pa)}">${fmt.signed(r.paa_pa)}</span>`, title: "Points per attempt minus the league's" },
-    { label: "Pts / att", sort: "ppa", cell: (r) => fmt.three(r.ppa) },
-    { label: "Total PAA", sort: "paa", cell: (r) => `<span class="${cls(r.paa)}">${fmt.signed1(r.paa)}</span>`, title: "Points minus league average × attempts" },
+    { label: "PAA / play", sort: "paa_pp", cell: (r) => `<span class="${cls(r.paa_pp)}">${fmt.signed(r.paa_pp)}</span>`, title: "His PAA over his plays" },
+    { label: "Pts / play", sort: "ppp", cell: (r) => fmt.three(r.ppp) },
+    { label: "Total PAA", sort: "paa", cell: (r) => `<span class="${cls(r.paa)}">${fmt.signed1(r.paa)}</span>`, title: "Points minus league average × plays, minus the steals' extra" },
     { label: "Pts / g", sort: "ppg", cell: (r) => fmt.one(r.ppg) },
-    { label: "Att / g", sort: "apg", cell: (r) => fmt.one(r.apg) },
+    { label: "Plays / g", sort: "plays_pg", cell: (r) => fmt.one(r.plays_pg), title: "Shots, trips to the line and turnovers per game" },
+    { label: "TO / g", sort: "tov_pg", cell: (r) => fmt.one(r.tov_pg), title: "Turnovers per game" },
     { label: "Games", sort: "gp", cell: (r) => `${r.gp} <span class="team">of ${r.team_gp}</span>`, title: "Games he played, of his team's games" },
   ], () => qualified.filter((r) => matches(r, norm(search.value.trim()))),
   { key: k.pg, dir: "desc", page: 25, more: "leaders-more", rankLabel: AST ? "PAA per game with assists" : "PAA per game",
@@ -531,9 +533,10 @@ function renderGames(d) {
   const state = sortable("games-table", [
     { label: "Player", left: true, cell: (r) => `${playerLink(r)}<span class="team opp">vs ${esc(r.opp)}</span>`, sort: "name" },
     ...(!d.assist ? [paa] : AST ? [ast, paa] : [paa, ast]),
-    { label: "PAA / att", sort: "paa_pa", cell: (r) => `<span class="${cls(r.paa_pa)}">${fmt.signed(r.paa_pa)}</span>`, title: "Points per attempt minus the league's through that night" },
+    { label: "PAA / play", sort: "paa_pp", cell: (r) => `<span class="${cls(r.paa_pp)}">${fmt.signed(r.paa_pp)}</span>`, title: "His PAA in the game over his plays, against the league through that night" },
     { label: "Pts", sort: "pts", cell: (r) => r.pts },
-    { label: "Att", sort: "att", cell: (r) => fmt.att(r.att) },
+    { label: "Plays", sort: "plays", cell: (r) => fmt.att(r.plays), title: "Shots, trips to the line and turnovers" },
+    { label: "TO", sort: "tov", cell: (r) => r.tov, title: "Turnovers" },
     { label: "Date", left: true, sort: "date", dir: "desc", cell: (r) => esc(shortDate(r.date)) },
   ], () => rows.filter((r) => found(r, norm(search.value.trim()))),
   { key: k.game1, dir: "desc", page: 25, step: 100, more: "games-more", rankLabel: `points above average${AST ? " with assists" : ""} in the game`,
@@ -545,14 +548,14 @@ function renderGames(d) {
 }
 
 function renderMates(d) {
-  $("mates-note").textContent = `His points per attempt minus the rest of his team's, in the games he played. At least ${d.min_pts_per_team_game} points per team game.`;
+  $("mates-note").textContent = `His points per play minus the rest of his team's, in the games he played${DATA.steal_extra ? `, each steal given up counting ${DATA.steal_extra} points less` : ""}. At least ${d.min_pts_per_team_game} points per team game.`;
   const search = $("mates-search");
   const qualified = ranked(d.teammates.filter((r) => r.qualified), "diff");
   const state = sortable("mates-table", [
     { label: "Player", left: true, cell: playerLink, sort: "name" },
-    { label: "Gap", sort: "diff", cell: (r) => `<span class="${cls(r.diff)}">${fmt.signed(r.diff)}</span>`, title: "His points per attempt minus his teammates'" },
-    { label: "His pts / att", sort: "ppa", cell: (r) => fmt.three(r.ppa) },
-    { label: "Teammates'", sort: "rest_ppa", cell: (r) => fmt.three(r.rest_ppa) },
+    { label: "Gap", sort: "diff", cell: (r) => `<span class="${cls(r.diff)}">${fmt.signed(r.diff)}</span>`, title: "His points per play minus his teammates'" },
+    { label: "His pts / play", sort: "ppp", cell: (r) => fmt.three(r.ppp) },
+    { label: "Teammates'", sort: "rest_ppp", cell: (r) => fmt.three(r.rest_ppp) },
     { label: "Pts / g", sort: "ppg", cell: (r) => fmt.one(r.ppg) },
     { label: "Games", sort: "gp", cell: (r) => `${r.gp} <span class="team">of ${r.team_gp}</span>`, title: "Games he played, of his team's games" },
   ], () => qualified.filter((r) => matches(r, norm(search.value.trim()))),
@@ -574,9 +577,10 @@ function renderNights(d) {
   const cols = [
     { label: "Player", left: true, cell: (r) => `${playerLink(r)}<span class="team">vs ${esc(r.opp)}</span>` },
     ...(!d.assist ? [paa] : AST ? [ast, paa] : [paa, ast]),
-    { label: "PAA / att", cell: (r) => `<span class="${cls(r.paa_pa)}">${fmt.signed(r.paa_pa)}</span>`, title: "Points per attempt minus the league's" },
+    { label: "PAA / play", cell: (r) => `<span class="${cls(r.paa_pp)}">${fmt.signed(r.paa_pp)}</span>`, title: "His PAA in the game over his plays" },
     { label: "Pts", cell: (r) => r.pts },
-    { label: "Att", cell: (r) => fmt.att(r.att) },
+    { label: "Plays", cell: (r) => fmt.att(r.plays), title: "Shots, trips to the line and turnovers" },
+    { label: "TO", cell: (r) => r.tov, title: "Turnovers" },
   ];
   // The top 10 by the game's main number as shown; players tied with the 10th stay in, and ties share a rank.
   function top(rows) {
@@ -600,7 +604,7 @@ function renderNights(d) {
     const rows = night ? nightRows(night) : [];
     $("night-title").textContent = date === dates[0] ? nightLabel(date) : label(date);
     $("night-note").textContent = night
-      ? `Players with at least ${d.min_night_pts} points in the game${AST ? " (counting his passes' credit)" : ""}, ranked by points above average${AST ? " with assists" : ""} in that game, against the league average through that night (${fmt.three(night.league_ppa)} points per attempt).`
+      ? `Players with at least ${d.min_night_pts} points in the game${AST ? " (counting his passes' credit)" : ""}, ranked by points above average${AST ? " with assists" : ""} in that game, against the league average through that night (${fmt.three(night.league_ppp)} points per play).`
       : "";
     table("night-best", top(rows.filter((r) => r[k.game] > 0)));
     table("night-worst", top(rows.filter((r) => r[k.game] < 0).sort((a, b) => a[k.game] - b[k.game] || (a.name || a.id).localeCompare(b.name || b.id))));
@@ -616,9 +620,9 @@ function renderNights(d) {
 
 // Scatter: inline SVG, a dot per player, a zero line at the league average (or at "same as teammates").
 const AXES = {
-  apg: { label: "Attempts per game", fmt: fmt.one },
+  plays_pg: { label: "Plays per game", fmt: fmt.one },
   ppg: { label: "Points per game", fmt: fmt.one },
-  paa_pa: { label: "PAA per attempt", fmt: fmt.signed },
+  paa_pp: { label: "PAA per play", fmt: fmt.signed },
   paa_pg: { label: "PAA per game", fmt: fmt.signed2 },
   paa_ast_pg: { label: "PAA per game with assists", fmt: fmt.signed2 },
   diff: { label: "Versus teammates", fmt: fmt.signed },
@@ -647,7 +651,7 @@ function scatterRows() {
   if (yk === "diff") {
     // Traded players have one teammates row per team; the x value comes from that stint.
     return DATA.teammates.filter((r) => all || r.qualified).map((r) => ({
-      ...r, x: xk === "ppg" ? r.ppg : r.att / r.gp, y: r.diff, key: r.id + r.team }));
+      ...r, x: xk === "ppg" ? r.ppg : r.plays / r.gp, y: r.diff, key: r.id + r.team }));
   }
   return DATA.players.filter((r) => all || r.qualified).map((r) => ({ ...r, x: r[xk], y: r[yk], key: r.id }));
 }
@@ -713,7 +717,7 @@ function drawScatter() {
     if (!r) return;
     tip.innerHTML = `<b>${esc(r.name)} <span>${esc(r.team)}</span></b>` +
       `${AXES[yk].label}: <b style="display:inline" class="${cls(r.y)}">${AXES[yk].fmt(r.y)}</b><br>` +
-      `<span>${AXES[xk].label}: ${AXES[xk].fmt(r.x)} · ${yk === "paa_pg" || yk === "paa_ast_pg" ? `${fmt.signed(r.paa_pa)} PAA/att` : `${fmt.three(r.ppa)} pts/att`} · ${plural(r.gp, "game")}</span>`;
+      `<span>${AXES[xk].label}: ${AXES[xk].fmt(r.x)} · ${yk === "paa_pg" || yk === "paa_ast_pg" ? `${fmt.signed(r.paa_pp)} PAA/play` : `${fmt.three(r.ppp)} pts/play`} · ${plural(r.gp, "game")}</span>`;
     tip.style.display = "block";
     const scale = svg.getBoundingClientRect().width / width;
     const cx = +circle.getAttribute("cx") * scale, cy = +circle.getAttribute("cy") * scale;
@@ -792,8 +796,9 @@ function setupLeague() {
   document.title = "Points Above Average · EuroLeague";
   document.querySelectorAll(".league-name").forEach((x) => { x.textContent = "EuroLeague"; });
   $("tab-night").textContent = "Latest games";
-  $("attempt-line").textContent = "An attempt is a shot, or a trip to the free-throw line, estimated as 0.44 attempts per free throw (see How it works).";
-  $("about-attempt").innerHTML = "<b>An attempt</b>, in the EuroLeague, is estimated: field-goal attempts + 0.44 × free-throw attempts. Basketball-Reference has no EuroLeague play-by-play, so trips to the line can't be counted; 0.44 is its own estimate of trips per free throw, from the mix of two-shot trips, and-ones and three-shot trips. Technical free throws can't be told apart, so they count as the shooter's own. Turnovers don't count. The NBA page counts every trip from the play-by-play, so the two leagues' numbers are close but not measured the same way.";
+  $("attempt-line").textContent = "A play is a shot, a trip to the free-throw line (estimated as 0.44 per free throw), or a turnover (see How it works).";
+  $("about-attempt").innerHTML = "<b>A play</b>, in the EuroLeague, is estimated: field-goal attempts + 0.44 × free-throw attempts + turnovers. Basketball-Reference has no EuroLeague play-by-play, so trips to the line can't be counted; 0.44 is its own estimate of trips per free throw, from the mix of two-shot trips, and-ones and three-shot trips. Technical free throws can't be told apart, so they count as the shooter's own. Team turnovers belong to no player and are left out. The NBA page counts every trip from the play-by-play, so the two leagues' numbers are close but not measured the same way.";
+  $("about-turnover").innerHTML = "<b>A turnover</b> costs the league average, like a miss. In the NBA a steal costs a little more; EuroLeague box scores don't say which turnovers were steals, so here every turnover costs the same.";
   $("source-kind").textContent = "box scores";
 }
 
@@ -808,7 +813,7 @@ function renderAssist(d) {
   el.innerHTML = `<b>With assists</b> shares each assisted basket between the passer and the shooter. ` +
     `The passer gets a part of the basket's points that depends on where the shot was taken, and the shooter keeps the rest, ` +
     `so the two add up to the basket and nothing is counted twice: added up over every player, PAA with assists comes to the same total as PAA ` +
-    `(only the passes of a player who never took a shot are left out, since he has no row). ` +
+    `(only the passes of a player who never had a play are left out, since he has no row). ` +
     `The passer's part is 1 − (FG% on unassisted shots ÷ FG% on assisted shots) in that zone, so on average a pass earns what it adds to the shot's chances. ` +
     `This season and last: at the rim (0–3 ft) ${pct(z.rim.f)}, short twos (4–9 ft) ${pct(z.short.f)}, from Basketball-Reference's play-by-play; ` +
     `longer twos ${pct(z.long.f)} and threes ${pct(z.three.f)}, from NBA.com's catch-and-shoot against pull-up shooting, each player compared with himself ` +
@@ -831,13 +836,14 @@ async function start() {
     $("tiles").innerHTML = `<p class="error">Couldn't load the numbers (${esc(e.message)}). Try again in a minute.</p>`;
     return;
   }
-  if (!DATA.games || DATA.league_ppa == null) {
+  if (!DATA.games || DATA.league_ppp == null) {
     $("tiles").innerHTML = `<p class="note">No games yet this season. Come back after the first night.</p>`;
     return;
   }
   $("sall-min").textContent = DATA.min_pts_per_team_game;
   document.querySelectorAll(".min-season").forEach((x) => { x.textContent = DATA.min_pts_per_team_game; });
   document.querySelectorAll(".min-night").forEach((x) => { x.textContent = DATA.min_night_pts; });
+  document.querySelectorAll(".steal-extra").forEach((x) => { x.textContent = DATA.steal_extra; });
   $("stays-on").textContent = Math.floor(45 / DATA.min_pts_per_team_game);
   setupAssistToggle(DATA);
   renderAssist(DATA);
