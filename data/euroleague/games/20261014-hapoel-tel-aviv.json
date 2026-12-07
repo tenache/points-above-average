@@ -10,7 +10,8 @@
    "fta": 3,
    "name": "Amir Coffey",
    "pts": 15,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "ante-zizic-1": {
    "att": 11.64,
@@ -18,7 +19,8 @@
    "fta": 6,
    "name": "Ante Zizic",
    "pts": 17,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "anthony-brown-1": {
    "att": 4.88,
@@ -26,7 +28,8 @@
    "fta": 2,
    "name": "Anthony Brown",
    "pts": 9,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "antonio-blakeney-1": {
    "att": 13.32,
@@ -34,7 +37,8 @@
    "fta": 3,
    "name": "Antonio Blakeney",
    "pts": 15,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "berk-ugurlu-1": {
    "att": 5.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Berk Ugurlu",
    "pts": 4,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 3
   },
   "bruno-caboclo-1": {
    "att": 0.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Bruno Caboclo",
    "pts": 0,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "conor-morgan-1": {
    "att": 4.44,
@@ -58,7 +64,8 @@
    "fta": 1,
    "name": "Conor Morgan",
    "pts": 5,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "daniel-oturu-1": {
    "att": 5.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Daniel Oturu",
    "pts": 6,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 2
   },
   "david-dejulius-1": {
    "att": 2.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "David DeJulius",
    "pts": 0,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "devon-dotson-1": {
    "att": 4.44,
@@ -82,7 +91,8 @@
    "fta": 1,
    "name": "Devon Dotson",
    "pts": 5,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "elijah-bryant-1": {
    "att": 11.4,
@@ -90,7 +100,8 @@
    "fta": 10,
    "name": "Elijah Bryant",
    "pts": 16,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 3
   },
   "eugene-omoruyi-1": {
    "att": 8.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Eugene Omoruyi",
    "pts": 12,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 3
   },
   "furkan-korkmaz-1": {
    "att": 5.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Furkan Korkmaz",
    "pts": 4,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "ishmail-wainright-1": {
    "att": 3.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Ishmail Wainright",
    "pts": 6,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "jaylen-nowell-1": {
    "att": 10.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Jaylen Nowell",
    "pts": 7,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "scottie-wilbekin-1": {
    "att": 10.76,
@@ -130,7 +145,8 @@
    "fta": 4,
    "name": "Scottie Wilbekin",
    "pts": 9,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "tai-odiase-1": {
    "att": 6.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Tai Odiase",
    "pts": 6,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "tomas-satoransky-1": {
    "att": 3.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Tomas Satoransky",
    "pts": 5,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "vasilije-micic-1": {
    "att": 9.76,
@@ -154,7 +172,8 @@
    "fta": 4,
    "name": "Vasilije Micic",
    "pts": 16,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 3
   },
   "wenyen-gabriel-1": {
    "att": 10.76,
@@ -162,7 +181,8 @@
    "fta": 4,
    "name": "Wenyen Gabriel",
    "pts": 10,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "zach-leday-1": {
    "att": 9.76,
@@ -170,7 +190,8 @@
    "fta": 4,
    "name": "Zach LeDay",
    "pts": 15,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   }
  },
  "teams": {

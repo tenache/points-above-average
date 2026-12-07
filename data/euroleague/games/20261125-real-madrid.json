@@ -10,7 +10,8 @@
    "fta": 1,
    "name": "Alberto Abalde",
    "pts": 7,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "andres-feliz-1": {
    "att": 16.84,
@@ -18,7 +19,8 @@
    "fta": 11,
    "name": "Andrés Feliz",
    "pts": 20,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "arnas-butkevicius-1": {
    "att": 5.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Arnas Butkevicius",
    "pts": 7,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "azuolas-tubelis-1": {
    "att": 16.76,
@@ -34,7 +37,8 @@
    "fta": 4,
    "name": "Azuolas Tubelis",
    "pts": 21,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "carsen-edwards-1": {
    "att": 12.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Carsen Edwards",
    "pts": 9,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "chuma-okeke-1": {
    "att": 6.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Chuma Okeke",
    "pts": 9,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "damian-jones-1": {
    "att": 6.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Damian Jones",
    "pts": 9,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "dustin-sleva-1": {
    "att": 4.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Dustin Sleva",
    "pts": 8,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "edgaras-ulanovas-1": {
    "att": 5.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Edgaras Ulanovas",
    "pts": 4,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "gabriele-procida-1": {
    "att": 4.44,
@@ -82,7 +91,8 @@
    "fta": 1,
    "name": "Gabriele Procida",
    "pts": 8,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "jaime-pradilla-1": {
    "att": 3.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Jaime Pradilla",
    "pts": 6,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "jonas-valanciunas-1": {
    "att": 4.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Jonas Valančiūnas",
    "pts": 2,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "kaodirichi-akobundu-ehiogu-1": {
    "att": 0.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Kaodirichi Akobundu-Ehiogu",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "keenan-evans-1": {
    "att": 5.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Keenan Evans",
    "pts": 6,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "maodo-lo-1": {
    "att": 0.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Maodo Lô",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "marius-grigonis-1": {
    "att": 11.76,
@@ -130,7 +145,8 @@
    "fta": 4,
    "name": "Marius Grigonis",
    "pts": 24,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "nick-smith-jr-1": {
    "att": 1.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Nick Smith Jr.",
    "pts": 2,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "saben-lee-1": {
    "att": 8.76,
@@ -146,7 +163,8 @@
    "fta": 4,
    "name": "Saben Lee",
    "pts": 12,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "sergio-llull-1": {
    "att": 2.44,
@@ -154,7 +172,8 @@
    "fta": 1,
    "name": "Sergio Llull",
    "pts": 2,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "sterling-brown-1": {
    "att": 4.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Sterling Brown",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "theo-maledon-1": {
    "att": 11.76,
@@ -170,7 +190,8 @@
    "fta": 4,
    "name": "Theo Maledon",
    "pts": 15,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "timothe-luwawu-cabarrot-1": {
    "att": 11.32,
@@ -178,7 +199,8 @@
    "fta": 3,
    "name": "Timothe Luwawu-Cabarrot",
    "pts": 14,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "walter-tavares-1": {
    "att": 10.76,
@@ -186,7 +208,8 @@
    "fta": 4,
    "name": "Edy Tavares",
    "pts": 16,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   }
  },
  "teams": {

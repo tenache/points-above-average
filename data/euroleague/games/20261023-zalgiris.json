@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Arnas Butkevicius",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "azuolas-tubelis-1": {
    "att": 9.88,
@@ -18,7 +19,8 @@
    "fta": 2,
    "name": "Azuolas Tubelis",
    "pts": 14,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "bodian-massa-1": {
    "att": 3.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Bodian Massa",
    "pts": 4,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "both-gach-1": {
    "att": 3.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Both Gach",
    "pts": 5,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "carsen-edwards-1": {
    "att": 12.2,
@@ -42,7 +46,8 @@
    "fta": 5,
    "name": "Carsen Edwards",
    "pts": 16,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "david-lighty-1": {
    "att": 1.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "David Lighty",
    "pts": 2,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "dovydas-giedraitis-1": {
    "att": 3.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Dovydas Giedraitis",
    "pts": 2,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "dustin-sleva-1": {
    "att": 4.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Dustin Sleva",
    "pts": 9,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "edgaras-ulanovas-1": {
    "att": 4.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Edgaras Ulanovas",
    "pts": 6,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "hugo-besson-1": {
    "att": 7.76,
@@ -82,7 +91,8 @@
    "fta": 4,
    "name": "Hugo Besson",
    "pts": 13,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "jae-crowder-1": {
    "att": 10.76,
@@ -90,7 +100,8 @@
    "fta": 4,
    "name": "Jae Crowder",
    "pts": 12,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "joel-bolomboy-1": {
    "att": 5.44,
@@ -98,7 +109,8 @@
    "fta": 1,
    "name": "Joel Bolomboy",
    "pts": 4,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "jonas-valanciunas-1": {
    "att": 12.32,
@@ -106,7 +118,8 @@
    "fta": 3,
    "name": "Jonas Valančiūnas",
    "pts": 15,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 4
   },
   "maodo-lo-1": {
    "att": 10.44,
@@ -114,7 +127,8 @@
    "fta": 1,
    "name": "Maodo Lô",
    "pts": 9,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "marc-owen-fodzo-dada-1": {
    "att": 7.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Marc-Owen Fodzo Dada",
    "pts": 10,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "marek-blazevic-1": {
    "att": 1.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Marek Blazevic",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "marius-grigonis-1": {
    "att": 5.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Marius Grigonis",
    "pts": 6,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "myles-cale-1": {
    "att": 2.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Myles Cale",
    "pts": 4,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "nate-sestina-1": {
    "att": 5.44,
@@ -154,7 +172,8 @@
    "fta": 1,
    "name": "Nate Sestina",
    "pts": 8,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "patty-mills-1": {
    "att": 8.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Patty Mills",
    "pts": 9,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "saben-lee-1": {
    "att": 8.32,
@@ -170,7 +190,8 @@
    "fta": 3,
    "name": "Saben Lee",
    "pts": 12,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "sterling-brown-1": {
    "att": 7.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Sterling Brown",
    "pts": 11,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "tremont-waters-1": {
    "att": 7.640000000000001,
@@ -186,7 +208,8 @@
    "fta": 6,
    "name": "Tremont Waters",
    "pts": 7,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 3
   },
   "tyty-washington-jr-1": {
    "att": 6.0,
@@ -194,7 +217,8 @@
    "fta": 0,
    "name": "Tyty Washington Jr.",
    "pts": 7,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 3
   }
  },
  "teams": {

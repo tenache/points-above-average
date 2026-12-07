@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Armando Bacot",
    "pts": 6,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "bonzie-colson-1": {
    "att": 5.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Bonzie Colson",
    "pts": 2,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 2
   },
   "brancou-badio-1": {
    "att": 2.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Brancou Badio",
    "pts": 0,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "dimitrios-moraitis-1": {
    "att": 4.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Dimitris Moraitis",
    "pts": 3,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "eleftherios-mantzoukas-1": {
    "att": 8.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Eleftherios Mantzoukas",
    "pts": 11,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "gabriel-lundberg-1": {
    "att": 5.44,
@@ -50,7 +55,8 @@
    "fta": 1,
    "name": "Gabriel Lundberg",
    "pts": 6,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 2
   },
   "guerschon-yabusele-1": {
    "att": 10.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Guerschon Yabusele",
    "pts": 17,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "isaac-bonga-1": {
    "att": 7.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Isaac Bonga",
    "pts": 10,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "jaylen-hoard-1": {
    "att": 6.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Jaylen Hoard",
    "pts": 2,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "jerian-grant-1": {
    "att": 5.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Jerian Grant",
    "pts": 7,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "jimmy-clark-iii-1": {
    "att": 9.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Jimmy Clark III",
    "pts": 7,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 5
   },
   "keaton-wallace-1": {
    "att": 8.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Keaton Wallace",
    "pts": 9,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "konstantinos-mitoglou-1": {
    "att": 6.76,
@@ -106,7 +118,8 @@
    "fta": 4,
    "name": "Dinos Mitoglou",
    "pts": 8,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 2
   },
   "mathias-lessort-1": {
    "att": 5.44,
@@ -114,7 +127,8 @@
    "fta": 1,
    "name": "Mathias Lessort",
    "pts": 7,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "nigel-hayes-1": {
    "att": 9.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Nigel Hayes",
    "pts": 13,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "oshea-brissett-1": {
    "att": 5.32,
@@ -130,7 +145,8 @@
    "fta": 3,
    "name": "Oshea Brissett",
    "pts": 8,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "panagiotis-kalaitzakis-1": {
    "att": 4.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Panagiotis Kalaitzakis",
    "pts": 3,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "roman-sorkin-1": {
    "att": 9.88,
@@ -146,7 +163,8 @@
    "fta": 2,
    "name": "Roman Sorkin",
    "pts": 13,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "sylvain-francisco-1": {
    "att": 14.52,
@@ -154,7 +172,8 @@
    "fta": 8,
    "name": "Sylvain Francisco",
    "pts": 11,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 2
   },
   "tj-leaf-1": {
    "att": 6.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "T.J. Leaf",
    "pts": 7,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "will-rayman-1": {
    "att": 1.88,
@@ -170,7 +190,8 @@
    "fta": 2,
    "name": "Will Rayman",
    "pts": 3,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "yam-madar-1": {
    "att": 7.88,
@@ -178,7 +199,8 @@
    "fta": 2,
    "name": "Yam Madar",
    "pts": 4,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   }
  },
  "teams": {

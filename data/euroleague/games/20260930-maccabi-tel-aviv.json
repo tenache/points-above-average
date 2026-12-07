@@ -10,7 +10,8 @@
    "fta": 3,
    "name": "Ante Zizic",
    "pts": 9,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "anthony-brown-1": {
    "att": 8.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Anthony Brown",
    "pts": 20,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "berk-ugurlu-1": {
    "att": 2.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Berk Ugurlu",
    "pts": 2,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 3
   },
   "bonzie-colson-1": {
    "att": 10.44,
@@ -34,7 +37,8 @@
    "fta": 1,
    "name": "Bonzie Colson",
    "pts": 17,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "conor-morgan-1": {
    "att": 8.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Conor Morgan",
    "pts": 13,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "daniel-theis-1": {
    "att": 5.640000000000001,
@@ -50,7 +55,8 @@
    "fta": 6,
    "name": "Daniel Theis",
    "pts": 9,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "devon-dotson-1": {
    "att": 9.76,
@@ -58,7 +64,8 @@
    "fta": 4,
    "name": "Devon Dotson",
    "pts": 17,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "eugene-omoruyi-1": {
    "att": 11.64,
@@ -66,7 +73,8 @@
    "fta": 6,
    "name": "Eugene Omoruyi",
    "pts": 11,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "furkan-korkmaz-1": {
    "att": 5.76,
@@ -74,7 +82,8 @@
    "fta": 4,
    "name": "Furkan Korkmaz",
    "pts": 11,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "gabriel-lundberg-1": {
    "att": 7.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Gabriel Lundberg",
    "pts": 8,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "james-birsen-1": {
    "att": 1.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "James Birsen",
    "pts": 0,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "jaylen-hoard-1": {
    "att": 6.76,
@@ -98,7 +109,8 @@
    "fta": 4,
    "name": "Jaylen Hoard",
    "pts": 8,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 2
   },
   "jaylen-nowell-1": {
    "att": 7.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Jaylen Nowell",
    "pts": 6,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "jimmy-clark-iii-1": {
    "att": 11.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Jimmy Clark III",
    "pts": 15,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 3
   },
   "keaton-wallace-1": {
    "att": 9.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Keaton Wallace",
    "pts": 9,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "oshea-brissett-1": {
    "att": 5.08,
@@ -130,7 +145,8 @@
    "fta": 7,
    "name": "Oshea Brissett",
    "pts": 8,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 2
   },
   "roman-sorkin-1": {
    "att": 5.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Roman Sorkin",
    "pts": 9,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "scottie-wilbekin-1": {
    "att": 10.32,
@@ -146,7 +163,8 @@
    "fta": 3,
    "name": "Scottie Wilbekin",
    "pts": 20,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "tj-leaf-1": {
    "att": 4.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "T.J. Leaf",
    "pts": 4,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "wenyen-gabriel-1": {
    "att": 1.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Wenyen Gabriel",
    "pts": 0,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "will-rayman-1": {
    "att": 1.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Will Rayman",
    "pts": 0,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "yam-madar-1": {
    "att": 4.76,
@@ -178,7 +199,8 @@
    "fta": 4,
    "name": "Yam Madar",
    "pts": 6,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   }
  },
  "teams": {

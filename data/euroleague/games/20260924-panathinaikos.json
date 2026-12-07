@@ -10,7 +10,8 @@
    "fta": 3,
    "name": "Alize Johnson",
    "pts": 6,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "allan-dokossi-1": {
    "att": 2.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Allan Dokossi",
    "pts": 4,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "brancou-badio-1": {
    "att": 3.88,
@@ -26,7 +28,8 @@
    "fta": 2,
    "name": "Brancou Badio",
    "pts": 4,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 2
   },
   "daulton-hommes-1": {
    "att": 3.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Daulton Hommes",
    "pts": 2,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "eleftherios-mantzoukas-1": {
    "att": 7.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Eleftherios Mantzoukas",
    "pts": 10,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "guerschon-yabusele-1": {
    "att": 10.44,
@@ -50,7 +55,8 @@
    "fta": 1,
    "name": "Guerschon Yabusele",
    "pts": 13,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "isaac-bonga-1": {
    "att": 4.44,
@@ -58,7 +64,8 @@
    "fta": 1,
    "name": "Isaac Bonga",
    "pts": 5,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 3
   },
   "jared-rhoden-1": {
    "att": 8.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Jared Rhoden",
    "pts": 11,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 4
   },
   "jeremy-morgan-1": {
    "att": 3.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Jeremy Morgan",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "jerian-grant-1": {
    "att": 8.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Jerian Grant",
    "pts": 7,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "juan-hernangomez-1": {
    "att": 3.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Juancho Hernangómez",
    "pts": 5,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "konstantinos-mitoglou-1": {
    "att": 9.32,
@@ -98,7 +109,8 @@
    "fta": 3,
    "name": "Dinos Mitoglou",
    "pts": 11,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "leopold-cavaliere-1": {
    "att": 1.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Leopold Cavaliere",
    "pts": 3,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "mathias-lessort-1": {
    "att": 12.280000000000001,
@@ -114,7 +127,8 @@
    "fta": 12,
    "name": "Mathias Lessort",
    "pts": 15,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 4
   },
   "mouhamed-faye-1": {
    "att": 0.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Mouhamed Faye",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "nadir-hifi-1": {
    "att": 14.32,
@@ -130,7 +145,8 @@
    "fta": 3,
    "name": "Nadir Hifi",
    "pts": 11,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 3
   },
   "panagiotis-kalaitzakis-1": {
    "att": 5.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Panagiotis Kalaitzakis",
    "pts": 3,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "sebastian-herrera-1": {
    "att": 8.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Sebastian Herrera",
    "pts": 9,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "sylvain-francisco-1": {
    "att": 12.32,
@@ -154,7 +172,8 @@
    "fta": 3,
    "name": "Sylvain Francisco",
    "pts": 18,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 4
   },
   "terry-tarpey-1": {
    "att": 4.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Terry Tarpey",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "tj-warren-1": {
    "att": 5.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "T.J. Warren",
    "pts": 9,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "tyson-etienne-1": {
    "att": 15.2,
@@ -178,7 +199,8 @@
    "fta": 5,
    "name": "Tyson Etienne",
    "pts": 17,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   }
  },
  "teams": {

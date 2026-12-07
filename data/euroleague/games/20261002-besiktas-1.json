@@ -10,7 +10,8 @@
    "fta": 3,
    "name": "Ante Zizic",
    "pts": 10,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "anthony-brown-1": {
    "att": 7.44,
@@ -18,7 +19,8 @@
    "fta": 1,
    "name": "Anthony Brown",
    "pts": 6,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "berk-ugurlu-1": {
    "att": 0.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Berk Ugurlu",
    "pts": 0,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "conor-morgan-1": {
    "att": 6.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Conor Morgan",
    "pts": 8,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "dario-brizuela-1": {
    "att": 7.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Darío Brizuela",
    "pts": 8,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "david-dejulius-1": {
    "att": 6.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "David DeJulius",
    "pts": 2,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "devon-dotson-1": {
    "att": 7.76,
@@ -58,7 +64,8 @@
    "fta": 4,
    "name": "Devon Dotson",
    "pts": 11,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 3
   },
   "eugene-omoruyi-1": {
    "att": 8.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Eugene Omoruyi",
    "pts": 4,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "furkan-korkmaz-1": {
    "att": 3.3200000000000003,
@@ -74,7 +82,8 @@
    "fta": 3,
    "name": "Furkan Korkmaz",
    "pts": 2,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "james-birsen-1": {
    "att": 5.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "James Birsen",
    "pts": 6,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "jaylen-nowell-1": {
    "att": 13.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Jaylen Nowell",
    "pts": 10,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "joel-parra-1": {
    "att": 7.32,
@@ -98,7 +109,8 @@
    "fta": 3,
    "name": "Joel Parra",
    "pts": 7,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "juan-nunez-1": {
    "att": 0.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Juan Nunez",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "justin-minaya-1": {
    "att": 4.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Justin Minaya",
    "pts": 5,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "justin-robinson-3": {
    "att": 5.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Justin Robinson",
    "pts": 9,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 4
   },
   "kevin-punter-1": {
    "att": 12.76,
@@ -130,7 +145,8 @@
    "fta": 4,
    "name": "Kevin Punter",
    "pts": 16,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "olek-balcerowski-1": {
    "att": 8.08,
@@ -138,7 +154,8 @@
    "fta": 7,
    "name": "Olek Balcerowski",
    "pts": 11,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "olivier-nkamhoua-1": {
    "att": 9.32,
@@ -146,7 +163,8 @@
    "fta": 3,
    "name": "Olivier Nkamhoua",
    "pts": 11,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "scottie-wilbekin-1": {
    "att": 14.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Scottie Wilbekin",
    "pts": 17,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 3
   },
   "stanley-umude-1": {
    "att": 3.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Stanley Umude",
    "pts": 6,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "tyrese-martin-1": {
    "att": 5.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Tyrese Martin",
    "pts": 7,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "umoja-gibson-1": {
    "att": 9.64,
@@ -178,7 +199,8 @@
    "fta": 6,
    "name": "Umoja Gibson",
    "pts": 15,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "wenyen-gabriel-1": {
    "att": 4.0,
@@ -186,7 +208,8 @@
    "fta": 0,
    "name": "Wenyen Gabriel",
    "pts": 6,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   }
  },
  "teams": {

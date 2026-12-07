@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Amir Coffey",
    "pts": 0,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "antonio-blakeney-1": {
    "att": 8.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Antonio Blakeney",
    "pts": 7,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 4
   },
   "daniel-oturu-1": {
    "att": 8.76,
@@ -26,7 +28,8 @@
    "fta": 4,
    "name": "Daniel Oturu",
    "pts": 12,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "darius-thompson-1": {
    "att": 10.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Darius Thompson",
    "pts": 12,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "devon-hall-1": {
    "att": 12.32,
@@ -42,7 +46,8 @@
    "fta": 3,
    "name": "Devon Hall",
    "pts": 11,
-   "team": "milano"
+   "team": "milano",
+   "tov": 2
   },
   "elijah-bryant-1": {
    "att": 11.4,
@@ -50,7 +55,8 @@
    "fta": 10,
    "name": "Elijah Bryant",
    "pts": 16,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "eugene-german-1": {
    "att": 0.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Eugene German",
    "pts": 0,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "garrison-mathews-1": {
    "att": 5.32,
@@ -66,7 +73,8 @@
    "fta": 3,
    "name": "Garrison Mathews",
    "pts": 6,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "giampaolo-ricci-1": {
    "att": 2.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Giampaolo Ricci",
    "pts": 3,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "ishmail-wainright-1": {
    "att": 3.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Ishmail Wainright",
    "pts": 6,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "jacob-toppin-1": {
    "att": 5.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Jacob Toppin",
    "pts": 2,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "jason-burnell-1": {
    "att": 6.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Jason Burnell",
    "pts": 2,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "leandro-bolmaro-1": {
    "att": 8.76,
@@ -106,7 +118,8 @@
    "fta": 4,
    "name": "Leandro Bolmaro",
    "pts": 11,
-   "team": "milano"
+   "team": "milano",
+   "tov": 3
   },
   "marko-guduric-1": {
    "att": 10.44,
@@ -114,7 +127,8 @@
    "fta": 1,
    "name": "Marko Gudurić",
    "pts": 15,
-   "team": "milano"
+   "team": "milano",
+   "tov": 4
   },
   "moses-wright-1": {
    "att": 13.2,
@@ -122,7 +136,8 @@
    "fta": 5,
    "name": "Moses Wright",
    "pts": 19,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "ousmane-diop-1": {
    "att": 3.44,
@@ -130,7 +145,8 @@
    "fta": 1,
    "name": "Ousmane Diop",
    "pts": 4,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "rj-cole-1": {
    "att": 1.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "R.J. Cole",
    "pts": 0,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "stefano-tonut-1": {
    "att": 0.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Stefano Tonut",
    "pts": 0,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "tai-odiase-1": {
    "att": 5.32,
@@ -154,7 +172,8 @@
    "fta": 3,
    "name": "Tai Odiase",
    "pts": 5,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "tomas-satoransky-1": {
    "att": 2.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Tomas Satoransky",
    "pts": 1,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "vasilije-micic-1": {
    "att": 11.76,
@@ -170,7 +190,8 @@
    "fta": 4,
    "name": "Vasilije Micic",
    "pts": 13,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "zach-leday-1": {
    "att": 9.64,
@@ -178,7 +199,8 @@
    "fta": 6,
    "name": "Zach LeDay",
    "pts": 12,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   }
  },
  "teams": {

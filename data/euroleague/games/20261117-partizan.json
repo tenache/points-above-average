@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Alessandro Pajola",
    "pts": 3,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 4
   },
   "alvaro-cardenas-torre-1": {
    "att": 6.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Alvaro Cardenas Torre",
    "pts": 5,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "antonio-reeves-1": {
    "att": 1.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Antonio Reeves",
    "pts": 0,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "arijan-lakic-1": {
    "att": 2.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Arijan Lakić",
    "pts": 0,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "armoni-brooks-1": {
    "att": 10.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Armoni Brooks",
    "pts": 15,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 4
   },
   "carlik-jones-1": {
    "att": 13.84,
@@ -50,7 +55,8 @@
    "fta": 11,
    "name": "Carlik Jones",
    "pts": 21,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 2
   },
   "chris-silva-obame-correia-silva-1": {
    "att": 0.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Chris Silva Obame Correia Silva",
    "pts": 0,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "dylan-osetkowski-1": {
    "att": 5.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Dylan Osetkowski",
    "pts": 3,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "gonzalo-corbolan-1": {
    "att": 5.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Gonzalo Corbolan",
    "pts": 2,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "jasiel-rivero-1": {
    "att": 7.44,
@@ -82,7 +91,8 @@
    "fta": 1,
    "name": "Jasiel Rivero",
    "pts": 9,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "josep-puerto-1": {
    "att": 4.32,
@@ -90,7 +100,8 @@
    "fta": 3,
    "name": "Josep Puerto",
    "pts": 9,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "kameron-taylor-1": {
    "att": 9.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Kameron Taylor",
    "pts": 15,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "lamar-stevens-1": {
    "att": 9.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Lamar Stevens",
    "pts": 6,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 2
   },
   "luca-vildoza-1": {
    "att": 7.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Luca Vildoza",
    "pts": 3,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 2
   },
   "mario-saint-supery-fernandez-1": {
    "att": 5.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Mario Saint-Supery Fernandez",
    "pts": 4,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "mouhamadou-gueye-1": {
    "att": 1.88,
@@ -130,7 +145,8 @@
    "fta": 2,
    "name": "Mouhamadou Gueye",
    "pts": 0,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "neal-sako-1": {
    "att": 2.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Neal Sako",
    "pts": 0,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "nikola-tanaskovic-1": {
    "att": 2.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Nikola Tanaskovic",
    "pts": 2,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "omari-moore-1": {
    "att": 2.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Omari Moore",
    "pts": 2,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "robert-franks-1": {
    "att": 10.2,
@@ -162,7 +181,8 @@
    "fta": 5,
    "name": "Robert Franks",
    "pts": 10,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "tj-shorts-1": {
    "att": 15.32,
@@ -170,7 +190,8 @@
    "fta": 3,
    "name": "TJ Shorts",
    "pts": 12,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 3
   },
   "tonye-jekiri-1": {
    "att": 5.88,
@@ -178,7 +199,8 @@
    "fta": 2,
    "name": "Tonye Jekiri",
    "pts": 9,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "vanja-marinkovic-1": {
    "att": 11.88,
@@ -186,7 +208,8 @@
    "fta": 2,
    "name": "Vanja Marinković",
    "pts": 10,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   }
  },
  "teams": {

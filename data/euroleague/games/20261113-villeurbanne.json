@@ -10,7 +10,8 @@
    "fta": 3,
    "name": "Ante Zizic",
    "pts": 4,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "anthony-brown-1": {
    "att": 3.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Anthony Brown",
    "pts": 0,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "bodian-massa-1": {
    "att": 3.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Bodian Massa",
    "pts": 4,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "both-gach-1": {
    "att": 9.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Both Gach",
    "pts": 13,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "conor-morgan-1": {
    "att": 4.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Conor Morgan",
    "pts": 6,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "daquan-jeffries-1": {
    "att": 5.88,
@@ -50,7 +55,8 @@
    "fta": 2,
    "name": "DaQuan Jeffries",
    "pts": 5,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "david-dejulius-1": {
    "att": 10.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "David DeJulius",
    "pts": 15,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "david-lighty-1": {
    "att": 4.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "David Lighty",
    "pts": 6,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "devon-dotson-1": {
    "att": 4.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Devon Dotson",
    "pts": 6,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "eugene-omoruyi-1": {
    "att": 8.32,
@@ -82,7 +91,8 @@
    "fta": 3,
    "name": "Eugene Omoruyi",
    "pts": 10,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "furkan-korkmaz-1": {
    "att": 5.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Furkan Korkmaz",
    "pts": 5,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "hugo-besson-1": {
    "att": 5.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Hugo Besson",
    "pts": 7,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "jae-crowder-1": {
    "att": 11.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Jae Crowder",
    "pts": 9,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 4
   },
   "joel-bolomboy-1": {
    "att": 1.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Joel Bolomboy",
    "pts": 4,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "lonnie-walker-1": {
    "att": 11.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Lonnie Walker",
    "pts": 13,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "marc-owen-fodzo-dada-1": {
    "att": 1.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Marc-Owen Fodzo Dada",
    "pts": 0,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "mathis-dossou-yovo-1": {
    "att": 3.3200000000000003,
@@ -138,7 +154,8 @@
    "fta": 3,
    "name": "Mathis Dossou-Yovo",
    "pts": 5,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "nate-sestina-1": {
    "att": 1.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Nate Sestina",
    "pts": 2,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "patty-mills-1": {
    "att": 12.2,
@@ -154,7 +172,8 @@
    "fta": 5,
    "name": "Patty Mills",
    "pts": 13,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "scottie-wilbekin-1": {
    "att": 11.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Scottie Wilbekin",
    "pts": 16,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 3
   },
   "tremont-waters-1": {
    "att": 16.08,
@@ -170,7 +190,8 @@
    "fta": 7,
    "name": "Tremont Waters",
    "pts": 26,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 4
   },
   "tyty-washington-jr-1": {
    "att": 3.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Tyty Washington Jr.",
    "pts": 2,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "wenyen-gabriel-1": {
    "att": 10.64,
@@ -186,7 +208,8 @@
    "fta": 6,
    "name": "Wenyen Gabriel",
    "pts": 15,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   }
  },
  "teams": {

@@ -38,10 +38,40 @@ def stint_team_games(games):
     return out
 
 
+# PAA counts plays (issue #45): a play ends with an attempt or a turnover, and an offensive rebound
+# starts a new one, so a player's plays are his attempts plus his turnovers. A steal hands the other
+# team 0.18 points more on its next play than a miss or a score does; a dead-ball turnover, nothing
+# more (research/turnovers, research/plays). NBA only: EuroLeague box scores don't say which
+# turnovers were steals, so there every turnover costs the league average.
+STEAL_EXTRA = 0.18
+
+
+def plays(p):
+    return p["att"] + p.get("tov", 0)
+
+
+def steal_cost(p):
+    """What his turnovers that were steals handed over beyond the league average."""
+    return STEAL_EXTRA * p.get("stl_tov", 0)
+
+
 def league_average(games):
-    points = sum(p["pts"] for g in games for p in g["players"].values())
-    attempts = sum(p["att"] for g in games for p in g["players"].values())
-    return ratio(points, attempts)
+    """Points per play, with the steals' extra taken out of the points, so that a turnover costs this,
+    a steal this + STEAL_EXTRA, and the league's PAA adds up to 0."""
+    lines = [p for g in games for p in g["players"].values()]
+    return ratio(sum(p["pts"] - steal_cost(p) for p in lines), sum(plays(p) for p in lines))
+
+
+def points_per_attempt(games):
+    """The league's points per attempt, the base before #45: kept for the research that was done on it
+    (research/assist_split, research/trades), so reruns match their saved results."""
+    lines = [p for g in games for p in g["players"].values()]
+    return ratio(sum(p["pts"] for p in lines), sum(p["att"] for p in lines))
+
+
+def above_average(p, league):
+    """Points minus the league average × plays, minus the steals' extra."""
+    return p["pts"] - league * plays(p) - steal_cost(p)
 
 
 # Assist credit (issue #20). The passer of a made, assisted field goal worth v points gets f × v of
@@ -146,7 +176,7 @@ def assists(games):
 def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None):
     """One row per player for the season, sorted by PAA per game (best first). With assist shares,
     each row also has PAA with assists: his PAA, plus what his passes earned, minus his passers' part
-    of his assisted makes. A player with no attempts gets no row, so his passes don't show."""
+    of his assisted makes. A player with no plays gets no row, so his passes don't show."""
     names = names or {}
     league = league_average(games)
     credit = assist_credit(games, shares) if shares else None
@@ -155,21 +185,25 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None)
     rows = {}
     for g in sorted(games, key=lambda g: g["id"]):
         for pid, p in g["players"].items():
-            row = rows.setdefault(pid, {"id": pid, "name": names.get(pid) or p["name"],
-                                        "team": p["team"], "gp": 0, "pts": 0, "att": 0})
+            row = rows.setdefault(pid, {"id": pid, "name": names.get(pid) or p["name"], "team": p["team"],
+                                        "gp": 0, "pts": 0, "att": 0, "tov": 0, "stl_tov": 0})
             row["team"] = p["team"]  # the latest team, for traded players
             row["gp"] += 1
             row["pts"] += p["pts"]
             row["att"] += p["att"]
+            row["tov"] += p.get("tov", 0)
+            row["stl_tov"] += p.get("stl_tov", 0)
     out = []
     for row in rows.values():
-        if not row["att"]:
+        row["plays"] = plays(row)
+        if not row["plays"]:
             continue
         row["ppg"] = row["pts"] / row["gp"]
-        row["apg"] = row["att"] / row["gp"]
-        row["ppa"] = row["pts"] / row["att"]
-        row["paa_pa"] = row["ppa"] - league
-        row["paa"] = row["pts"] - league * row["att"]
+        row["plays_pg"] = row["plays"] / row["gp"]
+        row["tov_pg"] = row["tov"] / row["gp"]
+        row["ppp"] = row["pts"] / row["plays"]
+        row["paa"] = above_average(row, league)
+        row["paa_pp"] = row["paa"] / row["plays"]
         row["paa_pg"] = row["paa"] / row["gp"]
         row["team_gp"] = sum(n for (p, _), n in played.items() if p == row["id"])
         row["pts_per_team_game"] = row["pts"] / row["team_gp"]
@@ -187,44 +221,46 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None)
 
 
 def versus_teammates(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME):
-    """One row per player and team: his points per attempt minus his teammates',
-    counting only the games he played for that team. Sorted by that gap."""
+    """One row per player and team: his points per play minus his teammates', counting only the
+    games he played for that team, each steal he gave up as STEAL_EXTRA points less (as in PAA).
+    Sorted by that gap."""
     names = names or {}
-    stints = defaultdict(lambda: {"gp": 0, "pts": 0, "att": 0, "team_pts": 0, "team_att": 0})
+    stints = defaultdict(lambda: {"gp": 0, "pts": 0, "net": 0.0, "plays": 0, "team_net": 0.0, "team_plays": 0})
     for g in games:
-        team_totals = defaultdict(lambda: [0, 0])
+        team_totals = defaultdict(lambda: [0.0, 0])
         for p in g["players"].values():
-            team_totals[p["team"]][0] += p["pts"]
-            team_totals[p["team"]][1] += p["att"]
+            team_totals[p["team"]][0] += p["pts"] - steal_cost(p)
+            team_totals[p["team"]][1] += plays(p)
         for pid, p in g["players"].items():
             stint = stints[(pid, p["team"])]
             stint["name"] = names.get(pid) or p["name"]
             stint["gp"] += 1
             stint["pts"] += p["pts"]
-            stint["att"] += p["att"]
-            stint["team_pts"] += team_totals[p["team"]][0]
-            stint["team_att"] += team_totals[p["team"]][1]
+            stint["net"] += p["pts"] - steal_cost(p)
+            stint["plays"] += plays(p)
+            stint["team_net"] += team_totals[p["team"]][0]
+            stint["team_plays"] += team_totals[p["team"]][1]
     played = stint_team_games(games)
     out = []
     for (pid, team), s in stints.items():
-        rest_pts, rest_att = s["team_pts"] - s["pts"], s["team_att"] - s["att"]
-        if not s["att"] or not rest_att:
+        rest_net, rest_plays = s["team_net"] - s["net"], s["team_plays"] - s["plays"]
+        if not s["plays"] or not rest_plays:
             continue
-        ppa, rest = s["pts"] / s["att"], rest_pts / rest_att
+        ppp, rest = s["net"] / s["plays"], rest_net / rest_plays
         out.append({"id": pid, "name": s["name"], "team": team, "gp": s["gp"],
-                    "ppg": s["pts"] / s["gp"], "att": s["att"], "ppa": ppa, "rest_ppa": rest,
-                    "diff": ppa - rest, "team_gp": played[(pid, team)],
+                    "ppg": s["pts"] / s["gp"], "plays": s["plays"], "ppp": ppp, "rest_ppp": rest,
+                    "diff": ppp - rest, "team_gp": played[(pid, team)],
                     "qualified": s["pts"] / played[(pid, team)] >= min_pts})
     out.sort(key=lambda r: -r["diff"])
     return out
 
 
 def nights(games, names=None, min_pts=NIGHT_MIN_PTS, shares=None):
-    """{date: rows} with every player's game line, PAA per attempt measured against
-    the league average through that date, so a night's numbers never change later.
+    """{date: rows} with every player's game line, PAA measured against the league average
+    through that date, so a night's numbers never change later.
     With assist shares, each line also has PAA with assists for that game (its credit is the
     season's own, game by game, so a player's lines add up to his season row, except passes in a
-    game where he took no shot: that game has no line), and qualified_ast:
+    game where he had no play: that game has no line), and qualified_ast:
     at least min_pts counting the points his passes earned. The shares are the season's current
     ones, so a past night's PAA with assists moves a little when they're worked out again."""
     names = names or {}
@@ -232,49 +268,53 @@ def nights(games, names=None, min_pts=NIGHT_MIN_PTS, shares=None):
     for g in games:
         by_date[game_date(g["id"])].append(g)
     out = {}
-    points = attempts = 0
+    points = count = 0
     for date in sorted(by_date):
         for g in by_date[date]:
             for p in g["players"].values():
-                points += p["pts"]
-                attempts += p["att"]
-        league = ratio(points, attempts)
+                points += p["pts"] - steal_cost(p)
+                count += plays(p)
+        league = ratio(points, count)
         rows = []
         for g in by_date[date]:
             credit = assist_credit([g], shares) if shares else None
             passes = assists([g]) if shares else None
             for pid, p in g["players"].items():
-                if not p["att"]:
+                n = plays(p)
+                if not n:
                     continue
                 opponent = g["home"] if p["team"] == g["away"] else g["away"]
-                ppa = p["pts"] / p["att"]
+                paa = above_average(p, league)
                 rows.append({"id": pid, "name": names.get(pid) or p["name"], "team": p["team"],
                              "opp": opponent, "game": g["id"], "pts": p["pts"], "att": p["att"],
-                             "ppa": ppa, "paa_pa": ppa - league, "paa": p["pts"] - league * p["att"],
+                             "tov": p.get("tov", 0), "stl_tov": p.get("stl_tov", 0), "plays": n,
+                             "ppp": p["pts"] / n, "paa_pp": paa / n, "paa": paa,
                              "qualified": p["pts"] >= min_pts})
                 if credit is not None:
                     got, given = credit.get(pid, (0.0, 0.0))
                     rows[-1].update(ast_pts=got, paa_ast=rows[-1]["paa"] + got - given,
                                     qualified_ast=p["pts"] + got >= min_pts, ast=passes.get(pid, 0))
         rows.sort(key=lambda r: (-r["paa"], r["name"] or r["id"]))
-        out[date] = {"league_ppa": league, "rows": rows}
+        out[date] = {"league_ppp": league, "rows": rows}
     return out
 
 
 def check(games, totals):
     """Players whose parsed season totals differ from Basketball-Reference's own."""
-    mine = defaultdict(lambda: {"fga": 0, "fta": 0, "pts": 0, "g": 0})
+    mine = defaultdict(lambda: {"fga": 0, "fta": 0, "tov": 0, "pts": 0, "g": 0})
     for g in games:
         for pid, p in g["players"].items():
             m = mine[pid]
             m["g"] += 1
             m["fga"] += p["fga"]
             m["fta"] += p["fta"] + p["other_fta"]
+            m["tov"] += p.get("tov", 0)
             m["pts"] += p["pts"] + p["other_ftm"]
     problems = []
     for pid, official in totals.items():
-        m = mine.get(pid, {"fga": 0, "fta": 0, "pts": 0, "g": 0})
-        diff = {k: m[k] - official[k] for k in ("g", "fga", "fta", "pts") if m[k] != official[k]}
+        m = mine.get(pid, {"fga": 0, "fta": 0, "tov": 0, "pts": 0, "g": 0})
+        # Totals saved before turnovers were read have no "tov": those are checked from the next fetch.
+        diff = {k: m[k] - official[k] for k in ("g", "fga", "fta", "tov", "pts") if k in official and m[k] != official[k]}
         if diff:
             problems.append({"id": pid, "name": official["name"], "diff": diff})
     for pid in mine.keys() - totals.keys():

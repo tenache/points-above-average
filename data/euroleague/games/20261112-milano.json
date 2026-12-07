@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Alec Peters",
    "pts": 5,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "arnas-butkevicius-1": {
    "att": 4.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Arnas Butkevicius",
    "pts": 2,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "azuolas-tubelis-1": {
    "att": 14.64,
@@ -26,7 +28,8 @@
    "fta": 6,
    "name": "Azuolas Tubelis",
    "pts": 15,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "carsen-edwards-1": {
    "att": 9.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Carsen Edwards",
    "pts": 14,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "darius-thompson-1": {
    "att": 6.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Darius Thompson",
    "pts": 8,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "devon-hall-1": {
    "att": 8.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Devon Hall",
    "pts": 11,
-   "team": "milano"
+   "team": "milano",
+   "tov": 3
   },
   "dustin-sleva-1": {
    "att": 2.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Dustin Sleva",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "edgaras-ulanovas-1": {
    "att": 4.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Edgaras Ulanovas",
    "pts": 6,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "garrison-mathews-1": {
    "att": 5.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Garrison Mathews",
    "pts": 3,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "giampaolo-ricci-1": {
    "att": 6.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Giampaolo Ricci",
    "pts": 3,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "jason-burnell-1": {
    "att": 0.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Jason Burnell",
    "pts": 0,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "jonas-valanciunas-1": {
    "att": 13.4,
@@ -98,7 +109,8 @@
    "fta": 10,
    "name": "Jonas Valančiūnas",
    "pts": 17,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "keenan-evans-1": {
    "att": 3.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Keenan Evans",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "leandro-bolmaro-1": {
    "att": 8.76,
@@ -114,7 +127,8 @@
    "fta": 4,
    "name": "Leandro Bolmaro",
    "pts": 12,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "marius-grigonis-1": {
    "att": 10.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Marius Grigonis",
    "pts": 13,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "marko-guduric-1": {
    "att": 11.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Marko Gudurić",
    "pts": 20,
-   "team": "milano"
+   "team": "milano",
+   "tov": 5
   },
   "moses-wright-1": {
    "att": 10.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Moses Wright",
    "pts": 5,
-   "team": "milano"
+   "team": "milano",
+   "tov": 3
   },
   "nicola-akele-1": {
    "att": 0.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Nicola Akele",
    "pts": 0,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "ousmane-diop-1": {
    "att": 2.76,
@@ -154,7 +172,8 @@
    "fta": 4,
    "name": "Ousmane Diop",
    "pts": 6,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "rj-cole-1": {
    "att": 8.64,
@@ -162,7 +181,8 @@
    "fta": 6,
    "name": "R.J. Cole",
    "pts": 10,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "saben-lee-1": {
    "att": 8.64,
@@ -170,7 +190,8 @@
    "fta": 6,
    "name": "Saben Lee",
    "pts": 9,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "sterling-brown-1": {
    "att": 3.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Sterling Brown",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   }
  },
  "teams": {

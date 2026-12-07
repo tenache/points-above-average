@@ -16,7 +16,8 @@
    "fta": 4,
    "name": "Andreas Obst",
    "pts": 20,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 2
   },
   "austin-wiley-1": {
    "att": 5.88,
@@ -24,7 +25,8 @@
    "fta": 2,
    "name": "Austin Wiley",
    "pts": 7,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 2
   },
   "bruno-fernando-1": {
    "att": 8.88,
@@ -32,7 +34,8 @@
    "fta": 2,
    "name": "Bruno Fernando",
    "pts": 10,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "cameron-payne-1": {
    "att": 11.88,
@@ -40,7 +43,8 @@
    "fta": 2,
    "name": "Cameron Payne",
    "pts": 18,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 5
   },
   "collin-malcolm-1": {
    "att": 7.08,
@@ -48,7 +52,8 @@
    "fta": 7,
    "name": "Collin Malcolm",
    "pts": 13,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "duane-washington-jr-1": {
    "att": 12.88,
@@ -56,7 +61,8 @@
    "fta": 2,
    "name": "Duane Washington Jr.",
    "pts": 21,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "ercan-osmani-1": {
    "att": 0.0,
@@ -64,7 +70,8 @@
    "fta": 0,
    "name": "Ercan Osmani",
    "pts": 0,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 3
   },
   "fatts-russell-1": {
    "att": 5.0,
@@ -72,7 +79,8 @@
    "fta": 0,
    "name": "Fatts Russell",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "johannes-thiemann-1": {
    "att": 5.640000000000001,
@@ -80,7 +88,8 @@
    "fta": 6,
    "name": "Johannes Thiemann",
    "pts": 6,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 3
   },
   "johannes-voigtmann-1": {
    "att": 5.0,
@@ -88,7 +97,8 @@
    "fta": 0,
    "name": "Johannes Voigtmann",
    "pts": 3,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "jordan-loyd-1": {
    "att": 11.0,
@@ -96,7 +106,8 @@
    "fta": 0,
    "name": "Jordan Loyd",
    "pts": 10,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "justinian-jessup-1": {
    "att": 2.0,
@@ -104,7 +115,8 @@
    "fta": 0,
    "name": "Justinian Jessup",
    "pts": 3,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "kai-jones-1": {
    "att": 1.0,
@@ -112,7 +124,8 @@
    "fta": 0,
    "name": "Kai Jones",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "kamar-baldwin-1": {
    "att": 2.0,
@@ -120,7 +133,8 @@
    "fta": 0,
    "name": "Kamar Baldwin",
    "pts": 5,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "marjon-beauchamp-1": {
    "att": 8.88,
@@ -128,7 +142,8 @@
    "fta": 2,
    "name": "MarJon Beauchamp",
    "pts": 8,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "matthew-strazel-1": {
    "att": 11.52,
@@ -136,7 +151,8 @@
    "fta": 8,
    "name": "Matthew Strazel",
    "pts": 15,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 4
   },
   "miles-norris-1": {
    "att": 5.0,
@@ -144,7 +160,8 @@
    "fta": 0,
    "name": "Miles Norris",
    "pts": 9,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 3
   },
   "oscar-da-silva-1": {
    "att": 3.0,
@@ -152,7 +169,8 @@
    "fta": 0,
    "name": "Oscar Da Silva",
    "pts": 4,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "pj-dozier-1": {
    "att": 1.0,
@@ -160,7 +178,8 @@
    "fta": 0,
    "name": "PJ Dozier",
    "pts": 0,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "rokas-jokubaitis-1": {
    "att": 8.88,
@@ -168,7 +187,8 @@
    "fta": 2,
    "name": "Rokas Jokubaitis",
    "pts": 9,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 3
   },
   "santiago-yusta-1": {
    "att": 1.88,
@@ -176,7 +196,8 @@
    "fta": 2,
    "name": "Santiago Yusta",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 3
   },
   "vladimir-lucic-1": {
    "att": 3.0,
@@ -184,7 +205,8 @@
    "fta": 0,
    "name": "Vladimir Lucic",
    "pts": 6,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   }
  },
  "teams": {

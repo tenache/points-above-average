@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Alberto Abalde",
    "pts": 8,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "andres-feliz-1": {
    "att": 9.32,
@@ -18,7 +19,8 @@
    "fta": 3,
    "name": "Andrés Feliz",
    "pts": 8,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "braxton-key-1": {
    "att": 8.76,
@@ -26,7 +28,8 @@
    "fta": 4,
    "name": "Braxton Key",
    "pts": 6,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 3
   },
   "chuma-okeke-1": {
    "att": 7.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Chuma Okeke",
    "pts": 6,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "damian-jones-1": {
    "att": 4.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Damian Jones",
    "pts": 6,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "facu-campazzo-1": {
    "att": 6.76,
@@ -50,7 +55,8 @@
    "fta": 4,
    "name": "Facu Campazzo",
    "pts": 10,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "gabriele-procida-1": {
    "att": 6.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Gabriele Procida",
    "pts": 5,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "jaime-pradilla-1": {
    "att": 3.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Jaime Pradilla",
    "pts": 4,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "marcus-bingham-jr-1": {
    "att": 3.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Marcus Bingham Jr.",
    "pts": 3,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "mikael-jantunen-1": {
    "att": 0.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Mikael Jantunen",
    "pts": 0,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "nicolo-melli-1": {
    "att": 1.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Nicolò Melli",
    "pts": 2,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 3
   },
   "sertac-sanli-1": {
    "att": 3.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Sertac Sanli",
    "pts": 0,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "shane-larkin-1": {
    "att": 8.44,
@@ -106,7 +118,8 @@
    "fta": 1,
    "name": "Shane Larkin",
    "pts": 7,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "shavon-shields-1": {
    "att": 10.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Shavon Shields",
    "pts": 8,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "talen-horton-tucker-1": {
    "att": 13.32,
@@ -122,7 +136,8 @@
    "fta": 3,
    "name": "Talen Horton-Tucker",
    "pts": 16,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 3
   },
   "theo-maledon-1": {
    "att": 15.280000000000001,
@@ -130,7 +145,8 @@
    "fta": 12,
    "name": "Theo Maledon",
    "pts": 26,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 5
   },
   "timothe-luwawu-cabarrot-1": {
    "att": 10.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Timothe Luwawu-Cabarrot",
    "pts": 8,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "trent-forrest-1": {
    "att": 3.3200000000000003,
@@ -146,7 +163,8 @@
    "fta": 3,
    "name": "Trent Forrest",
    "pts": 6,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "wade-baldwin-1": {
    "att": 9.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Wade Baldwin",
    "pts": 7,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "walter-tavares-1": {
    "att": 7.76,
@@ -162,7 +181,8 @@
    "fta": 4,
    "name": "Edy Tavares",
    "pts": 14,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "will-clyburn-1": {
    "att": 15.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Will Clyburn",
    "pts": 21,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 3
   }
  },
  "teams": {

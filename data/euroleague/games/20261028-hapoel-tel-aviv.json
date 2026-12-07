@@ -16,7 +16,8 @@
    "fta": 0,
    "name": "Amir Coffey",
    "pts": 0,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "antonio-blakeney-1": {
    "att": 15.76,
@@ -24,7 +25,8 @@
    "fta": 4,
    "name": "Antonio Blakeney",
    "pts": 35,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 3
   },
   "bruno-caboclo-1": {
    "att": 9.44,
@@ -32,7 +34,8 @@
    "fta": 1,
    "name": "Bruno Caboclo",
    "pts": 13,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "bruno-fernando-1": {
    "att": 8.0,
@@ -40,7 +43,8 @@
    "fta": 0,
    "name": "Bruno Fernando",
    "pts": 8,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "cameron-payne-1": {
    "att": 8.32,
@@ -48,7 +52,8 @@
    "fta": 3,
    "name": "Cameron Payne",
    "pts": 8,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 5
   },
   "collin-malcolm-1": {
    "att": 8.0,
@@ -56,7 +61,8 @@
    "fta": 0,
    "name": "Collin Malcolm",
    "pts": 9,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "daniel-oturu-1": {
    "att": 14.2,
@@ -64,7 +70,8 @@
    "fta": 5,
    "name": "Daniel Oturu",
    "pts": 20,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "elijah-bryant-1": {
    "att": 7.88,
@@ -72,7 +79,8 @@
    "fta": 2,
    "name": "Elijah Bryant",
    "pts": 16,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 3
   },
   "ercan-osmani-1": {
    "att": 3.0,
@@ -80,7 +88,8 @@
    "fta": 0,
    "name": "Ercan Osmani",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "erkan-yilmaz-1": {
    "att": 1.44,
@@ -88,7 +97,8 @@
    "fta": 1,
    "name": "Erkan Yilmaz",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "eugene-german-1": {
    "att": 7.88,
@@ -96,7 +106,8 @@
    "fta": 2,
    "name": "Eugene German",
    "pts": 14,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 2
   },
   "fatts-russell-1": {
    "att": 2.0,
@@ -104,7 +115,8 @@
    "fta": 0,
    "name": "Fatts Russell",
    "pts": 0,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "george-papagiannis-1": {
    "att": 2.0,
@@ -112,7 +124,8 @@
    "fta": 0,
    "name": "Georgios Papagiannis",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "ishmail-wainright-1": {
    "att": 3.0,
@@ -120,7 +133,8 @@
    "fta": 0,
    "name": "Ishmail Wainright",
    "pts": 6,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "jordan-loyd-1": {
    "att": 13.88,
@@ -128,7 +142,8 @@
    "fta": 2,
    "name": "Jordan Loyd",
    "pts": 19,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "kai-jones-1": {
    "att": 4.0,
@@ -136,7 +151,8 @@
    "fta": 0,
    "name": "Kai Jones",
    "pts": 8,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "khadeen-carrington-1": {
    "att": 2.0,
@@ -144,7 +160,8 @@
    "fta": 0,
    "name": "Khadeen Carrington",
    "pts": 2,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "matthew-strazel-1": {
    "att": 10.08,
@@ -152,7 +169,8 @@
    "fta": 7,
    "name": "Matthew Strazel",
    "pts": 12,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "santiago-yusta-1": {
    "att": 8.44,
@@ -160,7 +178,8 @@
    "fta": 1,
    "name": "Santiago Yusta",
    "pts": 15,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "tomas-satoransky-1": {
    "att": 6.0,
@@ -168,7 +187,8 @@
    "fta": 0,
    "name": "Tomas Satoransky",
    "pts": 7,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "zach-leday-1": {
    "att": 5.0,
@@ -176,7 +196,8 @@
    "fta": 0,
    "name": "Zach LeDay",
    "pts": 5,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   }
  },
  "teams": {

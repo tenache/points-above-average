@@ -16,7 +16,8 @@
    "fta": 2,
    "name": "Aliou Diarra",
    "pts": 10,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "bobi-klintman-1": {
    "att": 6.88,
@@ -24,7 +25,8 @@
    "fta": 2,
    "name": "Bobi Klintman",
    "pts": 10,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "bruno-fernando-1": {
    "att": 9.64,
@@ -32,7 +34,8 @@
    "fta": 6,
    "name": "Bruno Fernando",
    "pts": 15,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "cameron-payne-1": {
    "att": 8.0,
@@ -40,7 +43,8 @@
    "fta": 0,
    "name": "Cameron Payne",
    "pts": 9,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "collin-malcolm-1": {
    "att": 13.88,
@@ -48,7 +52,8 @@
    "fta": 2,
    "name": "Collin Malcolm",
    "pts": 20,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "derrick-alston-jr-1": {
    "att": 9.64,
@@ -56,7 +61,8 @@
    "fta": 6,
    "name": "Derrick Alston Jr",
    "pts": 15,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "ercan-osmani-1": {
    "att": 4.0,
@@ -64,7 +70,8 @@
    "fta": 0,
    "name": "Ercan Osmani",
    "pts": 5,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "francesco-ferrari-1": {
    "att": 1.0,
@@ -72,7 +79,8 @@
    "fta": 0,
    "name": "Francesco Ferrari",
    "pts": 0,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "george-papagiannis-1": {
    "att": 1.0,
@@ -80,7 +88,8 @@
    "fta": 0,
    "name": "Georgios Papagiannis",
    "pts": 0,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "jordan-loyd-1": {
    "att": 9.0,
@@ -88,7 +97,8 @@
    "fta": 0,
    "name": "Jordan Loyd",
    "pts": 22,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "kai-jones-1": {
    "att": 0.0,
@@ -96,7 +106,8 @@
    "fta": 0,
    "name": "Kai Jones",
    "pts": 0,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "kessler-edwards-1": {
    "att": 3.0,
@@ -104,7 +115,8 @@
    "fta": 0,
    "name": "Kessler Edwards",
    "pts": 0,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "kevin-kokila-1": {
    "att": 4.88,
@@ -112,7 +124,8 @@
    "fta": 2,
    "name": "Kevin Kokila",
    "pts": 9,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "marcus-carr-1": {
    "att": 9.88,
@@ -120,7 +133,8 @@
    "fta": 2,
    "name": "Marcus Carr",
    "pts": 11,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 2
   },
   "matthew-strazel-1": {
    "att": 10.08,
@@ -128,7 +142,8 @@
    "fta": 7,
    "name": "Matthew Strazel",
    "pts": 11,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "mouhamet-diouf-1": {
    "att": 5.44,
@@ -136,7 +151,8 @@
    "fta": 1,
    "name": "Mouhamet Diouf",
    "pts": 9,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "pj-dozier-1": {
    "att": 8.0,
@@ -144,7 +160,8 @@
    "fta": 0,
    "name": "PJ Dozier",
    "pts": 3,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "rasheed-bello-1": {
    "att": 6.32,
@@ -152,7 +169,8 @@
    "fta": 3,
    "name": "Rasheed Bello",
    "pts": 11,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 2
   },
   "santiago-yusta-1": {
    "att": 5.0,
@@ -160,7 +178,8 @@
    "fta": 0,
    "name": "Santiago Yusta",
    "pts": 6,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "trent-frazier-1": {
    "att": 8.0,
@@ -168,7 +187,8 @@
    "fta": 0,
    "name": "Trent Frazier",
    "pts": 9,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 3
   },
   "wendell-moore-jr-1": {
    "att": 6.88,
@@ -176,7 +196,8 @@
    "fta": 2,
    "name": "Wendell Moore Jr",
    "pts": 7,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   }
  },
  "teams": {

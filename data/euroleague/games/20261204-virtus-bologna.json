@@ -10,7 +10,8 @@
    "fta": 6,
    "name": "Alessandro Pajola",
    "pts": 4,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "aliou-diarra-1": {
    "att": 12.08,
@@ -18,7 +19,8 @@
    "fta": 7,
    "name": "Aliou Diarra",
    "pts": 21,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "arijan-lakic-1": {
    "att": 3.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Arijan Lakić",
    "pts": 6,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "awudu-abass-1": {
    "att": 5.44,
@@ -34,7 +37,8 @@
    "fta": 1,
    "name": "Awudu Abass",
    "pts": 6,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "carlik-jones-1": {
    "att": 16.64,
@@ -42,7 +46,8 @@
    "fta": 6,
    "name": "Carlik Jones",
    "pts": 22,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 2
   },
   "chris-silva-obame-correia-silva-1": {
    "att": 7.32,
@@ -50,7 +55,8 @@
    "fta": 3,
    "name": "Chris Silva Obame Correia Silva",
    "pts": 7,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "daniel-hackett-1": {
    "att": 1.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Daniel Hackett",
    "pts": 3,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "derrick-alston-jr-1": {
    "att": 8.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Derrick Alston Jr",
    "pts": 10,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "ethan-thompson-1": {
    "att": 6.76,
@@ -74,7 +82,8 @@
    "fta": 4,
    "name": "Ethan Thompson",
    "pts": 11,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "kessler-edwards-1": {
    "att": 10.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Kessler Edwards",
    "pts": 8,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "kevarrius-hayes-1": {
    "att": 8.32,
@@ -90,7 +100,8 @@
    "fta": 3,
    "name": "Kevarrius Hayes",
    "pts": 11,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "kevin-kokila-1": {
    "att": 0.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Kevin Kokila",
    "pts": 2,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "kyle-allman-jr-1": {
    "att": 7.640000000000001,
@@ -106,7 +118,8 @@
    "fta": 6,
    "name": "Kyle Allman Jr.",
    "pts": 16,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 4
   },
   "luca-vildoza-1": {
    "att": 2.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Luca Vildoza",
    "pts": 0,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "marcus-carr-1": {
    "att": 2.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Marcus Carr",
    "pts": 2,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "mouhamet-diouf-1": {
    "att": 7.88,
@@ -130,7 +145,8 @@
    "fta": 2,
    "name": "Mouhamet Diouf",
    "pts": 8,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "nikola-tanaskovic-1": {
    "att": 6.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Nikola Tanaskovic",
    "pts": 2,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "rasheed-bello-1": {
    "att": 5.44,
@@ -146,7 +163,8 @@
    "fta": 1,
    "name": "Rasheed Bello",
    "pts": 2,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "robert-franks-1": {
    "att": 0.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Robert Franks",
    "pts": 0,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "tommaso-baldasso-1": {
    "att": 2.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Tommaso Baldasso",
    "pts": 0,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "tonye-jekiri-1": {
    "att": 9.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Tonye Jekiri",
    "pts": 10,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "trent-frazier-1": {
    "att": 11.44,
@@ -178,7 +199,8 @@
    "fta": 1,
    "name": "Trent Frazier",
    "pts": 10,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "wendell-moore-jr-1": {
    "att": 9.76,
@@ -186,7 +208,8 @@
    "fta": 4,
    "name": "Wendell Moore Jr",
    "pts": 11,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 4
   }
  },
  "teams": {

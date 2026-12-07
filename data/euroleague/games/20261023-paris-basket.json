@@ -10,7 +10,8 @@
    "fta": 1,
    "name": "Alize Johnson",
    "pts": 9,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "allan-dokossi-1": {
    "att": 10.2,
@@ -18,7 +19,8 @@
    "fta": 5,
    "name": "Allan Dokossi",
    "pts": 12,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "alvaro-cardenas-torre-1": {
    "att": 5.44,
@@ -26,7 +28,8 @@
    "fta": 1,
    "name": "Alvaro Cardenas Torre",
    "pts": 6,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "armoni-brooks-1": {
    "att": 13.64,
@@ -34,7 +37,8 @@
    "fta": 6,
    "name": "Armoni Brooks",
    "pts": 22,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "daulton-hommes-1": {
    "att": 3.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Daulton Hommes",
    "pts": 5,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "dylan-osetkowski-1": {
    "att": 5.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Dylan Osetkowski",
    "pts": 5,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "gonzalo-corbolan-1": {
    "att": 7.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Gonzalo Corbolan",
    "pts": 8,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "jared-rhoden-1": {
    "att": 19.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Jared Rhoden",
    "pts": 20,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "jasiel-rivero-1": {
    "att": 4.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Jasiel Rivero",
    "pts": 2,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "jeremy-morgan-1": {
    "att": 5.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Jeremy Morgan",
    "pts": 12,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "joel-ayayi-1": {
    "att": 7.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Joel Ayayi",
    "pts": 6,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "josep-puerto-1": {
    "att": 4.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Josep Puerto",
    "pts": 5,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "kameron-taylor-1": {
    "att": 6.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Kameron Taylor",
    "pts": 5,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "leopold-cavaliere-1": {
    "att": 1.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Leopold Cavaliere",
    "pts": 2,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "mario-saint-supery-fernandez-1": {
    "att": 2.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Mario Saint-Supery Fernandez",
    "pts": 3,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "mouhamed-faye-1": {
    "att": 3.88,
@@ -130,7 +145,8 @@
    "fta": 2,
    "name": "Mouhamed Faye",
    "pts": 7,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "nate-reuvers-1": {
    "att": 6.640000000000001,
@@ -138,7 +154,8 @@
    "fta": 6,
    "name": "Nate Reuvers",
    "pts": 9,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "neal-sako-1": {
    "att": 7.32,
@@ -146,7 +163,8 @@
    "fta": 3,
    "name": "Neal Sako",
    "pts": 10,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "nikola-mirotic-1": {
    "att": 5.76,
@@ -154,7 +172,8 @@
    "fta": 4,
    "name": "Nikola Mirotic",
    "pts": 4,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 2
   },
   "sebastian-herrera-1": {
    "att": 10.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Sebastian Herrera",
    "pts": 11,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "terry-tarpey-1": {
    "att": 2.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Terry Tarpey",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "tj-shorts-1": {
    "att": 16.2,
@@ -178,7 +199,8 @@
    "fta": 5,
    "name": "TJ Shorts",
    "pts": 25,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "tyson-etienne-1": {
    "att": 7.44,
@@ -186,7 +208,8 @@
    "fta": 1,
    "name": "Tyson Etienne",
    "pts": 9,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   }
  },
  "teams": {

@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Arnas Butkevicius",
    "pts": 4,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "azuolas-tubelis-1": {
    "att": 8.76,
@@ -18,7 +19,8 @@
    "fta": 4,
    "name": "Azuolas Tubelis",
    "pts": 6,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "braxton-key-1": {
    "att": 10.88,
@@ -26,7 +28,8 @@
    "fta": 2,
    "name": "Braxton Key",
    "pts": 15,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "carsen-edwards-1": {
    "att": 13.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Carsen Edwards",
    "pts": 20,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "deividas-sirvydis-1": {
    "att": 4.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Deividas Sirvydis",
    "pts": 8,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "dustin-sleva-1": {
    "att": 7.76,
@@ -50,7 +55,8 @@
    "fta": 4,
    "name": "Dustin Sleva",
    "pts": 6,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "edgaras-ulanovas-1": {
    "att": 2.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Edgaras Ulanovas",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "ignas-sargiunas-1": {
    "att": 4.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Ignas Sargiunas",
    "pts": 7,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "johnny-juzang-1": {
    "att": 2.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Johnny Juzang",
    "pts": 3,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "jonas-valanciunas-1": {
    "att": 5.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Jonas Valančiūnas",
    "pts": 8,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "maodo-lo-1": {
    "att": 4.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Maodo Lô",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "marcus-bingham-jr-1": {
    "att": 2.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Marcus Bingham Jr.",
    "pts": 5,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "marek-blazevic-1": {
    "att": 4.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Marek Blazevic",
    "pts": 4,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "marius-grigonis-1": {
    "att": 4.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Marius Grigonis",
    "pts": 8,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 4
   },
   "nicolo-melli-1": {
    "att": 4.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Nicolò Melli",
    "pts": 10,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "saben-lee-1": {
    "att": 3.88,
@@ -130,7 +145,8 @@
    "fta": 2,
    "name": "Saben Lee",
    "pts": 4,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "sertac-sanli-1": {
    "att": 3.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Sertac Sanli",
    "pts": 6,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "shane-larkin-1": {
    "att": 3.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Shane Larkin",
    "pts": 5,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "shavon-shields-1": {
    "att": 10.32,
@@ -154,7 +172,8 @@
    "fta": 3,
    "name": "Shavon Shields",
    "pts": 17,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "sterling-brown-1": {
    "att": 6.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Sterling Brown",
    "pts": 7,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "talen-horton-tucker-1": {
    "att": 8.76,
@@ -170,7 +190,8 @@
    "fta": 4,
    "name": "Talen Horton-Tucker",
    "pts": 7,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "trent-forrest-1": {
    "att": 5.88,
@@ -178,7 +199,8 @@
    "fta": 2,
    "name": "Trent Forrest",
    "pts": 4,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "wade-baldwin-1": {
    "att": 3.0,
@@ -186,7 +208,8 @@
    "fta": 0,
    "name": "Wade Baldwin",
    "pts": 6,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "will-clyburn-1": {
    "att": 12.44,
@@ -194,7 +217,8 @@
    "fta": 1,
    "name": "Will Clyburn",
    "pts": 14,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   }
  },
  "teams": {

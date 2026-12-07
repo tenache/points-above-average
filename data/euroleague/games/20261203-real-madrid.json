@@ -16,7 +16,8 @@
    "fta": 1,
    "name": "Agustin Ubal",
    "pts": 3,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "andres-feliz-1": {
    "att": 18.0,
@@ -24,7 +25,8 @@
    "fta": 0,
    "name": "Andrés Feliz",
    "pts": 16,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 4
   },
   "chuma-okeke-1": {
    "att": 6.44,
@@ -32,7 +34,8 @@
    "fta": 1,
    "name": "Chuma Okeke",
    "pts": 6,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "damian-jones-1": {
    "att": 4.0,
@@ -40,7 +43,8 @@
    "fta": 0,
    "name": "Damian Jones",
    "pts": 2,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "dario-brizuela-1": {
    "att": 15.0,
@@ -48,7 +52,8 @@
    "fta": 0,
    "name": "Darío Brizuela",
    "pts": 13,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "facu-campazzo-1": {
    "att": 5.0,
@@ -56,7 +61,8 @@
    "fta": 0,
    "name": "Facu Campazzo",
    "pts": 5,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "gabriele-procida-1": {
    "att": 10.52,
@@ -64,7 +70,8 @@
    "fta": 8,
    "name": "Gabriele Procida",
    "pts": 12,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "jaime-pradilla-1": {
    "att": 7.640000000000001,
@@ -72,7 +79,8 @@
    "fta": 6,
    "name": "Jaime Pradilla",
    "pts": 11,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "joel-parra-1": {
    "att": 9.64,
@@ -80,7 +88,8 @@
    "fta": 6,
    "name": "Joel Parra",
    "pts": 14,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "juan-nunez-1": {
    "att": 5.88,
@@ -88,7 +97,8 @@
    "fta": 2,
    "name": "Juan Nunez",
    "pts": 4,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "justin-minaya-1": {
    "att": 4.0,
@@ -96,7 +106,8 @@
    "fta": 0,
    "name": "Justin Minaya",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "justin-robinson-3": {
    "att": 10.88,
@@ -104,7 +115,8 @@
    "fta": 2,
    "name": "Justin Robinson",
    "pts": 10,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "max-shulga-1": {
    "att": 0.0,
@@ -112,7 +124,8 @@
    "fta": 0,
    "name": "Max Shulga",
    "pts": 0,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "nick-smith-jr-1": {
    "att": 5.0,
@@ -120,7 +133,8 @@
    "fta": 0,
    "name": "Nick Smith Jr.",
    "pts": 5,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 4
   },
   "olek-balcerowski-1": {
    "att": 7.88,
@@ -128,7 +142,8 @@
    "fta": 2,
    "name": "Olek Balcerowski",
    "pts": 10,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "olivier-nkamhoua-1": {
    "att": 6.640000000000001,
@@ -136,7 +151,8 @@
    "fta": 6,
    "name": "Olivier Nkamhoua",
    "pts": 9,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "sergio-llull-1": {
    "att": 4.88,
@@ -144,7 +160,8 @@
    "fta": 2,
    "name": "Sergio Llull",
    "pts": 8,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "stanley-umude-1": {
    "att": 1.0,
@@ -152,7 +169,8 @@
    "fta": 0,
    "name": "Stanley Umude",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "timothe-luwawu-cabarrot-1": {
    "att": 12.0,
@@ -160,7 +178,8 @@
    "fta": 0,
    "name": "Timothe Luwawu-Cabarrot",
    "pts": 17,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "tyrese-martin-1": {
    "att": 10.0,
@@ -168,7 +187,8 @@
    "fta": 0,
    "name": "Tyrese Martin",
    "pts": 10,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "walter-tavares-1": {
    "att": 3.88,
@@ -176,7 +196,8 @@
    "fta": 2,
    "name": "Edy Tavares",
    "pts": 7,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   }
  },
  "teams": {

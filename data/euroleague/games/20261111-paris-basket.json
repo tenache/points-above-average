@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Alize Johnson",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "allan-dokossi-1": {
    "att": 5.76,
@@ -18,7 +19,8 @@
    "fta": 4,
    "name": "Allan Dokossi",
    "pts": 11,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "braxton-key-1": {
    "att": 2.44,
@@ -26,7 +28,8 @@
    "fta": 1,
    "name": "Braxton Key",
    "pts": 4,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 3
   },
   "dwight-powell-1": {
    "att": 0.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Dwight Powell",
    "pts": 0,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "frank-ntilikina-1": {
    "att": 13.64,
@@ -42,7 +46,8 @@
    "fta": 6,
    "name": "Frank Ntilikina",
    "pts": 22,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "ignas-sargiunas-1": {
    "att": 1.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Ignas Sargiunas",
    "pts": 0,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "jared-rhoden-1": {
    "att": 10.08,
@@ -58,7 +64,8 @@
    "fta": 7,
    "name": "Jared Rhoden",
    "pts": 13,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "jeremy-morgan-1": {
    "att": 0.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Jeremy Morgan",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "leopold-cavaliere-1": {
    "att": 1.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Leopold Cavaliere",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "marcus-bingham-jr-1": {
    "att": 7.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Marcus Bingham Jr.",
    "pts": 14,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "mouhamed-faye-1": {
    "att": 5.76,
@@ -90,7 +100,8 @@
    "fta": 4,
    "name": "Mouhamed Faye",
    "pts": 10,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "nadir-hifi-1": {
    "att": 18.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Nadir Hifi",
    "pts": 11,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 4
   },
   "sebastian-herrera-1": {
    "att": 8.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Sebastian Herrera",
    "pts": 12,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "shane-larkin-1": {
    "att": 5.44,
@@ -114,7 +127,8 @@
    "fta": 1,
    "name": "Shane Larkin",
    "pts": 5,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "shavon-shields-1": {
    "att": 8.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Shavon Shields",
    "pts": 11,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "talen-horton-tucker-1": {
    "att": 22.08,
@@ -130,7 +145,8 @@
    "fta": 7,
    "name": "Talen Horton-Tucker",
    "pts": 32,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 7
   },
   "terry-tarpey-1": {
    "att": 2.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Terry Tarpey",
    "pts": 2,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "tj-warren-1": {
    "att": 13.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "T.J. Warren",
    "pts": 19,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "trent-forrest-1": {
    "att": 7.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Trent Forrest",
    "pts": 10,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "tyson-etienne-1": {
    "att": 11.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Tyson Etienne",
    "pts": 11,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "wade-baldwin-1": {
    "att": 14.76,
@@ -170,7 +190,8 @@
    "fta": 4,
    "name": "Wade Baldwin",
    "pts": 22,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "will-clyburn-1": {
    "att": 11.76,
@@ -178,7 +199,8 @@
    "fta": 4,
    "name": "Will Clyburn",
    "pts": 11,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   }
  },
  "teams": {

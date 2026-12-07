@@ -16,7 +16,8 @@
    "fta": 1,
    "name": "Alvaro Cardenas Torre",
    "pts": 5,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 3
   },
   "armoni-brooks-1": {
    "att": 6.0,
@@ -24,7 +25,8 @@
    "fta": 0,
    "name": "Armoni Brooks",
    "pts": 3,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 3
   },
   "bruno-fernando-1": {
    "att": 4.0,
@@ -32,7 +34,8 @@
    "fta": 0,
    "name": "Bruno Fernando",
    "pts": 8,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 3
   },
   "cameron-payne-1": {
    "att": 14.88,
@@ -40,7 +43,8 @@
    "fta": 2,
    "name": "Cameron Payne",
    "pts": 13,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 3
   },
   "collin-malcolm-1": {
    "att": 11.88,
@@ -48,7 +52,8 @@
    "fta": 2,
    "name": "Collin Malcolm",
    "pts": 16,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "dylan-osetkowski-1": {
    "att": 3.0,
@@ -56,7 +61,8 @@
    "fta": 0,
    "name": "Dylan Osetkowski",
    "pts": 5,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "erkan-yilmaz-1": {
    "att": 3.0,
@@ -64,7 +70,8 @@
    "fta": 0,
    "name": "Erkan Yilmaz",
    "pts": 3,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "george-papagiannis-1": {
    "att": 5.0,
@@ -72,7 +79,8 @@
    "fta": 0,
    "name": "Georgios Papagiannis",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "gonzalo-corbolan-1": {
    "att": 1.0,
@@ -80,7 +88,8 @@
    "fta": 0,
    "name": "Gonzalo Corbolan",
    "pts": 2,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "jasiel-rivero-1": {
    "att": 3.0,
@@ -88,7 +97,8 @@
    "fta": 0,
    "name": "Jasiel Rivero",
    "pts": 2,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "jordan-loyd-1": {
    "att": 5.0,
@@ -96,7 +106,8 @@
    "fta": 0,
    "name": "Jordan Loyd",
    "pts": 8,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "josep-puerto-1": {
    "att": 6.0,
@@ -104,7 +115,8 @@
    "fta": 0,
    "name": "Josep Puerto",
    "pts": 10,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "kai-jones-1": {
    "att": 1.0,
@@ -112,7 +124,8 @@
    "fta": 0,
    "name": "Kai Jones",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "kameron-taylor-1": {
    "att": 8.44,
@@ -120,7 +133,8 @@
    "fta": 1,
    "name": "Kameron Taylor",
    "pts": 13,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 2
   },
   "mario-saint-supery-fernandez-1": {
    "att": 4.0,
@@ -128,7 +142,8 @@
    "fta": 0,
    "name": "Mario Saint-Supery Fernandez",
    "pts": 5,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "matthew-strazel-1": {
    "att": 10.64,
@@ -136,7 +151,8 @@
    "fta": 6,
    "name": "Matthew Strazel",
    "pts": 10,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 2
   },
   "mouhamadou-gueye-1": {
    "att": 2.88,
@@ -144,7 +160,8 @@
    "fta": 2,
    "name": "Mouhamadou Gueye",
    "pts": 1,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "neal-sako-1": {
    "att": 2.0,
@@ -152,7 +169,8 @@
    "fta": 0,
    "name": "Neal Sako",
    "pts": 2,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "nikola-mirotic-1": {
    "att": 10.44,
@@ -160,7 +178,8 @@
    "fta": 1,
    "name": "Nikola Mirotic",
    "pts": 11,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "pj-dozier-1": {
    "att": 1.0,
@@ -168,7 +187,8 @@
    "fta": 0,
    "name": "PJ Dozier",
    "pts": 0,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "santiago-yusta-1": {
    "att": 4.88,
@@ -176,7 +196,8 @@
    "fta": 2,
    "name": "Santiago Yusta",
    "pts": 6,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "tj-shorts-1": {
    "att": 18.64,
@@ -184,7 +205,8 @@
    "fta": 6,
    "name": "TJ Shorts",
    "pts": 20,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 5
   }
  },
  "teams": {

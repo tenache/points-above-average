@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Agustin Ubal",
    "pts": 2,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "alvaro-cardenas-torre-1": {
    "att": 2.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Alvaro Cardenas Torre",
    "pts": 2,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "armoni-brooks-1": {
    "att": 17.44,
@@ -26,7 +28,8 @@
    "fta": 1,
    "name": "Armoni Brooks",
    "pts": 26,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "dario-brizuela-1": {
    "att": 12.76,
@@ -34,7 +37,8 @@
    "fta": 4,
    "name": "Darío Brizuela",
    "pts": 15,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "dylan-osetkowski-1": {
    "att": 9.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Dylan Osetkowski",
    "pts": 11,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "gonzalo-corbolan-1": {
    "att": 5.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Gonzalo Corbolan",
    "pts": 3,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "jasiel-rivero-1": {
    "att": 9.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Jasiel Rivero",
    "pts": 12,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "joel-parra-1": {
    "att": 8.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Joel Parra",
    "pts": 19,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "josep-puerto-1": {
    "att": 0.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Josep Puerto",
    "pts": 0,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "josh-nebo-1": {
    "att": 6.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Josh Nebo",
    "pts": 3,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "justin-minaya-1": {
    "att": 0.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Justin Minaya",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "justin-robinson-3": {
    "att": 12.64,
@@ -98,7 +109,8 @@
    "fta": 6,
    "name": "Justin Robinson",
    "pts": 22,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "kameron-taylor-1": {
    "att": 8.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Kameron Taylor",
    "pts": 10,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 2
   },
   "kevin-punter-1": {
    "att": 13.76,
@@ -114,7 +127,8 @@
    "fta": 4,
    "name": "Kevin Punter",
    "pts": 18,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "mario-saint-supery-fernandez-1": {
    "att": 3.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Mario Saint-Supery Fernandez",
    "pts": 4,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "mouhamadou-gueye-1": {
    "att": 6.44,
@@ -130,7 +145,8 @@
    "fta": 1,
    "name": "Mouhamadou Gueye",
    "pts": 7,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "neal-sako-1": {
    "att": 6.640000000000001,
@@ -138,7 +154,8 @@
    "fta": 6,
    "name": "Neal Sako",
    "pts": 6,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "olek-balcerowski-1": {
    "att": 2.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Olek Balcerowski",
    "pts": 4,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "olivier-nkamhoua-1": {
    "att": 6.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Olivier Nkamhoua",
    "pts": 8,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "omari-moore-1": {
    "att": 1.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Omari Moore",
    "pts": 2,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "stanley-umude-1": {
    "att": 1.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Stanley Umude",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "tj-shorts-1": {
    "att": 9.76,
@@ -178,7 +199,8 @@
    "fta": 4,
    "name": "TJ Shorts",
    "pts": 11,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "tosan-evbuomwan-1": {
    "att": 4.88,
@@ -186,7 +208,8 @@
    "fta": 2,
    "name": "Tosan Evbuomwan",
    "pts": 4,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "tyrese-martin-1": {
    "att": 7.0,
@@ -194,7 +217,8 @@
    "fta": 0,
    "name": "Tyrese Martin",
    "pts": 3,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   }
  },
  "teams": {

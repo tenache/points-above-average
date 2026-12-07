@@ -266,6 +266,10 @@ def build(log=print):
     if without_shots:
         log(f"{len(without_shots)} games have no shot list (parsed before shots were kept), e.g. {without_shots[0]}: "
             "run --reparse --fetch-missing --cache cache")
+    without_turnovers = [g["id"] for g in games if any("tov" not in p for p in g["players"].values())]
+    if without_turnovers:
+        log(f"{len(without_turnovers)} games have no turnovers (parsed before they were read), e.g. "
+            f"{without_turnovers[0]}: run --reparse --fetch-missing --cache cache")
     names_file, totals_file = DATA / "players.json", DATA / "totals.json"
     names = json.loads(names_file.read_text(encoding="utf-8")) if names_file.exists() else {}
     totals = json.loads(totals_file.read_text(encoding="utf-8")) if totals_file.exists() else {}
@@ -283,7 +287,8 @@ def build(log=print):
         "season": SEASON_LABEL,
         "games": len(games),
         "last_night": max(nights),
-        "league_ppa": league,
+        "league_ppp": league,
+        "steal_extra": stats.STEAL_EXTRA,
         "min_pts_per_team_game": stats.SEASON_MIN_PTS_PER_TEAM_GAME,
         "min_night_pts": stats.NIGHT_MIN_PTS,
         "players": season_rows,
@@ -294,7 +299,7 @@ def build(log=print):
     }
     SITE.mkdir(exist_ok=True)
     write_json(SITE / "data.json", rounded(page), ensure_ascii=False, separators=(",", ":"))
-    log(f"built site/data.json: {len(games)} games, league {league:.4f} points per attempt")
+    log(f"built site/data.json: {len(games)} games, league {league:.4f} points per play")
     return page
 
 
@@ -356,7 +361,7 @@ def write_empty(name, log=print):
     its page says "no games yet" instead of failing to load."""
     SITE.mkdir(exist_ok=True)
     write_json(SITE / name, {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-                             "season": SEASON_LABEL, "games": 0, "league_ppa": None})
+                             "season": SEASON_LABEL, "games": 0, "league_ppp": None})
     log(f"no games yet: wrote an empty site/{name}")
 
 
@@ -383,7 +388,8 @@ def build_euroleague(log=print):
         "season": SEASON_LABEL,
         "games": len(games),
         "last_night": max(nights),
-        "league_ppa": league,
+        "league_ppp": league,
+        "steal_extra": 0,
         "min_pts_per_team_game": EURO_MIN_PTS_PER_TEAM_GAME,
         "min_night_pts": EURO_MIN_NIGHT_PTS,
         "trips_per_fta": euroleague.TRIPS_PER_FTA,
@@ -397,7 +403,7 @@ def build_euroleague(log=print):
     }
     SITE.mkdir(exist_ok=True)
     write_json(SITE / "euroleague.json", rounded(page), ensure_ascii=False, separators=(",", ":"))
-    log(f"built site/euroleague.json: {len(games)} games, league {league:.4f} points per attempt")
+    log(f"built site/euroleague.json: {len(games)} games, league {league:.4f} points per play")
     return page
 
 

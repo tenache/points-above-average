@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Aliou Diarra",
    "pts": 8,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "bobi-klintman-1": {
    "att": 3.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Bobi Klintman",
    "pts": 4,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "braxton-key-1": {
    "att": 7.640000000000001,
@@ -26,7 +28,8 @@
    "fta": 6,
    "name": "Braxton Key",
    "pts": 11,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "chris-silva-obame-correia-silva-1": {
    "att": 1.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Chris Silva Obame Correia Silva",
    "pts": 3,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "daniel-hackett-1": {
    "att": 1.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Daniel Hackett",
    "pts": 0,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "derrick-alston-jr-1": {
    "att": 10.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Derrick Alston Jr",
    "pts": 10,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "francesco-ferrari-1": {
    "att": 1.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Francesco Ferrari",
    "pts": 2,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "ignas-sargiunas-1": {
    "att": 4.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Ignas Sargiunas",
    "pts": 6,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "kessler-edwards-1": {
    "att": 1.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Kessler Edwards",
    "pts": 2,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "marcus-carr-1": {
    "att": 13.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Marcus Carr",
    "pts": 12,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 2
   },
   "mouhamet-diouf-1": {
    "att": 4.640000000000001,
@@ -90,7 +100,8 @@
    "fta": 6,
    "name": "Mouhamet Diouf",
    "pts": 7,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "nicolo-melli-1": {
    "att": 5.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Nicolò Melli",
    "pts": 4,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "rasheed-bello-1": {
    "att": 9.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Rasheed Bello",
    "pts": 6,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 3
   },
   "sertac-sanli-1": {
    "att": 3.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Sertac Sanli",
    "pts": 5,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "shavon-shields-1": {
    "att": 10.2,
@@ -122,7 +136,8 @@
    "fta": 5,
    "name": "Shavon Shields",
    "pts": 12,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "talen-horton-tucker-1": {
    "att": 9.2,
@@ -130,7 +145,8 @@
    "fta": 5,
    "name": "Talen Horton-Tucker",
    "pts": 13,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "trent-forrest-1": {
    "att": 7.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Trent Forrest",
    "pts": 4,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "trent-frazier-1": {
    "att": 13.76,
@@ -146,7 +163,8 @@
    "fta": 4,
    "name": "Trent Frazier",
    "pts": 8,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 3
   },
   "wade-baldwin-1": {
    "att": 11.52,
@@ -154,7 +172,8 @@
    "fta": 8,
    "name": "Wade Baldwin",
    "pts": 12,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 4
   },
   "wendell-moore-jr-1": {
    "att": 9.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Wendell Moore Jr",
    "pts": 9,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "will-clyburn-1": {
    "att": 9.76,
@@ -170,7 +190,8 @@
    "fta": 4,
    "name": "Will Clyburn",
    "pts": 8,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   }
  },
  "teams": {

@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Bodian Massa",
    "pts": 5,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "both-gach-1": {
    "att": 6.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Both Gach",
    "pts": 6,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "brancou-badio-1": {
    "att": 6.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Brancou Badio",
    "pts": 5,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "david-lighty-1": {
    "att": 5.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "David Lighty",
    "pts": 11,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "dimitrios-moraitis-1": {
    "att": 3.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Dimitris Moraitis",
    "pts": 2,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 3
   },
   "eleftherios-mantzoukas-1": {
    "att": 9.44,
@@ -50,7 +55,8 @@
    "fta": 1,
    "name": "Eleftherios Mantzoukas",
    "pts": 16,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "guerschon-yabusele-1": {
    "att": 7.32,
@@ -58,7 +64,8 @@
    "fta": 3,
    "name": "Guerschon Yabusele",
    "pts": 9,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "hugo-besson-1": {
    "att": 9.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Hugo Besson",
    "pts": 10,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "isaac-bonga-1": {
    "att": 3.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Isaac Bonga",
    "pts": 2,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "jae-crowder-1": {
    "att": 4.32,
@@ -82,7 +91,8 @@
    "fta": 3,
    "name": "Jae Crowder",
    "pts": 4,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "jerian-grant-1": {
    "att": 7.44,
@@ -90,7 +100,8 @@
    "fta": 1,
    "name": "Jerian Grant",
    "pts": 13,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "joel-bolomboy-1": {
    "att": 3.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Joel Bolomboy",
    "pts": 2,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "konstantinos-mitoglou-1": {
    "att": 4.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Dinos Mitoglou",
    "pts": 5,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 2
   },
   "marc-owen-fodzo-dada-1": {
    "att": 9.76,
@@ -114,7 +127,8 @@
    "fta": 4,
    "name": "Marc-Owen Fodzo Dada",
    "pts": 7,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 5
   },
   "mathias-lessort-1": {
    "att": 10.4,
@@ -122,7 +136,8 @@
    "fta": 10,
    "name": "Mathias Lessort",
    "pts": 12,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "myles-cale-1": {
    "att": 7.44,
@@ -130,7 +145,8 @@
    "fta": 1,
    "name": "Myles Cale",
    "pts": 6,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "nate-sestina-1": {
    "att": 10.64,
@@ -138,7 +154,8 @@
    "fta": 6,
    "name": "Nate Sestina",
    "pts": 14,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "nikos-rogavopoulos-1": {
    "att": 5.44,
@@ -146,7 +163,8 @@
    "fta": 1,
    "name": "Nikos Rogkavopoulos",
    "pts": 12,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 3
   },
   "panagiotis-kalaitzakis-1": {
    "att": 4.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Panagiotis Kalaitzakis",
    "pts": 7,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "patty-mills-1": {
    "att": 4.32,
@@ -162,7 +181,8 @@
    "fta": 3,
    "name": "Patty Mills",
    "pts": 5,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "sylvain-francisco-1": {
    "att": 11.32,
@@ -170,7 +190,8 @@
    "fta": 3,
    "name": "Sylvain Francisco",
    "pts": 19,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "tremont-waters-1": {
    "att": 7.32,
@@ -178,7 +199,8 @@
    "fta": 3,
    "name": "Tremont Waters",
    "pts": 7,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "yves-pons-1": {
    "att": 2.0,
@@ -186,7 +208,8 @@
    "fta": 0,
    "name": "Yves Pons",
    "pts": 2,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   }
  },
  "teams": {

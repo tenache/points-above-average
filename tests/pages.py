@@ -24,10 +24,11 @@ def pbp_page(plays, away="AAA", home="HHH"):
 
 
 def totals_page(rows):
-    """rows: (pid, name, team, games, fga, fta, pts)."""
+    """rows: (pid, name, team, games, fga, fta, pts), with turnovers as an 8th value (0 if left out)."""
     body = "".join(
         f'<tr><td data-stat="name_display">{player(pid, name)}</td>'
         f'<td data-stat="team_name_abbr">{team}</td><td data-stat="games">{g}</td>'
-        f'<td data-stat="fga">{fga}</td><td data-stat="fta">{fta}</td><td data-stat="pts">{pts}</td></tr>'
-        for pid, name, team, g, fga, fta, pts in rows)
+        f'<td data-stat="fga">{fga}</td><td data-stat="fta">{fta}</td><td data-stat="tov">{tov[0] if tov else 0}</td>'
+        f'<td data-stat="pts">{pts}</td></tr>'
+        for pid, name, team, g, fga, fta, pts, *tov in rows)
     return f'<table id="totals_stats"><tbody>{body}</tbody></table>'

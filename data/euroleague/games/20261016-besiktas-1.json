@@ -10,7 +10,8 @@
    "fta": 3,
    "name": "Andreas Obst",
    "pts": 5,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "ante-zizic-1": {
    "att": 6.76,
@@ -18,7 +19,8 @@
    "fta": 4,
    "name": "Ante Zizic",
    "pts": 13,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "anthony-brown-1": {
    "att": 7.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Anthony Brown",
    "pts": 8,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "austin-wiley-1": {
    "att": 7.32,
@@ -34,7 +37,8 @@
    "fta": 3,
    "name": "Austin Wiley",
    "pts": 8,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "berk-ugurlu-1": {
    "att": 3.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Berk Ugurlu",
    "pts": 5,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "conor-morgan-1": {
    "att": 6.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Conor Morgan",
    "pts": 8,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "devon-dotson-1": {
    "att": 4.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Devon Dotson",
    "pts": 3,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "duane-washington-jr-1": {
    "att": 4.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Duane Washington Jr.",
    "pts": 5,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 2
   },
   "eugene-omoruyi-1": {
    "att": 4.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Eugene Omoruyi",
    "pts": 8,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "furkan-korkmaz-1": {
    "att": 2.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Furkan Korkmaz",
    "pts": 3,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "james-birsen-1": {
    "att": 0.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "James Birsen",
    "pts": 0,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "jaylen-nowell-1": {
    "att": 15.64,
@@ -98,7 +109,8 @@
    "fta": 6,
    "name": "Jaylen Nowell",
    "pts": 21,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "johannes-thiemann-1": {
    "att": 10.64,
@@ -106,7 +118,8 @@
    "fta": 6,
    "name": "Johannes Thiemann",
    "pts": 12,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 2
   },
   "justinian-jessup-1": {
    "att": 9.76,
@@ -114,7 +127,8 @@
    "fta": 4,
    "name": "Justinian Jessup",
    "pts": 8,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "justus-hollatz-1": {
    "att": 0.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Justus Hollatz",
    "pts": 0,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "kamar-baldwin-1": {
    "att": 9.08,
@@ -130,7 +145,8 @@
    "fta": 7,
    "name": "Kamar Baldwin",
    "pts": 14,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 2
   },
   "marjon-beauchamp-1": {
    "att": 6.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "MarJon Beauchamp",
    "pts": 4,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 3
   },
   "miles-norris-1": {
    "att": 2.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Miles Norris",
    "pts": 0,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "niels-giffey-1": {
    "att": 0.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Niels Giffey",
    "pts": 0,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "oscar-da-silva-1": {
    "att": 7.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Oscar Da Silva",
    "pts": 14,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 2
   },
   "scottie-wilbekin-1": {
    "att": 16.2,
@@ -170,7 +190,8 @@
    "fta": 5,
    "name": "Scottie Wilbekin",
    "pts": 20,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 3
   },
   "vladimir-lucic-1": {
    "att": 8.96,
@@ -178,7 +199,8 @@
    "fta": 9,
    "name": "Vladimir Lucic",
    "pts": 17,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "wenyen-gabriel-1": {
    "att": 6.0,
@@ -186,7 +208,8 @@
    "fta": 0,
    "name": "Wenyen Gabriel",
    "pts": 6,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   }
  },
  "teams": {

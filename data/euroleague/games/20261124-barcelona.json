@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Agustin Ubal",
    "pts": 1,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "dario-brizuela-1": {
    "att": 5.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Darío Brizuela",
    "pts": 2,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "dwight-powell-1": {
    "att": 1.88,
@@ -26,7 +28,8 @@
    "fta": 2,
    "name": "Dwight Powell",
    "pts": 2,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "ignas-sargiunas-1": {
    "att": 1.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Ignas Sargiunas",
    "pts": 4,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "joel-parra-1": {
    "att": 5.32,
@@ -42,7 +46,8 @@
    "fta": 3,
    "name": "Joel Parra",
    "pts": 4,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "johnny-juzang-1": {
    "att": 5.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Johnny Juzang",
    "pts": 6,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "juan-nunez-1": {
    "att": 5.44,
@@ -58,7 +64,8 @@
    "fta": 1,
    "name": "Juan Nunez",
    "pts": 5,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "justin-minaya-1": {
    "att": 6.76,
@@ -66,7 +73,8 @@
    "fta": 4,
    "name": "Justin Minaya",
    "pts": 13,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "justin-robinson-3": {
    "att": 15.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Justin Robinson",
    "pts": 12,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "marcus-bingham-jr-1": {
    "att": 2.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Marcus Bingham Jr.",
    "pts": 0,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "olek-balcerowski-1": {
    "att": 5.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Olek Balcerowski",
    "pts": 6,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "olivier-nkamhoua-1": {
    "att": 3.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Olivier Nkamhoua",
    "pts": 3,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "sertac-sanli-1": {
    "att": 1.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Sertac Sanli",
    "pts": 3,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "shane-larkin-1": {
    "att": 9.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Shane Larkin",
    "pts": 19,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 6
   },
   "shavon-shields-1": {
    "att": 16.44,
@@ -122,7 +136,8 @@
    "fta": 1,
    "name": "Shavon Shields",
    "pts": 26,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "stanley-umude-1": {
    "att": 10.64,
@@ -130,7 +145,8 @@
    "fta": 6,
    "name": "Stanley Umude",
    "pts": 18,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "talen-horton-tucker-1": {
    "att": 13.52,
@@ -138,7 +154,8 @@
    "fta": 8,
    "name": "Talen Horton-Tucker",
    "pts": 11,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "tyrese-martin-1": {
    "att": 11.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Tyrese Martin",
    "pts": 13,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "wade-baldwin-1": {
    "att": 10.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Wade Baldwin",
    "pts": 5,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "will-clyburn-1": {
    "att": 6.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Will Clyburn",
    "pts": 7,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   }
  },
  "teams": {

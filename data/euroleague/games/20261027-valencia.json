@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Alvaro Cardenas Torre",
    "pts": 0,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "armoni-brooks-1": {
    "att": 14.32,
@@ -18,7 +19,8 @@
    "fta": 3,
    "name": "Armoni Brooks",
    "pts": 16,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "braxton-key-1": {
    "att": 5.88,
@@ -26,7 +28,8 @@
    "fta": 2,
    "name": "Braxton Key",
    "pts": 2,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "chris-silva-obame-correia-silva-1": {
    "att": 1.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Chris Silva Obame Correia Silva",
    "pts": 0,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "dylan-osetkowski-1": {
    "att": 4.44,
@@ -42,7 +46,8 @@
    "fta": 1,
    "name": "Dylan Osetkowski",
    "pts": 4,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "gonzalo-corbolan-1": {
    "att": 6.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Gonzalo Corbolan",
    "pts": 2,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "ignas-sargiunas-1": {
    "att": 2.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Ignas Sargiunas",
    "pts": 0,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "jasiel-rivero-1": {
    "att": 1.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Jasiel Rivero",
    "pts": 4,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "josep-puerto-1": {
    "att": 2.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Josep Puerto",
    "pts": 0,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "kameron-taylor-1": {
    "att": 11.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Kameron Taylor",
    "pts": 16,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 3
   },
   "marcus-bingham-jr-1": {
    "att": 3.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Marcus Bingham Jr.",
    "pts": 0,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "mouhamadou-gueye-1": {
    "att": 0.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Mouhamadou Gueye",
    "pts": 0,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "neal-sako-1": {
    "att": 9.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Neal Sako",
    "pts": 9,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "nicolo-melli-1": {
    "att": 6.44,
@@ -114,7 +127,8 @@
    "fta": 1,
    "name": "Nicolò Melli",
    "pts": 5,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "nikola-mirotic-1": {
    "att": 8.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Nikola Mirotic",
    "pts": 12,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "omari-moore-1": {
    "att": 5.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Omari Moore",
    "pts": 0,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 3
   },
   "sertac-sanli-1": {
    "att": 4.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Sertac Sanli",
    "pts": 4,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "shane-larkin-1": {
    "att": 3.88,
@@ -146,7 +163,8 @@
    "fta": 2,
    "name": "Shane Larkin",
    "pts": 4,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "shavon-shields-1": {
    "att": 13.76,
@@ -154,7 +172,8 @@
    "fta": 4,
    "name": "Shavon Shields",
    "pts": 18,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "talen-horton-tucker-1": {
    "att": 6.44,
@@ -162,7 +181,8 @@
    "fta": 1,
    "name": "Talen Horton-Tucker",
    "pts": 5,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "tj-shorts-1": {
    "att": 17.4,
@@ -170,7 +190,8 @@
    "fta": 10,
    "name": "TJ Shorts",
    "pts": 23,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 2
   },
   "trent-forrest-1": {
    "att": 3.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Trent Forrest",
    "pts": 6,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "wade-baldwin-1": {
    "att": 11.2,
@@ -186,7 +208,8 @@
    "fta": 5,
    "name": "Wade Baldwin",
    "pts": 19,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "will-clyburn-1": {
    "att": 12.76,
@@ -194,7 +217,8 @@
    "fta": 4,
    "name": "Will Clyburn",
    "pts": 15,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   }
  },
  "teams": {

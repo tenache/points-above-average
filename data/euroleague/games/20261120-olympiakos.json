@@ -16,7 +16,8 @@
    "fta": 0,
    "name": "Alberto Abalde",
    "pts": 5,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "aleksandar-vezenkov-1": {
    "att": 13.44,
@@ -24,7 +25,8 @@
    "fta": 1,
    "name": "Aleksandar Vezenkov",
    "pts": 14,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "andres-feliz-1": {
    "att": 9.2,
@@ -32,7 +34,8 @@
    "fta": 5,
    "name": "Andrés Feliz",
    "pts": 6,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 4
   },
   "chuma-okeke-1": {
    "att": 9.0,
@@ -40,7 +43,8 @@
    "fta": 0,
    "name": "Chuma Okeke",
    "pts": 12,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "codi-miller-mcintyre-1": {
    "att": 5.0,
@@ -48,7 +52,8 @@
    "fta": 0,
    "name": "Codi Miller-McIntyre",
    "pts": 5,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 3
   },
   "damian-jones-1": {
    "att": 10.88,
@@ -56,7 +61,8 @@
    "fta": 2,
    "name": "Damian Jones",
    "pts": 10,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "donta-hall-1": {
    "att": 8.32,
@@ -64,7 +70,8 @@
    "fta": 3,
    "name": "Donta Hall",
    "pts": 11,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "eli-john-ndiaye-1": {
    "att": 2.0,
@@ -72,7 +79,8 @@
    "fta": 0,
    "name": "Eli John Ndiaye",
    "pts": 3,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "evan-fournier-1": {
    "att": 14.32,
@@ -80,7 +88,8 @@
    "fta": 3,
    "name": "Evan Fournier",
    "pts": 17,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "gabriele-procida-1": {
    "att": 5.0,
@@ -88,7 +97,8 @@
    "fta": 0,
    "name": "Gabriele Procida",
    "pts": 3,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "jaime-pradilla-1": {
    "att": 6.0,
@@ -96,7 +106,8 @@
    "fta": 0,
    "name": "Jaime Pradilla",
    "pts": 6,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 3
   },
   "kostas-papanikolaou-1": {
    "att": 5.0,
@@ -104,7 +115,8 @@
    "fta": 0,
    "name": "Kostas Papanikolaou",
    "pts": 2,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "mbaye-ndiaye-1": {
    "att": 4.88,
@@ -112,7 +124,8 @@
    "fta": 2,
    "name": "Mbaye Ndiaye",
    "pts": 6,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "nick-smith-jr-1": {
    "att": 4.0,
@@ -120,7 +133,8 @@
    "fta": 0,
    "name": "Nick Smith Jr.",
    "pts": 2,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "nikolaos-plotas-1": {
    "att": 0.0,
@@ -128,7 +142,8 @@
    "fta": 0,
    "name": "Nikolaos Plotas",
    "pts": 0,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "omiros-netzipoglou-1": {
    "att": 0.88,
@@ -136,7 +151,8 @@
    "fta": 2,
    "name": "Omiros Netzipoglou",
    "pts": 2,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "sergio-llull-1": {
    "att": 4.0,
@@ -144,7 +160,8 @@
    "fta": 0,
    "name": "Sergio Llull",
    "pts": 3,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "theo-maledon-1": {
    "att": 10.08,
@@ -152,7 +169,8 @@
    "fta": 7,
    "name": "Theo Maledon",
    "pts": 17,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "timothe-luwawu-cabarrot-1": {
    "att": 6.88,
@@ -160,7 +178,8 @@
    "fta": 2,
    "name": "Timothe Luwawu-Cabarrot",
    "pts": 7,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "tyrique-jones-1": {
    "att": 11.44,
@@ -168,7 +187,8 @@
    "fta": 1,
    "name": "Tyrique Jones",
    "pts": 22,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "tyson-ward-1": {
    "att": 7.0,
@@ -176,7 +196,8 @@
    "fta": 0,
    "name": "Tyson Ward",
    "pts": 10,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "walter-tavares-1": {
    "att": 1.0,
@@ -184,7 +205,8 @@
    "fta": 0,
    "name": "Edy Tavares",
    "pts": 2,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 3
   }
  },
  "teams": {

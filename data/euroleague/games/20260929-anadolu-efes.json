@@ -16,7 +16,8 @@
    "fta": 0,
    "name": "Alberto Abalde",
    "pts": 3,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "andres-feliz-1": {
    "att": 6.76,
@@ -24,7 +25,8 @@
    "fta": 4,
    "name": "Andrés Feliz",
    "pts": 10,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "bruno-fernando-1": {
    "att": 4.0,
@@ -32,7 +34,8 @@
    "fta": 0,
    "name": "Bruno Fernando",
    "pts": 8,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "chuma-okeke-1": {
    "att": 7.0,
@@ -40,7 +43,8 @@
    "fta": 0,
    "name": "Chuma Okeke",
    "pts": 11,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "collin-malcolm-1": {
    "att": 1.88,
@@ -48,7 +52,8 @@
    "fta": 2,
    "name": "Collin Malcolm",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "damian-jones-1": {
    "att": 4.0,
@@ -56,7 +61,8 @@
    "fta": 0,
    "name": "Damian Jones",
    "pts": 4,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "ercan-osmani-1": {
    "att": 6.44,
@@ -64,7 +70,8 @@
    "fta": 1,
    "name": "Ercan Osmani",
    "pts": 5,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "facu-campazzo-1": {
    "att": 10.88,
@@ -72,7 +79,8 @@
    "fta": 2,
    "name": "Facu Campazzo",
    "pts": 16,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 5
   },
   "fatts-russell-1": {
    "att": 5.0,
@@ -80,7 +88,8 @@
    "fta": 0,
    "name": "Fatts Russell",
    "pts": 5,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "gabriel-deck-1": {
    "att": 1.0,
@@ -88,7 +97,8 @@
    "fta": 0,
    "name": "Gabriel Alejandro Deck",
    "pts": 2,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "jaime-pradilla-1": {
    "att": 2.88,
@@ -96,7 +106,8 @@
    "fta": 2,
    "name": "Jaime Pradilla",
    "pts": 4,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "jordan-loyd-1": {
    "att": 7.88,
@@ -104,7 +115,8 @@
    "fta": 2,
    "name": "Jordan Loyd",
    "pts": 12,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "kai-jones-1": {
    "att": 3.44,
@@ -112,7 +124,8 @@
    "fta": 1,
    "name": "Kai Jones",
    "pts": 5,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "matthew-strazel-1": {
    "att": 13.08,
@@ -120,7 +133,8 @@
    "fta": 7,
    "name": "Matthew Strazel",
    "pts": 14,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 2
   },
   "mikael-jantunen-1": {
    "att": 9.88,
@@ -128,7 +142,8 @@
    "fta": 2,
    "name": "Mikael Jantunen",
    "pts": 7,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "mike-james-1": {
    "att": 14.88,
@@ -136,7 +151,8 @@
    "fta": 2,
    "name": "Mike James",
    "pts": 12,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "nick-smith-jr-1": {
    "att": 5.640000000000001,
@@ -144,7 +160,8 @@
    "fta": 6,
    "name": "Nick Smith Jr.",
    "pts": 10,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "pj-dozier-1": {
    "att": 11.76,
@@ -152,7 +169,8 @@
    "fta": 4,
    "name": "PJ Dozier",
    "pts": 18,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 2
   },
   "santiago-yusta-1": {
    "att": 2.0,
@@ -160,7 +178,8 @@
    "fta": 0,
    "name": "Santiago Yusta",
    "pts": 3,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "theo-maledon-1": {
    "att": 8.64,
@@ -168,7 +187,8 @@
    "fta": 6,
    "name": "Theo Maledon",
    "pts": 9,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 4
   },
   "timothe-luwawu-cabarrot-1": {
    "att": 5.0,
@@ -176,7 +196,8 @@
    "fta": 0,
    "name": "Timothe Luwawu-Cabarrot",
    "pts": 0,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "walter-tavares-1": {
    "att": 4.0,
@@ -184,7 +205,8 @@
    "fta": 0,
    "name": "Edy Tavares",
    "pts": 8,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 3
   }
  },
  "teams": {

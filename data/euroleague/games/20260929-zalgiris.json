@@ -10,7 +10,8 @@
    "fta": 3,
    "name": "Aleksandar Vezenkov",
    "pts": 18,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "arnas-butkevicius-1": {
    "att": 4.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Arnas Butkevicius",
    "pts": 7,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "azuolas-tubelis-1": {
    "att": 14.88,
@@ -26,7 +28,8 @@
    "fta": 2,
    "name": "Azuolas Tubelis",
    "pts": 19,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "carsen-edwards-1": {
    "att": 13.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Carsen Edwards",
    "pts": 16,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "codi-miller-mcintyre-1": {
    "att": 4.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Codi Miller-McIntyre",
    "pts": 4,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "deividas-sirvydis-1": {
    "att": 3.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Deividas Sirvydis",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "donta-hall-1": {
    "att": 2.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Donta Hall",
    "pts": 1,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "dovydas-giedraitis-1": {
    "att": 1.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Dovydas Giedraitis",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "dustin-sleva-1": {
    "att": 0.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Dustin Sleva",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "edgaras-ulanovas-1": {
    "att": 1.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Edgaras Ulanovas",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "evan-fournier-1": {
    "att": 14.64,
@@ -90,7 +100,8 @@
    "fta": 6,
    "name": "Evan Fournier",
    "pts": 19,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "jean-montero-1": {
    "att": 13.2,
@@ -98,7 +109,8 @@
    "fta": 5,
    "name": "Jean Montero",
    "pts": 15,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "jonas-valanciunas-1": {
    "att": 7.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Jonas Valančiūnas",
    "pts": 11,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "kostas-papanikolaou-1": {
    "att": 1.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Kostas Papanikolaou",
    "pts": 2,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "maodo-lo-1": {
    "att": 4.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Maodo Lô",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "marek-blazevic-1": {
    "att": 5.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Marek Blazevic",
    "pts": 4,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "marius-grigonis-1": {
    "att": 7.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Marius Grigonis",
    "pts": 9,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "mbaye-ndiaye-1": {
    "att": 4.76,
@@ -146,7 +163,8 @@
    "fta": 4,
    "name": "Mbaye Ndiaye",
    "pts": 9,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "sterling-brown-1": {
    "att": 11.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Sterling Brown",
    "pts": 20,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "tyler-dorsey-1": {
    "att": 11.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Tyler Dorsey",
    "pts": 10,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "tyrique-jones-1": {
    "att": 4.76,
@@ -170,7 +190,8 @@
    "fta": 4,
    "name": "Tyrique Jones",
    "pts": 5,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "tyson-ward-1": {
    "att": 5.88,
@@ -178,7 +199,8 @@
    "fta": 2,
    "name": "Tyson Ward",
    "pts": 10,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   }
  },
  "teams": {

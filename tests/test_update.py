@@ -92,7 +92,7 @@ def test_build_writes_the_page_data(data):
                      (1, "10:00.0", "home", f"{player('hhhh01')} misses 2-pt jump shot from 8 ft")])
     update.fetch_new(FakeFetcher(pages([GOOD], {GOOD: good})), 10)
     page = update.build(log=lambda *_: None)
-    assert page["league_ppa"] == 1 and page["last_night"] == "2026-11-01"
+    assert page["league_ppp"] == 1 and page["last_night"] == "2026-11-01"
     assert [r["name"] for r in page["players"]] == ["Ann A", "hhhh01"]
 
 
@@ -155,6 +155,16 @@ def test_build_warns_about_games_without_shots(data):
     lines = []
     update.build(log=lines.append)
     assert any("1 games have no shot list" in line for line in lines)
+
+
+def test_build_warns_about_games_without_turnovers(data):
+    game = saved_game(data)
+    for p in game["players"].values():
+        del p["tov"]
+    (data / "games" / f"{GOOD}.json").write_text(json.dumps(game), encoding="utf-8")
+    lines = []
+    update.build(log=lines.append)
+    assert any("1 games have no turnovers" in line for line in lines)
 
 
 def test_a_past_season_is_fetched_once_kept_apart_and_checked(data, monkeypatch):

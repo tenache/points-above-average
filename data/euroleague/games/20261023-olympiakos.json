@@ -16,7 +16,8 @@
    "fta": 6,
    "name": "Aleksandar Vezenkov",
    "pts": 17,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "braxton-key-1": {
    "att": 4.76,
@@ -24,7 +25,8 @@
    "fta": 4,
    "name": "Braxton Key",
    "pts": 3,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "codi-miller-mcintyre-1": {
    "att": 16.0,
@@ -32,7 +34,8 @@
    "fta": 0,
    "name": "Codi Miller-McIntyre",
    "pts": 12,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "donta-hall-1": {
    "att": 3.0,
@@ -40,7 +43,8 @@
    "fta": 0,
    "name": "Donta Hall",
    "pts": 4,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "kostas-papanikolaou-1": {
    "att": 4.88,
@@ -48,7 +52,8 @@
    "fta": 2,
    "name": "Kostas Papanikolaou",
    "pts": 2,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "marcus-bingham-jr-1": {
    "att": 2.0,
@@ -56,7 +61,8 @@
    "fta": 0,
    "name": "Marcus Bingham Jr.",
    "pts": 2,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "mbaye-ndiaye-1": {
    "att": 3.0,
@@ -64,7 +70,8 @@
    "fta": 0,
    "name": "Mbaye Ndiaye",
    "pts": 0,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 3
   },
   "nicolo-melli-1": {
    "att": 3.0,
@@ -72,7 +79,8 @@
    "fta": 0,
    "name": "Nicolò Melli",
    "pts": 0,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "nikola-milutinov-1": {
    "att": 7.640000000000001,
@@ -80,7 +88,8 @@
    "fta": 6,
    "name": "Nikola Milutinov",
    "pts": 6,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "omiros-netzipoglou-1": {
    "att": 1.0,
@@ -88,7 +97,8 @@
    "fta": 0,
    "name": "Omiros Netzipoglou",
    "pts": 0,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "sertac-sanli-1": {
    "att": 3.0,
@@ -96,7 +106,8 @@
    "fta": 0,
    "name": "Sertac Sanli",
    "pts": 5,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "shane-larkin-1": {
    "att": 10.0,
@@ -104,7 +115,8 @@
    "fta": 0,
    "name": "Shane Larkin",
    "pts": 13,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "shavon-shields-1": {
    "att": 10.76,
@@ -112,7 +124,8 @@
    "fta": 4,
    "name": "Shavon Shields",
    "pts": 17,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "talen-horton-tucker-1": {
    "att": 8.0,
@@ -120,7 +133,8 @@
    "fta": 0,
    "name": "Talen Horton-Tucker",
    "pts": 4,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "trent-forrest-1": {
    "att": 2.0,
@@ -128,7 +142,8 @@
    "fta": 0,
    "name": "Trent Forrest",
    "pts": 0,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "tyrique-jones-1": {
    "att": 2.0,
@@ -136,7 +151,8 @@
    "fta": 0,
    "name": "Tyrique Jones",
    "pts": 2,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "tyson-ward-1": {
    "att": 8.32,
@@ -144,7 +160,8 @@
    "fta": 3,
    "name": "Tyson Ward",
    "pts": 11,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "wade-baldwin-1": {
    "att": 16.76,
@@ -152,7 +169,8 @@
    "fta": 4,
    "name": "Wade Baldwin",
    "pts": 14,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "will-clyburn-1": {
    "att": 9.88,
@@ -160,7 +178,8 @@
    "fta": 2,
    "name": "Will Clyburn",
    "pts": 6,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   }
  },
  "teams": {

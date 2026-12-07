@@ -22,9 +22,36 @@ def test_the_examples_with_an_average_of_one():
     league, rows = stats.season(games)
     by_id = {r["id"]: r for r in rows}
     assert league == 1
-    assert by_id["one"]["paa_pa"] == 1 and by_id["one"]["paa"] == 1
-    assert by_id["two"]["paa_pa"] == 0 and by_id["two"]["paa"] == 0
+    assert by_id["one"]["paa_pp"] == 1 and by_id["one"]["paa"] == 1
+    assert by_id["two"]["paa_pp"] == 0 and by_id["two"]["paa"] == 0
     assert [r["id"] for r in rows][0] == "one"
+
+
+def test_a_turnover_is_a_play_and_a_steal_costs_more():
+    # 12 points, 10 attempts, 2 turnovers (one a steal): L = (12 - 0.18) / 12.
+    games = [game("202611010HHH", "AAA", "HHH", {
+        "shooter": line("AAA", 12, 8), "loser": line("AAA", 0, 2, tov=2, stl_tov=1)})]
+    league, rows = stats.season(games)
+    by_id = {r["id"]: r for r in rows}
+    assert league == pytest.approx((12 - stats.STEAL_EXTRA) / 12)
+    assert by_id["loser"]["plays"] == 4 and by_id["loser"]["tov"] == 2
+    assert by_id["loser"]["paa"] == pytest.approx(-4 * league - stats.STEAL_EXTRA)
+    assert by_id["shooter"]["paa"] == pytest.approx(12 - 8 * league)
+    assert by_id["loser"]["paa_pp"] == pytest.approx(by_id["loser"]["paa"] / 4)
+    assert sum(r["paa"] for r in rows) == pytest.approx(0)  # the league adds up to 0
+
+
+def test_a_player_with_only_turnovers_gets_a_row():
+    games = [game("202611010HHH", "AAA", "HHH", {"a": line("AAA", 10, 10), "b": line("AAA", 0, 0, tov=1)})]
+    league, rows = stats.season(games)
+    by_id = {r["id"]: r for r in rows}
+    assert league == pytest.approx(10 / 11) and by_id["b"]["paa"] == pytest.approx(-10 / 11)
+
+
+def test_games_saved_before_turnovers_count_attempts_only():
+    p = line("AAA", 10, 5)
+    del p["tov"], p["stl_tov"]
+    assert stats.plays(p) == 5 and stats.steal_cost(p) == 0
 
 
 def test_leaderboard_minimum_is_points_per_team_game():
@@ -71,9 +98,18 @@ def test_versus_teammates_uses_only_his_games_and_his_team():
         game("202611020HHH", "AAA", "HHH", {"mate": line("AAA", 100, 10)}),
     ]
     rows = {r["id"]: r for r in stats.versus_teammates(games)}
-    assert rows["star"]["rest_ppa"] == 1  # only the first game's teammate, not the 100 points
+    assert rows["star"]["rest_ppp"] == 1  # only the first game's teammate, not the 100 points
     assert rows["star"]["diff"] == pytest.approx(0.5)
     assert "opp" not in rows  # his team had nobody else, the other team's players aren't teammates
+
+
+def test_versus_teammates_counts_turnovers_and_steals_as_paa_does():
+    games = [game("202611010HHH", "AAA", "HHH", {"star": line("AAA", 20, 8, tov=2, stl_tov=1),
+                                                  "mate": line("AAA", 10, 10)})]
+    rows = {r["id"]: r for r in stats.versus_teammates(games)}
+    assert rows["star"]["plays"] == 10
+    assert rows["star"]["ppp"] == pytest.approx((20 - stats.STEAL_EXTRA) / 10)
+    assert rows["mate"]["rest_ppp"] == pytest.approx((20 - stats.STEAL_EXTRA) / 10)
 
 
 def test_a_player_alone_on_his_team_has_no_teammates_row():
@@ -94,10 +130,10 @@ def test_nights_use_the_league_average_through_that_night():
     games = [game("202611010HHH", "AAA", "HHH", {"a": line("AAA", 10, 10), "h": line("HHH", 10, 10)}),
              game("202611020HHH", "AAA", "HHH", {"a": line("AAA", 30, 10), "h": line("HHH", 10, 10)})]
     nights = stats.nights(games)
-    assert nights["2026-11-01"]["league_ppa"] == 1
-    assert nights["2026-11-02"]["league_ppa"] == pytest.approx(60 / 40)
+    assert nights["2026-11-01"]["league_ppp"] == 1
+    assert nights["2026-11-02"]["league_ppp"] == pytest.approx(60 / 40)
     rows = {r["id"]: r for r in nights["2026-11-02"]["rows"]}
-    assert rows["a"]["paa_pa"] == pytest.approx(3 - 1.5)
+    assert rows["a"]["paa_pp"] == pytest.approx(3 - 1.5)
     assert rows["a"]["opp"] == "HHH" and rows["h"]["opp"] == "AAA"
     assert rows["a"]["qualified"] and rows["h"]["qualified"]
     assert not {r["id"]: r for r in stats.nights(
@@ -110,6 +146,8 @@ def test_check_reports_differences_with_official_totals():
     assert stats.check(games, ok) == []
     off = {"a": {"name": "A", "g": 1, "fga": 6, "fta": 3, "pts": 11}}
     assert stats.check(games, off) == [{"id": "a", "name": "A", "diff": {"fga": -1}}]
+    turnovers = {"a": {"name": "A", "g": 1, "fga": 5, "fta": 3, "tov": 1, "pts": 11}}
+    assert stats.check(games, turnovers) == [{"id": "a", "name": "A", "diff": {"tov": -1}}]
 
 
 @pytest.mark.parametrize("today, expected", [
@@ -134,7 +172,17 @@ def test_paa_per_game_is_the_season_total_over_his_games_and_orders_the_rows():
     by_id = {r["id"]: r for r in rows}
     assert by_id["vol"]["paa_pg"] == by_id["vol"]["paa"] / 2
     assert [r["id"] for r in rows] == sorted(by_id, key=lambda k: -by_id[k]["paa_pg"])
-    assert by_id["bench"]["paa_pa"] > by_id["vol"]["paa_pa"] and rows[0]["id"] == "vol"
+    assert by_id["bench"]["paa_pp"] > by_id["vol"]["paa_pp"] and rows[0]["id"] == "vol"
+
+
+def test_a_night_counts_turnovers_in_the_average_and_the_line():
+    rows = stats.nights([game("202611010HHH", "AAA", "HHH", {
+        "a": line("AAA", 12, 6, tov=2, stl_tov=2), "h": line("HHH", 8, 8)})])["2026-11-01"]
+    league = (20 - 2 * stats.STEAL_EXTRA) / 16
+    assert rows["league_ppp"] == pytest.approx(league)
+    a = {r["id"]: r for r in rows["rows"]}["a"]
+    assert (a["att"], a["tov"], a["stl_tov"], a["plays"]) == (6, 2, 2, 8)
+    assert a["paa"] == pytest.approx(12 - 8 * league - 2 * stats.STEAL_EXTRA)
 
 
 def test_a_night_row_carries_the_game_s_points_above_average():
@@ -338,3 +386,8 @@ def test_no_shares_no_assist_counts():
     _, rows = stats.season([g])
     assert all("ast" not in r for r in rows)
     assert all("ast" not in r for r in stats.nights([g])["2026-11-01"]["rows"])
+
+
+def test_points_per_attempt_is_the_old_base_for_past_research():
+    games = [game("202611010HHH", "AAA", "HHH", {"a": line("AAA", 12, 8, tov=4, stl_tov=4)})]
+    assert stats.points_per_attempt(games) == 1.5 and stats.league_average(games) < 1.5

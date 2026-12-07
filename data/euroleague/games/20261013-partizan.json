@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Alessandro Pajola",
    "pts": 4,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "arijan-lakic-1": {
    "att": 6.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Arijan Lakić",
    "pts": 3,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "bandja-sy-1": {
    "att": 2.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Bandja Sy",
    "pts": 0,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "brancou-badio-1": {
    "att": 7.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Brancou Badio",
    "pts": 9,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 4
   },
   "carlik-jones-1": {
    "att": 12.76,
@@ -42,7 +46,8 @@
    "fta": 4,
    "name": "Carlik Jones",
    "pts": 8,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 3
   },
   "eleftherios-mantzoukas-1": {
    "att": 0.88,
@@ -50,7 +55,8 @@
    "fta": 2,
    "name": "Eleftherios Mantzoukas",
    "pts": 2,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 2
   },
   "ethan-thompson-1": {
    "att": 5.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Ethan Thompson",
    "pts": 3,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "guerschon-yabusele-1": {
    "att": 5.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Guerschon Yabusele",
    "pts": 7,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "jerian-grant-1": {
    "att": 4.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Jerian Grant",
    "pts": 5,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "joffrey-lauvergne-1": {
    "att": 1.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Joffrey Lauvergne",
    "pts": 0,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "juan-hernangomez-1": {
    "att": 6.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Juancho Hernangómez",
    "pts": 10,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "kevarrius-hayes-1": {
    "att": 4.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Kevarrius Hayes",
    "pts": 10,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "konstantinos-mitoglou-1": {
    "att": 2.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Dinos Mitoglou",
    "pts": 2,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "kyle-allman-jr-1": {
    "att": 5.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Kyle Allman Jr.",
    "pts": 3,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "lamar-stevens-1": {
    "att": 6.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Lamar Stevens",
    "pts": 8,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "luca-vildoza-1": {
    "att": 8.44,
@@ -130,7 +145,8 @@
    "fta": 1,
    "name": "Luca Vildoza",
    "pts": 5,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 2
   },
   "mathias-lessort-1": {
    "att": 4.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Mathias Lessort",
    "pts": 4,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "moustapha-fall-1": {
    "att": 4.44,
@@ -146,7 +163,8 @@
    "fta": 1,
    "name": "Moustapha Fall",
    "pts": 6,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "nigel-hayes-1": {
    "att": 12.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Nigel Hayes",
    "pts": 14,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "nikola-tanaskovic-1": {
    "att": 3.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Nikola Tanaskovic",
    "pts": 2,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "nikos-rogavopoulos-1": {
    "att": 2.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Nikos Rogkavopoulos",
    "pts": 3,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "panagiotis-kalaitzakis-1": {
    "att": 2.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Panagiotis Kalaitzakis",
    "pts": 2,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "sylvain-francisco-1": {
    "att": 13.32,
@@ -186,7 +208,8 @@
    "fta": 3,
    "name": "Sylvain Francisco",
    "pts": 8,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 2
   },
   "tonye-jekiri-1": {
    "att": 6.88,
@@ -194,7 +217,8 @@
    "fta": 2,
    "name": "Tonye Jekiri",
    "pts": 9,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   }
  },
  "teams": {

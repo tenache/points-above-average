@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Alberto Abalde",
    "pts": 2,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "andres-feliz-1": {
    "att": 5.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Andrés Feliz",
    "pts": 2,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "antonio-blakeney-1": {
    "att": 11.64,
@@ -26,7 +28,8 @@
    "fta": 6,
    "name": "Antonio Blakeney",
    "pts": 12,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "bruno-caboclo-1": {
    "att": 6.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Bruno Caboclo",
    "pts": 15,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "chuma-okeke-1": {
    "att": 8.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Chuma Okeke",
    "pts": 8,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "damian-jones-1": {
    "att": 1.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Damian Jones",
    "pts": 2,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "daniel-oturu-1": {
    "att": 6.44,
@@ -58,7 +64,8 @@
    "fta": 1,
    "name": "Daniel Oturu",
    "pts": 7,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 2
   },
   "elijah-bryant-1": {
    "att": 18.96,
@@ -66,7 +73,8 @@
    "fta": 9,
    "name": "Elijah Bryant",
    "pts": 22,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "facu-campazzo-1": {
    "att": 6.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Facu Campazzo",
    "pts": 3,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "gabriel-deck-1": {
    "att": 1.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Gabriel Alejandro Deck",
    "pts": 1,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "ishmail-wainright-1": {
    "att": 0.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Ishmail Wainright",
    "pts": 0,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "jaime-pradilla-1": {
    "att": 1.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Jaime Pradilla",
    "pts": 0,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "khadeen-carrington-1": {
    "att": 0.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Khadeen Carrington",
    "pts": 0,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "mikael-jantunen-1": {
    "att": 5.32,
@@ -114,7 +127,8 @@
    "fta": 3,
    "name": "Mikael Jantunen",
    "pts": 7,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "nick-smith-jr-1": {
    "att": 9.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Nick Smith Jr.",
    "pts": 12,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "tai-odiase-1": {
    "att": 0.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Tai Odiase",
    "pts": 0,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "theo-maledon-1": {
    "att": 15.08,
@@ -138,7 +154,8 @@
    "fta": 7,
    "name": "Theo Maledon",
    "pts": 26,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "timothe-luwawu-cabarrot-1": {
    "att": 16.88,
@@ -146,7 +163,8 @@
    "fta": 2,
    "name": "Timothe Luwawu-Cabarrot",
    "pts": 21,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "tomas-satoransky-1": {
    "att": 6.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Tomas Satoransky",
    "pts": 9,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 2
   },
   "vasilije-micic-1": {
    "att": 18.2,
@@ -162,7 +181,8 @@
    "fta": 5,
    "name": "Vasilije Micic",
    "pts": 22,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 3
   },
   "walter-tavares-1": {
    "att": 7.08,
@@ -170,7 +190,8 @@
    "fta": 7,
    "name": "Edy Tavares",
    "pts": 14,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 3
   },
   "zach-leday-1": {
    "att": 9.32,
@@ -178,7 +199,8 @@
    "fta": 3,
    "name": "Zach LeDay",
    "pts": 15,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   }
  },
  "teams": {

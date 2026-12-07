@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Arnas Butkevicius",
    "pts": 2,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "azuolas-tubelis-1": {
    "att": 12.44,
@@ -18,7 +19,8 @@
    "fta": 1,
    "name": "Azuolas Tubelis",
    "pts": 17,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "carsen-edwards-1": {
    "att": 13.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Carsen Edwards",
    "pts": 15,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "dustin-sleva-1": {
    "att": 8.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Dustin Sleva",
    "pts": 7,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "edgaras-ulanovas-1": {
    "att": 0.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Edgaras Ulanovas",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "guerschon-yabusele-1": {
    "att": 8.44,
@@ -50,7 +55,8 @@
    "fta": 1,
    "name": "Guerschon Yabusele",
    "pts": 8,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "isaac-bonga-1": {
    "att": 4.76,
@@ -58,7 +64,8 @@
    "fta": 4,
    "name": "Isaac Bonga",
    "pts": 7,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "jerian-grant-1": {
    "att": 2.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Jerian Grant",
    "pts": 2,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "jonas-valanciunas-1": {
    "att": 10.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Jonas Valančiūnas",
    "pts": 9,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "juan-hernangomez-1": {
    "att": 1.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Juancho Hernangómez",
    "pts": 0,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "keenan-evans-1": {
    "att": 5.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Keenan Evans",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "kendrick-nunn-1": {
    "att": 13.44,
@@ -98,7 +109,8 @@
    "fta": 1,
    "name": "Kendrick Nunn",
    "pts": 21,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "konstantinos-mitoglou-1": {
    "att": 2.76,
@@ -106,7 +118,8 @@
    "fta": 4,
    "name": "Dinos Mitoglou",
    "pts": 3,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "kostas-sloukas-1": {
    "att": 4.2,
@@ -114,7 +127,8 @@
    "fta": 5,
    "name": "Kostas Sloukas",
    "pts": 8,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "marius-grigonis-1": {
    "att": 5.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Marius Grigonis",
    "pts": 6,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "mathias-lessort-1": {
    "att": 6.76,
@@ -130,7 +145,8 @@
    "fta": 4,
    "name": "Mathias Lessort",
    "pts": 7,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "moustapha-fall-1": {
    "att": 3.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Moustapha Fall",
    "pts": 5,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "nigel-hayes-1": {
    "att": 16.76,
@@ -146,7 +163,8 @@
    "fta": 4,
    "name": "Nigel Hayes",
    "pts": 20,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 2
   },
   "saben-lee-1": {
    "att": 4.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Saben Lee",
    "pts": 3,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "sterling-brown-1": {
    "att": 6.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Sterling Brown",
    "pts": 8,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "sylvain-francisco-1": {
    "att": 8.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Sylvain Francisco",
    "pts": 6,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 3
   }
  },
  "teams": {

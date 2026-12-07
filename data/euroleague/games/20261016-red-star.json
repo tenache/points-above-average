@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Alize Johnson",
    "pts": 2,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 3
   },
   "allan-dokossi-1": {
    "att": 4.88,
@@ -18,7 +19,8 @@
    "fta": 2,
    "name": "Allan Dokossi",
    "pts": 5,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "chima-moneke-1": {
    "att": 10.96,
@@ -26,7 +28,8 @@
    "fta": 9,
    "name": "Chima Moneke",
    "pts": 23,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "chris-jones-2": {
    "att": 5.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Chris Jones",
    "pts": 4,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "daulton-hommes-1": {
    "att": 9.2,
@@ -42,7 +46,8 @@
    "fta": 5,
    "name": "Daulton Hommes",
    "pts": 8,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "david-kramer-1": {
    "att": 0.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "David Krämer",
    "pts": 0,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "dejan-davidovac-1": {
    "att": 2.76,
@@ -58,7 +64,8 @@
    "fta": 4,
    "name": "Dejan Davidovac",
    "pts": 5,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "jared-butler-1": {
    "att": 9.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Jared Butler",
    "pts": 13,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 2
   },
   "jared-rhoden-1": {
    "att": 11.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Jared Rhoden",
    "pts": 9,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 5
   },
   "jeremy-morgan-1": {
    "att": 4.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Jeremy Morgan",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "joao-marcello-cardoso-pereira-1": {
    "att": 2.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Joao Marcello Cardoso Pereira",
    "pts": 4,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "joel-ayayi-1": {
    "att": 2.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Joel Ayayi",
    "pts": 3,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "jordan-nwora-1": {
    "att": 14.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Jordan Nwora",
    "pts": 12,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 3
   },
   "leopold-cavaliere-1": {
    "att": 2.44,
@@ -114,7 +127,8 @@
    "fta": 1,
    "name": "Leopold Cavaliere",
    "pts": 4,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "mouhamed-faye-1": {
    "att": 3.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Mouhamed Faye",
    "pts": 6,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "nick-weiler-babb-1": {
    "att": 4.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Nick Weiler-Babb",
    "pts": 3,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 2
   },
   "nikola-djurisic-1": {
    "att": 8.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Nikola Djurisic",
    "pts": 11,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "ognjen-dobric-1": {
    "att": 2.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Ognjen Dobrić",
    "pts": 0,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "patrick-baldwin-jr-1": {
    "att": 4.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Patrick Baldwin Jr.",
    "pts": 5,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "sebastian-herrera-1": {
    "att": 13.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Sebastian Herrera",
    "pts": 14,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "semi-ojeleye-1": {
    "att": 11.44,
@@ -170,7 +190,8 @@
    "fta": 1,
    "name": "Semi Ojeleye",
    "pts": 11,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "terry-tarpey-1": {
    "att": 2.88,
@@ -178,7 +199,8 @@
    "fta": 2,
    "name": "Terry Tarpey",
    "pts": 2,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "tyson-carter-1": {
    "att": 6.0,
@@ -186,7 +208,8 @@
    "fta": 0,
    "name": "Tyson Carter",
    "pts": 3,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 2
   },
   "tyson-etienne-1": {
    "att": 17.44,
@@ -194,7 +217,8 @@
    "fta": 1,
    "name": "Tyson Etienne",
    "pts": 24,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 4
   }
  },
  "teams": {

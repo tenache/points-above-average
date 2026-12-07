@@ -10,7 +10,8 @@
    "fta": 3,
    "name": "Amir Coffey",
    "pts": 13,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "antonio-blakeney-1": {
    "att": 5.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Antonio Blakeney",
    "pts": 3,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "bonzie-colson-1": {
    "att": 11.32,
@@ -26,7 +28,8 @@
    "fta": 3,
    "name": "Bonzie Colson",
    "pts": 14,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "daniel-oturu-1": {
    "att": 8.32,
@@ -34,7 +37,8 @@
    "fta": 3,
    "name": "Daniel Oturu",
    "pts": 13,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 2
   },
   "daniel-theis-1": {
    "att": 8.44,
@@ -42,7 +46,8 @@
    "fta": 1,
    "name": "Daniel Theis",
    "pts": 10,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "elijah-bryant-1": {
    "att": 12.64,
@@ -50,7 +55,8 @@
    "fta": 6,
    "name": "Elijah Bryant",
    "pts": 12,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 3
   },
   "eugene-german-1": {
    "att": 1.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Eugene German",
    "pts": 0,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "ishmail-wainright-1": {
    "att": 3.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Ishmail Wainright",
    "pts": 2,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 2
   },
   "jaylen-hoard-1": {
    "att": 6.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Jaylen Hoard",
    "pts": 8,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "jimmy-clark-iii-1": {
    "att": 17.76,
@@ -82,7 +91,8 @@
    "fta": 4,
    "name": "Jimmy Clark III",
    "pts": 14,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 6
   },
   "john-dibartolomeo-1": {
    "att": 7.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "John DiBartolomeo",
    "pts": 6,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "keaton-wallace-1": {
    "att": 6.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Keaton Wallace",
    "pts": 5,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "oshea-brissett-1": {
    "att": 4.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Oshea Brissett",
    "pts": 4,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 2
   },
   "roman-sorkin-1": {
    "att": 7.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Roman Sorkin",
    "pts": 9,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "tai-odiase-1": {
    "att": 4.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Tai Odiase",
    "pts": 8,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "tj-leaf-1": {
    "att": 0.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "T.J. Leaf",
    "pts": 0,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "tomas-satoransky-1": {
    "att": 2.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Tomas Satoransky",
    "pts": 3,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 2
   },
   "tomer-ginat-1": {
    "att": 4.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Tomer Ginat",
    "pts": 5,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "vasilije-micic-1": {
    "att": 16.2,
@@ -154,7 +172,8 @@
    "fta": 5,
    "name": "Vasilije Micic",
    "pts": 14,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 6
   },
   "will-rayman-1": {
    "att": 1.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Will Rayman",
    "pts": 0,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "yam-madar-1": {
    "att": 8.2,
@@ -170,7 +190,8 @@
    "fta": 5,
    "name": "Yam Madar",
    "pts": 10,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 4
   },
   "zach-leday-1": {
    "att": 2.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Zach LeDay",
    "pts": 0,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   }
  },
  "teams": {

@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Aliou Diarra",
    "pts": 8,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 3
   },
   "allan-dokossi-1": {
    "att": 7.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Allan Dokossi",
    "pts": 6,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "bobi-klintman-1": {
    "att": 1.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Bobi Klintman",
    "pts": 0,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "daulton-hommes-1": {
    "att": 6.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Daulton Hommes",
    "pts": 3,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "davide-casarin-1": {
    "att": 1.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Davide Casarin",
    "pts": 2,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "derrick-alston-jr-1": {
    "att": 13.76,
@@ -50,7 +55,8 @@
    "fta": 4,
    "name": "Derrick Alston Jr",
    "pts": 23,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 2
   },
   "jared-rhoden-1": {
    "att": 12.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Jared Rhoden",
    "pts": 9,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "jeremy-morgan-1": {
    "att": 4.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Jeremy Morgan",
    "pts": 3,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "joel-ayayi-1": {
    "att": 7.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Joel Ayayi",
    "pts": 2,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "kessler-edwards-1": {
    "att": 8.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Kessler Edwards",
    "pts": 5,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "kevin-kokila-1": {
    "att": 1.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Kevin Kokila",
    "pts": 2,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "leopold-cavaliere-1": {
    "att": 0.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Leopold Cavaliere",
    "pts": 2,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "marcus-carr-1": {
    "att": 10.2,
@@ -106,7 +118,8 @@
    "fta": 5,
    "name": "Marcus Carr",
    "pts": 11,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 2
   },
   "mouhamed-faye-1": {
    "att": 6.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Mouhamed Faye",
    "pts": 10,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "mouhamet-diouf-1": {
    "att": 6.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Mouhamet Diouf",
    "pts": 11,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "rasheed-bello-1": {
    "att": 6.88,
@@ -130,7 +145,8 @@
    "fta": 2,
    "name": "Rasheed Bello",
    "pts": 12,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "sebastian-herrera-1": {
    "att": 7.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Sebastian Herrera",
    "pts": 12,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "terry-tarpey-1": {
    "att": 4.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Terry Tarpey",
    "pts": 5,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "tj-warren-1": {
    "att": 15.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "T.J. Warren",
    "pts": 19,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 4
   },
   "tommaso-baldasso-1": {
    "att": 2.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Tommaso Baldasso",
    "pts": 0,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "trent-frazier-1": {
    "att": 8.88,
@@ -170,7 +190,8 @@
    "fta": 2,
    "name": "Trent Frazier",
    "pts": 8,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 2
   },
   "tyson-etienne-1": {
    "att": 19.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Tyson Etienne",
    "pts": 23,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "wendell-moore-jr-1": {
    "att": 14.44,
@@ -186,7 +208,8 @@
    "fta": 1,
    "name": "Wendell Moore Jr",
    "pts": 14,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 3
   }
  },
  "teams": {

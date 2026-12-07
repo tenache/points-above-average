@@ -10,7 +10,8 @@
    "fta": 1,
    "name": "Alberto Abalde",
    "pts": 8,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "andres-feliz-1": {
    "att": 7.32,
@@ -18,7 +19,8 @@
    "fta": 3,
    "name": "Andrés Feliz",
    "pts": 11,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 3
   },
   "chima-moneke-1": {
    "att": 3.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Chima Moneke",
    "pts": 3,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "chris-jones-2": {
    "att": 8.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Chris Jones",
    "pts": 8,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 4
   },
   "christian-koloko-1": {
    "att": 2.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Christian Koloko",
    "pts": 4,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "chuma-okeke-1": {
    "att": 7.44,
@@ -50,7 +55,8 @@
    "fta": 1,
    "name": "Chuma Okeke",
    "pts": 9,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "damian-jones-1": {
    "att": 1.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Damian Jones",
    "pts": 0,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "david-kramer-1": {
    "att": 3.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "David Krämer",
    "pts": 5,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "dejan-davidovac-1": {
    "att": 2.76,
@@ -74,7 +82,8 @@
    "fta": 4,
    "name": "Dejan Davidovac",
    "pts": 5,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "gabriele-procida-1": {
    "att": 9.32,
@@ -82,7 +91,8 @@
    "fta": 3,
    "name": "Gabriele Procida",
    "pts": 19,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "jaime-pradilla-1": {
    "att": 4.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Jaime Pradilla",
    "pts": 5,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "jared-butler-1": {
    "att": 6.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Jared Butler",
    "pts": 2,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 4
   },
   "jordan-nwora-1": {
    "att": 7.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Jordan Nwora",
    "pts": 12,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "max-shulga-1": {
    "att": 1.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Max Shulga",
    "pts": 0,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "nick-smith-jr-1": {
    "att": 10.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Nick Smith Jr.",
    "pts": 13,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 3
   },
   "nick-weiler-babb-1": {
    "att": 4.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Nick Weiler-Babb",
    "pts": 2,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 3
   },
   "ognjen-dobric-1": {
    "att": 7.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Ognjen Dobrić",
    "pts": 9,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "olivier-sarr-1": {
    "att": 3.88,
@@ -146,7 +163,8 @@
    "fta": 2,
    "name": "Olivier Sarr",
    "pts": 7,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "patrick-baldwin-jr-1": {
    "att": 6.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Patrick Baldwin Jr.",
    "pts": 11,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "semi-ojeleye-1": {
    "att": 4.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Semi Ojeleye",
    "pts": 5,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "sergio-llull-1": {
    "att": 6.88,
@@ -170,7 +190,8 @@
    "fta": 2,
    "name": "Sergio Llull",
    "pts": 7,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 3
   },
   "timothe-luwawu-cabarrot-1": {
    "att": 10.08,
@@ -178,7 +199,8 @@
    "fta": 7,
    "name": "Timothe Luwawu-Cabarrot",
    "pts": 22,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "tyson-carter-1": {
    "att": 12.88,
@@ -186,7 +208,8 @@
    "fta": 2,
    "name": "Tyson Carter",
    "pts": 18,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "walter-tavares-1": {
    "att": 2.0,
@@ -194,7 +217,8 @@
    "fta": 0,
    "name": "Edy Tavares",
    "pts": 4,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   }
  },
  "teams": {

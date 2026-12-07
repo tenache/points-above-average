@@ -16,7 +16,8 @@
    "fta": 2,
    "name": "Aleksandar Vezenkov",
    "pts": 21,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "amir-coffey-1": {
    "att": 2.0,
@@ -24,7 +25,8 @@
    "fta": 0,
    "name": "Amir Coffey",
    "pts": 0,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "antonio-blakeney-1": {
    "att": 10.76,
@@ -32,7 +34,8 @@
    "fta": 4,
    "name": "Antonio Blakeney",
    "pts": 15,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "daniel-oturu-1": {
    "att": 3.44,
@@ -40,7 +43,8 @@
    "fta": 1,
    "name": "Daniel Oturu",
    "pts": 4,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "donta-hall-1": {
    "att": 3.3200000000000003,
@@ -48,7 +52,8 @@
    "fta": 3,
    "name": "Donta Hall",
    "pts": 7,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "elijah-bryant-1": {
    "att": 8.88,
@@ -56,7 +61,8 @@
    "fta": 2,
    "name": "Elijah Bryant",
    "pts": 9,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 5
   },
   "eugene-german-1": {
    "att": 2.0,
@@ -64,7 +70,8 @@
    "fta": 0,
    "name": "Eugene German",
    "pts": 0,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "evan-fournier-1": {
    "att": 19.52,
@@ -72,7 +79,8 @@
    "fta": 8,
    "name": "Evan Fournier",
    "pts": 23,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "ishmail-wainright-1": {
    "att": 9.0,
@@ -80,7 +88,8 @@
    "fta": 0,
    "name": "Ishmail Wainright",
    "pts": 17,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 5
   },
   "jacob-toppin-1": {
    "att": 2.0,
@@ -88,7 +97,8 @@
    "fta": 0,
    "name": "Jacob Toppin",
    "pts": 2,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "kostas-papanikolaou-1": {
    "att": 1.0,
@@ -96,7 +106,8 @@
    "fta": 0,
    "name": "Kostas Papanikolaou",
    "pts": 3,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "mbaye-ndiaye-1": {
    "att": 2.0,
@@ -104,7 +115,8 @@
    "fta": 0,
    "name": "Mbaye Ndiaye",
    "pts": 2,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "nikola-milutinov-1": {
    "att": 2.88,
@@ -112,7 +124,8 @@
    "fta": 2,
    "name": "Nikola Milutinov",
    "pts": 2,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "omiros-netzipoglou-1": {
    "att": 6.0,
@@ -120,7 +133,8 @@
    "fta": 0,
    "name": "Omiros Netzipoglou",
    "pts": 5,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "tai-odiase-1": {
    "att": 5.0,
@@ -128,7 +142,8 @@
    "fta": 0,
    "name": "Tai Odiase",
    "pts": 6,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 1
   },
   "tomas-satoransky-1": {
    "att": 4.76,
@@ -136,7 +151,8 @@
    "fta": 4,
    "name": "Tomas Satoransky",
    "pts": 7,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 0
   },
   "tyrique-jones-1": {
    "att": 6.76,
@@ -144,7 +160,8 @@
    "fta": 4,
    "name": "Tyrique Jones",
    "pts": 8,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "tyson-ward-1": {
    "att": 11.44,
@@ -152,7 +169,8 @@
    "fta": 1,
    "name": "Tyson Ward",
    "pts": 6,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "vasilije-micic-1": {
    "att": 10.2,
@@ -160,7 +178,8 @@
    "fta": 5,
    "name": "Vasilije Micic",
    "pts": 16,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 5
   },
   "zach-leday-1": {
    "att": 3.3200000000000003,
@@ -168,7 +187,8 @@
    "fta": 3,
    "name": "Zach LeDay",
    "pts": 3,
-   "team": "hapoel-tel-aviv"
+   "team": "hapoel-tel-aviv",
+   "tov": 2
   }
  },
  "teams": {

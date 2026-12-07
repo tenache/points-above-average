@@ -16,7 +16,8 @@
    "fta": 0,
    "name": "Agustin Ubal",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "aleksandar-vezenkov-1": {
    "att": 13.4,
@@ -24,7 +25,8 @@
    "fta": 10,
    "name": "Aleksandar Vezenkov",
    "pts": 25,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "codi-miller-mcintyre-1": {
    "att": 7.88,
@@ -32,7 +34,8 @@
    "fta": 2,
    "name": "Codi Miller-McIntyre",
    "pts": 17,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 4
   },
   "dario-brizuela-1": {
    "att": 8.0,
@@ -40,7 +43,8 @@
    "fta": 0,
    "name": "Darío Brizuela",
    "pts": 13,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "donta-hall-1": {
    "att": 4.32,
@@ -48,7 +52,8 @@
    "fta": 3,
    "name": "Donta Hall",
    "pts": 5,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "evan-fournier-1": {
    "att": 11.32,
@@ -56,7 +61,8 @@
    "fta": 3,
    "name": "Evan Fournier",
    "pts": 6,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "jean-montero-1": {
    "att": 11.88,
@@ -64,7 +70,8 @@
    "fta": 2,
    "name": "Jean Montero",
    "pts": 13,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 3
   },
   "joel-parra-1": {
    "att": 9.0,
@@ -72,7 +79,8 @@
    "fta": 0,
    "name": "Joel Parra",
    "pts": 10,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "josh-nebo-1": {
    "att": 7.32,
@@ -80,7 +88,8 @@
    "fta": 3,
    "name": "Josh Nebo",
    "pts": 11,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "justin-robinson-3": {
    "att": 10.32,
@@ -88,7 +97,8 @@
    "fta": 3,
    "name": "Justin Robinson",
    "pts": 17,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "kevin-punter-1": {
    "att": 10.0,
@@ -96,7 +106,8 @@
    "fta": 0,
    "name": "Kevin Punter",
    "pts": 4,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "kostas-papanikolaou-1": {
    "att": 5.0,
@@ -104,7 +115,8 @@
    "fta": 0,
    "name": "Kostas Papanikolaou",
    "pts": 3,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "mbaye-ndiaye-1": {
    "att": 8.76,
@@ -112,7 +124,8 @@
    "fta": 4,
    "name": "Mbaye Ndiaye",
    "pts": 17,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "olek-balcerowski-1": {
    "att": 5.44,
@@ -120,7 +133,8 @@
    "fta": 1,
    "name": "Olek Balcerowski",
    "pts": 5,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "olivier-nkamhoua-1": {
    "att": 0.0,
@@ -128,7 +142,8 @@
    "fta": 0,
    "name": "Olivier Nkamhoua",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "stanley-umude-1": {
    "att": 9.0,
@@ -136,7 +151,8 @@
    "fta": 0,
    "name": "Stanley Umude",
    "pts": 8,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "tosan-evbuomwan-1": {
    "att": 8.88,
@@ -144,7 +160,8 @@
    "fta": 2,
    "name": "Tosan Evbuomwan",
    "pts": 4,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "tyrese-martin-1": {
    "att": 12.0,
@@ -152,7 +169,8 @@
    "fta": 0,
    "name": "Tyrese Martin",
    "pts": 17,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "tyrique-jones-1": {
    "att": 3.44,
@@ -160,7 +178,8 @@
    "fta": 1,
    "name": "Tyrique Jones",
    "pts": 5,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "tyson-ward-1": {
    "att": 6.0,
@@ -168,7 +187,8 @@
    "fta": 0,
    "name": "Tyson Ward",
    "pts": 7,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "umoja-gibson-1": {
    "att": 11.88,
@@ -176,7 +196,8 @@
    "fta": 2,
    "name": "Umoja Gibson",
    "pts": 11,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   }
  },
  "teams": {

@@ -294,7 +294,7 @@ def main():
     by, tracking, names = load()
     seasons = list(by)
     shares = stats.assist_shares([by[s] for s in seasons[-2:]], tracking)  # the page's current shares
-    ppa = {s: stats.league_average(g) for s, g in by.items()}
+    ppa = {s: stats.points_per_attempt(g) for s, g in by.items()}
     OUT.mkdir(parents=True, exist_ok=True)
     line_name = {}
     for gs in by.values():
