@@ -59,7 +59,7 @@ def events(pbp_html):
     return out, final
 
 
-def possessions(game_events, plays=False):
+def possessions(game_events, plays=False, where=None):
     """Possessions as (team, start kind, period, seconds left at the start, points).
 
     Start kinds: "steal", "dead" (any other turnover), "drb", "score" (the other team scored),
@@ -68,7 +68,10 @@ def possessions(game_events, plays=False):
     time has been taken), a made last free throw, a defensive rebound or a turnover.
 
     With plays=True (#45), an offensive rebound also starts a new play for the same team (start
-    "orb"), except the formality after a missed non-last free throw."""
+    "orb"), except the formality after a missed non-last free throw.
+
+    where, if given a list, gets (event, index of the play it belongs to) for every field goal,
+    free throw and turnover; the index is None when it belongs to none (#46's play-count check)."""
     other = {"away": "home", "home": "away"}
     out = []
     current = None  # [team, start, period, left, points]
@@ -82,7 +85,12 @@ def possessions(game_events, plays=False):
             out.append(tuple(current))
         current = [team, start, period, left, 0]
 
-    for period, left, team, kind, detail in game_events:
+    def tag(event, index):
+        if where is not None:
+            where.append((event, index))
+
+    for event in game_events:
+        period, left, team, kind, detail = event
         if period != last_period:
             if current:
                 out.append(tuple(current))
@@ -96,6 +104,7 @@ def possessions(game_events, plays=False):
             # shoot them); flagrant and clear-path points are. A rebound after a miss is a formality.
             if current and team == current[0] and detail[3] != "technical":
                 current[4] += detail[0]
+            tag(event, len(out) if current and team == current[0] else None)
             after_missed_first = not detail[0]
             continue
         if pending and not (kind == "ft" and current and team == current[0] and pending == (period, left)):
@@ -107,6 +116,7 @@ def possessions(game_events, plays=False):
         if kind == "ft" and team != current[0]:
             # A free throw by the team without the ball (an away-from-play foul): it keeps nothing,
             # and its points belong to no possession.
+            tag(event, None)
             after_missed_first = not detail[0]
             continue
         rebound_formality = after_missed_first
@@ -115,11 +125,13 @@ def possessions(game_events, plays=False):
             if team != current[0]:  # the reader lost track; follow the page, and leave it out
                 hand_over(team, "unknown", period, left)
             current[4] += detail
+            tag(event, len(out))
             if detail:
                 pending = (period, left)
         elif kind == "ft":
             made, number, total, special = detail
             current[4] += made
+            tag(event, len(out))
             pending = None
             if number < total:
                 after_missed_first = not made
@@ -134,6 +146,7 @@ def possessions(game_events, plays=False):
             elif plays and not rebound_formality:
                 hand_over(team, "orb", period, left)
         elif kind == "to":
+            tag(event, len(out) if team == current[0] else None)
             if team == current[0]:
                 hand_over(other[team], "steal" if detail else "dead", period, left)
     if pending and current:

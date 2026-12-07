@@ -20,6 +20,34 @@ PLAYER_TURNOVER = re.compile(r'Turnover by <a href="/players/')
 TEAM_TURNOVER = re.compile(r"Turnover by (?:Team|\s*\()")
 
 
+def ends(found, plays):
+    """Why plays end without an attempt or a turnover (wK on #46): each play's attempts and turnovers,
+    counted as PAA counts them (a field goal, the first free throw of a trip of 2 or 3), from the
+    events tagged with their play."""
+    where = []
+    plays = possessions(found, plays=True, where=where)
+    used = [0] * len(plays)
+    lone = [0] * len(plays)
+    for (_, _, _, kind, detail), index in where:
+        if index is None:
+            continue
+        if kind in ("fg", "to") or (kind == "ft" and detail[1] == 1 and detail[2] >= 2 and detail[3] in ("", "clear path")):
+            used[index] += 1
+        if kind == "ft" and detail[2] == 1 and detail[3] == "" and detail[0]:
+            lone[index] += 1
+    out = {"plays_with_2_or_more": sum(n >= 2 for n in used), "turnovers_without_the_ball":
+           sum(1 for (_, _, _, kind, _), index in where if kind == "to" and index is None)}
+    for i, play in enumerate(plays):
+        if used[i]:
+            continue
+        following = plays[i + 1] if i + 1 < len(plays) and plays[i + 1][2] == play[2] else None
+        reason = ("period ends" if following is None or following[3] <= 2
+                  else "lost track" if play[1] == "unknown" or following[1] == "unknown"
+                  else "made lone free throw" if lone[i] else "other")
+        out[reason] = out.get(reason, 0) + 1
+    return out
+
+
 def read(page):
     html = page.read_text(encoding="utf-8")
     game_id = page.stem.rsplit("_", 1)[1]
@@ -31,17 +59,22 @@ def read(page):
             totals[play[1]][0] += 1
             totals[play[1]][1] += play[4]
     players = parse_game(html, game_id)["players"].values()
+    no_attempt = ends(found, plays)
     counts = {"plays": len(plays), "play_points": sum(p[4] for p in plays),
               "unknown": sum(p[1] == "unknown" for p in plays),
               "attempts": sum(p["att"] for p in players), "points": sum(p["pts"] for p in players),
               "player_turnovers": len(PLAYER_TURNOVER.findall(html)),
-              "team_turnovers": len(TEAM_TURNOVER.findall(html))}
+              "team_turnovers": len(TEAM_TURNOVER.findall(html)),
+              "reader_turnovers": sum(e[3] == "to" for e in found),
+              **{f"no_attempt: {k}": v for k, v in no_attempt.items() if not k.startswith(("plays_with", "turnovers_"))},
+              "plays_with_2_or_more": no_attempt["plays_with_2_or_more"],
+              "turnovers_without_the_ball": no_attempt["turnovers_without_the_ball"]}
     return game_id, totals, counts
 
 
 def league(counts):
     """League points per play and per attempt, and how attempts + turnovers compare with the plays."""
-    total = {key: sum(c[key] for c in counts) for key in counts[0]}
+    total = {key: sum(c.get(key, 0) for c in counts) for key in set().union(*counts)}
     used = total["attempts"] + total["player_turnovers"] + total["team_turnovers"]
     return {**total, "points_per_play": round(total["play_points"] / total["plays"], 4),
             "points_per_attempt": round(total["points"] / total["attempts"], 4),

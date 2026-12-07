@@ -56,13 +56,23 @@ Thomas's call (#45): organize PAA around **plays**. A play ends with a field-goa
 
 Under rule 1: per kind. **Steals +0.18, dead-ball turnovers 0**, the same as per possession (#43): the steal's bonus is in the first play, not the second chances.
 
-**3. Do attempts + turnovers count the plays?** Not within 1%: the play-by-play has **2.1% more plays** than attempts + player turnovers + team turnovers (359,573 vs 352,211; 2.1% in each season). So rule 2 says explain it before step 2:
-- **The last play of a period** often ends with no shot or turnover (a hold, the buzzer): about 2.4 per game, in a sample of every tenth game. That's about half of the 4.7 per game.
-- **The rest, about 2.3 per game, isn't pinned down.** Candidates: lone free throws that aren't the shooter's own (they end a play but aren't an attempt in PAA), plays the reader lost track of (0.22 per game), offensive rebounds followed by a held ball.
+**3. Do attempts + turnovers count the plays?** Not within 1%: the play-by-play has **2.1% more plays** than attempts + player turnovers + team turnovers (359,573 vs 352,211; 2.1% in each season). Rule 2 says explain it before step 2. Each play is now tagged with the attempts and turnovers in it, counted as PAA counts them (wK, round 1). 7,566 plays have none:
+
+| Why a play has no attempt or turnover | Plays | Per game |
+|---|---|---|
+| The period ends (the last play, or the next one starts in its last 2 seconds: holds, buzzer team rebounds) | 6,913 | 4.45 |
+| The reader lost track (a jump or held ball next to it) | 327 | 0.21 |
+| A made lone free throw that isn't the shooter's own attempt (away-from-play, some loose-ball fouls) | 268 | 0.17 |
+| Other | 58 | 0.04 |
+
+The other way, 50 plays hold two attempts, and 67 turnovers come from the team without the ball (the reader lost track). 7,566 − 50 − 67 = 7,449, against a gap of 7,362: **99% explained**. The turnovers the reader sees match the page's own turnover lines exactly (45,386).
+
+**What that means for the base:** the gap plays are end-of-period holds, lost track or someone else's free throw. None is a player's attempt or turnover, so none should be charged to a player. Counting from players' attempts + turnovers is right.
 
 **Seen on the way, for later.** A play that starts with an offensive rebound scores 1.051 points (42,992 plays), above the 0.992 baseline. That's for the offensive-rebound step.
 
 ## For step 2 (suggestions, not decided)
 
-- **The base:** points per (attempt + turnover), 1.008, rather than points per play, 0.989. It's counted from the same players' numbers PAA charges, so the league's PAA adds up to about 0, as today. Points per play would leave the 2.1% gap in every player's number.
+- **The base:** points per (attempt + turnover), 1.008, rather than points per play, 0.989. It's counted from the same players' numbers PAA charges, and the gap plays belong to no player (above).
+- **Where the steal's +0.18 goes** (wK, round 1). The fast-break points are already in the scorers' points, so charging the player who lost the ball 0.18 more would leave the league's PAA below 0. To keep it at 0, the base comes down by the same amount: L = (points − 0.18 × steals) / (attempts + turnovers). Then each turnover costs L, each steal L + 0.18, and the league adds up to 0.
 - **Team turnovers** (2,268, about 1.5 per game) need an owner or are left out.
