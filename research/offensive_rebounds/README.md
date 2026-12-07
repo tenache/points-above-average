@@ -31,4 +31,35 @@ which is roughly points per possession. Over a miss and its offensive rebound, t
 
 ## Results
 
-To come.
+**Simulation first.** The #43 simulation now marks each offensive rebound as a player's or the team's (one in ten the team's, chosen without a random draw, so the made-up games are the same as before). The reader reads all 3,000 games back exactly, plays and offensive rebounds both, and the possession and plays results from #43 and #46 don't change.
+
+**Data.** 1,566 games: 2025-26 (1,230) and 2026-27 through 6 December (336).
+
+**1. The orb play's worth** (95% intervals, resampling games):
+
+| | Both seasons | 2025-26 | 2026-27 |
+|---|---|---|---|
+| Plays starting with an offensive rebound | 43,371 | 33,681 | 9,690 |
+| Points per orb play | 1.051 [1.040, 1.062] | 1.059 | 1.021 |
+| Baseline (after a defensive rebound or a score) | 0.993 [0.987, 0.997] | 0.996 | 0.981 |
+| **Extra** | **+0.058 [0.047, 0.070]** | +0.064 [0.051, 0.077] | +0.040 [0.015, 0.064] |
+
+Clearly above the baseline. Under rule 2 that extra stays with the putback shooters.
+
+**2. Player against team.** The pages have 35,977 player offensive rebounds and 20,464 team ones. The reader starts an orb play on 35,975 of the player ones (2 lost track) and on 12,360 team ones; 8,075 team ones are the formality after a missed free throw, 29 lost track. Players' offensive rebounds match the reader within 0.01%, so rule 3 holds: the page can count them from the players.
+
+**3. The effect on the page** (this season, 336 games, 254 qualified players). The base rises from 0.985 to **1.102** points per play, and each player offensive rebound earns 1.102. PAA per game:
+
+| | Before | After |
+|---|---|---|
+| 1 | Curry +6.47 | Diabaté +5.43 (5.3 orb a game; was #95) |
+| 2 | Wembanyama +4.45 | Kessler +4.66 (4.0; was #36) |
+| 3 | Murray | Curry +4.38 |
+| 4 | Williamson | Allen +4.22 (3.0; was #15) |
+| 5 | Antetokounmpo | Wembanyama +4.13 |
+
+Also in the top 15: Clingan (#64 → #7), Sabonis (#109 → #10), Sharpe (#122 → #13). Falling: Dončić #41 → #222 (−3.5 a game), Edwards #49 → #218, Gilgeous-Alexander #29 → #188, Maxey #22 → #140, Brunson, Cunningham, Mitchell, Tatum. With assists, Dončić goes #3 → #126.
+
+**Rule 4 applies.** Pure offensive rebounders take the top two places and the league's high-volume creators drop out of the top 100: these gems aren't gems. The rule goes back to Thomas, and nothing changes on the page.
+
+**Why it overshoots.** Every credit to a rebounder has to come out of the base, so the base rises to about points per possession, and every play anyone uses costs 0.12 more. A miss that his team rebounds still costs the shooter a full play, while the rebounder gets the whole play back. That gives the entire saved possession to the rebounder, though the miss, its rebound and how often the team crashes the boards all share in it.
