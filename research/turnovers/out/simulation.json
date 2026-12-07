@@ -1,0 +1,26 @@
+{
+ "games": 3000,
+ "games_read_exactly": 3000,
+ "points_per_possession": {
+  "dead": {
+   "true": 1.1487,
+   "found": 1.1487,
+   "possessions": 85207
+  },
+  "drb": {
+   "true": 1.1868,
+   "found": 1.1868,
+   "possessions": 445100
+  },
+  "score": {
+   "true": 1.1514,
+   "found": 1.1514,
+   "possessions": 660457
+  },
+  "steal": {
+   "true": 1.2994,
+   "found": 1.2994,
+   "possessions": 103579
+  }
+ }
+}
