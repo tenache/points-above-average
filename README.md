@@ -2,7 +2,7 @@
 
 How many points a player scores above the league average, per game and per attempt, for the current NBA and EuroLeague seasons, updated every morning. A toggle at the top of the page switches league (`?league=euroleague`).
 
-Why it exists, and what it is (and isn't) for: [ETHOS.md](ETHOS.md).
+The principles behind every metric here: [ETHOS.md](ETHOS.md).
 
 ## The stat
 
