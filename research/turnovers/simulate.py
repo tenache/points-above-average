@@ -2,7 +2,8 @@
 
 Each possession's points depend on how it started (TRUE below). The games are written as
 the same events the page reader makes, with the awkward cases in them: and-ones, a missed
-first free throw with a team rebound, offensive rebounds, technical free throws, and periods
+first free throw with a team rebound, offensive rebounds, technical free throws (one missed and
+written as the defense's rebound), away-from-play and clear-path free throws, and periods
 that end mid-possession. possessions() has to give back the generator's own possessions.
 
 python -m research.turnovers.simulate
@@ -28,11 +29,11 @@ def _play(rng, start):
             return events + [("to", rng.random() < 0.55)], points, "to"
         if roll < 0.13 + 0.12:  # a two-shot foul; sometimes the first one misses with a team rebound
             first = rng.random() < 0.78
-            events += [("ft", (first, 1, 2, False))]
+            events += [("ft", (first, 1, 2, ""))]
             if not first:
                 events += [("formality", None)]
             second = rng.random() < 0.78
-            events += [("ft", (second, 2, 2, False))]
+            events += [("ft", (second, 2, 2, ""))]
             points += first + second
             if second:
                 return events, points, "score"
@@ -44,7 +45,7 @@ def _play(rng, start):
             if made:
                 if rng.random() < 0.06:  # and-one at the same time on the clock
                     extra = rng.random() < 0.75
-                    events += [("ft", (extra, 1, 1, False))]
+                    events += [("ft", (extra, 1, 1, ""))]
                     points += extra
                     if not extra:
                         if rng.random() < 0.25:
@@ -67,15 +68,27 @@ def game(rng):
         while left > 0:
             plays, points, end = _play(rng, start)
             truth.append((team, start, period, left, points))
-            for kind, detail in plays:
+            for index, (kind, detail) in enumerate(plays):
                 if kind == "formality":  # the page writes it as either team's rebound
                     events.append((period, left, other[team], "drb", None) if rng.random() < 0.3
                                   else (period, left, team, "orb", None))
                     continue
                 left = max(0.0, left - (0 if kind == "ft" else rng.uniform(2, 9)))
                 events.append((period, left, team, kind, detail))
-                if rng.random() < 0.01:  # a technical free throw for the defense: not this possession's
-                    events.append((period, left, other[team], "ft", (True, 1, 1, True)))
+                # Extras only after a miss mid-possession: after a make or the last play, they would be
+                # ambiguous on a real page too (an and-one, or the next possession).
+                roll = rng.random() if index < len(plays) - 1 and kind == "fg" and not detail else 1
+                if roll < 0.01:  # a technical free throw for the defense: not this possession's
+                    events.append((period, left, other[team], "ft", (True, 1, 1, "technical")))
+                elif roll < 0.015:  # the offense misses a technical, written as the defense's rebound
+                    events += [(period, left, team, "ft", (False, 1, 1, "technical")),
+                               (period, left, other[team], "drb", None)]
+                elif roll < 0.02:  # an away-from-play free throw for the defense: no one's possession
+                    events.append((period, left, other[team], "ft", (rng.random() < 0.8, 1, 1, "")))
+                elif roll < 0.023:  # clear path: the offense scores and keeps the ball
+                    made = rng.random() < 0.8
+                    events.append((period, left, team, "ft", (made, 1, 1, "clear path")))
+                    truth[-1] = truth[-1][:4] + (truth[-1][4] + made,)
             if left <= 0:
                 break
             if end == "miss":

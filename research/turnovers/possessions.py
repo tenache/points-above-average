@@ -2,7 +2,8 @@
 
 A game becomes a list of events, (period, seconds left, team, kind, detail):
   ("fg", (points if made else 0))          a field-goal attempt
-  ("ft", (made, number, total, special))   a free throw; special = technical or flagrant
+  ("ft", (made, number, total, special))   a free throw; special is "technical", "flagrant",
+                                           "clear path" or "" (an ordinary one)
   ("drb", None) / ("orb", None)            a rebound
   ("to", steal)                            a turnover; steal is True for a live ball
 Teams are "away" and "home". simulate.py makes the same events, so the reader below is
@@ -49,7 +50,7 @@ def events(pbp_html):
             elif (shot := FIELD_GOAL.search(text)) and " foul" not in text:
                 out.append((period, left, team, "fg", int(shot.group(2)) if shot.group(1) == "makes" else 0))
             elif throw := FREE_THROW.search(text):
-                special = any(word in throw.group(2) for word in ("technical", "flagrant"))
+                special = next((word for word in ("technical", "flagrant", "clear path") if word in throw.group(2)), "")
                 number, total = (int(throw.group(3)), int(throw.group(4))) if throw.group(3) else (1, 1)
                 out.append((period, left, team, "ft", (throw.group(1) == "makes", number, total, special)))
     score = soup.select("div.scorebox div.score")
@@ -61,7 +62,8 @@ def possessions(game_events):
     """Possessions as (team, start kind, period, seconds left at the start, points).
 
     Start kinds: "steal", "dead" (any other turnover), "drb", "score" (the other team scored),
-    "period". The ball changes hands on a made field goal (once any and-one free throw at the same
+    "period", "unknown" (a team acted without the ball: the reader lost track, e.g. a jump ball).
+    The ball changes hands on a made field goal (once any and-one free throw at the same
     time has been taken), a made last free throw, a defensive rebound or a turnover."""
     other = {"away": "home", "home": "away"}
     out = []
@@ -81,7 +83,12 @@ def possessions(game_events):
             if current:
                 out.append(tuple(current))
             current, pending, last_period = None, None, period
-        if kind == "ft" and detail[3]:  # technical and flagrant points aren't the possession's
+        if kind == "ft" and detail[3]:
+            # The ball doesn't change hands. Technical points aren't the possession's (anyone can
+            # shoot them); flagrant and clear-path points are. A rebound after a miss is a formality.
+            if current and team == current[0] and detail[3] != "technical":
+                current[4] += detail[0]
+            after_missed_first = not detail[0]
             continue
         if pending and not (kind == "ft" and current and team == current[0] and pending == (period, left)):
             hand_over(other[current[0]], "score", *pending)
@@ -89,29 +96,33 @@ def possessions(game_events):
         if current is None:  # a period's first possession goes to whoever acts first with the ball
             owner = other[team] if kind in ("drb",) else team
             hand_over(owner, "period", period, left)
+        if kind == "ft" and team != current[0]:
+            # A free throw by the team without the ball (an away-from-play foul): it keeps nothing,
+            # and its points belong to no possession.
+            after_missed_first = not detail[0]
+            continue
         rebound_formality = after_missed_first
         after_missed_first = False
         if kind == "fg":
-            if team != current[0]:  # shouldn't happen; follow the page
-                hand_over(team, "dead", period, left)
+            if team != current[0]:  # the reader lost track; follow the page, and leave it out
+                hand_over(team, "unknown", period, left)
             current[4] += detail
             if detail:
                 pending = (period, left)
         elif kind == "ft":
             made, number, total, special = detail
-            if team == current[0]:
-                current[4] += made
+            current[4] += made
             pending = None
             if number < total:
                 after_missed_first = not made
-            elif made and team == current[0]:
+            elif made:
                 hand_over(other[team], "score", period, left)
         elif kind == "drb":
             if not rebound_formality and team != current[0]:
                 hand_over(team, "drb", period, left)
         elif kind == "orb":
             if team != current[0]:
-                hand_over(team, "dead", period, left)
+                hand_over(team, "unknown", period, left)
         elif kind == "to":
             if team == current[0]:
                 hand_over(other[team], "steal" if detail else "dead", period, left)
@@ -123,5 +134,5 @@ def possessions(game_events):
 
 
 def counted(possession):
-    """Whether a possession goes into the comparison (not a period start, not the last 24 s)."""
-    return possession[1] != "period" and possession[3] >= END_BUFFER
+    """Whether a possession goes into the comparison (not a period start, not lost track of, not the last 24 s)."""
+    return possession[1] not in ("period", "unknown") and possession[3] >= END_BUFFER
