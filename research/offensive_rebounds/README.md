@@ -63,3 +63,36 @@ Also in the top 15: Clingan (#64 → #7), Sabonis (#109 → #10), Sharpe (#122 �
 **Rule 4 applies.** Pure offensive rebounders take the top two places and the league's high-volume creators drop out of the top 100: these gems aren't gems. The rule goes back to Thomas, and nothing changes on the page.
 
 **Why it overshoots.** Every credit to a rebounder has to come out of the base, so the base rises to about points per possession, and every play anyone uses costs 0.12 more. A miss that his team rebounds still costs the shooter a full play, while the rebounder gets the whole play back. That gives the entire saved possession to the rebounder, though the miss, its rebound and how often the team crashes the boards all share in it.
+
+More exactly, rule A changes a player's PAA by L'·orb − (L' − L)·plays, and L' − L = L'·(O/P), with O and P the league's player offensive rebounds and plays. So rule A is L'·(orb − 0.106·plays): every play a player uses "expects" 0.106 offensive rebounds. Dončić, at 34 plays a game, is expected 3.6 and gets 0.4 (−3.5 a game); Diabaté, at 9 plays, is expected 1.0 and gets 5.3 (+4.8). A player's own shots aren't his chances to rebound, which is where the creators' fall comes from.
+
+## Revision after the data (rule B)
+
+Chosen **after seeing rule A's names**, from Thomas's point that the chance of an offensive rebound without a player isn't zero, and worked out with wK over the bridge. Fixed here before anything below runs.
+
+**The rule.** Offensive rebounds above average, by chances:
+
+PAA = pts − L·plays − 0.18·stl_tov + s·L·(orb − e·chances)
+
+- L stays today's base (0.985 this season): the league's average offensive rebounding is already in it, since offensive rebounds make extra plays. The new term adds up to 0 over the league, so the base doesn't move.
+- **Chances** = season minutes × the team's reboundable misses per minute (missed field goals plus missed last free throws; not the formality after a missed non-last free throw). Minutes and offensive rebounds come from Basketball-Reference's season totals page, which the update already fetches.
+- **e** = the league's player offensive rebounds per chance. Same for every position, as PAA does for points.
+- **s** = the share of a rebounder's extra boards that are really extra, from the check below. It scales the whole term, for every player, so the league still adds up to 0.
+
+**The check: would his boards have gone to his teammates?** Measuring the team in games he misses compares him with his backup, often another big who crashes, so it isn't used. Instead, each teammate is compared with himself:
+
+- Pool: the 20 players with the most offensive rebounds above expectation over both seasons, among those who missed at least 5 of their team's games.
+- For each teammate k of a pooled player: offensive rebounds per chance in games the pooled player plays and in games he misses, with per-game minutes from the box score pages (a one-time fetch; the pbp pages have none).
+- taken = Σ_k chances_k(with) × (rate_k(without) − rate_k(with)), summed over the pool as a ratio of sums; s = 1 − taken / (the pooled players' offensive rebounds above expectation).
+- 95% interval by resampling games (1,000 reps).
+- Guard: the opponents' average defensive rebound rate in with-games and without-games is reported. If they differ by more than 1 percentage point, each teammate's rates are adjusted for the opponent's rate before s is computed.
+
+**Decision rule:**
+
+1. The 95% interval is at most 0.5 wide and includes 1 → s = 1 (the plain value).
+2. Otherwise, the interval's lower end is above 0 → s = that lower end: the least the numbers say (Thomas's call).
+3. Otherwise → offensive rebounds stay off the page, with a line saying PAA gives a team only about 0.06 per offensive rebound for now.
+
+s above 1 (teammates rebound more with him) is reported but capped at 1: creating boards would be a different claim, with its own check.
+
+**Order.** 1. Simulation: made-up seasons with a known s, teammates who share only part of their minutes with the star, and s = 1 with a strong backup (the case a team-level check gets wrong); the estimator has to recover s. 2. The check on the real data. 3. Only then the new ranking. Rule 4 still holds: after seeing B's names, neither the chances nor the expectation gets tuned, and if B fails the eye test it goes back to Thomas, not into a rule C.
