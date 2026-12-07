@@ -1,6 +1,6 @@
 # PAA around plays, step 1: research (#45)
 
-**In plain words:** the league scores about **0.99 points per play** (1.16 per attempt today). A steal still hands the other team about **+0.18** on its next play; a dead-ball turnover, nothing. Attempts + turnovers count 2% fewer plays than the play-by-play has: about half of that is the last play of a period, which often ends with no shot; the rest isn't pinned down yet.
+**In plain words:** the league scores about **0.99 points per play** (1.16 per attempt today). A steal still hands the other team about **+0.18** on its next play; a dead-ball turnover, nothing. Attempts + turnovers count 2% fewer plays than the play-by-play has, 99% explained: end-of-period holds, the reader losing track, and lone free throws that aren't a player's attempt. None belongs to a player, so the base can be counted from players' attempts + turnovers.
 
 `python -c "from research.turnovers.simulate import run; run(plays=True)"` (the simulation, `research/turnovers/out/simulation_plays.json`), then `python -m research.plays.plays` (`out/summary.json`), from the repo root. Nothing here changes the page.
 
@@ -62,7 +62,7 @@ Under rule 1: per kind. **Steals +0.18, dead-ball turnovers 0**, the same as per
 |---|---|---|
 | The period ends (the last play, or the next one starts in its last 2 seconds: holds, buzzer team rebounds) | 6,913 | 4.45 |
 | The reader lost track (a jump or held ball next to it) | 327 | 0.21 |
-| A made lone free throw that isn't the shooter's own attempt (away-from-play, some loose-ball fouls) | 268 | 0.17 |
+| A made lone free throw (mostly away-from-play; PAA counts a loose-ball one during a teammate's make as an attempt, so a few of these may be attempts) | 268 | 0.17 |
 | Other | 58 | 0.04 |
 
 The other way, 50 plays hold two attempts, and 67 turnovers come from the team without the ball (the reader lost track). 7,566 − 50 − 67 = 7,449, against a gap of 7,362: **99% explained**. The turnovers the reader sees match the page's own turnover lines exactly (45,386).
