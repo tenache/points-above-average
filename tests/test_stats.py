@@ -386,3 +386,8 @@ def test_no_shares_no_assist_counts():
     _, rows = stats.season([g])
     assert all("ast" not in r for r in rows)
     assert all("ast" not in r for r in stats.nights([g])["2026-11-01"]["rows"])
+
+
+def test_points_per_attempt_is_the_old_base_for_past_research():
+    games = [game("202611010HHH", "AAA", "HHH", {"a": line("AAA", 12, 8, tov=4, stl_tov=4)})]
+    assert stats.points_per_attempt(games) == 1.5 and stats.league_average(games) < 1.5

@@ -51,7 +51,7 @@ def build(by, shares):
     pg, tg = defaultdict(list), defaultdict(list)
     for s in sorted(by):
         games = sorted(by[s], key=lambda g: g["id"])
-        league = stats.league_average(games)
+        league = stats.points_per_attempt(games)
         last, count = {}, defaultdict(int)
         for g in games:
             today = day(g["id"])

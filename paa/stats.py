@@ -62,6 +62,13 @@ def league_average(games):
     return ratio(sum(p["pts"] - steal_cost(p) for p in lines), sum(plays(p) for p in lines))
 
 
+def points_per_attempt(games):
+    """The league's points per attempt, the base before #45: kept for the research that was done on it
+    (research/assist_split, research/trades), so reruns match their saved results."""
+    lines = [p for g in games for p in g["players"].values()]
+    return ratio(sum(p["pts"] for p in lines), sum(p["att"] for p in lines))
+
+
 def above_average(p, league):
     """Points minus the league average × plays, minus the steals' extra."""
     return p["pts"] - league * plays(p) - steal_cost(p)

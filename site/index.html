@@ -554,8 +554,8 @@ function renderMates(d) {
   const state = sortable("mates-table", [
     { label: "Player", left: true, cell: playerLink, sort: "name" },
     { label: "Gap", sort: "diff", cell: (r) => `<span class="${cls(r.diff)}">${fmt.signed(r.diff)}</span>`, title: "His points per play minus his teammates'" },
-    { label: "His pts / play", sort: "ppp", cell: (r) => fmt.three(r.ppp) },
-    { label: "Teammates'", sort: "rest_ppp", cell: (r) => fmt.three(r.rest_ppp) },
+    { label: "His net pts / play", sort: "ppp", cell: (r) => fmt.three(r.ppp), title: "His points per play, each steal he gave up counting as a little less" },
+    { label: "Teammates'", sort: "rest_ppp", cell: (r) => fmt.three(r.rest_ppp), title: "The rest of his team's, counted the same way" },
     { label: "Pts / g", sort: "ppg", cell: (r) => fmt.one(r.ppg) },
     { label: "Games", sort: "gp", cell: (r) => `${r.gp} <span class="team">of ${r.team_gp}</span>`, title: "Games he played, of his team's games" },
   ], () => qualified.filter((r) => matches(r, norm(search.value.trim()))),
@@ -717,7 +717,7 @@ function drawScatter() {
     if (!r) return;
     tip.innerHTML = `<b>${esc(r.name)} <span>${esc(r.team)}</span></b>` +
       `${AXES[yk].label}: <b style="display:inline" class="${cls(r.y)}">${AXES[yk].fmt(r.y)}</b><br>` +
-      `<span>${AXES[xk].label}: ${AXES[xk].fmt(r.x)} · ${yk === "paa_pg" || yk === "paa_ast_pg" ? `${fmt.signed(r.paa_pp)} PAA/play` : `${fmt.three(r.ppp)} pts/play`} · ${plural(r.gp, "game")}</span>`;
+      `<span>${AXES[xk].label}: ${AXES[xk].fmt(r.x)} · ${yk === "paa_pg" || yk === "paa_ast_pg" ? `${fmt.signed(r.paa_pp)} PAA/play` : `${fmt.three(r.ppp)} ${yk === "diff" ? "net " : ""}pts/play`} · ${plural(r.gp, "game")}</span>`;
     tip.style.display = "block";
     const scale = svg.getBoundingClientRect().width / width;
     const cx = +circle.getAttribute("cx") * scale, cy = +circle.getAttribute("cy") * scale;
