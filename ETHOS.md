@@ -15,7 +15,7 @@ Prediction is a check, not the goal: we're fans, not investors.
 Research comes before the page.
 Decide what would change our mind before looking at the data.
 Test the method on made-up data before trusting it on real data.
-Every multiplier is earned by data, ours or a trusted source's; the default is the plain value.
+Every multiplier is earned by data; the default is the plain value.
 "Can't tell" is an answer, and it keeps what we have.
 Simple is better than clever, until simple is wrong.
 If you can't explain it to a friend in a sentence, it's not ready.
