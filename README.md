@@ -2,6 +2,8 @@
 
 How many points a player scores above the league average, per game and per attempt, for the current NBA and EuroLeague seasons, updated every morning. A toggle at the top of the page switches league (`?league=euroleague`).
 
+The principles behind every metric here: [ETHOS.md](ETHOS.md).
+
 ## The stat
 
 **PAA per game = (the player's points − the league's points per attempt × his attempts) ÷ his games.** The leaderboard is ranked by it.
