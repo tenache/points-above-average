@@ -33,7 +33,7 @@ How a turnover's cost goes on the page (the lost possession itself, who gets cha
 
 **Real data.** 1,552 games: 2025-26 (1,230, the whole regular season) and 2026-27 through the cache's last game (322). About 104 possessions per team per game.
 
-**Check on real pages** (the 782 games whose page score the reader picks up). Points in a possession fall short of the final score by 0.78 per game on average: technical, loose-ball and away-from-play free throws, left out on purpose. 764 games match exactly, 29 are off by more than 3 points (always short, never over). The reader loses track 0.22 times per game (334 possessions, left out).
+**Check on real pages** (all 1,552 games). Points in a possession fall short of the final score by 0.78 per game on average: technical, loose-ball and away-from-play free throws, left out on purpose. 764 games match exactly, 759 are off by 1 to 3 points, 29 by more than 3 (always short, never over). The reader loses track 0.22 times per game (334 possessions, left out).
 
 Points per possession for the other team, by how it started (95% intervals, resampling games):
 
@@ -58,5 +58,5 @@ Points per possession for the other team, by how it started (95% intervals, resa
 - This is the other team's next possession only. A steal can also cost later (a run, a timeout), which isn't measured.
 - Teams aren't adjusted for: good defensive teams get more steals, and their offense may be better or worse than average. Each season's league average is used, not each team's.
 - Shooting fouls on the fast break count for the possession (their free throws do); technical free throws don't.
-- 29 of 782 checked games are off the final score by more than 3 points (loose-ball free throws in scrambles); not chased one by one.
+- 29 of 1,552 games are off the final score by more than 3 points (loose-ball free throws in scrambles); not chased one by one.
 - The cache has two seasons. Older seasons' play-by-play isn't cached here; they could be fetched to check the number holds.
