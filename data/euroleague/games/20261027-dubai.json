@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Alize Johnson",
    "pts": 4,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "allan-dokossi-1": {
    "att": 6.88,
@@ -18,7 +19,8 @@
    "fta": 2,
    "name": "Allan Dokossi",
    "pts": 9,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "daulton-hommes-1": {
    "att": 1.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Daulton Hommes",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "davion-mintz-1": {
    "att": 2.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Davion Mintz",
    "pts": 3,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "davis-bertans-1": {
    "att": 0.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Dāvis Bertāns",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "dwayne-bacon-1": {
    "att": 18.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Dwayne Bacon",
    "pts": 24,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "dzanan-musa-1": {
    "att": 5.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Dzanan Musa",
    "pts": 8,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "elie-okobo-1": {
    "att": 4.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Élie Okobo",
    "pts": 5,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 4
   },
   "filip-petrusev-1": {
    "att": 7.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Filip Petrušev",
    "pts": 8,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "jared-rhoden-1": {
    "att": 16.64,
@@ -82,7 +91,8 @@
    "fta": 6,
    "name": "Jared Rhoden",
    "pts": 20,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "jaron-blossomgame-1": {
    "att": 3.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Jaron Blossomgame",
    "pts": 1,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "jeremy-morgan-1": {
    "att": 2.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Jeremy Morgan",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "joao-marcello-cardoso-pereira-1": {
    "att": 1.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Joao Marcello Cardoso Pereira",
    "pts": 3,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "joel-ayayi-1": {
    "att": 6.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Joel Ayayi",
    "pts": 7,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "kosta-kondic-1": {
    "att": 1.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Kosta Kondic",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "leopold-cavaliere-1": {
    "att": 4.88,
@@ -130,7 +145,8 @@
    "fta": 2,
    "name": "Leopold Cavaliere",
    "pts": 5,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "mamadi-diakite-1": {
    "att": 4.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Mamadi Diakite",
    "pts": 2,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "mckinley-wright-iv-1": {
    "att": 9.32,
@@ -146,7 +163,8 @@
    "fta": 3,
    "name": "McKinley Wright IV",
    "pts": 12,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "mfiondu-kabengele-1": {
    "att": 18.64,
@@ -154,7 +172,8 @@
    "fta": 6,
    "name": "Mfiondu Kabengele",
    "pts": 22,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 3
   },
   "mouhamed-faye-1": {
    "att": 5.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Mouhamed Faye",
    "pts": 10,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "nadir-hifi-1": {
    "att": 19.4,
@@ -170,7 +190,8 @@
    "fta": 10,
    "name": "Nadir Hifi",
    "pts": 20,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "sebastian-herrera-1": {
    "att": 7.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Sebastian Herrera",
    "pts": 12,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "terry-tarpey-1": {
    "att": 4.88,
@@ -186,7 +208,8 @@
    "fta": 2,
    "name": "Terry Tarpey",
    "pts": 9,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "tornike-shengelia-1": {
    "att": 3.88,
@@ -194,7 +217,8 @@
    "fta": 2,
    "name": "Tornike Shengelia",
    "pts": 8,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   }
  },
  "teams": {

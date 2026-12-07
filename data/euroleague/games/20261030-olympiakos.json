@@ -16,7 +16,8 @@
    "fta": 0,
    "name": "Alec Peters",
    "pts": 4,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "aleksandar-vezenkov-1": {
    "att": 16.64,
@@ -24,7 +25,8 @@
    "fta": 6,
    "name": "Aleksandar Vezenkov",
    "pts": 23,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "codi-miller-mcintyre-1": {
    "att": 20.32,
@@ -32,7 +34,8 @@
    "fta": 3,
    "name": "Codi Miller-McIntyre",
    "pts": 24,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 3
   },
   "darius-thompson-1": {
    "att": 3.0,
@@ -40,7 +43,8 @@
    "fta": 0,
    "name": "Darius Thompson",
    "pts": 3,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "devin-booker-1": {
    "att": 0.0,
@@ -48,7 +52,8 @@
    "fta": 0,
    "name": "Devin Booker",
    "pts": 0,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "devon-hall-1": {
    "att": 6.2,
@@ -56,7 +61,8 @@
    "fta": 5,
    "name": "Devon Hall",
    "pts": 5,
-   "team": "milano"
+   "team": "milano",
+   "tov": 3
   },
   "donta-hall-1": {
    "att": 4.0,
@@ -64,7 +70,8 @@
    "fta": 0,
    "name": "Donta Hall",
    "pts": 4,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "garrison-mathews-1": {
    "att": 2.0,
@@ -72,7 +79,8 @@
    "fta": 0,
    "name": "Garrison Mathews",
    "pts": 3,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "jason-burnell-1": {
    "att": 6.88,
@@ -80,7 +88,8 @@
    "fta": 2,
    "name": "Jason Burnell",
    "pts": 13,
-   "team": "milano"
+   "team": "milano",
+   "tov": 3
   },
   "kostas-papanikolaou-1": {
    "att": 5.0,
@@ -88,7 +97,8 @@
    "fta": 0,
    "name": "Kostas Papanikolaou",
    "pts": 8,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "leandro-bolmaro-1": {
    "att": 3.0,
@@ -96,7 +106,8 @@
    "fta": 0,
    "name": "Leandro Bolmaro",
    "pts": 3,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "marko-guduric-1": {
    "att": 10.44,
@@ -104,7 +115,8 @@
    "fta": 1,
    "name": "Marko Gudurić",
    "pts": 14,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "mbaye-ndiaye-1": {
    "att": 3.3200000000000003,
@@ -112,7 +124,8 @@
    "fta": 3,
    "name": "Mbaye Ndiaye",
    "pts": 3,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 2
   },
   "moses-wright-1": {
    "att": 11.88,
@@ -120,7 +133,8 @@
    "fta": 2,
    "name": "Moses Wright",
    "pts": 16,
-   "team": "milano"
+   "team": "milano",
+   "tov": 6
   },
   "nikola-milutinov-1": {
    "att": 1.0,
@@ -128,7 +142,8 @@
    "fta": 0,
    "name": "Nikola Milutinov",
    "pts": 0,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "nikolaos-plotas-1": {
    "att": 1.0,
@@ -136,7 +151,8 @@
    "fta": 0,
    "name": "Nikolaos Plotas",
    "pts": 2,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "ousmane-diop-1": {
    "att": 0.88,
@@ -144,7 +160,8 @@
    "fta": 2,
    "name": "Ousmane Diop",
    "pts": 0,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "rj-cole-1": {
    "att": 10.32,
@@ -152,7 +169,8 @@
    "fta": 3,
    "name": "R.J. Cole",
    "pts": 17,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "tyrique-jones-1": {
    "att": 1.0,
@@ -160,7 +178,8 @@
    "fta": 0,
    "name": "Tyrique Jones",
    "pts": 2,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "tyson-ward-1": {
    "att": 8.76,
@@ -168,7 +187,8 @@
    "fta": 4,
    "name": "Tyson Ward",
    "pts": 14,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 3
   }
  },
  "teams": {

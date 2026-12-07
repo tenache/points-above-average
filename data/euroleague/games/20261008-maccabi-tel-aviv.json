@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Alec Peters",
    "pts": 12,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "armando-bacot-1": {
    "att": 3.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Armando Bacot",
    "pts": 5,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "bonzie-colson-1": {
    "att": 8.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Bonzie Colson",
    "pts": 13,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "daniel-theis-1": {
    "att": 5.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Daniel Theis",
    "pts": 8,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 2
   },
   "darius-thompson-1": {
    "att": 1.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Darius Thompson",
    "pts": 2,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "devin-booker-1": {
    "att": 6.640000000000001,
@@ -50,7 +55,8 @@
    "fta": 6,
    "name": "Devin Booker",
    "pts": 7,
-   "team": "milano"
+   "team": "milano",
+   "tov": 2
   },
   "devon-hall-1": {
    "att": 4.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Devon Hall",
    "pts": 4,
-   "team": "milano"
+   "team": "milano",
+   "tov": 3
   },
   "gabriel-lundberg-1": {
    "att": 6.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Gabriel Lundberg",
    "pts": 8,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "garrison-mathews-1": {
    "att": 9.76,
@@ -74,7 +82,8 @@
    "fta": 4,
    "name": "Garrison Mathews",
    "pts": 8,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "jason-burnell-1": {
    "att": 5.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Jason Burnell",
    "pts": 6,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "jaylen-hoard-1": {
    "att": 9.2,
@@ -90,7 +100,8 @@
    "fta": 5,
    "name": "Jaylen Hoard",
    "pts": 13,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "jimmy-clark-iii-1": {
    "att": 7.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Jimmy Clark III",
    "pts": 9,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 2
   },
   "keaton-wallace-1": {
    "att": 7.44,
@@ -106,7 +118,8 @@
    "fta": 1,
    "name": "Keaton Wallace",
    "pts": 6,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "leandro-bolmaro-1": {
    "att": 5.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Leandro Bolmaro",
    "pts": 4,
-   "team": "milano"
+   "team": "milano",
+   "tov": 3
   },
   "marko-guduric-1": {
    "att": 6.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Marko Gudurić",
    "pts": 5,
-   "team": "milano"
+   "team": "milano",
+   "tov": 3
   },
   "moses-wright-1": {
    "att": 12.64,
@@ -130,7 +145,8 @@
    "fta": 6,
    "name": "Moses Wright",
    "pts": 23,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "oshea-brissett-1": {
    "att": 4.2,
@@ -138,7 +154,8 @@
    "fta": 5,
    "name": "Oshea Brissett",
    "pts": 6,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "rj-cole-1": {
    "att": 6.88,
@@ -146,7 +163,8 @@
    "fta": 2,
    "name": "R.J. Cole",
    "pts": 8,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "roman-sorkin-1": {
    "att": 7.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Roman Sorkin",
    "pts": 12,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 3
   },
   "tj-leaf-1": {
    "att": 1.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "T.J. Leaf",
    "pts": 0,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "will-rayman-1": {
    "att": 0.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Will Rayman",
    "pts": 0,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "yam-madar-1": {
    "att": 13.08,
@@ -178,7 +199,8 @@
    "fta": 7,
    "name": "Yam Madar",
    "pts": 17,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   }
  },
  "teams": {

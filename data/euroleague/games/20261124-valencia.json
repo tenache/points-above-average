@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Alvaro Cardenas Torre",
    "pts": 7,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "armoni-brooks-1": {
    "att": 14.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Armoni Brooks",
    "pts": 14,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "brancou-badio-1": {
    "att": 3.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Brancou Badio",
    "pts": 0,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 2
   },
   "dylan-osetkowski-1": {
    "att": 5.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Dylan Osetkowski",
    "pts": 6,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "gonzalo-corbolan-1": {
    "att": 3.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Gonzalo Corbolan",
    "pts": 4,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "guerschon-yabusele-1": {
    "att": 10.76,
@@ -50,7 +55,8 @@
    "fta": 4,
    "name": "Guerschon Yabusele",
    "pts": 10,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "isaac-bonga-1": {
    "att": 3.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Isaac Bonga",
    "pts": 2,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "jerian-grant-1": {
    "att": 8.08,
@@ -66,7 +73,8 @@
    "fta": 7,
    "name": "Jerian Grant",
    "pts": 14,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 4
   },
   "josep-puerto-1": {
    "att": 1.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Josep Puerto",
    "pts": 0,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "juan-hernangomez-1": {
    "att": 4.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Juancho Hernangómez",
    "pts": 7,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "kameron-taylor-1": {
    "att": 8.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Kameron Taylor",
    "pts": 5,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 2
   },
   "kendrick-nunn-1": {
    "att": 7.44,
@@ -98,7 +109,8 @@
    "fta": 1,
    "name": "Kendrick Nunn",
    "pts": 13,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 3
   },
   "mario-saint-supery-fernandez-1": {
    "att": 6.44,
@@ -106,7 +118,8 @@
    "fta": 1,
    "name": "Mario Saint-Supery Fernandez",
    "pts": 5,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "mathias-lessort-1": {
    "att": 7.640000000000001,
@@ -114,7 +127,8 @@
    "fta": 6,
    "name": "Mathias Lessort",
    "pts": 9,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "mouhamadou-gueye-1": {
    "att": 2.76,
@@ -122,7 +136,8 @@
    "fta": 4,
    "name": "Mouhamadou Gueye",
    "pts": 4,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "moustapha-fall-1": {
    "att": 5.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Moustapha Fall",
    "pts": 6,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 3
   },
   "neal-sako-1": {
    "att": 8.64,
@@ -138,7 +154,8 @@
    "fta": 6,
    "name": "Neal Sako",
    "pts": 13,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "nigel-hayes-1": {
    "att": 9.76,
@@ -146,7 +163,8 @@
    "fta": 4,
    "name": "Nigel Hayes",
    "pts": 11,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "nikola-mirotic-1": {
    "att": 5.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Nikola Mirotic",
    "pts": 8,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 1
   },
   "nikos-rogavopoulos-1": {
    "att": 6.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Nikos Rogkavopoulos",
    "pts": 10,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "omari-moore-1": {
    "att": 3.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Omari Moore",
    "pts": 2,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 0
   },
   "sylvain-francisco-1": {
    "att": 5.88,
@@ -178,7 +199,8 @@
    "fta": 2,
    "name": "Sylvain Francisco",
    "pts": 4,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 2
   },
   "tj-shorts-1": {
    "att": 15.0,
@@ -186,7 +208,8 @@
    "fta": 0,
    "name": "TJ Shorts",
    "pts": 15,
-   "team": "valencia"
+   "team": "valencia",
+   "tov": 2
   }
  },
  "teams": {

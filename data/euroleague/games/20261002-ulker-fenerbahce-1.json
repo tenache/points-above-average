@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Braxton Key",
    "pts": 12,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "davis-bertans-1": {
    "att": 1.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Dāvis Bertāns",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "dwayne-bacon-1": {
    "att": 8.76,
@@ -26,7 +28,8 @@
    "fta": 4,
    "name": "Dwayne Bacon",
    "pts": 12,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "elie-okobo-1": {
    "att": 16.4,
@@ -34,7 +37,8 @@
    "fta": 10,
    "name": "Élie Okobo",
    "pts": 18,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 5
   },
   "filip-petrusev-1": {
    "att": 3.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Filip Petrušev",
    "pts": 3,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "ignas-sargiunas-1": {
    "att": 4.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Ignas Sargiunas",
    "pts": 4,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "jaron-blossomgame-1": {
    "att": 4.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Jaron Blossomgame",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "kosta-kondic-1": {
    "att": 2.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Kosta Kondic",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "mamadi-diakite-1": {
    "att": 5.640000000000001,
@@ -74,7 +82,8 @@
    "fta": 6,
    "name": "Mamadi Diakite",
    "pts": 10,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "marcus-bingham-jr-1": {
    "att": 9.64,
@@ -82,7 +91,8 @@
    "fta": 6,
    "name": "Marcus Bingham Jr.",
    "pts": 20,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "mckinley-wright-iv-1": {
    "att": 10.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "McKinley Wright IV",
    "pts": 12,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "mfiondu-kabengele-1": {
    "att": 8.44,
@@ -98,7 +109,8 @@
    "fta": 1,
    "name": "Mfiondu Kabengele",
    "pts": 5,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 3
   },
   "nemanja-dangubic-1": {
    "att": 1.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Nemanja Dangubic",
    "pts": 2,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "nicolo-melli-1": {
    "att": 1.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Nicolò Melli",
    "pts": 2,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "sertac-sanli-1": {
    "att": 3.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Sertac Sanli",
    "pts": 2,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "shavon-shields-1": {
    "att": 7.32,
@@ -130,7 +145,8 @@
    "fta": 3,
    "name": "Shavon Shields",
    "pts": 9,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "talen-horton-tucker-1": {
    "att": 7.640000000000001,
@@ -138,7 +154,8 @@
    "fta": 6,
    "name": "Talen Horton-Tucker",
    "pts": 8,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "thomas-walkup-1": {
    "att": 1.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Thomas Walkup",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "tornike-shengelia-1": {
    "att": 2.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Tornike Shengelia",
    "pts": 4,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "trent-forrest-1": {
    "att": 3.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Trent Forrest",
    "pts": 2,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "wade-baldwin-1": {
    "att": 13.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Wade Baldwin",
    "pts": 14,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "will-clyburn-1": {
    "att": 9.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Will Clyburn",
    "pts": 3,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   }
  },
  "teams": {

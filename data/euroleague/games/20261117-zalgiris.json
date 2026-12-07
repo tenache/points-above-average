@@ -10,7 +10,8 @@
    "fta": 7,
    "name": "Andreas Obst",
    "pts": 16,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 4
   },
   "arnas-butkevicius-1": {
    "att": 1.88,
@@ -18,7 +19,8 @@
    "fta": 2,
    "name": "Arnas Butkevicius",
    "pts": 2,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "azuolas-tubelis-1": {
    "att": 14.08,
@@ -26,7 +28,8 @@
    "fta": 7,
    "name": "Azuolas Tubelis",
    "pts": 15,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "carsen-edwards-1": {
    "att": 24.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Carsen Edwards",
    "pts": 32,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "dovydas-giedraitis-1": {
    "att": 0.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Dovydas Giedraitis",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "duane-washington-jr-1": {
    "att": 20.08,
@@ -50,7 +55,8 @@
    "fta": 7,
    "name": "Duane Washington Jr.",
    "pts": 27,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "dustin-sleva-1": {
    "att": 8.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Dustin Sleva",
    "pts": 8,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "edgaras-ulanovas-1": {
    "att": 3.44,
@@ -66,7 +73,8 @@
    "fta": 1,
    "name": "Edgaras Ulanovas",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "johannes-thiemann-1": {
    "att": 20.4,
@@ -74,7 +82,8 @@
    "fta": 10,
    "name": "Johannes Thiemann",
    "pts": 33,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "johannes-voigtmann-1": {
    "att": 0.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Johannes Voigtmann",
    "pts": 0,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "jonas-valanciunas-1": {
    "att": 11.76,
@@ -90,7 +100,8 @@
    "fta": 4,
    "name": "Jonas Valančiūnas",
    "pts": 15,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "justinian-jessup-1": {
    "att": 9.44,
@@ -98,7 +109,8 @@
    "fta": 1,
    "name": "Justinian Jessup",
    "pts": 16,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "keenan-evans-1": {
    "att": 9.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Keenan Evans",
    "pts": 13,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "marius-grigonis-1": {
    "att": 9.2,
@@ -114,7 +127,8 @@
    "fta": 5,
    "name": "Marius Grigonis",
    "pts": 14,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "marjon-beauchamp-1": {
    "att": 3.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "MarJon Beauchamp",
    "pts": 4,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "miles-norris-1": {
    "att": 2.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Miles Norris",
    "pts": 0,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "oscar-da-silva-1": {
    "att": 14.32,
@@ -138,7 +154,8 @@
    "fta": 3,
    "name": "Oscar Da Silva",
    "pts": 16,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "rokas-jokubaitis-1": {
    "att": 5.44,
@@ -146,7 +163,8 @@
    "fta": 1,
    "name": "Rokas Jokubaitis",
    "pts": 2,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "saben-lee-1": {
    "att": 3.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Saben Lee",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "sterling-brown-1": {
    "att": 15.44,
@@ -162,7 +181,8 @@
    "fta": 1,
    "name": "Sterling Brown",
    "pts": 13,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "tobias-brahe-jensen-1": {
    "att": 0.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Tobias Jensen",
    "pts": 0,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   }
  },
  "teams": {

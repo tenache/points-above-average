@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Alberto Abalde",
    "pts": 7,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "andres-feliz-1": {
    "att": 7.2,
@@ -18,7 +19,8 @@
    "fta": 5,
    "name": "Andrés Feliz",
    "pts": 13,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 5
   },
   "ante-zizic-1": {
    "att": 4.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Ante Zizic",
    "pts": 4,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "anthony-brown-1": {
    "att": 2.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Anthony Brown",
    "pts": 0,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "chuma-okeke-1": {
    "att": 1.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Chuma Okeke",
    "pts": 1,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "conor-morgan-1": {
    "att": 3.76,
@@ -50,7 +55,8 @@
    "fta": 4,
    "name": "Conor Morgan",
    "pts": 5,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "damian-jones-1": {
    "att": 4.44,
@@ -58,7 +64,8 @@
    "fta": 1,
    "name": "Damian Jones",
    "pts": 5,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "daquan-jeffries-1": {
    "att": 12.76,
@@ -66,7 +73,8 @@
    "fta": 4,
    "name": "DaQuan Jeffries",
    "pts": 20,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "david-dejulius-1": {
    "att": 4.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "David DeJulius",
    "pts": 5,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "devon-dotson-1": {
    "att": 10.44,
@@ -82,7 +91,8 @@
    "fta": 1,
    "name": "Devon Dotson",
    "pts": 4,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "eugene-omoruyi-1": {
    "att": 5.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Eugene Omoruyi",
    "pts": 0,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "gabriele-procida-1": {
    "att": 1.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Gabriele Procida",
    "pts": 0,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "jaime-pradilla-1": {
    "att": 6.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Jaime Pradilla",
    "pts": 2,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "james-birsen-1": {
    "att": 5.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "James Birsen",
    "pts": 4,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "lonnie-walker-1": {
    "att": 13.32,
@@ -122,7 +136,8 @@
    "fta": 3,
    "name": "Lonnie Walker",
    "pts": 15,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "nick-smith-jr-1": {
    "att": 12.44,
@@ -130,7 +145,8 @@
    "fta": 1,
    "name": "Nick Smith Jr.",
    "pts": 16,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "olivier-sarr-1": {
    "att": 1.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Olivier Sarr",
    "pts": 0,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "scottie-wilbekin-1": {
    "att": 14.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Scottie Wilbekin",
    "pts": 15,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "theo-maledon-1": {
    "att": 14.6,
@@ -154,7 +172,8 @@
    "fta": 15,
    "name": "Theo Maledon",
    "pts": 22,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 7
   },
   "timothe-luwawu-cabarrot-1": {
    "att": 12.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Timothe Luwawu-Cabarrot",
    "pts": 8,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "walter-tavares-1": {
    "att": 6.88,
@@ -170,7 +190,8 @@
    "fta": 2,
    "name": "Edy Tavares",
    "pts": 5,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "wenyen-gabriel-1": {
    "att": 7.76,
@@ -178,7 +199,8 @@
    "fta": 4,
    "name": "Wenyen Gabriel",
    "pts": 11,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   }
  },
  "teams": {

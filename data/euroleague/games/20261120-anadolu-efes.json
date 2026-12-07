@@ -16,7 +16,8 @@
    "fta": 0,
    "name": "Bodian Massa",
    "pts": 0,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "both-gach-1": {
    "att": 5.88,
@@ -24,7 +25,8 @@
    "fta": 2,
    "name": "Both Gach",
    "pts": 7,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "cameron-payne-1": {
    "att": 14.2,
@@ -32,7 +34,8 @@
    "fta": 5,
    "name": "Cameron Payne",
    "pts": 15,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 3
   },
   "collin-malcolm-1": {
    "att": 2.88,
@@ -40,7 +43,8 @@
    "fta": 2,
    "name": "Collin Malcolm",
    "pts": 4,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "david-lighty-1": {
    "att": 2.0,
@@ -48,7 +52,8 @@
    "fta": 0,
    "name": "David Lighty",
    "pts": 2,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "edwin-jackson-1": {
    "att": 3.0,
@@ -56,7 +61,8 @@
    "fta": 0,
    "name": "Edwin Jackson",
    "pts": 0,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "ercan-osmani-1": {
    "att": 6.0,
@@ -64,7 +70,8 @@
    "fta": 0,
    "name": "Ercan Osmani",
    "pts": 8,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 4
   },
   "erkan-yilmaz-1": {
    "att": 0.0,
@@ -72,7 +79,8 @@
    "fta": 0,
    "name": "Erkan Yilmaz",
    "pts": 0,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "george-papagiannis-1": {
    "att": 2.0,
@@ -80,7 +88,8 @@
    "fta": 0,
    "name": "Georgios Papagiannis",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "jae-crowder-1": {
    "att": 10.44,
@@ -88,7 +97,8 @@
    "fta": 1,
    "name": "Jae Crowder",
    "pts": 9,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "jordan-loyd-1": {
    "att": 12.32,
@@ -96,7 +106,8 @@
    "fta": 3,
    "name": "Jordan Loyd",
    "pts": 20,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "kai-jones-1": {
    "att": 5.0,
@@ -104,7 +115,8 @@
    "fta": 0,
    "name": "Kai Jones",
    "pts": 10,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "marc-owen-fodzo-dada-1": {
    "att": 10.52,
@@ -112,7 +124,8 @@
    "fta": 8,
    "name": "Marc-Owen Fodzo Dada",
    "pts": 16,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "mathis-dossou-yovo-1": {
    "att": 3.88,
@@ -120,7 +133,8 @@
    "fta": 2,
    "name": "Mathis Dossou-Yovo",
    "pts": 5,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "matthew-strazel-1": {
    "att": 9.76,
@@ -128,7 +142,8 @@
    "fta": 4,
    "name": "Matthew Strazel",
    "pts": 20,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 2
   },
   "nate-sestina-1": {
    "att": 8.0,
@@ -136,7 +151,8 @@
    "fta": 0,
    "name": "Nate Sestina",
    "pts": 16,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "patty-mills-1": {
    "att": 9.88,
@@ -144,7 +160,8 @@
    "fta": 2,
    "name": "Patty Mills",
    "pts": 15,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "pj-dozier-1": {
    "att": 1.88,
@@ -152,7 +169,8 @@
    "fta": 2,
    "name": "PJ Dozier",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "santiago-yusta-1": {
    "att": 6.76,
@@ -160,7 +178,8 @@
    "fta": 4,
    "name": "Santiago Yusta",
    "pts": 14,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "tremont-waters-1": {
    "att": 8.0,
@@ -168,7 +187,8 @@
    "fta": 0,
    "name": "Tremont Waters",
    "pts": 5,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "tyty-washington-jr-1": {
    "att": 9.88,
@@ -176,7 +196,8 @@
    "fta": 2,
    "name": "Tyty Washington Jr.",
    "pts": 6,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "yohan-bassoumba-1": {
    "att": 1.0,
@@ -184,7 +205,8 @@
    "fta": 0,
    "name": "Yohan Bassoumba",
    "pts": 0,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   }
  },
  "teams": {

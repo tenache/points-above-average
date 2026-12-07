@@ -10,7 +10,8 @@
    "fta": 1,
    "name": "A.J. Lawson",
    "pts": 12,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "chris-duarte-1": {
    "att": 9.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Chris Duarte",
    "pts": 11,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 2
   },
   "damion-baugh-1": {
    "att": 5.2,
@@ -26,7 +28,8 @@
    "fta": 5,
    "name": "Damion Baugh",
    "pts": 7,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 4
   },
   "davion-mintz-1": {
    "att": 5.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Davion Mintz",
    "pts": 8,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "davis-bertans-1": {
    "att": 1.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Dāvis Bertāns",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "dj-stewart-jr-1": {
    "att": 6.32,
@@ -50,7 +55,8 @@
    "fta": 3,
    "name": "D.J. Stewart Jr.",
    "pts": 4,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "dwayne-bacon-1": {
    "att": 13.2,
@@ -58,7 +64,8 @@
    "fta": 5,
    "name": "Dwayne Bacon",
    "pts": 15,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "elie-okobo-1": {
    "att": 7.640000000000001,
@@ -66,7 +73,8 @@
    "fta": 6,
    "name": "Élie Okobo",
    "pts": 14,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "filip-petrusev-1": {
    "att": 11.76,
@@ -74,7 +82,8 @@
    "fta": 4,
    "name": "Filip Petrušev",
    "pts": 17,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "jaron-blossomgame-1": {
    "att": 3.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Jaron Blossomgame",
    "pts": 2,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "kenneth-faried-1": {
    "att": 6.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Kenneth Faried",
    "pts": 6,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "kobi-simmons-1": {
    "att": 8.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Kobi Simmons",
    "pts": 7,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 3
   },
   "kosta-kondic-1": {
    "att": 0.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Kosta Kondic",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "mamadi-diakite-1": {
    "att": 6.32,
@@ -114,7 +127,8 @@
    "fta": 3,
    "name": "Mamadi Diakite",
    "pts": 11,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "marcio-santos-1": {
    "att": 6.76,
@@ -122,7 +136,8 @@
    "fta": 4,
    "name": "Marcio Santos",
    "pts": 10,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "matteo-spagnolo-1": {
    "att": 1.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Matteo Spagnolo",
    "pts": 0,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 2
   },
   "mckinley-wright-iv-1": {
    "att": 8.32,
@@ -138,7 +154,8 @@
    "fta": 3,
    "name": "McKinley Wright IV",
    "pts": 7,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "mfiondu-kabengele-1": {
    "att": 12.32,
@@ -146,7 +163,8 @@
    "fta": 3,
    "name": "Mfiondu Kabengele",
    "pts": 16,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "rodions-kurucs-1": {
    "att": 4.32,
@@ -154,7 +172,8 @@
    "fta": 3,
    "name": "Rodions Kurucs",
    "pts": 9,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 2
   },
   "stefan-joksimovic-1": {
    "att": 1.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Stefan Joksimovic",
    "pts": 0,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "tadas-sedekerskis-1": {
    "att": 6.88,
@@ -170,7 +190,8 @@
    "fta": 2,
    "name": "Tadas Sedekerskis",
    "pts": 13,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "thomas-walkup-1": {
    "att": 2.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Thomas Walkup",
    "pts": 3,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "tornike-shengelia-1": {
    "att": 4.0,
@@ -186,7 +208,8 @@
    "fta": 0,
    "name": "Tornike Shengelia",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   }
  },
  "teams": {

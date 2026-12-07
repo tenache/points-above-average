@@ -14,7 +14,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 7,
+   "stl_tov": 0,
    "team": "DAL",
+   "tov": 0,
    "trips": 1
   },
   "bryanth01": {
@@ -28,7 +30,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 19,
+   "stl_tov": 1,
    "team": "CLE",
+   "tov": 1,
    "trips": 2
   },
   "claytwa01": {
@@ -42,7 +46,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 2,
+   "stl_tov": 0,
    "team": "DAL",
+   "tov": 0,
    "trips": 0
   },
   "flaggco01": {
@@ -56,7 +62,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 18,
+   "stl_tov": 0,
    "team": "DAL",
+   "tov": 0,
    "trips": 3
   },
   "gaffoda01": {
@@ -70,7 +78,9 @@
    "other_fta": 1,
    "other_ftm": 0,
    "pts": 10,
+   "stl_tov": 0,
    "team": "DAL",
+   "tov": 1,
    "trips": 0
   },
   "hezonma01": {
@@ -84,7 +94,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 22,
+   "stl_tov": 1,
    "team": "CLE",
+   "tov": 2,
    "trips": 1
   },
   "irvinky01": {
@@ -98,7 +110,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 34,
+   "stl_tov": 1,
    "team": "DAL",
+   "tov": 1,
    "trips": 3
   },
   "johnsmo01": {
@@ -112,7 +126,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 4,
+   "stl_tov": 0,
    "team": "DAL",
+   "tov": 0,
    "trips": 2
   },
   "marshna01": {
@@ -126,7 +142,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 12,
+   "stl_tov": 0,
    "team": "DAL",
+   "tov": 3,
    "trips": 2
   },
   "martica02": {
@@ -140,7 +158,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 15,
+   "stl_tov": 1,
    "team": "DAL",
+   "tov": 1,
    "trips": 1
   },
   "minixri01": {
@@ -154,7 +174,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 2,
+   "stl_tov": 0,
    "team": "CLE",
+   "tov": 0,
    "trips": 0
   },
   "omierno01": {
@@ -168,7 +190,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 13,
+   "stl_tov": 0,
    "team": "CLE",
+   "tov": 1,
    "trips": 0
   },
   "portecr01": {
@@ -182,7 +206,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 9,
+   "stl_tov": 1,
    "team": "CLE",
+   "tov": 5,
    "trips": 1
   },
   "proctty01": {
@@ -196,7 +222,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 24,
+   "stl_tov": 0,
    "team": "CLE",
+   "tov": 1,
    "trips": 0
   },
   "risacza01": {
@@ -210,7 +238,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 5,
+   "stl_tov": 0,
    "team": "DAL",
+   "tov": 0,
    "trips": 0
   },
   "thomame01": {
@@ -224,7 +254,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 20,
+   "stl_tov": 3,
    "team": "CLE",
+   "tov": 4,
    "trips": 1
   },
   "tysonja01": {
@@ -238,7 +270,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 18,
+   "stl_tov": 2,
    "team": "CLE",
+   "tov": 2,
    "trips": 2
   },
   "washipj01": {
@@ -252,7 +286,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 10,
+   "stl_tov": 0,
    "team": "DAL",
+   "tov": 1,
    "trips": 1
   }
  },

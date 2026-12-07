@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Darío Brizuela",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "davion-mintz-1": {
    "att": 3.44,
@@ -18,7 +19,8 @@
    "fta": 1,
    "name": "Davion Mintz",
    "pts": 3,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "davis-bertans-1": {
    "att": 3.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Dāvis Bertāns",
    "pts": 3,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "dwayne-bacon-1": {
    "att": 12.96,
@@ -34,7 +37,8 @@
    "fta": 9,
    "name": "Dwayne Bacon",
    "pts": 14,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 3
   },
   "elie-okobo-1": {
    "att": 8.52,
@@ -42,7 +46,8 @@
    "fta": 8,
    "name": "Élie Okobo",
    "pts": 9,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "filip-petrusev-1": {
    "att": 2.88,
@@ -50,7 +55,8 @@
    "fta": 2,
    "name": "Filip Petrušev",
    "pts": 4,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "jaron-blossomgame-1": {
    "att": 7.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Jaron Blossomgame",
    "pts": 10,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "joel-parra-1": {
    "att": 8.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Joel Parra",
    "pts": 8,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "justin-minaya-1": {
    "att": 0.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Justin Minaya",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "justin-robinson-3": {
    "att": 7.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Justin Robinson",
    "pts": 7,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "kevin-punter-1": {
    "att": 16.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Kevin Punter",
    "pts": 25,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "mamadi-diakite-1": {
    "att": 3.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Mamadi Diakite",
    "pts": 7,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "mckinley-wright-iv-1": {
    "att": 6.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "McKinley Wright IV",
    "pts": 14,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "mfiondu-kabengele-1": {
    "att": 11.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Mfiondu Kabengele",
    "pts": 21,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "olek-balcerowski-1": {
    "att": 6.76,
@@ -122,7 +136,8 @@
    "fta": 4,
    "name": "Olek Balcerowski",
    "pts": 10,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "olivier-nkamhoua-1": {
    "att": 7.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Olivier Nkamhoua",
    "pts": 8,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "stanley-umude-1": {
    "att": 6.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Stanley Umude",
    "pts": 8,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "thomas-walkup-1": {
    "att": 4.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Thomas Walkup",
    "pts": 5,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "tornike-shengelia-1": {
    "att": 3.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Tornike Shengelia",
    "pts": 4,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "tyrese-martin-1": {
    "att": 12.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Tyrese Martin",
    "pts": 9,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "umoja-gibson-1": {
    "att": 10.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Umoja Gibson",
    "pts": 12,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   }
  },
  "teams": {

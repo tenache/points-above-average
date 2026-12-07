@@ -10,7 +10,8 @@
    "fta": 6,
    "name": "A.J. Lawson",
    "pts": 10,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 3
   },
   "ante-zizic-1": {
    "att": 2.88,
@@ -18,7 +19,8 @@
    "fta": 2,
    "name": "Ante Zizic",
    "pts": 6,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "anthony-brown-1": {
    "att": 3.3200000000000003,
@@ -26,7 +28,8 @@
    "fta": 3,
    "name": "Anthony Brown",
    "pts": 9,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "chris-duarte-1": {
    "att": 13.6,
@@ -34,7 +37,8 @@
    "fta": 15,
    "name": "Chris Duarte",
    "pts": 23,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "conor-morgan-1": {
    "att": 5.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Conor Morgan",
    "pts": 3,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "damion-baugh-1": {
    "att": 8.44,
@@ -50,7 +55,8 @@
    "fta": 1,
    "name": "Damion Baugh",
    "pts": 9,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "david-dejulius-1": {
    "att": 3.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "David DeJulius",
    "pts": 4,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "devon-dotson-1": {
    "att": 9.32,
@@ -66,7 +73,8 @@
    "fta": 3,
    "name": "Devon Dotson",
    "pts": 14,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "dj-stewart-jr-1": {
    "att": 6.76,
@@ -74,7 +82,8 @@
    "fta": 4,
    "name": "D.J. Stewart Jr.",
    "pts": 7,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 2
   },
   "eugene-omoruyi-1": {
    "att": 4.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Eugene Omoruyi",
    "pts": 2,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "furkan-korkmaz-1": {
    "att": 1.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Furkan Korkmaz",
    "pts": 2,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "james-birsen-1": {
    "att": 4.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "James Birsen",
    "pts": 2,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "jaylen-nowell-1": {
    "att": 10.44,
@@ -106,7 +118,8 @@
    "fta": 1,
    "name": "Jaylen Nowell",
    "pts": 12,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "kenneth-faried-1": {
    "att": 10.64,
@@ -114,7 +127,8 @@
    "fta": 6,
    "name": "Kenneth Faried",
    "pts": 10,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 3
   },
   "kobi-simmons-1": {
    "att": 8.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Kobi Simmons",
    "pts": 8,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "marcio-santos-1": {
    "att": 4.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Marcio Santos",
    "pts": 4,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "matteo-spagnolo-1": {
    "att": 0.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Matteo Spagnolo",
    "pts": 0,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "rodions-kurucs-1": {
    "att": 6.76,
@@ -146,7 +163,8 @@
    "fta": 4,
    "name": "Rodions Kurucs",
    "pts": 5,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "scottie-wilbekin-1": {
    "att": 16.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Scottie Wilbekin",
    "pts": 24,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "stefan-joksimovic-1": {
    "att": 6.76,
@@ -162,7 +181,8 @@
    "fta": 4,
    "name": "Stefan Joksimovic",
    "pts": 6,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "tadas-sedekerskis-1": {
    "att": 3.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Tadas Sedekerskis",
    "pts": 2,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "wenyen-gabriel-1": {
    "att": 9.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Wenyen Gabriel",
    "pts": 14,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   }
  },
  "teams": {

@@ -16,7 +16,8 @@
    "fta": 7,
    "name": "A.J. Lawson",
    "pts": 20,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "aleksandar-vezenkov-1": {
    "att": 12.64,
@@ -24,7 +25,8 @@
    "fta": 6,
    "name": "Aleksandar Vezenkov",
    "pts": 22,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "chris-duarte-1": {
    "att": 10.0,
@@ -32,7 +34,8 @@
    "fta": 0,
    "name": "Chris Duarte",
    "pts": 9,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "clement-frisch-1": {
    "att": 0.0,
@@ -40,7 +43,8 @@
    "fta": 0,
    "name": "Clement Frisch",
    "pts": 0,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "codi-miller-mcintyre-1": {
    "att": 4.0,
@@ -48,7 +52,8 @@
    "fta": 0,
    "name": "Codi Miller-McIntyre",
    "pts": 2,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 4
   },
   "damion-baugh-1": {
    "att": 5.88,
@@ -56,7 +61,8 @@
    "fta": 2,
    "name": "Damion Baugh",
    "pts": 7,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "dj-stewart-jr-1": {
    "att": 13.0,
@@ -64,7 +70,8 @@
    "fta": 0,
    "name": "D.J. Stewart Jr.",
    "pts": 8,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "donta-hall-1": {
    "att": 3.0,
@@ -72,7 +79,8 @@
    "fta": 0,
    "name": "Donta Hall",
    "pts": 4,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "evan-fournier-1": {
    "att": 6.0,
@@ -80,7 +88,8 @@
    "fta": 0,
    "name": "Evan Fournier",
    "pts": 7,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "jean-montero-1": {
    "att": 12.64,
@@ -88,7 +97,8 @@
    "fta": 6,
    "name": "Jean Montero",
    "pts": 15,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 3
   },
   "kenneth-faried-1": {
    "att": 5.88,
@@ -96,7 +106,8 @@
    "fta": 2,
    "name": "Kenneth Faried",
    "pts": 5,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "kobi-simmons-1": {
    "att": 9.44,
@@ -104,7 +115,8 @@
    "fta": 1,
    "name": "Kobi Simmons",
    "pts": 6,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "kostas-papanikolaou-1": {
    "att": 0.0,
@@ -112,7 +124,8 @@
    "fta": 0,
    "name": "Kostas Papanikolaou",
    "pts": 0,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "markus-howard-1": {
    "att": 6.0,
@@ -120,7 +133,8 @@
    "fta": 0,
    "name": "Markus Howard",
    "pts": 9,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "matteo-spagnolo-1": {
    "att": 4.32,
@@ -128,7 +142,8 @@
    "fta": 3,
    "name": "Matteo Spagnolo",
    "pts": 5,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 2
   },
   "mbaye-ndiaye-1": {
    "att": 2.3200000000000003,
@@ -136,7 +151,8 @@
    "fta": 3,
    "name": "Mbaye Ndiaye",
    "pts": 4,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "nikola-milutinov-1": {
    "att": 0.88,
@@ -144,7 +160,8 @@
    "fta": 2,
    "name": "Nikola Milutinov",
    "pts": 2,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "rodions-kurucs-1": {
    "att": 7.0,
@@ -152,7 +169,8 @@
    "fta": 0,
    "name": "Rodions Kurucs",
    "pts": 5,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 2
   },
   "stefan-joksimovic-1": {
    "att": 2.0,
@@ -160,7 +178,8 @@
    "fta": 0,
    "name": "Stefan Joksimovic",
    "pts": 0,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 3
   },
   "tadas-sedekerskis-1": {
    "att": 7.0,
@@ -168,7 +187,8 @@
    "fta": 0,
    "name": "Tadas Sedekerskis",
    "pts": 15,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "tyler-dorsey-1": {
    "att": 13.2,
@@ -176,7 +196,8 @@
    "fta": 5,
    "name": "Tyler Dorsey",
    "pts": 25,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 0
   },
   "tyrique-jones-1": {
    "att": 9.88,
@@ -184,7 +205,8 @@
    "fta": 2,
    "name": "Tyrique Jones",
    "pts": 12,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   },
   "tyson-ward-1": {
    "att": 9.76,
@@ -192,7 +214,8 @@
    "fta": 4,
    "name": "Tyson Ward",
    "pts": 11,
-   "team": "olympiakos"
+   "team": "olympiakos",
+   "tov": 1
   }
  },
  "teams": {

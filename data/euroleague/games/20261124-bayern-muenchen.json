@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Andreas Obst",
    "pts": 12,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "armando-bacot-1": {
    "att": 1.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Armando Bacot",
    "pts": 0,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "austin-wiley-1": {
    "att": 1.88,
@@ -26,7 +28,8 @@
    "fta": 2,
    "name": "Austin Wiley",
    "pts": 1,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "bonzie-colson-1": {
    "att": 5.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Bonzie Colson",
    "pts": 7,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "daniel-theis-1": {
    "att": 1.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Daniel Theis",
    "pts": 0,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 5
   },
   "duane-washington-jr-1": {
    "att": 12.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Duane Washington Jr.",
    "pts": 13,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 3
   },
   "gur-lavy-1": {
    "att": 2.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Gur Lavy",
    "pts": 4,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "jaylen-hoard-1": {
    "att": 6.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Jaylen Hoard",
    "pts": 6,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "jimmy-clark-iii-1": {
    "att": 10.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Jimmy Clark III",
    "pts": 13,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 2
   },
   "johannes-thiemann-1": {
    "att": 6.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Johannes Thiemann",
    "pts": 7,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "johannes-voigtmann-1": {
    "att": 4.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Johannes Voigtmann",
    "pts": 8,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 2
   },
   "justinian-jessup-1": {
    "att": 8.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Justinian Jessup",
    "pts": 10,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "kamar-baldwin-1": {
    "att": 13.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Kamar Baldwin",
    "pts": 10,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "keaton-wallace-1": {
    "att": 10.76,
@@ -114,7 +127,8 @@
    "fta": 4,
    "name": "Keaton Wallace",
    "pts": 12,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "marjon-beauchamp-1": {
    "att": 11.44,
@@ -122,7 +136,8 @@
    "fta": 1,
    "name": "MarJon Beauchamp",
    "pts": 13,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 1
   },
   "miles-norris-1": {
    "att": 5.76,
@@ -130,7 +145,8 @@
    "fta": 4,
    "name": "Miles Norris",
    "pts": 5,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "oscar-da-silva-1": {
    "att": 3.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Oscar Da Silva",
    "pts": 2,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 2
   },
   "oshea-brissett-1": {
    "att": 5.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Oshea Brissett",
    "pts": 5,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "rokas-jokubaitis-1": {
    "att": 7.640000000000001,
@@ -154,7 +172,8 @@
    "fta": 6,
    "name": "Rokas Jokubaitis",
    "pts": 8,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 3
   },
   "roman-sorkin-1": {
    "att": 12.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Roman Sorkin",
    "pts": 17,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "tobias-brahe-jensen-1": {
    "att": 1.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Tobias Jensen",
    "pts": 0,
-   "team": "bayern-muenchen"
+   "team": "bayern-muenchen",
+   "tov": 0
   },
   "yam-madar-1": {
    "att": 6.44,
@@ -178,7 +199,8 @@
    "fta": 1,
    "name": "Yam Madar",
    "pts": 13,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   }
  },
  "teams": {

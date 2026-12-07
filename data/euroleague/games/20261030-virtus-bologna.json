@@ -10,7 +10,8 @@
    "fta": 6,
    "name": "Aliou Diarra",
    "pts": 8,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 2
   },
   "anthony-brown-1": {
    "att": 5.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Anthony Brown",
    "pts": 3,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "berk-ugurlu-1": {
    "att": 2.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Berk Ugurlu",
    "pts": 2,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "bobi-klintman-1": {
    "att": 4.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Bobi Klintman",
    "pts": 5,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "conor-morgan-1": {
    "att": 5.44,
@@ -42,7 +46,8 @@
    "fta": 1,
    "name": "Conor Morgan",
    "pts": 10,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "daniel-hackett-1": {
    "att": 2.88,
@@ -50,7 +55,8 @@
    "fta": 2,
    "name": "Daniel Hackett",
    "pts": 6,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "david-dejulius-1": {
    "att": 10.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "David DeJulius",
    "pts": 11,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 2
   },
   "derrick-alston-jr-1": {
    "att": 11.76,
@@ -66,7 +73,8 @@
    "fta": 4,
    "name": "Derrick Alston Jr",
    "pts": 19,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 2
   },
   "eugene-omoruyi-1": {
    "att": 7.44,
@@ -74,7 +82,8 @@
    "fta": 1,
    "name": "Eugene Omoruyi",
    "pts": 9,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "james-birsen-1": {
    "att": 6.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "James Birsen",
    "pts": 4,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "jaylen-nowell-1": {
    "att": 6.44,
@@ -90,7 +100,8 @@
    "fta": 1,
    "name": "Jaylen Nowell",
    "pts": 7,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "kessler-edwards-1": {
    "att": 3.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Kessler Edwards",
    "pts": 2,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "kevin-kokila-1": {
    "att": 5.44,
@@ -106,7 +118,8 @@
    "fta": 1,
    "name": "Kevin Kokila",
    "pts": 11,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "lonnie-walker-1": {
    "att": 18.96,
@@ -114,7 +127,8 @@
    "fta": 9,
    "name": "Lonnie Walker",
    "pts": 30,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 0
   },
   "marcus-carr-1": {
    "att": 13.76,
@@ -122,7 +136,8 @@
    "fta": 4,
    "name": "Marcus Carr",
    "pts": 11,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "mouhamet-diouf-1": {
    "att": 4.640000000000001,
@@ -130,7 +145,8 @@
    "fta": 6,
    "name": "Mouhamet Diouf",
    "pts": 3,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "rasheed-bello-1": {
    "att": 6.640000000000001,
@@ -138,7 +154,8 @@
    "fta": 6,
    "name": "Rasheed Bello",
    "pts": 8,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 2
   },
   "scottie-wilbekin-1": {
    "att": 10.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Scottie Wilbekin",
    "pts": 16,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   },
   "trent-frazier-1": {
    "att": 9.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Trent Frazier",
    "pts": 15,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 2
   },
   "wendell-moore-jr-1": {
    "att": 10.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Wendell Moore Jr",
    "pts": 13,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "wenyen-gabriel-1": {
    "att": 6.88,
@@ -170,7 +190,8 @@
    "fta": 2,
    "name": "Wenyen Gabriel",
    "pts": 11,
-   "team": "besiktas"
+   "team": "besiktas",
+   "tov": 1
   }
  },
  "teams": {

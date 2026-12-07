@@ -14,7 +14,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 23,
+   "stl_tov": 1,
    "team": "UTA",
+   "tov": 3,
    "trips": 0
   },
   "balad01": {
@@ -28,7 +30,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 18,
+   "stl_tov": 1,
    "team": "MEM",
+   "tov": 1,
    "trips": 1
   },
   "chandke01": {
@@ -42,7 +46,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 26,
+   "stl_tov": 4,
    "team": "UTA",
+   "tov": 4,
    "trips": 2
   },
   "hinsobl01": {
@@ -56,7 +62,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 30,
+   "stl_tov": 0,
    "team": "UTA",
+   "tov": 2,
    "trips": 1
   },
   "konchjo01": {
@@ -70,7 +78,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 11,
+   "stl_tov": 2,
    "team": "UTA",
+   "tov": 3,
    "trips": 1
   },
   "mashaja01": {
@@ -84,7 +94,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 13,
+   "stl_tov": 9,
    "team": "MEM",
+   "tov": 10,
    "trips": 1
   },
   "mbengbe01": {
@@ -98,7 +110,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 27,
+   "stl_tov": 1,
    "team": "UTA",
+   "tov": 1,
    "trips": 1
   },
   "okanito01": {
@@ -112,7 +126,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 20,
+   "stl_tov": 0,
    "team": "MEM",
+   "tov": 1,
    "trips": 0
   },
   "ruperra01": {
@@ -126,7 +142,9 @@
    "other_fta": 1,
    "other_ftm": 1,
    "pts": 15,
+   "stl_tov": 3,
    "team": "MEM",
+   "tov": 3,
    "trips": 0
   },
   "tshieos01": {
@@ -140,7 +158,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 16,
+   "stl_tov": 0,
    "team": "UTA",
+   "tov": 1,
    "trips": 1
   },
   "whiteda01": {
@@ -154,7 +174,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 21,
+   "stl_tov": 2,
    "team": "MEM",
+   "tov": 3,
    "trips": 1
   },
   "willico04": {
@@ -168,7 +190,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 14,
+   "stl_tov": 2,
    "team": "UTA",
+   "tov": 2,
    "trips": 1
   },
   "willilu01": {
@@ -182,7 +206,9 @@
    "other_fta": 0,
    "other_ftm": 0,
    "pts": 13,
+   "stl_tov": 1,
    "team": "MEM",
+   "tov": 1,
    "trips": 0
   }
  },

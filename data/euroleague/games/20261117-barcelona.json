@@ -10,7 +10,8 @@
    "fta": 1,
    "name": "Agustin Ubal",
    "pts": 2,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "alize-johnson-1": {
    "att": 4.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Alize Johnson",
    "pts": 4,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 3
   },
   "allan-dokossi-1": {
    "att": 6.44,
@@ -26,7 +28,8 @@
    "fta": 1,
    "name": "Allan Dokossi",
    "pts": 11,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "dario-brizuela-1": {
    "att": 11.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Darío Brizuela",
    "pts": 8,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "frank-ntilikina-1": {
    "att": 2.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Frank Ntilikina",
    "pts": 1,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "jared-rhoden-1": {
    "att": 5.44,
@@ -50,7 +55,8 @@
    "fta": 1,
    "name": "Jared Rhoden",
    "pts": 5,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 4
   },
   "jeremy-morgan-1": {
    "att": 4.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Jeremy Morgan",
    "pts": 3,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "joao-marcello-cardoso-pereira-1": {
    "att": 1.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Joao Marcello Cardoso Pereira",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "joel-parra-1": {
    "att": 9.2,
@@ -74,7 +82,8 @@
    "fta": 5,
    "name": "Joel Parra",
    "pts": 11,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "josh-nebo-1": {
    "att": 5.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Josh Nebo",
    "pts": 7,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 6
   },
   "justin-minaya-1": {
    "att": 3.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Justin Minaya",
    "pts": 6,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "justin-robinson-3": {
    "att": 16.32,
@@ -98,7 +109,8 @@
    "fta": 3,
    "name": "Justin Robinson",
    "pts": 15,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 4
   },
   "mouhamed-faye-1": {
    "att": 4.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Mouhamed Faye",
    "pts": 8,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 3
   },
   "nadir-hifi-1": {
    "att": 23.08,
@@ -114,7 +127,8 @@
    "fta": 7,
    "name": "Nadir Hifi",
    "pts": 25,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "olek-balcerowski-1": {
    "att": 9.52,
@@ -122,7 +136,8 @@
    "fta": 8,
    "name": "Olek Balcerowski",
    "pts": 17,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "olivier-nkamhoua-1": {
    "att": 2.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Olivier Nkamhoua",
    "pts": 5,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "sebastian-herrera-1": {
    "att": 8.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Sebastian Herrera",
    "pts": 11,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "stanley-umude-1": {
    "att": 6.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Stanley Umude",
    "pts": 8,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "terry-tarpey-1": {
    "att": 2.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Terry Tarpey",
    "pts": 3,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "tj-warren-1": {
    "att": 6.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "T.J. Warren",
    "pts": 8,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "tyrese-martin-1": {
    "att": 11.88,
@@ -170,7 +190,8 @@
    "fta": 2,
    "name": "Tyrese Martin",
    "pts": 7,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 4
   },
   "tyson-etienne-1": {
    "att": 14.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Tyson Etienne",
    "pts": 10,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   }
  },
  "teams": {

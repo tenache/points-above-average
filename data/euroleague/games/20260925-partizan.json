@@ -10,7 +10,8 @@
    "fta": 5,
    "name": "Alec Peters",
    "pts": 17,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "alessandro-pajola-1": {
    "att": 5.88,
@@ -18,7 +19,8 @@
    "fta": 2,
    "name": "Alessandro Pajola",
    "pts": 7,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 2
   },
   "arijan-lakic-1": {
    "att": 4.88,
@@ -26,7 +28,8 @@
    "fta": 2,
    "name": "Arijan Lakić",
    "pts": 7,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "carlik-jones-1": {
    "att": 12.76,
@@ -34,7 +37,8 @@
    "fta": 4,
    "name": "Carlik Jones",
    "pts": 20,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "darius-thompson-1": {
    "att": 6.44,
@@ -42,7 +46,8 @@
    "fta": 1,
    "name": "Darius Thompson",
    "pts": 7,
-   "team": "milano"
+   "team": "milano",
+   "tov": 2
   },
   "derek-willis-1": {
    "att": 1.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Derek Willis",
    "pts": 3,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "devin-booker-1": {
    "att": 7.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Devin Booker",
    "pts": 9,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "devon-hall-1": {
    "att": 11.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Devon Hall",
    "pts": 13,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "diego-flaccadori-1": {
    "att": 0.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Diego Flaccadori",
    "pts": 0,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "ethan-thompson-1": {
    "att": 5.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Ethan Thompson",
    "pts": 5,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "giampaolo-ricci-1": {
    "att": 1.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Giampaolo Ricci",
    "pts": 3,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "jason-burnell-1": {
    "att": 3.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Jason Burnell",
    "pts": 3,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "kevarrius-hayes-1": {
    "att": 6.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Kevarrius Hayes",
    "pts": 10,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "kyle-allman-jr-1": {
    "att": 6.44,
@@ -114,7 +127,8 @@
    "fta": 1,
    "name": "Kyle Allman Jr.",
    "pts": 8,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "lamar-stevens-1": {
    "att": 10.44,
@@ -122,7 +136,8 @@
    "fta": 1,
    "name": "Lamar Stevens",
    "pts": 11,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "leandro-bolmaro-1": {
    "att": 3.88,
@@ -130,7 +145,8 @@
    "fta": 2,
    "name": "Leandro Bolmaro",
    "pts": 1,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "luca-vildoza-1": {
    "att": 5.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Luca Vildoza",
    "pts": 7,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 2
   },
   "marko-guduric-1": {
    "att": 13.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Marko Gudurić",
    "pts": 17,
-   "team": "milano"
+   "team": "milano",
+   "tov": 2
   },
   "moses-wright-1": {
    "att": 6.32,
@@ -154,7 +172,8 @@
    "fta": 3,
    "name": "Moses Wright",
    "pts": 6,
-   "team": "milano"
+   "team": "milano",
+   "tov": 4
   },
   "nikola-tanaskovic-1": {
    "att": 6.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Nikola Tanaskovic",
    "pts": 7,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "rj-cole-1": {
    "att": 1.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "R.J. Cole",
    "pts": 0,
-   "team": "milano"
+   "team": "milano",
+   "tov": 2
   },
   "tonye-jekiri-1": {
    "att": 4.76,
@@ -178,7 +199,8 @@
    "fta": 4,
    "name": "Tonye Jekiri",
    "pts": 7,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 2
   }
  },
  "teams": {

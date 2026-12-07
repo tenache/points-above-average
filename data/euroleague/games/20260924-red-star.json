@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Arnas Butkevicius",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "azuolas-tubelis-1": {
    "att": 11.76,
@@ -18,7 +19,8 @@
    "fta": 4,
    "name": "Azuolas Tubelis",
    "pts": 10,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "carsen-edwards-1": {
    "att": 12.32,
@@ -26,7 +28,8 @@
    "fta": 3,
    "name": "Carsen Edwards",
    "pts": 13,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "chima-moneke-1": {
    "att": 9.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Chima Moneke",
    "pts": 9,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "chris-jones-2": {
    "att": 8.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Chris Jones",
    "pts": 15,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "david-kramer-1": {
    "att": 7.88,
@@ -50,7 +55,8 @@
    "fta": 2,
    "name": "David Krämer",
    "pts": 11,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "dovydas-giedraitis-1": {
    "att": 0.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Dovydas Giedraitis",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "dustin-sleva-1": {
    "att": 4.76,
@@ -66,7 +73,8 @@
    "fta": 4,
    "name": "Dustin Sleva",
    "pts": 7,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "ebuka-izundu-1": {
    "att": 7.76,
@@ -74,7 +82,8 @@
    "fta": 4,
    "name": "Ebuka Izundu",
    "pts": 7,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "edgaras-ulanovas-1": {
    "att": 5.52,
@@ -82,7 +91,8 @@
    "fta": 8,
    "name": "Edgaras Ulanovas",
    "pts": 6,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "jared-butler-1": {
    "att": 11.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Jared Butler",
    "pts": 11,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "johnathan-motley-1": {
    "att": 7.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Johnathan Motley",
    "pts": 2,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 6
   },
   "jonas-valanciunas-1": {
    "att": 9.44,
@@ -106,7 +118,8 @@
    "fta": 1,
    "name": "Jonas Valančiūnas",
    "pts": 13,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "jordan-nwora-1": {
    "att": 11.64,
@@ -114,7 +127,8 @@
    "fta": 6,
    "name": "Jordan Nwora",
    "pts": 10,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "maodo-lo-1": {
    "att": 3.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Maodo Lô",
    "pts": 3,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "marek-blazevic-1": {
    "att": 4.88,
@@ -130,7 +145,8 @@
    "fta": 2,
    "name": "Marek Blazevic",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "marius-grigonis-1": {
    "att": 5.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Marius Grigonis",
    "pts": 2,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "nick-weiler-babb-1": {
    "att": 4.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Nick Weiler-Babb",
    "pts": 0,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 4
   },
   "nigel-williams-goss-1": {
    "att": 13.44,
@@ -154,7 +172,8 @@
    "fta": 1,
    "name": "Nigel Williams-Goss",
    "pts": 14,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "ognjen-dobric-1": {
    "att": 1.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "Ognjen Dobrić",
    "pts": 0,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "semi-ojeleye-1": {
    "att": 8.32,
@@ -170,7 +190,8 @@
    "fta": 3,
    "name": "Semi Ojeleye",
    "pts": 9,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "stefan-miljenovic-1": {
    "att": 0.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Stefan Miljenovic",
    "pts": 0,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "sterling-brown-1": {
    "att": 4.76,
@@ -186,7 +208,8 @@
    "fta": 4,
    "name": "Sterling Brown",
    "pts": 10,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "tyson-carter-1": {
    "att": 4.0,
@@ -194,7 +217,8 @@
    "fta": 0,
    "name": "Tyson Carter",
    "pts": 3,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   }
  },
  "teams": {

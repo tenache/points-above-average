@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Brancou Badio",
    "pts": 7,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "braxton-key-1": {
    "att": 11.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Braxton Key",
    "pts": 13,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "chris-silva-obame-correia-silva-1": {
    "att": 2.76,
@@ -26,7 +28,8 @@
    "fta": 4,
    "name": "Chris Silva Obame Correia Silva",
    "pts": 2,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "eleftherios-mantzoukas-1": {
    "att": 3.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Eleftherios Mantzoukas",
    "pts": 2,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "guerschon-yabusele-1": {
    "att": 6.76,
@@ -42,7 +46,8 @@
    "fta": 4,
    "name": "Guerschon Yabusele",
    "pts": 8,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "ignas-sargiunas-1": {
    "att": 3.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Ignas Sargiunas",
    "pts": 3,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "isaac-bonga-1": {
    "att": 2.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Isaac Bonga",
    "pts": 0,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "jerian-grant-1": {
    "att": 2.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Jerian Grant",
    "pts": 0,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "johnny-juzang-1": {
    "att": 5.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Johnny Juzang",
    "pts": 10,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "konstantinos-mitoglou-1": {
    "att": 3.76,
@@ -82,7 +91,8 @@
    "fta": 4,
    "name": "Dinos Mitoglou",
    "pts": 8,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "marcus-bingham-jr-1": {
    "att": 7.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Marcus Bingham Jr.",
    "pts": 5,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 2
   },
   "mathias-lessort-1": {
    "att": 13.4,
@@ -98,7 +109,8 @@
    "fta": 10,
    "name": "Mathias Lessort",
    "pts": 19,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "moustapha-fall-1": {
    "att": 1.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Moustapha Fall",
    "pts": 2,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "nicolo-melli-1": {
    "att": 4.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Nicolò Melli",
    "pts": 9,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   },
   "nigel-hayes-1": {
    "att": 16.32,
@@ -122,7 +136,8 @@
    "fta": 3,
    "name": "Nigel Hayes",
    "pts": 19,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "nikos-rogavopoulos-1": {
    "att": 4.32,
@@ -130,7 +145,8 @@
    "fta": 3,
    "name": "Nikos Rogkavopoulos",
    "pts": 10,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 0
   },
   "panagiotis-kalaitzakis-1": {
    "att": 1.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Panagiotis Kalaitzakis",
    "pts": 0,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 1
   },
   "sertac-sanli-1": {
    "att": 2.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Sertac Sanli",
    "pts": 0,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "shavon-shields-1": {
    "att": 6.76,
@@ -154,7 +172,8 @@
    "fta": 4,
    "name": "Shavon Shields",
    "pts": 6,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 3
   },
   "sylvain-francisco-1": {
    "att": 15.76,
@@ -162,7 +181,8 @@
    "fta": 4,
    "name": "Sylvain Francisco",
    "pts": 17,
-   "team": "panathinaikos"
+   "team": "panathinaikos",
+   "tov": 2
   },
   "talen-horton-tucker-1": {
    "att": 10.44,
@@ -170,7 +190,8 @@
    "fta": 1,
    "name": "Talen Horton-Tucker",
    "pts": 9,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 4
   },
   "trent-forrest-1": {
    "att": 3.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Trent Forrest",
    "pts": 2,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 1
   },
   "wade-baldwin-1": {
    "att": 10.88,
@@ -186,7 +208,8 @@
    "fta": 2,
    "name": "Wade Baldwin",
    "pts": 9,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 4
   },
   "will-clyburn-1": {
    "att": 5.0,
@@ -194,7 +217,8 @@
    "fta": 0,
    "name": "Will Clyburn",
    "pts": 6,
-   "team": "ulker-fenerbahce"
+   "team": "ulker-fenerbahce",
+   "tov": 0
   }
  },
  "teams": {

@@ -10,7 +10,8 @@
    "fta": 1,
    "name": "Alize Johnson",
    "pts": 3,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "allan-dokossi-1": {
    "att": 2.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Allan Dokossi",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "bodian-massa-1": {
    "att": 3.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Bodian Massa",
    "pts": 4,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "both-gach-1": {
    "att": 8.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Both Gach",
    "pts": 17,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "daulton-hommes-1": {
    "att": 0.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Daulton Hommes",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "david-lighty-1": {
    "att": 4.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "David Lighty",
    "pts": 2,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "hugo-besson-1": {
    "att": 10.2,
@@ -58,7 +64,8 @@
    "fta": 5,
    "name": "Hugo Besson",
    "pts": 16,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 2
   },
   "jae-crowder-1": {
    "att": 14.08,
@@ -66,7 +73,8 @@
    "fta": 7,
    "name": "Jae Crowder",
    "pts": 11,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 3
   },
   "jeremy-morgan-1": {
    "att": 3.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Jeremy Morgan",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "joel-ayayi-1": {
    "att": 5.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Joel Ayayi",
    "pts": 8,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 2
   },
   "joel-bolomboy-1": {
    "att": 1.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Joel Bolomboy",
    "pts": 3,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 4
   },
   "leopold-cavaliere-1": {
    "att": 3.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Leopold Cavaliere",
    "pts": 4,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "marc-owen-fodzo-dada-1": {
    "att": 2.44,
@@ -106,7 +118,8 @@
    "fta": 1,
    "name": "Marc-Owen Fodzo Dada",
    "pts": 0,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   },
   "mouhamed-faye-1": {
    "att": 6.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Mouhamed Faye",
    "pts": 9,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "nadir-hifi-1": {
    "att": 24.64,
@@ -122,7 +136,8 @@
    "fta": 6,
    "name": "Nadir Hifi",
    "pts": 30,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 4
   },
   "nate-sestina-1": {
    "att": 6.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Nate Sestina",
    "pts": 5,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 1
   },
   "patty-mills-1": {
    "att": 13.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Patty Mills",
    "pts": 21,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 6
   },
   "sebastian-herrera-1": {
    "att": 8.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Sebastian Herrera",
    "pts": 6,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "terry-tarpey-1": {
    "att": 0.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Terry Tarpey",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "tj-warren-1": {
    "att": 9.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "T.J. Warren",
    "pts": 9,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "tremont-waters-1": {
    "att": 8.2,
@@ -170,7 +190,8 @@
    "fta": 5,
    "name": "Tremont Waters",
    "pts": 19,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 3
   },
   "tyson-etienne-1": {
    "att": 18.32,
@@ -178,7 +199,8 @@
    "fta": 3,
    "name": "Tyson Etienne",
    "pts": 27,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "yves-pons-1": {
    "att": 0.0,
@@ -186,7 +208,8 @@
    "fta": 0,
    "name": "Yves Pons",
    "pts": 0,
-   "team": "villeurbanne"
+   "team": "villeurbanne",
+   "tov": 0
   }
  },
  "teams": {

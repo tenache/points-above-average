@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Chima Moneke",
    "pts": 5,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "chris-jones-2": {
    "att": 10.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Chris Jones",
    "pts": 9,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "david-kramer-1": {
    "att": 5.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "David Krämer",
    "pts": 0,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "davion-mintz-1": {
    "att": 4.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Davion Mintz",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "dejan-davidovac-1": {
    "att": 4.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Dejan Davidovac",
    "pts": 3,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "dwayne-bacon-1": {
    "att": 15.76,
@@ -50,7 +55,8 @@
    "fta": 4,
    "name": "Dwayne Bacon",
    "pts": 13,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "ebuka-izundu-1": {
    "att": 4.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Ebuka Izundu",
    "pts": 8,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 2
   },
   "elie-okobo-1": {
    "att": 13.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Élie Okobo",
    "pts": 10,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "jared-butler-1": {
    "att": 10.44,
@@ -74,7 +82,8 @@
    "fta": 1,
    "name": "Jared Butler",
    "pts": 11,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "jaron-blossomgame-1": {
    "att": 5.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Jaron Blossomgame",
    "pts": 7,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "jordan-nwora-1": {
    "att": 13.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Jordan Nwora",
    "pts": 20,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "kosta-kondic-1": {
    "att": 1.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Kosta Kondic",
    "pts": 1,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "mamadi-diakite-1": {
    "att": 5.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Mamadi Diakite",
    "pts": 7,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "mckinley-wright-iv-1": {
    "att": 4.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "McKinley Wright IV",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "mfiondu-kabengele-1": {
    "att": 4.88,
@@ -122,7 +136,8 @@
    "fta": 2,
    "name": "Mfiondu Kabengele",
    "pts": 8,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 4
   },
   "nemanja-dangubic-1": {
    "att": 2.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Nemanja Dangubic",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "nick-weiler-babb-1": {
    "att": 2.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Nick Weiler-Babb",
    "pts": 2,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 3
   },
   "ognjen-dobric-1": {
    "att": 0.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Ognjen Dobrić",
    "pts": 0,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "patrick-baldwin-jr-1": {
    "att": 2.3200000000000003,
@@ -154,7 +172,8 @@
    "fta": 3,
    "name": "Patrick Baldwin Jr.",
    "pts": 3,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "semi-ojeleye-1": {
    "att": 8.64,
@@ -162,7 +181,8 @@
    "fta": 6,
    "name": "Semi Ojeleye",
    "pts": 12,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "thomas-walkup-1": {
    "att": 5.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Thomas Walkup",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "tornike-shengelia-1": {
    "att": 6.640000000000001,
@@ -178,7 +199,8 @@
    "fta": 6,
    "name": "Tornike Shengelia",
    "pts": 12,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "tyson-carter-1": {
    "att": 6.0,
@@ -186,7 +208,8 @@
    "fta": 0,
    "name": "Tyson Carter",
    "pts": 4,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   }
  },
  "teams": {

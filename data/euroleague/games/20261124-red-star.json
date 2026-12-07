@@ -10,7 +10,8 @@
    "fta": 9,
    "name": "Aliou Diarra",
    "pts": 13,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "awudu-abass-1": {
    "att": 2.88,
@@ -18,7 +19,8 @@
    "fta": 2,
    "name": "Awudu Abass",
    "pts": 4,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "chima-moneke-1": {
    "att": 12.32,
@@ -26,7 +28,8 @@
    "fta": 3,
    "name": "Chima Moneke",
    "pts": 20,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 2
   },
   "chris-jones-2": {
    "att": 9.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Chris Jones",
    "pts": 6,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "christian-koloko-1": {
    "att": 9.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Christian Koloko",
    "pts": 8,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "daniel-hackett-1": {
    "att": 3.88,
@@ -50,7 +55,8 @@
    "fta": 2,
    "name": "Daniel Hackett",
    "pts": 4,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 2
   },
   "david-kramer-1": {
    "att": 3.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "David Krämer",
    "pts": 2,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "dejan-davidovac-1": {
    "att": 1.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Dejan Davidovac",
    "pts": 3,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "derrick-alston-jr-1": {
    "att": 7.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Derrick Alston Jr",
    "pts": 15,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "jared-butler-1": {
    "att": 13.44,
@@ -82,7 +91,8 @@
    "fta": 1,
    "name": "Jared Butler",
    "pts": 17,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "johnathan-motley-1": {
    "att": 3.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Johnathan Motley",
    "pts": 2,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "jordan-nwora-1": {
    "att": 12.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Jordan Nwora",
    "pts": 12,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "kessler-edwards-1": {
    "att": 8.44,
@@ -106,7 +118,8 @@
    "fta": 1,
    "name": "Kessler Edwards",
    "pts": 15,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "kevin-kokila-1": {
    "att": 2.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Kevin Kokila",
    "pts": 3,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "marcus-carr-1": {
    "att": 15.32,
@@ -122,7 +136,8 @@
    "fta": 3,
    "name": "Marcus Carr",
    "pts": 13,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "mouhamet-diouf-1": {
    "att": 8.52,
@@ -130,7 +145,8 @@
    "fta": 8,
    "name": "Mouhamet Diouf",
    "pts": 10,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "nick-weiler-babb-1": {
    "att": 2.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Nick Weiler-Babb",
    "pts": 3,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "ognjen-dobric-1": {
    "att": 2.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Ognjen Dobrić",
    "pts": 4,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "rasheed-bello-1": {
    "att": 4.76,
@@ -154,7 +172,8 @@
    "fta": 4,
    "name": "Rasheed Bello",
    "pts": 5,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "semi-ojeleye-1": {
    "att": 2.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Semi Ojeleye",
    "pts": 5,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "tommaso-baldasso-1": {
    "att": 2.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Tommaso Baldasso",
    "pts": 2,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 0
   },
   "trent-frazier-1": {
    "att": 10.32,
@@ -178,7 +199,8 @@
    "fta": 3,
    "name": "Trent Frazier",
    "pts": 11,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   },
   "tyson-carter-1": {
    "att": 4.88,
@@ -186,7 +208,8 @@
    "fta": 2,
    "name": "Tyson Carter",
    "pts": 2,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 2
   },
   "wendell-moore-jr-1": {
    "att": 8.0,
@@ -194,7 +217,8 @@
    "fta": 0,
    "name": "Wendell Moore Jr",
    "pts": 13,
-   "team": "virtus-bologna"
+   "team": "virtus-bologna",
+   "tov": 1
   }
  },
  "teams": {

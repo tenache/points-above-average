@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Alec Peters",
    "pts": 13,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "darius-thompson-1": {
    "att": 8.88,
@@ -18,7 +19,8 @@
    "fta": 2,
    "name": "Darius Thompson",
    "pts": 12,
-   "team": "milano"
+   "team": "milano",
+   "tov": 2
   },
   "devin-booker-1": {
    "att": 4.88,
@@ -26,7 +28,8 @@
    "fta": 2,
    "name": "Devin Booker",
    "pts": 4,
-   "team": "milano"
+   "team": "milano",
+   "tov": 2
   },
   "devon-hall-1": {
    "att": 6.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Devon Hall",
    "pts": 5,
-   "team": "milano"
+   "team": "milano",
+   "tov": 2
   },
   "garrison-mathews-1": {
    "att": 6.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Garrison Mathews",
    "pts": 3,
-   "team": "milano"
+   "team": "milano",
+   "tov": 0
   },
   "jason-burnell-1": {
    "att": 7.32,
@@ -50,7 +55,8 @@
    "fta": 3,
    "name": "Jason Burnell",
    "pts": 15,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "joel-parra-1": {
    "att": 11.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Joel Parra",
    "pts": 12,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "josh-nebo-1": {
    "att": 9.2,
@@ -66,7 +73,8 @@
    "fta": 5,
    "name": "Josh Nebo",
    "pts": 11,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "justin-minaya-1": {
    "att": 0.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Justin Minaya",
    "pts": 1,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "justin-robinson-3": {
    "att": 10.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Justin Robinson",
    "pts": 10,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 4
   },
   "kevin-punter-1": {
    "att": 17.32,
@@ -90,7 +100,8 @@
    "fta": 3,
    "name": "Kevin Punter",
    "pts": 17,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "leandro-bolmaro-1": {
    "att": 8.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Leandro Bolmaro",
    "pts": 12,
-   "team": "milano"
+   "team": "milano",
+   "tov": 4
   },
   "marko-guduric-1": {
    "att": 2.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Marko Gudurić",
    "pts": 2,
-   "team": "milano"
+   "team": "milano",
+   "tov": 3
   },
   "moses-wright-1": {
    "att": 5.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Moses Wright",
    "pts": 6,
-   "team": "milano"
+   "team": "milano",
+   "tov": 4
   },
   "olek-balcerowski-1": {
    "att": 0.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Olek Balcerowski",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "olivier-nkamhoua-1": {
    "att": 3.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Olivier Nkamhoua",
    "pts": 4,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "rj-cole-1": {
    "att": 7.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "R.J. Cole",
    "pts": 9,
-   "team": "milano"
+   "team": "milano",
+   "tov": 1
   },
   "stanley-umude-1": {
    "att": 3.88,
@@ -146,7 +163,8 @@
    "fta": 2,
    "name": "Stanley Umude",
    "pts": 7,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "tosan-evbuomwan-1": {
    "att": 1.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Tosan Evbuomwan",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "tyrese-martin-1": {
    "att": 13.44,
@@ -162,7 +181,8 @@
    "fta": 1,
    "name": "Tyrese Martin",
    "pts": 14,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "umoja-gibson-1": {
    "att": 6.88,
@@ -170,7 +190,8 @@
    "fta": 2,
    "name": "Umoja Gibson",
    "pts": 13,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   }
  },
  "teams": {

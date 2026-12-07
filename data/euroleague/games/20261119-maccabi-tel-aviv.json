@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Armando Bacot",
    "pts": 4,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "bonzie-colson-1": {
    "att": 3.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Bonzie Colson",
    "pts": 0,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "daniel-theis-1": {
    "att": 6.88,
@@ -26,7 +28,8 @@
    "fta": 2,
    "name": "Daniel Theis",
    "pts": 8,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "dwayne-bacon-1": {
    "att": 13.2,
@@ -34,7 +37,8 @@
    "fta": 5,
    "name": "Dwayne Bacon",
    "pts": 18,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "dzanan-musa-1": {
    "att": 3.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Dzanan Musa",
    "pts": 2,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "elie-okobo-1": {
    "att": 8.44,
@@ -50,7 +55,8 @@
    "fta": 1,
    "name": "Élie Okobo",
    "pts": 8,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "filip-petrusev-1": {
    "att": 5.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Filip Petrušev",
    "pts": 6,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "jaron-blossomgame-1": {
    "att": 5.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Jaron Blossomgame",
    "pts": 9,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "jaylen-hoard-1": {
    "att": 2.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Jaylen Hoard",
    "pts": 4,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "jimmy-clark-iii-1": {
    "att": 10.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Jimmy Clark III",
    "pts": 8,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 3
   },
   "kamar-baldwin-1": {
    "att": 10.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Kamar Baldwin",
    "pts": 12,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 2
   },
   "keaton-wallace-1": {
    "att": 7.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Keaton Wallace",
    "pts": 7,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "mamadi-diakite-1": {
    "att": 1.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Mamadi Diakite",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "marcelo-huertas-1": {
    "att": 1.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Marcelinho Huertas",
    "pts": 4,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "mckinley-wright-iv-1": {
    "att": 6.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "McKinley Wright IV",
    "pts": 2,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "mfiondu-kabengele-1": {
    "att": 10.64,
@@ -130,7 +145,8 @@
    "fta": 6,
    "name": "Mfiondu Kabengele",
    "pts": 9,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "nemanja-dangubic-1": {
    "att": 4.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Nemanja Dangubic",
    "pts": 8,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "oshea-brissett-1": {
    "att": 3.88,
@@ -146,7 +163,8 @@
    "fta": 2,
    "name": "Oshea Brissett",
    "pts": 7,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "roman-sorkin-1": {
    "att": 4.76,
@@ -154,7 +172,8 @@
    "fta": 4,
    "name": "Roman Sorkin",
    "pts": 7,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 3
   },
   "thomas-walkup-1": {
    "att": 2.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Thomas Walkup",
    "pts": 8,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "tornike-shengelia-1": {
    "att": 7.76,
@@ -170,7 +190,8 @@
    "fta": 4,
    "name": "Tornike Shengelia",
    "pts": 6,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "yam-madar-1": {
    "att": 12.08,
@@ -178,7 +199,8 @@
    "fta": 7,
    "name": "Yam Madar",
    "pts": 17,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 2
   }
  },
  "teams": {

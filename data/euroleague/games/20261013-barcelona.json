@@ -10,7 +10,8 @@
    "fta": 4,
    "name": "Agustin Ubal",
    "pts": 6,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "armando-bacot-1": {
    "att": 2.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Armando Bacot",
    "pts": 0,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "bonzie-colson-1": {
    "att": 9.32,
@@ -26,7 +28,8 @@
    "fta": 3,
    "name": "Bonzie Colson",
    "pts": 12,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 2
   },
   "daniel-theis-1": {
    "att": 7.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Daniel Theis",
    "pts": 11,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "dario-brizuela-1": {
    "att": 6.44,
@@ -42,7 +46,8 @@
    "fta": 1,
    "name": "Darío Brizuela",
    "pts": 1,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "gabriel-lundberg-1": {
    "att": 8.08,
@@ -50,7 +55,8 @@
    "fta": 7,
    "name": "Gabriel Lundberg",
    "pts": 13,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 3
   },
   "jaylen-hoard-1": {
    "att": 4.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Jaylen Hoard",
    "pts": 4,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 3
   },
   "jimmy-clark-iii-1": {
    "att": 8.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Jimmy Clark III",
    "pts": 9,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "joel-parra-1": {
    "att": 6.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Joel Parra",
    "pts": 11,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "josh-nebo-1": {
    "att": 4.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Josh Nebo",
    "pts": 5,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "justin-robinson-3": {
    "att": 7.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Justin Robinson",
    "pts": 11,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "keaton-wallace-1": {
    "att": 5.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Keaton Wallace",
    "pts": 5,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "kevin-punter-1": {
    "att": 13.64,
@@ -106,7 +118,8 @@
    "fta": 6,
    "name": "Kevin Punter",
    "pts": 19,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "olek-balcerowski-1": {
    "att": 2.88,
@@ -114,7 +127,8 @@
    "fta": 2,
    "name": "Olek Balcerowski",
    "pts": 6,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "olivier-nkamhoua-1": {
    "att": 3.3200000000000003,
@@ -122,7 +136,8 @@
    "fta": 3,
    "name": "Olivier Nkamhoua",
    "pts": 5,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "oshea-brissett-1": {
    "att": 4.44,
@@ -130,7 +145,8 @@
    "fta": 1,
    "name": "Oshea Brissett",
    "pts": 7,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "roman-sorkin-1": {
    "att": 5.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Roman Sorkin",
    "pts": 2,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "stanley-umude-1": {
    "att": 0.0,
@@ -146,7 +163,8 @@
    "fta": 0,
    "name": "Stanley Umude",
    "pts": 0,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "tj-leaf-1": {
    "att": 2.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "T.J. Leaf",
    "pts": 2,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   },
   "tosan-evbuomwan-1": {
    "att": 5.88,
@@ -162,7 +181,8 @@
    "fta": 2,
    "name": "Tosan Evbuomwan",
    "pts": 6,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "tyrese-martin-1": {
    "att": 6.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Tyrese Martin",
    "pts": 7,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "umoja-gibson-1": {
    "att": 6.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Umoja Gibson",
    "pts": 13,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 4
   },
   "will-rayman-1": {
    "att": 0.0,
@@ -186,7 +208,8 @@
    "fta": 0,
    "name": "Will Rayman",
    "pts": 0,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 0
   },
   "yam-madar-1": {
    "att": 12.76,
@@ -194,7 +217,8 @@
    "fta": 4,
    "name": "Yam Madar",
    "pts": 22,
-   "team": "maccabi-tel-aviv"
+   "team": "maccabi-tel-aviv",
+   "tov": 1
   }
  },
  "teams": {

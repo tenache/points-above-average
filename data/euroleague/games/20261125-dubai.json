@@ -10,7 +10,8 @@
    "fta": 3,
    "name": "Alessandro Pajola",
    "pts": 10,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "antonio-reeves-1": {
    "att": 3.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Antonio Reeves",
    "pts": 3,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "arijan-lakic-1": {
    "att": 2.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Arijan Lakić",
    "pts": 2,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "carlik-jones-1": {
    "att": 17.32,
@@ -34,7 +37,8 @@
    "fta": 3,
    "name": "Carlik Jones",
    "pts": 21,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "chris-silva-obame-correia-silva-1": {
    "att": 0.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Chris Silva Obame Correia Silva",
    "pts": 0,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "dwayne-bacon-1": {
    "att": 15.44,
@@ -50,7 +55,8 @@
    "fta": 1,
    "name": "Dwayne Bacon",
    "pts": 13,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 5
   },
   "dzanan-musa-1": {
    "att": 8.52,
@@ -58,7 +64,8 @@
    "fta": 8,
    "name": "Dzanan Musa",
    "pts": 11,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "elie-okobo-1": {
    "att": 7.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "Élie Okobo",
    "pts": 4,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "filip-petrusev-1": {
    "att": 7.32,
@@ -74,7 +82,8 @@
    "fta": 3,
    "name": "Filip Petrušev",
    "pts": 11,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "jaron-blossomgame-1": {
    "att": 8.08,
@@ -82,7 +91,8 @@
    "fta": 7,
    "name": "Jaron Blossomgame",
    "pts": 13,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "kevarrius-hayes-1": {
    "att": 7.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Kevarrius Hayes",
    "pts": 8,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 3
   },
   "kyle-allman-jr-1": {
    "att": 9.64,
@@ -98,7 +109,8 @@
    "fta": 6,
    "name": "Kyle Allman Jr.",
    "pts": 9,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "marcelo-huertas-1": {
    "att": 2.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Marcelinho Huertas",
    "pts": 2,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "mario-nakic-1": {
    "att": 0.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Mario Nakić",
    "pts": 0,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 2
   },
   "mckinley-wright-iv-1": {
    "att": 6.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "McKinley Wright IV",
    "pts": 2,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "mfiondu-kabengele-1": {
    "att": 17.32,
@@ -130,7 +145,8 @@
    "fta": 3,
    "name": "Mfiondu Kabengele",
    "pts": 11,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   },
   "nemanja-dangubic-1": {
    "att": 2.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Nemanja Dangubic",
    "pts": 2,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "nikola-tanaskovic-1": {
    "att": 8.88,
@@ -146,7 +163,8 @@
    "fta": 2,
    "name": "Nikola Tanaskovic",
    "pts": 12,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "robert-franks-1": {
    "att": 8.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Robert Franks",
    "pts": 10,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "tonye-jekiri-1": {
    "att": 6.44,
@@ -162,7 +181,8 @@
    "fta": 1,
    "name": "Tonye Jekiri",
    "pts": 7,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "tornike-shengelia-1": {
    "att": 4.0,
@@ -170,7 +190,8 @@
    "fta": 0,
    "name": "Tornike Shengelia",
    "pts": 2,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "vanja-marinkovic-1": {
    "att": 2.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Vanja Marinković",
    "pts": 2,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   }
  },
  "teams": {

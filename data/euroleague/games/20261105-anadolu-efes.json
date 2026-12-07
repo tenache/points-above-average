@@ -16,7 +16,8 @@
    "fta": 2,
    "name": "Alize Johnson",
    "pts": 1,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "allan-dokossi-1": {
    "att": 3.0,
@@ -24,7 +25,8 @@
    "fta": 0,
    "name": "Allan Dokossi",
    "pts": 0,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 4
   },
   "bruno-fernando-1": {
    "att": 9.2,
@@ -32,7 +34,8 @@
    "fta": 5,
    "name": "Bruno Fernando",
    "pts": 14,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 2
   },
   "cameron-payne-1": {
    "att": 24.32,
@@ -40,7 +43,8 @@
    "fta": 3,
    "name": "Cameron Payne",
    "pts": 33,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 2
   },
   "collin-malcolm-1": {
    "att": 13.32,
@@ -48,7 +52,8 @@
    "fta": 3,
    "name": "Collin Malcolm",
    "pts": 20,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 2
   },
   "ercan-osmani-1": {
    "att": 3.0,
@@ -56,7 +61,8 @@
    "fta": 0,
    "name": "Ercan Osmani",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "erkan-yilmaz-1": {
    "att": 0.0,
@@ -64,7 +70,8 @@
    "fta": 0,
    "name": "Erkan Yilmaz",
    "pts": 0,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "george-papagiannis-1": {
    "att": 0.0,
@@ -72,7 +79,8 @@
    "fta": 0,
    "name": "Georgios Papagiannis",
    "pts": 0,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "jared-rhoden-1": {
    "att": 8.0,
@@ -80,7 +88,8 @@
    "fta": 0,
    "name": "Jared Rhoden",
    "pts": 14,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "jeremy-morgan-1": {
    "att": 5.0,
@@ -88,7 +97,8 @@
    "fta": 0,
    "name": "Jeremy Morgan",
    "pts": 3,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "joao-marcello-cardoso-pereira-1": {
    "att": 4.88,
@@ -96,7 +106,8 @@
    "fta": 2,
    "name": "Joao Marcello Cardoso Pereira",
    "pts": 8,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "joel-ayayi-1": {
    "att": 4.88,
@@ -104,7 +115,8 @@
    "fta": 2,
    "name": "Joel Ayayi",
    "pts": 2,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 3
   },
   "jordan-loyd-1": {
    "att": 5.88,
@@ -112,7 +124,8 @@
    "fta": 2,
    "name": "Jordan Loyd",
    "pts": 3,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "kai-jones-1": {
    "att": 0.88,
@@ -120,7 +133,8 @@
    "fta": 2,
    "name": "Kai Jones",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "leopold-cavaliere-1": {
    "att": 1.0,
@@ -128,7 +142,8 @@
    "fta": 0,
    "name": "Leopold Cavaliere",
    "pts": 2,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "matthew-strazel-1": {
    "att": 6.88,
@@ -136,7 +151,8 @@
    "fta": 2,
    "name": "Matthew Strazel",
    "pts": 4,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 4
   },
   "mouhamed-faye-1": {
    "att": 3.88,
@@ -144,7 +160,8 @@
    "fta": 2,
    "name": "Mouhamed Faye",
    "pts": 7,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "nadir-hifi-1": {
    "att": 17.08,
@@ -152,7 +169,8 @@
    "fta": 7,
    "name": "Nadir Hifi",
    "pts": 28,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 4
   },
   "santiago-yusta-1": {
    "att": 5.88,
@@ -160,7 +178,8 @@
    "fta": 2,
    "name": "Santiago Yusta",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 2
   },
   "sebastian-herrera-1": {
    "att": 4.32,
@@ -168,7 +187,8 @@
    "fta": 3,
    "name": "Sebastian Herrera",
    "pts": 5,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   },
   "tj-warren-1": {
    "att": 10.44,
@@ -176,7 +196,8 @@
    "fta": 1,
    "name": "T.J. Warren",
    "pts": 13,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 1
   },
   "tyson-etienne-1": {
    "att": 14.44,
@@ -184,7 +205,8 @@
    "fta": 1,
    "name": "Tyson Etienne",
    "pts": 12,
-   "team": "paris-basket"
+   "team": "paris-basket",
+   "tov": 0
   }
  },
  "teams": {

@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "A.J. Lawson",
    "pts": 6,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 2
   },
   "alessandro-pajola-1": {
    "att": 3.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Alessandro Pajola",
    "pts": 9,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 2
   },
   "antonio-reeves-1": {
    "att": 5.0,
@@ -26,7 +28,8 @@
    "fta": 0,
    "name": "Antonio Reeves",
    "pts": 0,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "arijan-lakic-1": {
    "att": 5.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Arijan Lakić",
    "pts": 5,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "carlik-jones-1": {
    "att": 14.76,
@@ -42,7 +46,8 @@
    "fta": 4,
    "name": "Carlik Jones",
    "pts": 16,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 2
   },
   "chris-duarte-1": {
    "att": 8.44,
@@ -50,7 +55,8 @@
    "fta": 1,
    "name": "Chris Duarte",
    "pts": 15,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 4
   },
   "clement-frisch-1": {
    "att": 5.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Clement Frisch",
    "pts": 8,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "dj-stewart-jr-1": {
    "att": 8.0,
@@ -66,7 +73,8 @@
    "fta": 0,
    "name": "D.J. Stewart Jr.",
    "pts": 6,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "ethan-thompson-1": {
    "att": 2.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Ethan Thompson",
    "pts": 4,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "kenneth-faried-1": {
    "att": 9.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Kenneth Faried",
    "pts": 8,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "kobi-simmons-1": {
    "att": 9.44,
@@ -90,7 +100,8 @@
    "fta": 1,
    "name": "Kobi Simmons",
    "pts": 5,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 3
   },
   "luca-vildoza-1": {
    "att": 7.0,
@@ -98,7 +109,8 @@
    "fta": 0,
    "name": "Luca Vildoza",
    "pts": 2,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "matteo-spagnolo-1": {
    "att": 5.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Matteo Spagnolo",
    "pts": 6,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 2
   },
   "nikola-tanaskovic-1": {
    "att": 8.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Nikola Tanaskovic",
    "pts": 14,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 1
   },
   "robert-franks-1": {
    "att": 6.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Robert Franks",
    "pts": 7,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "rodions-kurucs-1": {
    "att": 5.76,
@@ -130,7 +145,8 @@
    "fta": 4,
    "name": "Rodions Kurucs",
    "pts": 10,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 3
   },
   "stefan-joksimovic-1": {
    "att": 3.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Stefan Joksimovic",
    "pts": 2,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "tonye-jekiri-1": {
    "att": 11.32,
@@ -146,7 +163,8 @@
    "fta": 3,
    "name": "Tonye Jekiri",
    "pts": 17,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   },
   "vanja-marinkovic-1": {
    "att": 6.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Vanja Marinković",
    "pts": 6,
-   "team": "partizan"
+   "team": "partizan",
+   "tov": 0
   }
  },
  "teams": {

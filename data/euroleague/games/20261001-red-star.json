@@ -16,7 +16,8 @@
    "fta": 0,
    "name": "Bruno Fernando",
    "pts": 4,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 5
   },
   "chima-moneke-1": {
    "att": 12.88,
@@ -24,7 +25,8 @@
    "fta": 2,
    "name": "Chima Moneke",
    "pts": 18,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 2
   },
   "chris-jones-2": {
    "att": 4.88,
@@ -32,7 +34,8 @@
    "fta": 2,
    "name": "Chris Jones",
    "pts": 1,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "collin-malcolm-1": {
    "att": 4.88,
@@ -40,7 +43,8 @@
    "fta": 2,
    "name": "Collin Malcolm",
    "pts": 5,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "david-kramer-1": {
    "att": 4.88,
@@ -48,7 +52,8 @@
    "fta": 2,
    "name": "David Krämer",
    "pts": 9,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 2
   },
   "ebuka-izundu-1": {
    "att": 4.0,
@@ -56,7 +61,8 @@
    "fta": 0,
    "name": "Ebuka Izundu",
    "pts": 2,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 3
   },
   "ercan-osmani-1": {
    "att": 5.0,
@@ -64,7 +70,8 @@
    "fta": 0,
    "name": "Ercan Osmani",
    "pts": 2,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "fatts-russell-1": {
    "att": 5.0,
@@ -72,7 +79,8 @@
    "fta": 0,
    "name": "Fatts Russell",
    "pts": 3,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "jared-butler-1": {
    "att": 6.44,
@@ -80,7 +88,8 @@
    "fta": 1,
    "name": "Jared Butler",
    "pts": 3,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "johnathan-motley-1": {
    "att": 0.0,
@@ -88,7 +97,8 @@
    "fta": 0,
    "name": "Johnathan Motley",
    "pts": 0,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "jordan-loyd-1": {
    "att": 9.76,
@@ -96,7 +106,8 @@
    "fta": 4,
    "name": "Jordan Loyd",
    "pts": 17,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "jordan-nwora-1": {
    "att": 10.32,
@@ -104,7 +115,8 @@
    "fta": 3,
    "name": "Jordan Nwora",
    "pts": 12,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 3
   },
   "kai-jones-1": {
    "att": 0.0,
@@ -112,7 +124,8 @@
    "fta": 0,
    "name": "Kai Jones",
    "pts": 0,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 0
   },
   "matthew-strazel-1": {
    "att": 13.76,
@@ -120,7 +133,8 @@
    "fta": 4,
    "name": "Matthew Strazel",
    "pts": 13,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 2
   },
   "mike-james-1": {
    "att": 14.32,
@@ -128,7 +142,8 @@
    "fta": 3,
    "name": "Mike James",
    "pts": 11,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 2
   },
   "nick-weiler-babb-1": {
    "att": 8.0,
@@ -136,7 +151,8 @@
    "fta": 0,
    "name": "Nick Weiler-Babb",
    "pts": 2,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "ognjen-dobric-1": {
    "att": 12.88,
@@ -144,7 +160,8 @@
    "fta": 2,
    "name": "Ognjen Dobrić",
    "pts": 10,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "pj-dozier-1": {
    "att": 8.0,
@@ -152,7 +169,8 @@
    "fta": 0,
    "name": "PJ Dozier",
    "pts": 4,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 1
   },
   "santiago-yusta-1": {
    "att": 0.0,
@@ -160,7 +178,8 @@
    "fta": 0,
    "name": "Santiago Yusta",
    "pts": 0,
-   "team": "anadolu-efes"
+   "team": "anadolu-efes",
+   "tov": 2
   },
   "semi-ojeleye-1": {
    "att": 7.08,
@@ -168,7 +187,8 @@
    "fta": 7,
    "name": "Semi Ojeleye",
    "pts": 9,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   },
   "stefan-miljenovic-1": {
    "att": 0.0,
@@ -176,7 +196,8 @@
    "fta": 0,
    "name": "Stefan Miljenovic",
    "pts": 0,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 0
   },
   "tyson-carter-1": {
    "att": 8.76,
@@ -184,7 +205,8 @@
    "fta": 4,
    "name": "Tyson Carter",
    "pts": 11,
-   "team": "red-star"
+   "team": "red-star",
+   "tov": 1
   }
  },
  "teams": {

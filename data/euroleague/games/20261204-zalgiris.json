@@ -10,7 +10,8 @@
    "fta": 0,
    "name": "Arnas Butkevicius",
    "pts": 3,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "azuolas-tubelis-1": {
    "att": 8.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Azuolas Tubelis",
    "pts": 8,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "carsen-edwards-1": {
    "att": 19.76,
@@ -26,7 +28,8 @@
    "fta": 4,
    "name": "Carsen Edwards",
    "pts": 22,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "davion-mintz-1": {
    "att": 1.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Davion Mintz",
    "pts": 0,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "dustin-sleva-1": {
    "att": 4.88,
@@ -42,7 +46,8 @@
    "fta": 2,
    "name": "Dustin Sleva",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "dwayne-bacon-1": {
    "att": 11.88,
@@ -50,7 +55,8 @@
    "fta": 2,
    "name": "Dwayne Bacon",
    "pts": 15,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "dzanan-musa-1": {
    "att": 7.76,
@@ -58,7 +64,8 @@
    "fta": 4,
    "name": "Dzanan Musa",
    "pts": 11,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "edgaras-ulanovas-1": {
    "att": 8.88,
@@ -66,7 +73,8 @@
    "fta": 2,
    "name": "Edgaras Ulanovas",
    "pts": 9,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "elie-okobo-1": {
    "att": 10.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Élie Okobo",
    "pts": 13,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "filip-petrusev-1": {
    "att": 9.64,
@@ -82,7 +91,8 @@
    "fta": 6,
    "name": "Filip Petrušev",
    "pts": 12,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "jaron-blossomgame-1": {
    "att": 2.44,
@@ -90,7 +100,8 @@
    "fta": 1,
    "name": "Jaron Blossomgame",
    "pts": 5,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "jonas-valanciunas-1": {
    "att": 11.2,
@@ -98,7 +109,8 @@
    "fta": 5,
    "name": "Jonas Valančiūnas",
    "pts": 18,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "keenan-evans-1": {
    "att": 2.0,
@@ -106,7 +118,8 @@
    "fta": 0,
    "name": "Keenan Evans",
    "pts": 2,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "kosta-kondic-1": {
    "att": 4.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Kosta Kondic",
    "pts": 12,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "mamadi-diakite-1": {
    "att": 5.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Mamadi Diakite",
    "pts": 2,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "maodo-lo-1": {
    "att": 2.88,
@@ -130,7 +145,8 @@
    "fta": 2,
    "name": "Maodo Lô",
    "pts": 4,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "marcelo-huertas-1": {
    "att": 7.0,
@@ -138,7 +154,8 @@
    "fta": 0,
    "name": "Marcelinho Huertas",
    "pts": 7,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 1
   },
   "marek-blazevic-1": {
    "att": 4.88,
@@ -146,7 +163,8 @@
    "fta": 2,
    "name": "Marek Blazevic",
    "pts": 4,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "marius-grigonis-1": {
    "att": 4.88,
@@ -154,7 +172,8 @@
    "fta": 2,
    "name": "Marius Grigonis",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "mckinley-wright-iv-1": {
    "att": 5.0,
@@ -162,7 +181,8 @@
    "fta": 0,
    "name": "McKinley Wright IV",
    "pts": 2,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "mfiondu-kabengele-1": {
    "att": 10.32,
@@ -170,7 +190,8 @@
    "fta": 3,
    "name": "Mfiondu Kabengele",
    "pts": 12,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 0
   },
   "saben-lee-1": {
    "att": 4.32,
@@ -178,7 +199,8 @@
    "fta": 3,
    "name": "Saben Lee",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "sterling-brown-1": {
    "att": 5.88,
@@ -186,7 +208,8 @@
    "fta": 2,
    "name": "Sterling Brown",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "tornike-shengelia-1": {
    "att": 10.76,
@@ -194,7 +217,8 @@
    "fta": 4,
    "name": "Tornike Shengelia",
    "pts": 18,
-   "team": "dubai"
+   "team": "dubai",
+   "tov": 2
   }
  },
  "teams": {

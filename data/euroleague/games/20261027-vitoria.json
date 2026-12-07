@@ -10,7 +10,8 @@
    "fta": 4,
    "name": "A.J. Lawson",
    "pts": 17,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 3
   },
   "alberto-abalde-1": {
    "att": 3.0,
@@ -18,7 +19,8 @@
    "fta": 0,
    "name": "Alberto Abalde",
    "pts": 8,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "andres-feliz-1": {
    "att": 11.64,
@@ -26,7 +28,8 @@
    "fta": 6,
    "name": "Andrés Feliz",
    "pts": 12,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "chuma-okeke-1": {
    "att": 3.88,
@@ -34,7 +37,8 @@
    "fta": 2,
    "name": "Chuma Okeke",
    "pts": 5,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "clement-frisch-1": {
    "att": 5.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Clement Frisch",
    "pts": 2,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "damian-jones-1": {
    "att": 8.76,
@@ -50,7 +55,8 @@
    "fta": 4,
    "name": "Damian Jones",
    "pts": 13,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "damion-baugh-1": {
    "att": 8.88,
@@ -58,7 +64,8 @@
    "fta": 2,
    "name": "Damion Baugh",
    "pts": 10,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 4
   },
   "dj-stewart-jr-1": {
    "att": 7.32,
@@ -66,7 +73,8 @@
    "fta": 3,
    "name": "D.J. Stewart Jr.",
    "pts": 13,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "facu-campazzo-1": {
    "att": 7.0,
@@ -74,7 +82,8 @@
    "fta": 0,
    "name": "Facu Campazzo",
    "pts": 3,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "gabriele-procida-1": {
    "att": 1.88,
@@ -82,7 +91,8 @@
    "fta": 2,
    "name": "Gabriele Procida",
    "pts": 5,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 0
   },
   "jaime-pradilla-1": {
    "att": 3.0,
@@ -90,7 +100,8 @@
    "fta": 0,
    "name": "Jaime Pradilla",
    "pts": 2,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "kenneth-faried-1": {
    "att": 6.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Kenneth Faried",
    "pts": 7,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 3
   },
   "kobi-simmons-1": {
    "att": 15.2,
@@ -106,7 +118,8 @@
    "fta": 5,
    "name": "Kobi Simmons",
    "pts": 17,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 3
   },
   "marcio-santos-1": {
    "att": 6.76,
@@ -114,7 +127,8 @@
    "fta": 4,
    "name": "Marcio Santos",
    "pts": 8,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 1
   },
   "matteo-spagnolo-1": {
    "att": 2.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Matteo Spagnolo",
    "pts": 0,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "max-shulga-1": {
    "att": 2.0,
@@ -130,7 +145,8 @@
    "fta": 0,
    "name": "Max Shulga",
    "pts": 0,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "mikael-jantunen-1": {
    "att": 7.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Mikael Jantunen",
    "pts": 13,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 3
   },
   "stefan-joksimovic-1": {
    "att": 11.88,
@@ -146,7 +163,8 @@
    "fta": 2,
    "name": "Stefan Joksimovic",
    "pts": 12,
-   "team": "vitoria"
+   "team": "vitoria",
+   "tov": 0
   },
   "theo-maledon-1": {
    "att": 18.2,
@@ -154,7 +172,8 @@
    "fta": 5,
    "name": "Theo Maledon",
    "pts": 19,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   },
   "timothe-luwawu-cabarrot-1": {
    "att": 11.2,
@@ -162,7 +181,8 @@
    "fta": 5,
    "name": "Timothe Luwawu-Cabarrot",
    "pts": 14,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 2
   },
   "walter-tavares-1": {
    "att": 6.44,
@@ -170,7 +190,8 @@
    "fta": 1,
    "name": "Edy Tavares",
    "pts": 10,
-   "team": "real-madrid"
+   "team": "real-madrid",
+   "tov": 1
   }
  },
  "teams": {

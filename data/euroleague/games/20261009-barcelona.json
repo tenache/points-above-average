@@ -10,7 +10,8 @@
    "fta": 2,
    "name": "Arnas Butkevicius",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "azuolas-tubelis-1": {
    "att": 6.32,
@@ -18,7 +19,8 @@
    "fta": 3,
    "name": "Azuolas Tubelis",
    "pts": 8,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "carsen-edwards-1": {
    "att": 14.32,
@@ -26,7 +28,8 @@
    "fta": 3,
    "name": "Carsen Edwards",
    "pts": 19,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 3
   },
   "dario-brizuela-1": {
    "att": 9.0,
@@ -34,7 +37,8 @@
    "fta": 0,
    "name": "Darío Brizuela",
    "pts": 7,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "dustin-sleva-1": {
    "att": 8.0,
@@ -42,7 +46,8 @@
    "fta": 0,
    "name": "Dustin Sleva",
    "pts": 14,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "edgaras-ulanovas-1": {
    "att": 4.0,
@@ -50,7 +55,8 @@
    "fta": 0,
    "name": "Edgaras Ulanovas",
    "pts": 7,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "joel-parra-1": {
    "att": 5.0,
@@ -58,7 +64,8 @@
    "fta": 0,
    "name": "Joel Parra",
    "pts": 4,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "jonas-valanciunas-1": {
    "att": 7.76,
@@ -66,7 +73,8 @@
    "fta": 4,
    "name": "Jonas Valančiūnas",
    "pts": 12,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "josh-nebo-1": {
    "att": 3.88,
@@ -74,7 +82,8 @@
    "fta": 2,
    "name": "Josh Nebo",
    "pts": 4,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "juan-nunez-1": {
    "att": 3.0,
@@ -82,7 +91,8 @@
    "fta": 0,
    "name": "Juan Nunez",
    "pts": 4,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "justin-robinson-3": {
    "att": 13.88,
@@ -90,7 +100,8 @@
    "fta": 2,
    "name": "Justin Robinson",
    "pts": 20,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   },
   "kevin-punter-1": {
    "att": 10.88,
@@ -98,7 +109,8 @@
    "fta": 2,
    "name": "Kevin Punter",
    "pts": 9,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 3
   },
   "maodo-lo-1": {
    "att": 2.88,
@@ -106,7 +118,8 @@
    "fta": 2,
    "name": "Maodo Lô",
    "pts": 4,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 0
   },
   "marek-blazevic-1": {
    "att": 0.0,
@@ -114,7 +127,8 @@
    "fta": 0,
    "name": "Marek Blazevic",
    "pts": 0,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "marius-grigonis-1": {
    "att": 6.0,
@@ -122,7 +136,8 @@
    "fta": 0,
    "name": "Marius Grigonis",
    "pts": 12,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 1
   },
   "olek-balcerowski-1": {
    "att": 4.44,
@@ -130,7 +145,8 @@
    "fta": 1,
    "name": "Olek Balcerowski",
    "pts": 7,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "olivier-nkamhoua-1": {
    "att": 4.88,
@@ -138,7 +154,8 @@
    "fta": 2,
    "name": "Olivier Nkamhoua",
    "pts": 3,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "saben-lee-1": {
    "att": 9.76,
@@ -146,7 +163,8 @@
    "fta": 4,
    "name": "Saben Lee",
    "pts": 5,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 2
   },
   "stanley-umude-1": {
    "att": 5.0,
@@ -154,7 +172,8 @@
    "fta": 0,
    "name": "Stanley Umude",
    "pts": 6,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "sterling-brown-1": {
    "att": 4.32,
@@ -162,7 +181,8 @@
    "fta": 3,
    "name": "Sterling Brown",
    "pts": 2,
-   "team": "zalgiris"
+   "team": "zalgiris",
+   "tov": 4
   },
   "tosan-evbuomwan-1": {
    "att": 5.88,
@@ -170,7 +190,8 @@
    "fta": 2,
    "name": "Tosan Evbuomwan",
    "pts": 8,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 0
   },
   "tyrese-martin-1": {
    "att": 3.0,
@@ -178,7 +199,8 @@
    "fta": 0,
    "name": "Tyrese Martin",
    "pts": 6,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 2
   },
   "umoja-gibson-1": {
    "att": 1.0,
@@ -186,7 +208,8 @@
    "fta": 0,
    "name": "Umoja Gibson",
    "pts": 3,
-   "team": "barcelona"
+   "team": "barcelona",
+   "tov": 1
   }
  },
  "teams": {
