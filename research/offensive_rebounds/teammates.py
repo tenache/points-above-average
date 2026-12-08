@@ -6,6 +6,7 @@ and in games he misses. A game is {"id", "season", "misses": {team: reboundable 
 players with 0 minutes are left out. simulate() makes the same records, with a known answer.
 
 python -m research.offensive_rebounds.teammates sim    (the simulation; writes out/simulation.json)
+python -m research.offensive_rebounds.teammates        (the real check; writes out/teammates.json)
 """
 
 import json
@@ -14,6 +15,7 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).parent / "out"
 POOL = 20
 MIN_MISSED = 5
@@ -250,7 +252,89 @@ def run_simulation(seasons=50, reps=1000):
     return out
 
 
+# --- The real games -------------------------------------------------------------------------------
+
+def read_game(game_id, pbp_html, box_html):
+    """One real game as a record: minutes and offensive rebounds from the box score, reboundable
+    misses from the play-by-play (offensive rebounds that start a play, plus the other team's
+    defensive rebounds)."""
+    from bs4 import BeautifulSoup
+
+    from research.turnovers.possessions import events, possessions
+    from research.turnovers.turnovers import season
+
+    found, _ = events(pbp_html)
+    where = []
+    possessions(found, plays=True, where=where)
+    orb = {"away": 0, "home": 0}
+    drb = {"away": 0, "home": 0}
+    for (_, _, team, kind, _), index in where:
+        if kind == "orb" and index is not None:
+            orb[team] += 1
+    for _, _, team, kind, _ in found:
+        if kind == "drb":
+            drb[team] += 1
+    other = {"away": "home", "home": "away"}
+    soup = BeautifulSoup(box_html, "html.parser")
+    tables = [t for t in soup.find_all("table") if (t.get("id") or "").endswith("-game-basic")]
+    if len(tables) != 2:
+        raise ValueError(f"{game_id}: {len(tables)} box score tables")
+    record = {"id": game_id, "season": season(game_id), "misses": {}, "opp_drb": {}, "players": {}}
+    for side, table in zip(("away", "home"), tables):
+        team = table["id"].split("-")[1]
+        record["misses"][team] = orb[side] + drb[other[side]]
+        record["opp_drb"][team] = drb[other[side]]
+        for row in table.select("tbody tr"):
+            link = row.find("th", attrs={"data-stat": "player"})
+            mp = row.find(attrs={"data-stat": "mp"})
+            if link is None or link.find("a") is None or mp is None or not (mp.get("csk") or "").isdigit():
+                continue  # the Reserves header, or a player who didn't play
+            seconds = int(mp["csk"])
+            if seconds == 0:
+                continue
+            pid = link.find("a")["href"].rsplit("/", 1)[1].removesuffix(".html")
+            orb_cell = row.find(attrs={"data-stat": "orb"})
+            record["players"][pid] = (team, seconds / 60, int(orb_cell.get_text(strip=True) or 0))
+    return record
+
+
+def load_games():
+    games, missing = [], []
+    for page in sorted((ROOT / "cache").glob("boxscores_pbp_*.html")):
+        game_id = page.stem.rsplit("_", 1)[1]
+        box = ROOT / "cache" / f"boxscores_{game_id}.html"
+        if not box.exists():
+            missing.append(game_id)
+            continue
+        games.append(read_game(game_id, page.read_text(encoding="utf-8"), box.read_text(encoding="utf-8")))
+    if missing:
+        raise SystemExit(f"{len(missing)} games have no box score yet, e.g. {missing[0]}: run fetch_boxscores first")
+    return games
+
+
+def run_real():
+    games = load_games()
+    e = expectation(games)
+    chosen = pool(games, e)
+    parts = pieces(games, e, chosen)
+    est = estimate(parts)
+    low, high = interval(parts)
+    result = {"games": len(games), "e": e, "pool": [
+        {"id": pid, "games_missed": sum(len(p[3]) for p in parts_), "games_played": sum(len(p[2]) for p in parts_)}
+        for pid, parts_ in chosen], **est, "interval": [low, high]}
+    gap = est["opp_drb_without"] - est["opp_drb_with"]
+    result["opponent_gap"] = gap
+    result["opponent_adjustment_needed"] = abs(gap) > 0.01
+    result["decision"] = None if result["opponent_adjustment_needed"] else decide(low, high)
+    return result
+
+
 if __name__ == "__main__" and sys.argv[1:] == ["sim"]:
     OUT.mkdir(exist_ok=True)
     result = run_simulation()
     (OUT / "simulation.json").write_text(json.dumps(result, indent=1), encoding="utf-8")
+elif __name__ == "__main__":
+    OUT.mkdir(exist_ok=True)
+    result = run_real()
+    (OUT / "teammates.json").write_text(json.dumps(result, indent=1), encoding="utf-8")
+    print(json.dumps({k: v for k, v in result.items() if k != "pool"}, indent=1))
