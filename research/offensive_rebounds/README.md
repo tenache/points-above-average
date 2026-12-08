@@ -150,9 +150,9 @@ The simulation couldn't see this, because only the star took boards from his tea
 | s = 1, a strong backup takes too | 1.000 | 0.988 |
 
 - **It matters on the real data.** In 2025-26, Houston, Charlotte, New York and Boston each have two or three pooled players.
-- **A second estimator doesn't fix it in every world.** s = D / (D + taken), where D is the team's boards in with-games above its without-game rate, passes the "takes too" rows but gives 0.28 in the simulation above. There the star and his backup take differently, so no single s describes the team. Any estimate that learns from who replaces whom has the same problem.
+- **A second estimator doesn't fix it in every world.** s = D / (D + taken), where D is the team's boards in with-games above its without-game rate, comes close in the "takes too" rows but gives 0.28 in the simulation above. There the star and his backup take differently, so no single s describes the team. Any estimate that learns from who replaces whom has the same problem.
 - **Two smaller problems, not fixed, since the decision is withdrawn:**
-  - The interval resamples each stint's games separately, but on those four teams one game sits in several stints, so the interval is too narrow.
+  - The interval resamples each stint's games separately, but on those four teams one game sits in several stints, so the interval can be too narrow.
   - The opponents' season rate includes their games against this team.
 - **One fix in the code:** a firing guard now reads "adjust first" instead of looking like "off".
 
