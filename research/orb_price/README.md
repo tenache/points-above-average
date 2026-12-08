@@ -1,0 +1,102 @@
+# The price of an offensive rebound (#52)
+
+Pre-registration: everything below "Results" is fixed before the simulation or the real data runs. Nothing here changes the page; if s holds, the page change is its own PR.
+
+## The question
+
+#48 settled what an offensive rebound is worth to the team: a new play, about 1.05 points. It didn't settle how much of that the rebounder earned. The page shows OReb+ / g since #51: (orb − e·chances) / games, in boards. To put it in points, in the third column (PAA + assists + offensive rebounds), it needs **s**: of a player's offensive rebounds above average, the share his team wouldn't have got with an average player in his place. The term would be #48's rule B:
+
+s·L·(orb − e·chances)
+
+Two questions, both answered here or "can't tell":
+1. **What is s?**
+2. **Does one s fit everyone?** If bigs take boards from bigs while a guard's rare board is all extra, no single s fits, and one s on the page is a guess however well it's measured.
+
+## Already seen, so this isn't blind
+
+- #49's games-missed check: 0.64 [0.45, 0.86]. It leans toward 1 when backups take too, so it was withdrawn.
+- A 2015 lineup study on APBRmetrics (https://apbr.org/metrics/viewtopic.php?f=2&t=8844) reports a slope of 0.62 for offensive rebounds.
+- What s would do to the page, on the live page of 2026-12-08 (PAA + assists, 254 qualified players): at s = 1, Diabaté #93 → #4 and Dončić #3 → #20; at s = 0.45, #15 and #7. Curry stays #1 either way.
+- **No eye-test veto** (Thomas, 2026-12-08): our eye test is mostly who's a star, so it doesn't decide a measured share. If s holds, it goes on the page whatever names it moves, and the movers are listed.
+
+## Data
+
+- **Games:** the 1,566 cached games the lineups were checked on (#54): 2025-26 (1,230) and 2026-27 through 2026-12-06 (336).
+- **Lineups:** from `research/lineups` (#54). Its 33 excluded game-quarters are left out, for both teams.
+- **Units:** each reboundable miss, as the page counts them (#51): a miss that ends in an offensive or defensive rebound row, a player's or the team's, except the formality after a missed free throw that isn't the last of its trip, or a missed technical, flagrant or clear-path one. The lineups are the ones on the floor at the rebound row.
+- **Garbage time out:** misses in the 4th quarter or overtime with the margin above 20 points, from the page's score column at the miss.
+- **Y** = 1 if a player of the shooting team gets the offensive rebound; 0 for a team offensive rebound or any defensive rebound. Team offensive rebounds count as chances with Y = 0, as in the page's e.
+- **Bigs:** C or PF on Basketball-Reference's season totals page, for that season (positions come from outside the data). The 2025-26 totals page is fetched once for this.
+
+## Method
+
+**Halves.** The games, sorted by id, alternate between half A (even positions) and half B (odd). Each player gets a rate in each half.
+
+**Rates.** A player's excess rate in a half, x_i = (his offensive rebounds − e·his chances) / his chances, where his chances are his team's units with him on the floor in that half and e is the league's player offensive rebounds per unit. A player with no chances in a half counts as average (0) there. For the opponent, the same with defensive rebounds: z_i is a defender's defensive rebounds minus the league's rate per unit, per opponent unit with him on the floor.
+
+**The slope.** For each unit, x = the sum of x_i over the shooting team's five, and z = the sum of z_i over the defending five. Within team-season (fixed effects: every sum below is demeaned within team-season), by two-stage least squares:
+- regressors: x and z from the same half as the unit;
+- instruments: x and z from the other half;
+- both directions (units in half B with rates from A as instruments, and the reverse) pooled in one estimate.
+
+**s** = the coefficient on x. The other half's rates carry none of the unit's own boards, which removes the mechanical link (a player's boards are in both Y and his own rate), and the instrument corrects the noise in the rates. The team-season effects take out how hard a team crashes, so the slope comes from swaps within a team: him against whoever else plays. Because e is the same for every player and there are always five on the floor, e cancels within team-season.
+
+**Interval.** 1,000 bootstrap reps. Each rep resamples games with replacement within each half, recomputes every player's rates from the resampled games, and recomputes the slope. Both teams' units in a game move together. The 95% interval is the 2.5th and 97.5th percentiles.
+
+**Weak-instrument guard.** The within-team reliability of x, cov(x same half, x other half) / var(x other half), pooled over both directions. Reported for x, and for the bigs' and the rest's parts below.
+
+**One-s test.** x is split into the bigs' part (the sum over the five who are bigs) and the rest's part. The same 2SLS with both parts (and z) as regressors, and their other-half versions as instruments, gives s_big and s_rest. One s fits if the bootstrap 95% interval of s_big − s_rest lies within ±δ.
+
+**δ** is Thomas's call, made after the simulation and before the real run, with the test's power in the simulation next to it. My recommendation will be the smallest δ that qualifies (decision rule, step 3).
+
+**Shot mix (sensitivity, not used).** The primary estimate leaves the kind of miss out, so the slope and the page price the same raw excess. As a check, the miss type goes in as a covariate (free throw; three; two at the rim or within 4 ft; two from 5–14 ft; two from 15 ft or more; two with no distance), with each player's expectation by type (e per type × his chances of that type). A gap above 0.1 between the two estimates gets a line here and, if s goes on the page, in *How it works*.
+
+**Cross-check (reported, not a gate).** The game-level slope from wK's draft, with the same halves, team-season effects, instrument and bootstrap: per team-game, Y = player offensive rebounds per unit, x = the sum over the team's players of (his units / the team's units) × his excess rate.
+
+## Simulation (runs first)
+
+Made-up data at the real size: two seasons, one of 1,230 games and one of 336 (about 22 a team), 30 teams. Played minute by minute, with about one reboundable miss per team per minute.
+
+**Rotations.** Each team has 13 players: 5 starters, 5 bench, 3 deep bench.
+- The starters open the 1st and 3rd quarters and close the 2nd and 4th; bench units play in between, each position's change at its own minute (starters about 32–36 minutes, bench 12–20).
+- A third of the teams start two bigs.
+- Absences on top: each player misses some games; the next player at his position moves up.
+- Defenders matter too: each player has a defensive-rebound ability, and the five defenders' summed excess lowers the offense's chance by 0.3 times that sum (defensive boards come mostly from teammates). The defensive rebound goes to a defender in proportion to his ability, or to the team.
+
+**Abilities** by position, so the league's e and the team's rate per miss are close to the real ones (e ≈ 0.047, about 0.24 a miss for the team): guards low, wings middling, PFs higher, centers highest (some stars near 0.17).
+
+**Worlds.**
+- **One s (pass/fail):** each player on the floor shifts his teammates' rates by −(1 − s)·(ability − e) in total, spread in proportion to their rates, every rate kept within [0, 1]. A below-average guard gives to his teammates. The team's chance is then 5e + s·Σ(ability − e). Six worlds: s = 0, 0.5 and 1, each with normal backups and with strong backup centers.
+- **s varies (report only):**
+  - only the star takes (#49's world): each team's best rebounder takes with s = 0.5, and nobody else takes or gives;
+  - bigs take, the rest don't: bigs (PF and C) take with s = 0.5, spread in proportion to their teammates' rates, so mostly from another big when there is one; guards and wings take and give nothing (s = 1 for them).
+
+**The truth** in each made-up dataset is the best single s: s_true = Σ w_i·g_i·x_i / Σ w_i·x_i², a weighted slope through the origin, with w_i = player i's chances. x_i is his expected excess rate as measured (after his teammates' takes), and g_i is the expected change in his team's offensive rebounds per chance with an average player in his place (rate e, taking and giving nothing), computed exactly from the probabilities, with no draws.
+
+**Runs.** 100 datasets per one-s world and 50 per report-only world, each with the bootstrap (200 reps in the simulation for time; 1,000 on the real data). The game-level cross-check runs on the same datasets.
+
+## Decision rule
+
+**Before the real run:**
+1. **Lineups** passed their own check (#54).
+2. **The estimator, in every one-s world:** the mean estimate within 0.05 of the mean truth, and the 95% interval covering the dataset's truth in at least 90% of datasets. If it fails: "can't tell". The report-only worlds give the gap between the estimate and their truth.
+3. **The one-s test:** its pass rate at δ = 0.1, 0.2 and 0.3 in every world. A δ qualifies if the test passes in at least 80% of datasets in every one-s world and fails in at least half of the "bigs take, the rest don't" datasets. If no δ qualifies, the test is too weak at the real size: "can't tell".
+4. **Thomas picks δ.**
+
+A bug the simulation finds gets fixed. A change of method gets a dated note in this README before the simulation reruns, and the simulation still runs before any real data.
+
+**On the real data, in order:**
+1. **Weak instrument:** the reliability of x below 0.3 → "can't tell".
+2. **One s:** the interval of s_big − s_rest not within ±δ → "can't tell".
+3. **s:**
+   - The interval at most 0.5 wide and including 1 → s = 1 (#48's rule 1, the plain value).
+   - Otherwise, its lower end above 0 → s = that lower end (Thomas's rule from #48: the least the numbers say).
+   - Otherwise → "can't tell".
+   - s is capped at 1. Above 1 would mean a player creates boards for his teammates, a different claim with its own check.
+4. **Where s goes:** only the third column, PAA + assists + s·L·(orb − e·chances) / games, using the page's chances and e. PAA and PAA + assists don't change. The movers are listed; no eye-test veto, and no rule C after seeing the names.
+
+**"Can't tell"** keeps what we have: the boards column, and a line in *How it works* saying what was tried.
+
+## Results
+
+Not run yet.
