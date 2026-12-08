@@ -92,7 +92,7 @@ Made-up data at the real size: two seasons, one of 1,230 games and one of 336 (a
 - the s that would go on the page, next to the truth. The lower-end rule is cautious by design: in the s = 1 worlds, an interval usually wider than 0.5 puts the lower end, well below 1, on the page. That cost is shown before δ is picked;
 - the reliability of x, next to the guard's 0.3.
 
-**Speed.** Units with the same game, offensive five and defensive five are collapsed into cells (n units, ΣY). x, z and their instruments are constant inside a cell, so the 2SLS weighted by n is exactly the unit-level one. The bootstrap re-sums per-game, per-player counts instead of re-reading units.
+**Speed.** Units with the same game, offensive five and defensive five are collapsed into cells (n units, ΣY). x, z and their instruments are constant inside a cell, so the 2SLS weighted by n is exactly the unit-level one. For the shot-mix check, cells are also split by miss type, since the covariate varies inside a five-against-five stretch. The bootstrap re-sums per-game, per-player counts instead of re-reading units.
 
 ## Decision rule
 
