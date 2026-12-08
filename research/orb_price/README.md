@@ -146,7 +146,7 @@ The estimate of s itself misses the truth, by more than step 3's 0.05:
   | No draws: each cell's expected boards on the five's expected measured excess, same fixed effects | 0.608 | 1.000 | 0.000 |
   | No draws, on the five's abilities | 0.500 | 1.000 | 0.000 |
 
-  The noise correction works (0.601 against 0.608), so the gap to 0.427 is in what the slope measures. Measured excess is stretched by position: centres gain from the guards' gifts, and guards lose to the centre's takes. The truth is a slope across players, against an average player. The estimator's slope comes from swaps within a team, mostly at the same position. The two agree only where nobody takes or nothing is extra (s = 1, s = 0). Found in wK's review of the pilot.
+  The noise correction works (0.601 against 0.608), so the gap to 0.427 is in what the slope measures. Measured excess is stretched by position: centres gain from the guards' gifts, and guards lose to the centre's takes. The truth is a slope across players, against an average player. The estimator's slope comes from swaps within a team, mostly at the same position. The two agree where nobody takes (s = 1). At s = 0 the estimator gives −0.044 against 0: small, but not nothing. Found in wK's review of the pilot.
 - More seasons narrow intervals but don't move a bias. Fixing it would take a new method, for example rating offence and defence together, with its own pre-registration.
 
 ### Thomas's choice (2026-12-08): the plain value, s = 1
@@ -154,6 +154,6 @@ The estimate of s itself misses the truth, by more than step 3's 0.05:
 Step 3 fails at any size, so more seasons were off the table, and the pre-registered answer was "can't tell" (the boards column only). After the result, Thomas chose the plain value instead: **s = 1**. Every offensive rebound above average counts as the player's own, the same simplification PAA makes for points (an average player with the same plays is the comparison, and teammates' spillover is left out). The ethos's line for it: "every multiplier is earned by data; the default is the plain value". No multiplier below 1 was earned here.
 
 - The third column is PAA + assists + L × OReb+ / g, with L the points per play (0.985 this season), not per possession: the putback's points are already in its shooter's PAA.
-- *How it works* says the assumption in a line: every offensive rebound above average counts as his own, as PAA does for points, and studies suggest teammates would have got about a third of them, which this ignores.
+- *How it works* says the assumption in a line: every offensive rebound above average counts as his own, as PAA does for points, though rebounding is partly shared and some would have gone to his teammates. No number for how many: the 2015 study's slope has no team effects and no noise correction, which is what this research shows can't give the share (wK, review of #60).
 - Where it's most likely off: the guards' minus. Guards stay back on purpose, and many of the boards they leave go to their own bigs.
 - PAA and PAA + assists don't change. The page change is its own issue and PR.
