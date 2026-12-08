@@ -173,10 +173,11 @@ def assists(games):
     return out
 
 
-# Offensive rebounds above average (#51), counted in boards, not points. To the team an offensive
-# rebound is worth a new play, but how much of that the rebounder earned isn't settled
-# (research/offensive_rebounds), so it stays out of PAA. A player's chances are his minutes × his
-# team's reboundable misses per minute; e, the league's offensive rebounds per chance, makes the
+# Offensive rebounds above average (#51), counted in boards. To the team an offensive rebound is worth
+# a new play. How much of that the rebounder earned couldn't be measured (research/orb_price), so PAA
+# and PAA with assists leave it out, and a third column (#59) adds it at the plain value: L per board
+# above average, every one counted as his own, as PAA counts points. A player's chances are his minutes
+# × his team's reboundable misses per minute; e, the league's offensive rebounds per chance, makes the
 # column add up to 0 over the league.
 REGULATION_MINUTES, OVERTIME_MINUTES = 48, 5
 
@@ -218,7 +219,8 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None,
     each row also has PAA with assists: his PAA, plus what his passes earned, minus his passers' part
     of his assisted makes. A player with no plays gets no row, so his passes don't show. With the
     season totals, each row also has his offensive rebounds above average per game (None when his
-    minutes aren't on the totals page)."""
+    minutes aren't on the totals page), and with both, PAA with assists and offensive rebounds: plus L
+    for each offensive rebound above average."""
     names = names or {}
     league = league_average(games)
     credit = assist_credit(games, shares) if shares else None
@@ -264,6 +266,9 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None,
             row["orb_pg"] = row["orb"] / row["gp"]
             c = chances.get(row["id"])
             row["orb_above_pg"] = None if c is None else (row["orb"] - e * c) / row["gp"]
+            if credit is not None:
+                row["paa_ast_orb"] = None if c is None else row["paa_ast"] + league * (row["orb"] - e * c)
+                row["paa_ast_orb_pg"] = None if c is None else row["paa_ast_orb"] / row["gp"]
         out.append(row)
     out.sort(key=lambda r: -r["paa_pg"])
     return league, out

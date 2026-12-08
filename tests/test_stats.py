@@ -443,3 +443,25 @@ def test_check_compares_offensive_rebounds_too():
     games = [game("202611010HHH", "AAA", "HHH", {"big": line("AAA", 4, 4, orb=3)})]
     official = {"big": {"name": "Big", "g": 1, "fga": 4, "fta": 0, "tov": 0, "pts": 4, "orb": 2}}
     assert stats.check(games, official) == [{"id": "big", "name": "Big", "diff": {"orb": 1}}]
+
+
+def test_the_third_column_adds_a_play_for_each_offensive_rebound_above_average():
+    games = [rebounding_game("202611010HHH", {"AAA": 50, "HHH": 30}, {
+        "big": line("AAA", 4, 4, orb=6), "guard": line("AAA", 10, 10, orb=0), "new": line("AAA", 4, 4, orb=1)})]
+    totals = {"big": {"mp_team": {"AAA": 30}}, "guard": {"mp_team": {"AAA": 30}}}
+    league, rows = stats.season(games, shares=SHARES, totals=totals)
+    e, chances = stats.offensive_rebounds(games, totals)
+    by_id = {r["id"]: r for r in rows}
+    for pid in ("big", "guard"):
+        above = by_id[pid]["orb"] - e * chances[pid]
+        assert by_id[pid]["paa_ast_orb"] == pytest.approx(by_id[pid]["paa_ast"] + league * above)
+        assert by_id[pid]["paa_ast_orb_pg"] == pytest.approx(by_id[pid]["paa_ast_orb"] / by_id[pid]["gp"])
+    # Same PAA (every play at the league average), but the big beats an average player on the boards and the guard doesn't.
+    assert by_id["big"]["paa_ast_orb"] > by_id["big"]["paa_ast"] == by_id["guard"]["paa_ast"] > by_id["guard"]["paa_ast_orb"]
+    assert by_id["new"]["paa_ast_orb_pg"] is None  # no minutes on the totals page
+
+
+def test_no_third_column_without_assist_shares():
+    games = [rebounding_game("202611010HHH", {"AAA": 50, "HHH": 30}, {"big": line("AAA", 4, 4, orb=6)})]
+    _, rows = stats.season(games, totals={"big": {"mp_team": {"AAA": 30}}})
+    assert "orb_above_pg" in rows[0] and "paa_ast_orb_pg" not in rows[0]

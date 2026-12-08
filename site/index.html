@@ -482,11 +482,16 @@ function renderLeaders(d) {
   // Offensive rebounds above average (#51): in rebounds, next to PAA but not added to it.
   const orb = d.orb_per_chance == null ? [] : [{ label: "OReb+ / g", sort: "orb_above_pg",
     cell: (r) => r.orb_above_pg == null ? "—" : `<span class="${cls(r.orb_above_pg)}">${fmt.signed1(r.orb_above_pg)}</span>`,
-    title: "Offensive rebounds per game above what an average player gets with his chances (his minutes × his team's missed shots per minute). In rebounds, not points, so it isn't added to PAA (see How it works)" }];
+    title: "Offensive rebounds per game above what an average player gets with his chances (his minutes × his team's missed shots per minute). In rebounds; the column before it turns them into points (see How it works)" }];
+  // The third column (#59): PAA with assists plus the league's points per play for each of those boards.
+  const third = d.orb_per_chance == null || !d.assist ? [] : [{ label: "With ast + OReb / g", sort: "paa_ast_orb_pg",
+    cell: (r) => r.paa_ast_orb_pg == null ? "—" : `<span class="${cls(r.paa_ast_orb_pg)}">${fmt.signed2(r.paa_ast_orb_pg)}</span>`,
+    title: "PAA per game with assists, plus the league average per play for each offensive rebound above average, every one counted as his own (see How it works)" }];
   const state = sortable("leaders-table", [
     ...(d.assist ? [otherRank] : []),
     { label: "Player", left: true, cell: playerLink, sort: "name" },
     ...main,
+    ...third,
     ...orb,
     { label: "PAA / play", sort: "paa_pp", cell: (r) => `<span class="${cls(r.paa_pp)}">${fmt.signed(r.paa_pp)}</span>`, title: "His PAA over his plays" },
     { label: "Pts / play", sort: "ppp", cell: (r) => fmt.three(r.ppp) },
@@ -832,16 +837,20 @@ function renderAssist(d) {
   el.hidden = false;
 }
 
-// Offensive rebounds above average (#51, NBA only): what the column counts, and why it isn't in PAA.
+// Offensive rebounds above average (#51, NBA only): what the column counts, and how the third column
+// (#59) turns it into points.
 function renderOrb(d) {
   if (d.orb_per_chance == null) return;
   const el = $("about-orb");
   el.innerHTML = `<b>OReb+ per game</b> is his offensive rebounds minus what an average player would get with his chances, per game. ` +
     `His chances are his minutes × his team's missed shots per minute (missed field goals and last free throws), from Basketball-Reference's season totals and play-by-play; ` +
     `the average is the league's offensive rebounds per chance (${d.orb_per_chance.toFixed(3)} this season), so the whole league adds up to 0. ` +
-    `It's counted in rebounds, not points, and isn't added to PAA: an offensive rebound wins the team a new play, worth about a point, ` +
-    `but how much of that the rebounder earned, and how much his teammates would have got anyway, isn't settled yet ` +
-    `(<a href="https://github.com/tenache/points-above-average/tree/main/research/offensive_rebounds">research</a>).`;
+    (d.assist
+      ? `<b>With ast + OReb per game</b> turns it into points: PAA with assists, plus the league average per play (${d.league_ppp.toFixed(3)}) for each offensive rebound above average, since an offensive rebound wins his team a new play. ` +
+        `It counts every one as his own, the way PAA counts his points. That's a simplification: rebounding is partly shared, so some of those boards would have gone to his teammates anyway, ` +
+        `and it's likely too hard on guards, who stay back on purpose and leave the boards to their own bigs. ` +
+        `We tried to measure how many, and the method can't tell, however many games it gets (<a href="https://github.com/tenache/points-above-average/tree/main/research/orb_price">research</a>), so the column uses the plain value. PAA and PAA with assists leave offensive rebounds out.`
+      : `It's counted in rebounds, not points, and isn't added to PAA (<a href="https://github.com/tenache/points-above-average/tree/main/research/orb_price">research</a>).`);
   el.hidden = false;
 }
 
