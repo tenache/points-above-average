@@ -3,6 +3,8 @@
 python -m research.orb_price.run pilot   (README, *Pilot first*: the one-s test's width; writes out/pilot.json)
 python -m research.orb_price.run s1      (a check seen on the way: s against the truth in the s = 1 world, with and
                                           without the opponent term; writes out/s1.json)
+python -m research.orb_price.run checks  (wK's checks in review: the estimator's own target, and the opponent term
+                                          with the defenders' true abilities; writes out/checks.json)
 """
 
 import json
@@ -10,6 +12,7 @@ import random
 import statistics
 import sys
 import time
+from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
@@ -73,12 +76,63 @@ def s1_check(datasets=4, seed=1):
     return {"world": "s1", "rows": rows}
 
 
+def noise_free(made, value):
+    """The slope of each cell's expected boards on the five's summed value(player), with no draws in either:
+    within team-season and half, weighted by units, as the estimator demeans."""
+    games = sorted(made["games"], key=lambda g: g["id"])
+    groups = defaultdict(list)
+    for i, g in enumerate(games):
+        for t, five, _, n, _, expected_boards in g["cells"]:
+            groups[(g["season"], t, i % 2)].append((n, sum(value(p) for p in five), expected_boards))
+    num = den = 0.0
+    for rows in groups.values():
+        units = sum(n for n, _, _ in rows)
+        mean_x = sum(n * x for n, x, _ in rows) / units
+        mean_y = sum(b for *_, b in rows) / units
+        for n, x, b in rows:
+            num += (x - mean_x) * (b - n * mean_y)
+            den += n * (x - mean_x) ** 2
+    return num / den
+
+
+def checks():
+    """1. With no defence effect, the estimator against its own target: the noise-free slope on the five's
+    expected measured excess, and on their abilities. 2. The opponent term: the defenders' measured rates,
+    no term, and their true abilities."""
+    out = {"own_target": {}, "opponent": {}}
+    saved = sim.DEFENCE
+    try:
+        sim.DEFENCE = 0.0
+        for world in ("s0.5", "s1", "s0"):
+            made = sim.dataset(random.Random(7), world)
+            data = estimate.Data(made["games"], made["big"])
+            row = {"truth": made["truth"]["all"], "iv": estimate.fit(data, opponent=False)["coef"][0],
+                   "noise_free_measured": noise_free(made, lambda p: made["players"][p]["x"]),
+                   "noise_free_ability": noise_free(made, lambda p: made["players"][p]["ability"] - made["e"])}
+            out["own_target"][world] = row
+            print(f"no defence, {world}: " + ", ".join(f"{k} {v:.3f}" for k, v in row.items()), flush=True)
+    finally:
+        sim.DEFENCE = saved
+    for world in ("s1", "s0.5"):
+        made = sim.dataset(random.Random(11), world)
+        data = estimate.Data(made["games"], made["big"])
+        true_drb = np.array([made["players"].get(p, {"drb": 0.0})["drb"] for p in data.ids])
+        row = {"truth": made["truth"]["all"], "measured": estimate.fit(data)["coef"][0],
+               "no_term": estimate.fit(data, opponent=False)["coef"][0],
+               "true_abilities": estimate.fit(data, defence=true_drb)["coef"][0]}
+        out["opponent"][world] = row
+        print(f"opponent term, {world}: " + ", ".join(f"{k} {v:.3f}" for k, v in row.items()), flush=True)
+    return out
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     OUT.mkdir(exist_ok=True)
     if sys.argv[1:] == ["pilot"]:
         result = pilot()
         (OUT / "pilot.json").write_text(json.dumps(result, indent=1, default=float), encoding="utf-8")
+    elif sys.argv[1:] == ["checks"]:
+        (OUT / "checks.json").write_text(json.dumps(checks(), indent=1, default=float), encoding="utf-8")
     elif sys.argv[1:] == ["s1"]:
         (OUT / "s1.json").write_text(json.dumps(s1_check(), indent=1, default=float), encoding="utf-8")
     else:

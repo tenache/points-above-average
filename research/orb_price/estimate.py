@@ -19,6 +19,7 @@ class Data:
         index = {p: i for i, p in enumerate(players)}
         team_seasons = sorted({(g["season"], c[0]) for g in games for c in g["cells"]}, key=str)
         ts_index = {ts: i for i, ts in enumerate(team_seasons)}
+        self.ids = players
         self.players, self.games = len(players), len(games)
         self.team_seasons = len(team_seasons)
         self.game_half = np.arange(len(games)) % 2
@@ -66,15 +67,18 @@ def _demean(a, w, ts, groups):
     return a - means[ts]
 
 
-def fit(data, m=None, split=False, opponent=True):
+def fit(data, m=None, split=False, opponent=True, defence=None):
     """{"coef": [s, z] or [s_big, s_rest, z] (no z without the opponent), "reliability": x's, plus the bigs'
     and the rest's if split}.
 
     Both directions are pooled: units in one half, with that half's rates as regressors and the other
-    half's as instruments. Every sum is demeaned within team-season, so e and how hard a team crashes
-    drop out."""
+    half's as instruments. Every sum is demeaned within team-season (each half's cells on their own, so
+    team-season x half), so e and how hard a team crashes drop out. `defence`, for a check in run.py,
+    replaces the defenders' measured rates with given values (one per player, in data.ids' order)."""
     m = np.ones(data.games) if m is None else m
     rates = [data.rates(m, h) for h in (0, 1)]
+    if defence is not None:
+        rates = [(x_rates, defence) for x_rates, _ in rates]
     parts = 2 if split else 1
     k = parts + opponent
     zx, zy = np.zeros((k, k)), np.zeros(k)

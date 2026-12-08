@@ -3,7 +3,8 @@
 A dataset has what the estimator reads from real games: per game, cells (the offensive team, its five,
 the defending five, units, the five's offensive rebounds) and each player's counts (units on offence and
 his offensive rebounds, units on defence and his defensive rebounds). It also has the truth, computed from
-the probabilities with no draws.
+the probabilities with no draws, and for the checks in run.py each cell's expected boards and each
+player's abilities and expected measured excess.
 """
 
 import math
@@ -158,7 +159,7 @@ def dataset(rng, world):
     games = []
     expected = defaultdict(lambda: [0.0, 0.0, 0.0])  # player: [chances, measured rate x chances, gain x chances]
     for game_id, season, a, b, mins_a, mins_b in schedule:
-        cells = defaultdict(lambda: [0, 0])
+        cells = defaultdict(lambda: [0, 0, 0.0])  # units, boards, expected boards
         counts = defaultdict(lambda: [0, 0, 0, 0])  # player: units on offence, orbs, units on defence, drbs
         for minute in range(48):
             for t, five, defenders in ((a, mins_a[minute], mins_b[minute]), (b, mins_b[minute], mins_a[minute])):
@@ -176,6 +177,7 @@ def dataset(rng, world):
                     continue
                 cell = cells[(t, five, defenders)]
                 cell[0] += n
+                cell[2] += n * sum(q)
                 d_total = sum(drb[p] for p in defenders)
                 for p in five:
                     counts[p][0] += n
@@ -198,7 +200,8 @@ def dataset(rng, world):
                                     break
                                 draw -= drb[p]
         games.append({"id": game_id, "season": season,
-                      "cells": [(t, five, defenders, n, y) for (t, five, defenders), (n, y) in cells.items()],
+                      "cells": [(t, five, defenders, n, y, expected_boards)
+                                for (t, five, defenders), (n, y, expected_boards) in cells.items()],
                       "counts": {p: tuple(c) for p, c in counts.items()}})
     measured_e = sum(v[1] for v in expected.values()) / sum(v[0] for v in expected.values())
     truth = {}
@@ -211,4 +214,7 @@ def dataset(rng, world):
                 den += w * x * x
         truth[name] = num / den
     big = {(season, p) for season, _ in SEASONS for p in players if is_big[p]}
-    return {"games": games, "big": big, "truth": truth, "team": {p: team_of[p] for p in players}}
+    players_out = {p: {"ability": ability[p], "drb": drb[p], "x": rate_sum / w - measured_e}
+                   for p, (w, rate_sum, _) in expected.items() if p != AVERAGE}
+    return {"games": games, "big": big, "truth": truth, "team": {p: team_of[p] for p in players}, "e": e,
+            "players": players_out}

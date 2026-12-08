@@ -44,7 +44,7 @@ These rates count units on the floor, without garbage time or the excluded quart
 - instruments: x and z from the other half;
 - both directions (units in half B with rates from A as instruments, and the reverse) pooled in one estimate.
 
-**s** = the coefficient on x. The other half's rates carry none of the unit's own boards, which removes the mechanical link (a player's boards are in both Y and his own rate), and the instrument corrects the noise in the rates. The team-season effects take out how hard a team crashes, so the slope comes from swaps within a team: him against whoever else plays. Because e is the same for every player and there are always five on the floor, e cancels within team-season, for x as a whole.
+**s** = the coefficient on x. The other half's rates carry none of the unit's own boards, which removes the mechanical link (a player's boards are in both Y and his own rate), and the instrument corrects the noise in the rates. The team-season effects take out how hard a team crashes, so the slope comes from swaps within a team: him against whoever else plays. Because e is the same for every player and there are always five on the floor, e cancels within team-season, for x as a whole. *(As built, each half's units are demeaned on their own, so the fixed effects are team-season × half, slightly more than team-season. Harmless.)*
 
 **Interval.** 1,000 bootstrap reps. Each rep resamples games with replacement within each half, recomputes every player's rates from the resampled games, and recomputes the slope. Both teams' units in a game move together. The 95% interval is the 2.5th and 97.5th percentiles.
 
@@ -127,6 +127,7 @@ A bug the simulation finds gets fixed. A change of method gets a dated note in t
 - **Why:** the rest's part (guards and wings) varies little within a team. Its reliability is 0.49–0.63, against 0.87–0.92 for the bigs' part and 0.81–0.87 for x as a whole.
 - **What more data would take:** the width falls with the square root of the data, so (0.89 / 0.36)² ≈ 6 times as many games are needed, about 7–8 seasons in all.
 - Each dataset takes about 1 s to make and 2 s to fit with its 200 reps, so the full simulation's counts hold.
+- **This is the simulator's width, not a forecast.** Every simulated five has a PF and a C, so always two bigs, and the guards' and wings' ranges are narrow. Real lineups go small and real wings vary more, so in real games the rest's part may vary more, and fewer seasons might do. That doesn't change the answer: step 3 fails on the bias at any size (below).
 
 Under the decision rule (step 2), **Thomas chooses: "can't tell", or more seasons.**
 
@@ -135,6 +136,15 @@ Under the decision rule (step 2), **Thomas chooses: "can't tell", or more season
 The estimate of s itself misses the truth, by more than step 3's 0.05:
 - **s = 0.5 world** (the pilot's 10 datasets): 0.535 on average (sd 0.046), against a truth of 0.424. That's +0.11, and +0.20 without the opponent term.
 - **s = 1 world** (`python -m research.orb_price.run s1`, 4 datasets, `out/s1.json`): 0.882, against 1.002. That's −0.12. Without the opponent term it's 0.986.
-- **The opponent term is the cause in the s = 1 world.** With the defenders' true abilities in its place, the estimate is 0.98–1.05 (a check script, not committed). A defender's measured rebounding depends on the offences he faces, and starters face starters, so the other half's rates don't fix it.
-- **In the s = 0.5 world it isn't the only cause.** Without the term the gap grows. The truth credits measured excess against an average player, and swaps within a team don't measure quite that when players take from each other.
+- **The opponent term is the cause in the s = 1 world.** `python -m research.orb_price.run checks` (`out/checks.json`), one dataset (seed 11): 0.847 with the defenders' measured rates, 0.991 without the term, 1.039 with their true abilities, against a truth of 1.003. A defender's measured rebounding depends on the offences he faces, and starters face starters, so the other half's rates don't fix it. In the s = 0.5 world the same three give 0.542, 0.590 and 0.630, against 0.423: there the measured term only hides part of the next gap, by accident.
+- **In the s = 0.5 world the estimator finds its own target, and that target isn't the truth.** The same checks, with no defence effect at all (seed 7):
+
+  | | s = 0.5 | s = 1 | s = 0 |
+  |---|---|---|---|
+  | The truth | 0.427 | 1.000 | 0.000 |
+  | The estimator | 0.601 | 1.010 | −0.044 |
+  | No draws: each cell's expected boards on the five's expected measured excess, same fixed effects | 0.608 | 1.000 | 0.000 |
+  | No draws, on the five's abilities | 0.500 | 1.000 | 0.000 |
+
+  The noise correction works (0.601 against 0.608), so the gap to 0.427 is in what the slope measures. Measured excess is stretched by position: centres gain from the guards' gifts, and guards lose to the centre's takes. The truth is a slope across players, against an average player. The estimator's slope comes from swaps within a team, mostly at the same position. The two agree only where nobody takes or nothing is extra (s = 1, s = 0). Found in wK's review of the pilot.
 - More seasons narrow intervals but don't move a bias. Fixing it would take a new method, for example rating offence and defence together, with its own pre-registration.

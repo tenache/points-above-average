@@ -41,7 +41,7 @@ def made():
 
 def test_cells_give_the_same_fit_as_single_units(made):
     data = estimate.Data(made["games"], made["big"])
-    units = [{**g, "cells": [(t, o, d, 1, int(k < y)) for t, o, d, n, y in g["cells"] for k in range(n)]}
+    units = [{**g, "cells": [(t, o, d, 1, int(k < y)) for t, o, d, n, y, _ in g["cells"] for k in range(n)]}
              for g in made["games"][:200]]
     small = estimate.Data(made["games"][:200], made["big"])
     assert estimate.fit(small)["coef"] == pytest.approx(estimate.fit(estimate.Data(units, made["big"]))["coef"])
