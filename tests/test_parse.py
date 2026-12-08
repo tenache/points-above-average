@@ -369,3 +369,14 @@ def test_a_player_who_only_rebounds_still_played():
         (1, "10:28.0", "away", f"Defensive rebound by {player('cccc01')}"),
     ])
     assert (p[B]["team"], p[B]["orb"], p["cccc01"]["team"], p["cccc01"]["orb"]) == ("AAA", 1, "AAA", 0)
+
+
+def test_a_formality_written_as_the_other_team_s_defensive_rebound_is_no_chance():
+    # 202510220CHO: a missed technical free throw, then the other team's "Defensive rebound by Team".
+    g = parse.game(pbp_page([
+        (1, "5:00.0", "home", f"{player(H)} misses technical free throw"),
+        (1, "5:00.0", "away", "Defensive rebound by Team"),
+        (1, "4:00.0", "home", f"{player(H)} misses free throw 1 of 2"),
+        (1, "4:00.0", "away", "Defensive rebound by Team"),
+    ]), "202611220HHH")
+    assert g["misses"] == {"AAA": 0, "HHH": 0}

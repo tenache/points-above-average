@@ -194,7 +194,11 @@ def misses_per_minute(games):
 
 def offensive_rebounds(games, totals):
     """(e, {player: his chances}): his minutes with each team, from the season totals page, × that team's
-    misses per minute. None without totals, or if a game was saved before misses were read."""
+    misses per minute. None without totals, or if a game was saved before misses were read.
+
+    Minutes come from the totals page and offensive rebounds from the saved games: on a day when one
+    has a game the other doesn't yet, a player's number is about a game off until the next fetch
+    (the check line counts such players)."""
     if not totals or not games or any("misses" not in g for g in games):
         return None
     rate = misses_per_minute(games)

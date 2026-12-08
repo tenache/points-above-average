@@ -3,7 +3,7 @@
  "home": "SAS",
  "id": "202611210SAS",
  "misses": {
-  "NOP": 62,
+  "NOP": 61,
   "SAS": 52
  },
  "periods": 4,

@@ -132,9 +132,11 @@ def game(pbp_html, game_id):
                 # A rebounder plays for the column's team, like a shooter, so a player who only
                 # rebounds (and fouls) in a game still played it (#51). "... by Team" names no one.
                 pid = vote(link, team, 1) if link is not None else None
+                # Pages write the formality as either team's rebound (after a missed technical or
+                # flagrant free throw, often the other team's defensive one).
                 formality, after_missed_ft = after_missed_ft, False
                 if text.startswith("Defensive"):
-                    misses[away if team == home else home] += 1
+                    misses[away if team == home else home] += not formality
                     continue
                 misses[team] += not formality
                 if pid:
@@ -167,8 +169,8 @@ def game(pbp_html, game_id):
                     players[pid]["tov"] += 1
                     players[pid]["stl_tov"] += "steal by" in lowered
                 continue
-            # Everyone else named first in a column plays for that team (shooter, rebounder,
-            # turnover...), and so do both players in a substitution.
+            # Everyone else named first in a column plays for that team (a shooter, say), and so do
+            # both players in a substitution.
             same_team = cell.find_all("a", href=PLAYER_HREF)[:2] if "enters the game for" in text else []
             for teammate in same_team:
                 vote(teammate, team, 1)
