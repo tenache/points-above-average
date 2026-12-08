@@ -847,9 +847,9 @@ function renderOrb(d) {
     `the average is the league's offensive rebounds per chance (${d.orb_per_chance.toFixed(3)} this season), so the whole league adds up to 0. ` +
     (d.assist
       ? `<b>With ast + OReb per game</b> turns it into points: PAA with assists, plus the league average per play (${d.league_ppp.toFixed(3)}) for each offensive rebound above average, since an offensive rebound wins his team a new play. ` +
-        `It counts every one as his own, the way PAA counts his points. That's a simplification: a <a href="https://apbr.org/metrics/viewtopic.php?f=2&t=8844">2015 lineup study</a> suggests his teammates would have got about a third of them anyway, ` +
+        `It counts every one as his own, the way PAA counts his points. That's a simplification: rebounding is partly shared, so some of those boards would have gone to his teammates anyway, ` +
         `and it's likely too hard on guards, who stay back on purpose and leave the boards to their own bigs. ` +
-        `We tried to measure his real share and couldn't with the games we have (<a href="https://github.com/tenache/points-above-average/tree/main/research/orb_price">research</a>), so the column uses the plain value. PAA and PAA with assists leave offensive rebounds out.`
+        `We tried to measure how many, and the method can't tell, however many games it gets (<a href="https://github.com/tenache/points-above-average/tree/main/research/orb_price">research</a>), so the column uses the plain value. PAA and PAA with assists leave offensive rebounds out.`
       : `It's counted in rebounds, not points, and isn't added to PAA (<a href="https://github.com/tenache/points-above-average/tree/main/research/orb_price">research</a>).`);
   el.hidden = false;
 }
