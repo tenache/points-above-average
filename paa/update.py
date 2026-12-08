@@ -270,11 +270,19 @@ def build(log=print):
     if without_turnovers:
         log(f"{len(without_turnovers)} games have no turnovers (parsed before they were read), e.g. "
             f"{without_turnovers[0]}: run --reparse --fetch-missing --cache cache")
+    without_misses = [g["id"] for g in games if "misses" not in g]
+    if without_misses:
+        log(f"{len(without_misses)} games have no rebounds (parsed before they were read), e.g. "
+            f"{without_misses[0]}: run --reparse --fetch-missing --cache cache. Offensive rebounds are left off until then")
     names_file, totals_file = DATA / "players.json", DATA / "totals.json"
     names = json.loads(names_file.read_text(encoding="utf-8")) if names_file.exists() else {}
     totals = json.loads(totals_file.read_text(encoding="utf-8")) if totals_file.exists() else {}
+    rebounds = stats.offensive_rebounds(games, totals)
+    if totals and not without_misses and rebounds is None:
+        log("the saved season totals have no minutes (fetched before they were read): offensive rebounds are left off "
+            "until the next fetch")
     assist = assist_split(games, log)
-    league, season_rows = stats.season(games, names, shares=assist and assist["zones"])
+    league, season_rows = stats.season(games, names, shares=assist and assist["zones"], totals=totals)
     nights = stats.nights(games, names, shares=assist and assist["zones"])
     for night in nights.values():
         # A line is kept for either view: 10+ points, or 10+ counting his passes' credit (with assists).
@@ -296,6 +304,7 @@ def build(log=print):
         "nights": nights,
         "check": {"players_checked": len(totals), "mismatches": problems},
         "assist": assist,
+        "orb_per_chance": rebounds and rebounds[0],
     }
     SITE.mkdir(exist_ok=True)
     write_json(SITE / "data.json", rounded(page), ensure_ascii=False, separators=(",", ":"))

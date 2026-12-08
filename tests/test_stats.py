@@ -391,3 +391,55 @@ def test_no_shares_no_assist_counts():
 def test_points_per_attempt_is_the_old_base_for_past_research():
     games = [game("202611010HHH", "AAA", "HHH", {"a": line("AAA", 12, 8, tov=4, stl_tov=4)})]
     assert stats.points_per_attempt(games) == 1.5 and stats.league_average(games) < 1.5
+
+
+def rebounding_game(gid, misses, players, periods=4):
+    g = game(gid, "AAA", "HHH", players)
+    g.update(misses=misses, periods=periods)
+    return g
+
+
+def test_offensive_rebounds_above_average_add_up_to_zero_and_use_each_team_s_rate():
+    # Each team: 101 minutes (an overtime game, then a regular one); AAA missed 96 times, HHH 60.
+    games = [rebounding_game("202611010HHH", {"AAA": 50, "HHH": 30}, {
+                 "big": line("AAA", 4, 4, orb=6), "guard": line("AAA", 10, 10, orb=1), "hbig": line("HHH", 6, 6, orb=4)},
+                 periods=5),
+             rebounding_game("202611030HHH", {"AAA": 46, "HHH": 30}, {
+                 "big": line("AAA", 4, 4, orb=5), "traded": line("HHH", 2, 2, orb=2), "hbig": line("HHH", 6, 6, orb=3)})]
+    totals = {"big": {"mp_team": {"AAA": 60}}, "guard": {"mp_team": {"AAA": 35}}, "hbig": {"mp_team": {"HHH": 70}},
+              "traded": {"mp_team": {"AAA": 10, "HHH": 20}}}
+    rate = stats.misses_per_minute(games)
+    assert rate == pytest.approx({"AAA": 96 / 101, "HHH": 60 / 101})
+    e, chances = stats.offensive_rebounds(games, totals)
+    assert chances["traded"] == pytest.approx(10 * rate["AAA"] + 20 * rate["HHH"])
+    assert e == pytest.approx(21 / sum(chances.values()))
+    _, rows = stats.season(games, totals=totals)
+    by_id = {r["id"]: r for r in rows}
+    assert by_id["big"]["orb_above_pg"] == pytest.approx((11 - e * chances["big"]) / 2)
+    assert by_id["big"]["orb_pg"] == 5.5
+    assert sum(r["orb_above_pg"] * r["gp"] for r in rows) == pytest.approx(0)
+
+
+def test_a_player_without_minutes_gets_no_offensive_rebounds_above_average():
+    games = [rebounding_game("202611010HHH", {"AAA": 50, "HHH": 30}, {
+        "big": line("AAA", 4, 4, orb=6), "new": line("AAA", 4, 4, orb=1)})]
+    _, rows = stats.season(games, totals={"big": {"mp_team": {"AAA": 30}}})
+    by_id = {r["id"]: r for r in rows}
+    assert by_id["new"]["orb_above_pg"] is None and by_id["big"]["orb_above_pg"] == pytest.approx(0)
+
+
+def test_no_offensive_rebounds_without_totals_or_with_games_saved_before_misses():
+    with_misses = rebounding_game("202611010HHH", {"AAA": 50, "HHH": 30}, {"big": line("AAA", 4, 4, orb=6)})
+    before = game("202611030HHH", "AAA", "HHH", {"big": line("AAA", 4, 4)})
+    totals = {"big": {"mp_team": {"AAA": 30}}}
+    assert stats.offensive_rebounds([with_misses], None) is None
+    assert stats.offensive_rebounds([with_misses, before], totals) is None
+    assert stats.offensive_rebounds([with_misses], {"big": {"name": "Big"}}) is None  # totals fetched before minutes
+    _, rows = stats.season([with_misses, before], totals=totals)
+    assert "orb_above_pg" not in rows[0]
+
+
+def test_check_compares_offensive_rebounds_too():
+    games = [game("202611010HHH", "AAA", "HHH", {"big": line("AAA", 4, 4, orb=3)})]
+    official = {"big": {"name": "Big", "g": 1, "fga": 4, "fta": 0, "tov": 0, "pts": 4, "orb": 2}}
+    assert stats.check(games, official) == [{"id": "big", "name": "Big", "diff": {"orb": 1}}]

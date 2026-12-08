@@ -173,26 +173,70 @@ def assists(games):
     return out
 
 
-def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None):
+# Offensive rebounds above average (#51), counted in boards, not points. To the team an offensive
+# rebound is worth a new play, but how much of that the rebounder earned isn't settled
+# (research/offensive_rebounds), so it stays out of PAA. A player's chances are his minutes × his
+# team's reboundable misses per minute; e, the league's offensive rebounds per chance, makes the
+# column add up to 0 over the league.
+REGULATION_MINUTES, OVERTIME_MINUTES = 48, 5
+
+
+def misses_per_minute(games):
+    """{team: its reboundable misses per minute of its games}."""
+    misses, minutes = defaultdict(int), defaultdict(int)
+    for g in games:
+        length = REGULATION_MINUTES + OVERTIME_MINUTES * max(g["periods"] - 4, 0)
+        for team, n in g["misses"].items():
+            misses[team] += n
+            minutes[team] += length
+    return {team: misses[team] / minutes[team] for team in minutes}
+
+
+def offensive_rebounds(games, totals):
+    """(e, {player: his chances}): his minutes with each team, from the season totals page, × that team's
+    misses per minute. None without totals, or if a game was saved before misses were read.
+
+    Minutes come from the totals page and offensive rebounds from the saved games: on a day when one
+    has a game the other doesn't yet, a player's number is about a game off until the next fetch, and
+    a game he played without a recorded play (minutes, but not in our games) stays a game's chances
+    off for good. The check line counts such players."""
+    if not totals or not games or any("misses" not in g for g in games):
+        return None
+    rate = misses_per_minute(games)
+    chances = {pid: sum(mp * rate[team] for team, mp in t["mp_team"].items())
+               for pid, t in totals.items() if t.get("mp_team") and all(team in rate for team in t["mp_team"])}
+    orbs = defaultdict(int)
+    for g in games:
+        for pid, p in g["players"].items():
+            orbs[pid] += p["orb"]
+    total = sum(chances.values())
+    return (sum(orbs[pid] for pid in chances) / total, chances) if total else None
+
+
+def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None, totals=None):
     """One row per player for the season, sorted by PAA per game (best first). With assist shares,
     each row also has PAA with assists: his PAA, plus what his passes earned, minus his passers' part
-    of his assisted makes. A player with no plays gets no row, so his passes don't show."""
+    of his assisted makes. A player with no plays gets no row, so his passes don't show. With the
+    season totals, each row also has his offensive rebounds above average per game (None when his
+    minutes aren't on the totals page)."""
     names = names or {}
     league = league_average(games)
     credit = assist_credit(games, shares) if shares else None
     passes = assists(games) if shares else None
+    rebounds = offensive_rebounds(games, totals)
     played = stint_team_games(games)
     rows = {}
     for g in sorted(games, key=lambda g: g["id"]):
         for pid, p in g["players"].items():
             row = rows.setdefault(pid, {"id": pid, "name": names.get(pid) or p["name"], "team": p["team"],
-                                        "gp": 0, "pts": 0, "att": 0, "tov": 0, "stl_tov": 0})
+                                        "gp": 0, "pts": 0, "att": 0, "tov": 0, "stl_tov": 0, "orb": 0})
             row["team"] = p["team"]  # the latest team, for traded players
             row["gp"] += 1
             row["pts"] += p["pts"]
             row["att"] += p["att"]
             row["tov"] += p.get("tov", 0)
             row["stl_tov"] += p.get("stl_tov", 0)
+            row["orb"] += p.get("orb", 0)
     out = []
     for row in rows.values():
         row["plays"] = plays(row)
@@ -215,6 +259,11 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None)
             row["paa_ast_pg"] = row["paa_ast"] / row["gp"]
             row["ast"] = passes.get(row["id"], 0)
             row["ast_pg"] = row["ast"] / row["gp"]
+        if rebounds:
+            e, chances = rebounds
+            row["orb_pg"] = row["orb"] / row["gp"]
+            c = chances.get(row["id"])
+            row["orb_above_pg"] = None if c is None else (row["orb"] - e * c) / row["gp"]
         out.append(row)
     out.sort(key=lambda r: -r["paa_pg"])
     return league, out
@@ -301,7 +350,7 @@ def nights(games, names=None, min_pts=NIGHT_MIN_PTS, shares=None):
 
 def check(games, totals):
     """Players whose parsed season totals differ from Basketball-Reference's own."""
-    mine = defaultdict(lambda: {"fga": 0, "fta": 0, "tov": 0, "pts": 0, "g": 0})
+    mine = defaultdict(lambda: {"fga": 0, "fta": 0, "tov": 0, "pts": 0, "orb": 0, "g": 0})
     for g in games:
         for pid, p in g["players"].items():
             m = mine[pid]
@@ -310,11 +359,14 @@ def check(games, totals):
             m["fta"] += p["fta"] + p["other_fta"]
             m["tov"] += p.get("tov", 0)
             m["pts"] += p["pts"] + p["other_ftm"]
+            m["orb"] += p.get("orb", 0)
     problems = []
     for pid, official in totals.items():
-        m = mine.get(pid, {"fga": 0, "fta": 0, "tov": 0, "pts": 0, "g": 0})
-        # Totals saved before turnovers were read have no "tov": those are checked from the next fetch.
-        diff = {k: m[k] - official[k] for k in ("g", "fga", "fta", "tov", "pts") if k in official and m[k] != official[k]}
+        m = mine.get(pid, {"fga": 0, "fta": 0, "tov": 0, "pts": 0, "orb": 0, "g": 0})
+        # Totals saved before turnovers (or offensive rebounds) were read don't have them: those are
+        # checked from the next fetch.
+        diff = {k: m[k] - official[k] for k in ("g", "fga", "fta", "tov", "pts", "orb")
+                if k in official and m[k] != official[k]}
         if diff:
             problems.append({"id": pid, "name": official["name"], "diff": diff})
     for pid in mine.keys() - totals.keys():
