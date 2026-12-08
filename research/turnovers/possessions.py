@@ -15,6 +15,8 @@ import re
 
 from bs4 import BeautifulSoup
 
+from paa.parse import header_period
+
 FIELD_GOAL = re.compile(r"\b(makes|misses) ([23])-pt\b")
 FREE_THROW = re.compile(r"\b(makes|misses) ([a-z ]*?)free throw(?: (\d) of (\d))?")
 END_BUFFER = 24  # possessions starting with less than this many seconds left are left out
@@ -32,11 +34,11 @@ def events(pbp_html):
     period = top = 0
     for row in soup.find("table", id="pbp").find_all("tr"):
         if "thead" in (row.get("class") or []):
-            # Read, not counted: a page can reopen a finished period for a late row (#55). Only its
-            # end (0:00) is late there; anything else belongs to the current period (#54).
-            if (row.get("id") or "").startswith("q"):
-                period = int(row["id"][1:])
-                top = max(top, period)
+            # A page can reopen a finished period for a late row (#55). Only its end (0:00) is late
+            # there; anything else belongs to the current period (#54).
+            opened = header_period(row)
+            if opened is not None:
+                period, top = opened, max(top, opened)
             continue
         cells = row.find_all("td")
         if len(cells) != 6:

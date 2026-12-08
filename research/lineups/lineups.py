@@ -16,6 +16,8 @@ from pathlib import Path
 
 from bs4 import BeautifulSoup
 
+from paa.parse import header_period
+
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).parent / "out"
 PLAYER_HREF = re.compile(r"^/players/\w/(\w+)\.html$")
@@ -67,11 +69,9 @@ def page_rows(pbp_html):
     rows, period, top = [], 0, 0
     for row in soup.find("table", id="pbp").find_all("tr"):
         if "thead" in (row.get("class") or []):
-            # A period's header row has its number in its id (q1... q5 for the first overtime). Some
-            # pages reopen a finished period for a late row (#55), so it's read, not counted.
-            if (row.get("id") or "").startswith("q"):
-                period = int(row["id"][1:])
-                top = max(top, period)
+            opened = header_period(row)
+            if opened is not None:
+                period, top = opened, max(top, opened)
             continue
         cells = row.find_all("td")
         if len(cells) != 6:
@@ -145,9 +145,9 @@ def check_game(pbp_html, box_html):
     _, _, stints, problems = rebuild(pbp_html, box_html)
     box, mine = quarter_minutes(box_html), rebuilt_minutes(stints)
     within, misses = 0, []
-    for key in set(box) | set(mine):
+    for key in sorted(set(box) | set(mine)):  # sorted, so out/check.json is the same from run to run
         theirs, ours = box.get(key, {}), mine.get(key, {})
-        for pid in set(theirs) | set(ours):
+        for pid in sorted(set(theirs) | set(ours)):
             gap = ours.get(pid, 0) - theirs.get(pid, 0)
             if abs(gap) <= TOLERANCE:
                 within += 1

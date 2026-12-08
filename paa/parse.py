@@ -58,6 +58,14 @@ def _player_id(link):
     return match.group(1) if match else None
 
 
+def header_period(row):
+    """The period a play-by-play header row opens, from its id (q1... q5 for the first overtime), or
+    None for a column header. Read, not counted: a page can reopen a finished period for a late row
+    (an instant replay logged after the next quarter started, #55)."""
+    row_id = row.get("id") or ""
+    return int(row_id[1:]) if row_id.startswith("q") else None
+
+
 def new_player():
     return {"team": None, "pts": 0, "att": 0, "fga": 0, "fgm2": 0, "fgm3": 0,
             "trips": 0, "fta": 0, "ftm": 0, "other_fta": 0, "other_ftm": 0, "tov": 0, "stl_tov": 0, "orb": 0,
@@ -115,11 +123,9 @@ def game(pbp_html, game_id):
 
     for row in table.find_all("tr"):
         if "thead" in (row.get("class") or []):
-            # Each period opens with a header row whose id has its number (q1... q5 for the first
-            # overtime); column headers have none. It's read, not counted: a page can reopen a period
-            # for a late row (an instant replay logged after the next quarter started, #55).
-            if (row.get("id") or "").startswith("q") and int(row["id"][1:]) != period:
-                period = int(row["id"][1:])
+            opened = header_period(row)
+            if opened is not None and opened != period:
+                period = opened
                 periods = max(periods, period)
                 made_by = and_one = None
             continue
