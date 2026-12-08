@@ -224,8 +224,17 @@ def test_traded_players_keep_the_combined_row_and_the_latest_team():
     html = totals_page([(A, "Ann A", "2TM", 10, 100, 20, 120, 7), (A, "Ann A", "BOS", 6, 60, 10, 70),
                         (A, "Ann A", "NYK", 4, 40, 10, 50), (B, "Bo B", "MIA", 3, 9, 0, 8)])
     totals = parse.season_totals(html)
-    assert totals[A] == {"name": "Ann A", "team": "NYK", "g": 10, "fga": 100, "fta": 20, "tov": 7, "pts": 120}
+    assert totals[A] == {"name": "Ann A", "team": "NYK", "g": 10, "fga": 100, "fta": 20, "tov": 7, "pts": 120,
+                         "orb": 0, "mp": 0, "mp_team": {"BOS": 0, "NYK": 0}}
     assert totals[B]["team"] == "MIA"
+
+
+def test_minutes_are_split_by_team_for_traded_players():
+    html = totals_page([(A, "Ann A", "2TM", 10, 100, 20, 120, 7, 300, 9), (A, "Ann A", "BOS", 6, 60, 10, 70, 4, 180, 5),
+                        (A, "Ann A", "NYK", 4, 40, 10, 50, 3, 120, 4), (B, "Bo B", "MIA", 3, 9, 0, 8, 0, 40, 1)])
+    totals = parse.season_totals(html)
+    assert (totals[A]["mp"], totals[A]["orb"], totals[A]["mp_team"]) == (300, 9, {"BOS": 180, "NYK": 120})
+    assert totals[B]["mp_team"] == {"MIA": 40}
 
 
 def shots(plays, game_id="202611220HHH"):
@@ -303,3 +312,60 @@ def test_turnovers_are_his_and_steals_are_marked():
     assert (p[B]["tov"], p[B]["stl_tov"]) == (1, 1)
     assert (p[H]["tov"], p[H]["stl_tov"]) == (0, 0)  # the stealer isn't charged
     assert sum(x["tov"] for x in p.values()) == 3  # the team turnover belongs to no player
+
+
+def test_offensive_rebounds_are_counted_and_every_live_miss_is_a_chance():
+    g = parse.game(pbp_page([
+        (1, "11:00.0", "away", f"{player(A)} misses 2-pt jump shot from 8 ft"),
+        (1, "10:58.0", "away", f"Offensive rebound by {player(B)}"),
+        (1, "10:50.0", "away", f"{player(B)} misses 2-pt layup at rim"),
+        (1, "10:49.0", "home", f"Defensive rebound by {player(H)}"),
+        (1, "10:30.0", "home", f"{player(H)} misses free throw 1 of 2"),
+        (1, "10:30.0", "home", "Offensive rebound by Team"),  # the formality: the ball stays with the shooter
+        (1, "10:30.0", "home", f"{player(H)} misses free throw 2 of 2"),
+        (1, "10:28.0", "away", "Defensive rebound by Team"),
+        (2, "10:00.0", "away", f"{player(A)} misses 3-pt jump shot from 25 ft"),
+        (2, "9:58.0", "away", "Offensive rebound by Team"),  # out off a defender: a chance, nobody's board
+    ]), "202611220HHH")
+    assert g["misses"] == {"AAA": 3, "HHH": 1}
+    assert {pid: p["orb"] for pid, p in g["players"].items()} == {A: 0, B: 1, H: 0}
+    assert g["periods"] == 2
+
+
+@pytest.mark.parametrize("throw", ["misses technical free throw", "misses flagrant free throw 2 of 2",
+                                   "misses clear path free throw 2 of 2"])
+def test_the_rebound_after_a_special_missed_free_throw_is_a_formality(throw):
+    g = parse.game(pbp_page([
+        (1, "5:00.0", "home", f"{player(H)} {throw}"),
+        (1, "5:00.0", "home", "Offensive rebound by Team"),
+    ]), "202611220HHH")
+    assert g["misses"] == {"AAA": 0, "HHH": 0}
+
+
+def test_a_turnover_ends_the_formality():
+    # 202602070OKC: a double lane violation on a missed free throw, a turnover, then a team rebound.
+    g = parse.game(pbp_page([
+        (1, "5:00.0", "home", f"{player(H)} misses free throw 1 of 2"),
+        (1, "5:00.0", "home", f"Turnover by {player(H)} (lane violation)"),
+        (1, "5:00.0", "home", "Offensive rebound by Team"),
+    ]), "202611220HHH")
+    assert g["misses"] == {"AAA": 0, "HHH": 1}
+
+
+def test_a_shot_ends_the_formality():
+    g = parse.game(pbp_page([
+        (1, "5:00.0", "home", f"{player(H)} misses free throw 1 of 2"),
+        (1, "4:40.0", "away", f"{player(A)} misses 2-pt jump shot from 8 ft"),
+        (1, "4:38.0", "away", "Offensive rebound by Team"),
+    ]), "202611220HHH")
+    assert g["misses"] == {"AAA": 1, "HHH": 0}
+
+
+def test_a_player_who_only_rebounds_still_played():
+    p = counts([
+        (1, "11:00.0", "away", f"{player(A)} misses 2-pt jump shot from 8 ft"),
+        (1, "10:58.0", "away", f"Offensive rebound by {player(B)}"),
+        (1, "10:30.0", "home", f"{player(H)} misses 2-pt jump shot from 8 ft"),
+        (1, "10:28.0", "away", f"Defensive rebound by {player('cccc01')}"),
+    ])
+    assert (p[B]["team"], p[B]["orb"], p["cccc01"]["team"], p["cccc01"]["orb"]) == ("AAA", 1, "AAA", 0)

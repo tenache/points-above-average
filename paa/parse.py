@@ -60,7 +60,8 @@ def _player_id(link):
 
 def new_player():
     return {"team": None, "pts": 0, "att": 0, "fga": 0, "fgm2": 0, "fgm3": 0,
-            "trips": 0, "fta": 0, "ftm": 0, "other_fta": 0, "other_ftm": 0, "tov": 0, "stl_tov": 0, "name": None}
+            "trips": 0, "fta": 0, "ftm": 0, "other_fta": 0, "other_ftm": 0, "tov": 0, "stl_tov": 0, "orb": 0,
+            "name": None}
 
 
 def game(pbp_html, game_id):
@@ -94,6 +95,12 @@ def game(pbp_html, game_id):
     # A loose-ball foul during a teammate's made basket gives the fouled player one free throw
     # of his own: (period, clock, player) of the latest loose-ball foul drawn.
     loose_ball = None
+    # Reboundable misses (#51): each live miss ends in one rebound row, the shooting team's offensive
+    # rebound or the other team's defensive one, a player's or the team's. The rebound after a missed
+    # free throw that isn't the last of its trip (or a missed technical, flagrant or clear-path one)
+    # is a dead-ball formality: the ball stays with the shooters, so it's no chance to rebound.
+    misses = {away: 0, home: 0}
+    after_missed_ft = False
     period = 0
     unparsed = []
     shots = []
@@ -121,6 +128,20 @@ def game(pbp_html, game_id):
             cell = cells[index]
             text = cell.get_text(" ", strip=True)
             link = cell.find("a", href=PLAYER_HREF)
+            if text.startswith(("Offensive rebound", "Defensive rebound")):
+                # A rebounder plays for the column's team, like a shooter, so a player who only
+                # rebounds (and fouls) in a game still played it (#51). "... by Team" names no one.
+                pid = vote(link, team, 1) if link is not None else None
+                formality, after_missed_ft = after_missed_ft, False
+                if text.startswith("Defensive"):
+                    misses[away if team == home else home] += 1
+                    continue
+                misses[team] += not formality
+                if pid:
+                    players[pid]["orb"] += 1
+                continue
+            if text.startswith("Turnover"):
+                after_missed_ft = False  # e.g. a lane violation on the free throw: what follows isn't its formality
             if link is None:
                 continue
             first = next((c for c in cell.contents if not (isinstance(c, str) and not c.strip())), None)
@@ -165,6 +186,12 @@ def game(pbp_html, game_id):
                 continue
             stats = players[pid]
             made = (shot or throw).group(1) == "makes"
+            if throw:
+                number, total = (int(throw.group(3)), int(throw.group(4))) if throw.group(3) else (1, 1)
+                special = any(word in throw.group(2) for word in NOT_OWN_SHOT + ("clear path",))
+                after_missed_ft = not made and (special or number < total)
+            else:
+                after_missed_ft = False
             if shot:
                 shots.append(_shot(pid, shot.group(2), made, " ".join(rest.split()), cell))
                 stats["fga"] += 1
@@ -182,7 +209,6 @@ def game(pbp_html, game_id):
                 continue
             if throw.group(3) is None:
                 unparsed.append(rest)
-            number, total = (int(throw.group(3)), int(throw.group(4))) if throw.group(3) else (1, 1)
             own_lone = and_one == pid or loose_ball == (period, clock, pid)
             if total == 1 and not own_lone:
                 stats["other_fta"] += 1
@@ -210,7 +236,8 @@ def game(pbp_html, game_id):
         if [counted[away], counted[home]] != [int(x) for x in scores]:
             raise ValueError(f"{game_id}: plays add up to {counted[away]}-{counted[home]}, "
                              f"the final score is {scores[0]}-{scores[1]}")
-    return {"id": game_id, "away": away, "home": home, "players": players, "shots": shots, "unparsed": unparsed}
+    return {"id": game_id, "away": away, "home": home, "players": players, "shots": shots, "unparsed": unparsed,
+            "misses": misses, "periods": period}
 
 
 def _shot(shooter, value, made, text, cell):
@@ -232,10 +259,11 @@ def _shot(shooter, value, made, text, cell):
 
 
 def season_totals(totals_html):
-    """Names and official totals per player: {pid: {name, team, g, fga, fta, tov, pts}}.
+    """Names and official totals per player: {pid: {name, team, g, fga, fta, tov, pts, orb, mp, mp_team}}.
 
     Players traded mid-season have one row per team plus a combined row (2TM, 3TM...)
-    listed first; the combined row is the one kept, with the latest team.
+    listed first; the combined row is the one kept, with the latest team. mp_team splits his
+    minutes by team, for his chances to rebound (#51).
     """
     soup = BeautifulSoup(totals_html, "html.parser")
     table = soup.find("table", id="totals_stats")
@@ -260,11 +288,14 @@ def season_totals(totals_html):
 
         team_cell = row.find(attrs={"data-stat": "team_name_abbr"})
         team = team_cell.get_text(strip=True) if team_cell else ""
+        combined = re.fullmatch(r"\dTM", team)
         if pid in out:
-            if not re.fullmatch(r"\dTM", team):
+            if not combined:
                 out[pid]["team"] = team
+                out[pid]["mp_team"][team] = out[pid]["mp_team"].get(team, 0) + number("mp")
             continue
         out[pid] = {"name": name_cell.find("a").get_text(strip=True), "team": team,
                     "g": number("games"), "fga": number("fga"), "fta": number("fta"),
-                    "tov": number("tov"), "pts": number("pts")}
+                    "tov": number("tov"), "pts": number("pts"), "orb": number("orb"), "mp": number("mp"),
+                    "mp_team": {} if combined else {team: number("mp")}}
     return out
