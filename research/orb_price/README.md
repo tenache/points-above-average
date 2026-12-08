@@ -119,4 +119,22 @@ A bug the simulation finds gets fixed. A change of method gets a dated note in t
 
 ## Results
 
-Not run yet.
+### The pilot (2026-12-08): too wide
+
+`python -m research.orb_price.run pilot` (`out/pilot.json`): the s = 0.5 one-s world, 10 made-up datasets, 200 bootstrap reps each. Each dataset has 1,560 games and about 149,000 units. The team's rate is 0.244 a miss, and e = 0.049 (the real e is 0.047).
+
+- **The interval for s_big − s_rest has a median width of 0.89** (sorted: 0.73, 0.79, 0.82, 0.84, 0.86, 0.92, 0.97, 0.99, 1.16, 1.48). Passing ±0.3 needs 0.36 or less, so no δ can qualify.
+- **Why:** the rest's part (guards and wings) varies little within a team. Its reliability is 0.49–0.63, against 0.87–0.92 for the bigs' part and 0.81–0.87 for x as a whole.
+- **What more data would take:** the width falls with the square root of the data, so (0.89 / 0.36)² ≈ 6 times as many games are needed, about 7–8 seasons in all.
+- Each dataset takes about 1 s to make and 2 s to fit with its 200 reps, so the full simulation's counts hold.
+
+Under the decision rule (step 2), **Thomas chooses: "can't tell", or more seasons.**
+
+### Seen on the way (not part of the pilot's rule)
+
+The estimate of s itself misses the truth, by more than step 3's 0.05:
+- **s = 0.5 world** (the pilot's 10 datasets): 0.535 on average (sd 0.046), against a truth of 0.424. That's +0.11, and +0.20 without the opponent term.
+- **s = 1 world** (`python -m research.orb_price.run s1`, 4 datasets, `out/s1.json`): 0.882, against 1.002. That's −0.12. Without the opponent term it's 0.986.
+- **The opponent term is the cause in the s = 1 world.** With the defenders' true abilities in its place, the estimate is 0.98–1.05 (a check script, not committed). A defender's measured rebounding depends on the offences he faces, and starters face starters, so the other half's rates don't fix it.
+- **In the s = 0.5 world it isn't the only cause.** Without the term the gap grows. The truth credits measured excess against an average player, and swaps within a team don't measure quite that when players take from each other.
+- More seasons narrow intervals but don't move a bias. Fixing it would take a new method, for example rating offence and defence together, with its own pre-registration.
