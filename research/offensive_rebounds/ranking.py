@@ -1,4 +1,6 @@
 """Rule B on this season's page (#48): PAA + s·L·(orb − e·chances), with s from the teammates check.
+The check's decision was withdrawn after review (README, *Withdrawn after review*), so this shows
+what it would have done, not what the page will do.
 
 python -m research.offensive_rebounds.ranking   (after teammates; writes out/ranking.json)
 """

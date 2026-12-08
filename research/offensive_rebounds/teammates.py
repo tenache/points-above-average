@@ -7,6 +7,7 @@ players with 0 minutes are left out. simulate() makes the same records, with a k
 
 python -m research.offensive_rebounds.teammates sim    (the simulation; writes out/simulation.json)
 python -m research.offensive_rebounds.teammates        (the real check; writes out/teammates.json)
+python -m research.offensive_rebounds.teammates reads  (box score offensive rebounds against the play-by-play's)
 """
 
 import json
@@ -328,6 +329,26 @@ def load_games():
     return games
 
 
+def check_reads():
+    """Each player's offensive rebounds in the box score against the play-by-play's, and each team's
+    minutes, over every cached game."""
+    from research.offensive_rebounds.orb import read
+
+    n = differ = 0
+    minutes = []
+    for page in sorted((ROOT / "cache").glob("boxscores_pbp_*.html")):
+        game_id = page.stem.rsplit("_", 1)[1]
+        pbp = page.read_text(encoding="utf-8")
+        record = read_game(game_id, pbp, (ROOT / "cache" / f"boxscores_{game_id}.html").read_text(encoding="utf-8"))
+        _, _, by_player = read(pbp)
+        box = {pid: o for pid, (_, _, o) in record["players"].items() if o}
+        differ += box != {pid: o for pid, o in by_player.items() if o}
+        minutes += [sum(m for t, m, _ in record["players"].values() if t == team) for team in record["misses"]]
+        n += 1
+    return {"games": n, "games_where_offensive_rebounds_differ": differ,
+            "team_minutes": [round(min(minutes)), round(max(minutes))]}
+
+
 def run_real():
     games = load_games()
     e = expectation(games)
@@ -341,11 +362,14 @@ def run_real():
     gap = est["opp_drb_without"] - est["opp_drb_with"]
     result["opponent_gap"] = gap
     result["opponent_adjustment_needed"] = abs(gap) > 0.01
-    result["decision"] = None if result["opponent_adjustment_needed"] else decide(low, high)
+    # None means "offensive rebounds stay off", so a firing guard gets its own mark
+    result["decision"] = "adjust first" if result["opponent_adjustment_needed"] else decide(low, high)
     return result
 
 
-if __name__ == "__main__" and sys.argv[1:] == ["sim"]:
+if __name__ == "__main__" and sys.argv[1:] == ["reads"]:
+    print(json.dumps(check_reads()))
+elif __name__ == "__main__" and sys.argv[1:] == ["sim"]:
     OUT.mkdir(exist_ok=True)
     result = run_simulation()
     (OUT / "simulation.json").write_text(json.dumps(result, indent=1), encoding="utf-8")

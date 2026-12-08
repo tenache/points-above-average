@@ -75,7 +75,7 @@ Chosen **after seeing rule A's names**, from Thomas's point that the chance of a
 PAA = pts − L·plays − 0.18·stl_tov + s·L·(orb − e·chances)
 
 - L stays today's base (0.985 this season): the league's average offensive rebounding is already in it, since offensive rebounds make extra plays. The new term adds up to 0 over the league, so the base doesn't move.
-- **Chances** = season minutes × the team's reboundable misses per minute (missed field goals plus missed last free throws; not the formality after a missed non-last free throw). Minutes and offensive rebounds come from Basketball-Reference's season totals page, which the update already fetches.
+- **Chances** = season minutes × the team's reboundable misses per minute (missed field goals plus missed last free throws; not the formality after a missed non-last free throw). Minutes and offensive rebounds come from Basketball-Reference's season totals page, which the update already fetches. *(Changed in the run: the research took both from the per-game box scores, which sum to the same minutes and split traded players by team; see Results.)*
 - **e** = the league's player offensive rebounds per chance. Same for every position, as PAA does for points.
 - **s** = the share of a rebounder's extra boards that are really extra, from the check below. It scales the whole term, for every player, so the league still adds up to 0.
 
@@ -99,7 +99,7 @@ s above 1 (teammates rebound more with him) is reported but capped at 1: creatin
 
 ## Results (rule B)
 
-`python -m research.offensive_rebounds.fetch_boxscores` (once), then `python -m research.offensive_rebounds.teammates sim`, `python -m research.offensive_rebounds.teammates` and `python -m research.offensive_rebounds.ranking`.
+`python -m research.offensive_rebounds.fetch_boxscores` (once), then `python -m research.offensive_rebounds.teammates reads`, `python -m research.offensive_rebounds.teammates sim`, `python -m research.offensive_rebounds.teammates` and `python -m research.offensive_rebounds.ranking`.
 
 **Simulation first.** 50 made-up seasons per scenario, 1,000 resamples each. All five pass (mean within 0.05, coverage at least 90%):
 
@@ -111,7 +111,7 @@ s above 1 (teammates rebound more with him) is reported but capped at 1: creatin
 | s = 0.5, strong backup | 0.476 | 0.479 | 100% | 0.21 |
 | s = 0 | 0.037 | 0.038 | 90% | 0.19 |
 
-**Data.** Box scores for the same 1,566 games, fetched once at the usual 4 s delay. Each player's offensive rebounds in the box score match the play-by-play's exactly (checked on the first 185 games), and each team's minutes add up to 240 (more with overtime).
+**Data.** Box scores for the same 1,566 games, fetched once at the usual 4 s delay. Each player's offensive rebounds in the box score match the play-by-play's exactly in all 1,566 games (`python -m research.offensive_rebounds.teammates reads`; the first run checked only the first 185), and each team's minutes add up to 240 (up to 290 with overtime).
 
 **The pool** (games missed in brackets): Clingan (5), Diabaté (12), Gobert (5), Mitchell Robinson (22), Duren (11), Drummond (23), Ware (5), Queta (6), Towns (8), Missi (25), Zubac (11), Kornet (13), Şengün (11), Kalkbrenner (14), Hartenstein (33), Capela (20), Adams (22), Landale (17), Garza (13), Ayton (10).
 
@@ -119,9 +119,9 @@ s above 1 (teammates rebound more with him) is reported but capped at 1: creatin
 
 **Opponent guard.** The opponents' season defensive rebound rate is 69.2% in with-games and 69.1% in without-games: no adjustment. (The first run read each game's own rate instead, which moves with the pooled player's absence and so showed a 1.7-point gap; the README asks for the opponents' rate, so it was fixed to their season rate before deciding anything.)
 
-**Decision.** The interval is 0.41 wide and doesn't include 1, and its lower end is above 0: rule 2, **s = 0.45**.
+**Decision.** The interval is 0.41 wide and doesn't include 1, and its lower end is above 0: rule 2, **s = 0.45**. *Withdrawn after review: see below.*
 
-**The effect on the page** (this season, 336 games, 254 qualified players). L stays 0.985; e this season is 0.0471 per chance; the new term adds up to 0 over all players. PAA per game:
+**What s = 0.45 would have done to the page** (this season, 336 games, 254 qualified players). L stays 0.985; e this season is 0.0471 per chance; the new term adds up to 0 over all players. PAA per game:
 
 | | Before | After |
 |---|---|---|
@@ -134,3 +134,37 @@ s above 1 (teammates rebound more with him) is reported but capped at 1: creatin
 Biggest risers: Diabaté #95 → #15 (+1.63 a game), Sabonis #109 → #34, Kessler #36 → #9, Clingan #64 → #18. Biggest fallers lose about 0.6 a game: Trae Young, Harden, Dončić #41 → #77, Maxey #22 → #46, Edwards #49 → #85; Gilgeous-Alexander #29 → #49. With assists, Curry stays #1 and Dončić goes #3 → #7.
 
 Rule 4 doesn't apply: no pure offensive rebounder leads, and the creators move by about half a point a game, not three.
+
+## Withdrawn after review
+
+**The check measures a rebounder against his replacement, not against an average player.** The first review (https://github.com/tenache/points-above-average/pull/49#pullrequestreview-6239332436) found it. When a pooled player misses a game, his minutes usually go to another big who also takes boards from his teammates. That holds the teammates' rate down in without-games too, so `taken` is his take minus his replacement's, while the excess it's divided by is measured against the league average. That pushes s toward 1.
+
+The simulation couldn't see this, because only the star took boards from his teammates. Below is the review's variant: the same `simulate()`, except that whichever big is on the floor takes by the same rule (8 seasons a row, estimate only):
+
+| Scenario | True s | This check's estimate |
+|---|---|---|
+| s = 0.5, the backup takes nothing (the simulation above) | 0.488 | 0.508 |
+| s = 0.5, the backup takes too | 0.494 | 0.716 |
+| s = 0.5, a strong backup takes too | 0.487 | 0.819 |
+| s = 0, the backup takes too | 0.054 | 0.375 |
+| s = 1, a strong backup takes too | 1.000 | 0.988 |
+
+- **It matters on the real data.** In 2025-26, Houston, Charlotte, New York and Boston each have two or three pooled players.
+- **A second estimator doesn't fix it in every world.** s = D / (D + taken), where D is the team's boards in with-games above its without-game rate, passes the "takes too" rows but gives 0.28 in the simulation above. There the star and his backup take differently, so no single s describes the team. Any estimate that learns from who replaces whom has the same problem.
+- **Two smaller problems, not fixed, since the decision is withdrawn:**
+  - The interval resamples each stint's games separately, but on those four teams one game sits in several stints, so the interval is too narrow.
+  - The opponents' season rate includes their games against this team.
+- **One fix in the code:** a firing guard now reads "adjust first" instead of looking like "off".
+
+**What's settled:**
+- Rule A, one play per offensive rebound, fails the eye test.
+- The games-missed check leans toward 1 when backups take too.
+- What an offensive rebound is worth to the team: a new play, about 1.05 points.
+- Not settled: how much of that the rebounder earned, and whether one share fits every player. If bigs take from bigs while a guard's rare board is all extra, no single s fits.
+- The page doesn't change here.
+
+**Next** (Thomas's call, 2026-12-08), in new issues:
+- Offensive rebounds above average a game, orb − e·chances, counted in boards and shown next to PAA, not added to it. It needs no s.
+- The price, as a new question with its own method and decision rule fixed before looking:
+  1. First, a game-level slope from the box scores already cached, as a go/no-go: team fixed effects, with the other half of the games as an instrument.
+  2. Then lineups, with a test that one s fits everyone as part of the gate. Each box score page lists every quarter's players and minutes, which gives the lineups their quarter starters.
