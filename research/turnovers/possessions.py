@@ -15,6 +15,8 @@ import re
 
 from bs4 import BeautifulSoup
 
+from paa.parse import header_period
+
 FIELD_GOAL = re.compile(r"\b(makes|misses) ([23])-pt\b")
 FREE_THROW = re.compile(r"\b(makes|misses) ([a-z ]*?)free throw(?: (\d) of (\d))?")
 END_BUFFER = 24  # possessions starting with less than this many seconds left are left out
@@ -29,32 +31,37 @@ def events(pbp_html):
     """The game's events, in page order, plus each team's final score from the page."""
     soup = BeautifulSoup(pbp_html, "html.parser")
     out = []
-    period = 0
+    period = top = 0
     for row in soup.find("table", id="pbp").find_all("tr"):
         if "thead" in (row.get("class") or []):
-            period += bool(row.get("id"))
+            # A page can reopen a finished period for a late row (#55). Only its end (0:00) is late
+            # there; anything else belongs to the current period (#54).
+            opened = header_period(row)
+            if opened is not None:
+                period, top = opened, max(top, opened)
             continue
         cells = row.find_all("td")
         if len(cells) != 6:
             continue
         left = _seconds(cells[0].get_text(strip=True))
+        here = period if period == top or left == 0 else top
         for index, team in ((1, "away"), (5, "home")):
             text = cells[index].get_text(" ", strip=True)
             if not text:
                 continue
             if text.startswith("Turnover by"):
-                out.append((period, left, team, "to", "steal by" in text))
+                out.append((here, left, team, "to", "steal by" in text))
             elif text.startswith("Defensive rebound"):
-                out.append((period, left, team, "drb", None))
+                out.append((here, left, team, "drb", None))
             elif text.startswith("Offensive rebound"):
-                out.append((period, left, team, "orb", not text.startswith("Offensive rebound by Team")))
+                out.append((here, left, team, "orb", not text.startswith("Offensive rebound by Team")))
             # Foul rows never say "makes" or "misses"; the guard only keeps a player named "Makes" safe.
             elif (shot := FIELD_GOAL.search(text)) and " foul" not in text:
-                out.append((period, left, team, "fg", int(shot.group(2)) if shot.group(1) == "makes" else 0))
+                out.append((here, left, team, "fg", int(shot.group(2)) if shot.group(1) == "makes" else 0))
             elif throw := FREE_THROW.search(text):
                 special = next((word for word in ("technical", "flagrant", "clear path") if word in throw.group(2)), "")
                 number, total = (int(throw.group(3)), int(throw.group(4))) if throw.group(3) else (1, 1)
-                out.append((period, left, team, "ft", (throw.group(1) == "makes", number, total, special)))
+                out.append((here, left, team, "ft", (throw.group(1) == "makes", number, total, special)))
     score = soup.select("div.scorebox div.score")
     final = {"away": int(score[0].get_text()), "home": int(score[1].get_text())} if len(score) == 2 else None
     return out, final

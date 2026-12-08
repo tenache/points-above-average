@@ -395,3 +395,10 @@ def test_a_page_that_reopens_a_period_for_a_late_row_keeps_the_real_periods():
     html = html.replace(late, "", 1)  # only after the second quarter's header
     assert html.count('id="q1"') == 2 and html.count('id="q2"') == 2
     assert parse.game(html, "202611220HHH")["periods"] == 2
+
+
+def test_a_header_row_s_period_is_read_from_its_id():
+    from bs4 import BeautifulSoup
+    rows = BeautifulSoup('<tr class="thead" id="q3"><th>3 Q</th></tr><tr class="thead" id="q5"><th>1 OT</th></tr>'
+                         '<tr class="thead"><th>Time</th></tr>', "html.parser").find_all("tr")
+    assert [parse.header_period(row) for row in rows] == [3, 5, None]
