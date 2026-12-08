@@ -96,3 +96,41 @@ PAA = pts − L·plays − 0.18·stl_tov + s·L·(orb − e·chances)
 s above 1 (teammates rebound more with him) is reported but capped at 1: creating boards would be a different claim, with its own check.
 
 **Order.** 1. Simulation: made-up seasons with a known s, teammates who share only part of their minutes with the star, and s = 1 with a strong backup (the case a team-level check gets wrong); the estimator has to recover s: in each scenario, the mean estimate within 0.05 of the true s, and the 95% interval covering it in at least 90% of the made-up seasons. 2. The check on the real data. 3. Only then the new ranking. Rule 4 still holds: after seeing B's names, neither the chances nor the expectation gets tuned, and if B fails the eye test it goes back to Thomas, not into a rule C.
+
+## Results (rule B)
+
+`python -m research.offensive_rebounds.fetch_boxscores` (once), then `python -m research.offensive_rebounds.teammates sim`, `python -m research.offensive_rebounds.teammates` and `python -m research.offensive_rebounds.ranking`.
+
+**Simulation first.** 50 made-up seasons per scenario, 1,000 resamples each. All five pass (mean within 0.05, coverage at least 90%):
+
+| Scenario | True s | Mean estimate | Interval covers it | Mean width |
+|---|---|---|---|---|
+| s = 1, strong backup | 1.000 | 0.987 | 94% | 0.22 |
+| s = 1 | 1.000 | 0.996 | 94% | 0.21 |
+| s = 0.5 | 0.489 | 0.480 | 92% | 0.20 |
+| s = 0.5, strong backup | 0.476 | 0.479 | 100% | 0.21 |
+| s = 0 | 0.037 | 0.038 | 90% | 0.19 |
+
+**Data.** Box scores for the same 1,566 games, fetched once at the usual 4 s delay. Each player's offensive rebounds in the box score match the play-by-play's exactly (checked on the first 185 games), and each team's minutes add up to 240 (more with overtime).
+
+**The pool** (games missed in brackets): Clingan (5), Diabaté (12), Gobert (5), Mitchell Robinson (22), Duren (11), Drummond (23), Ware (5), Queta (6), Towns (8), Missi (25), Zubac (11), Kornet (13), Şengün (11), Kalkbrenner (14), Hartenstein (33), Capela (20), Adams (22), Landale (17), Garza (13), Ayton (10).
+
+**The check.** e = 0.0458 offensive rebounds per chance (both seasons). The pool has 3,086 offensive rebounds above expectation, and its teammates lost 1,097 of theirs to them: **s = 0.64 [0.45, 0.86]**. About two in three of a top rebounder's extra boards are really extra; the rest would have gone to his teammates.
+
+**Opponent guard.** The opponents' season defensive rebound rate is 69.2% in with-games and 69.1% in without-games: no adjustment. (The first run read each game's own rate instead, which moves with the pooled player's absence and so showed a 1.7-point gap; the README asks for the opponents' rate, so it was fixed to their season rate before deciding anything.)
+
+**Decision.** The interval is 0.41 wide and doesn't include 1, and its lower end is above 0: rule 2, **s = 0.45**.
+
+**The effect on the page** (this season, 336 games, 254 qualified players). L stays 0.985; e this season is 0.0471 per chance; the new term adds up to 0 over all players. PAA per game:
+
+| | Before | After |
+|---|---|---|
+| 1 | Curry +6.47 | Curry +6.06 |
+| 2 | Wembanyama +4.45 | Wembanyama +4.90 |
+| 3 | Murray | Antetokounmpo +4.06 (was #5) |
+| 4 | Williamson | Williamson +3.81 |
+| 5 | Antetokounmpo | Murray +3.07 |
+
+Biggest risers: Diabaté #95 → #15 (+1.63 a game), Sabonis #109 → #34, Kessler #36 → #9, Clingan #64 → #18. Biggest fallers lose about 0.6 a game: Trae Young, Harden, Dončić #41 → #77, Maxey #22 → #46, Edwards #49 → #85; Gilgeous-Alexander #29 → #49. With assists, Curry stays #1 and Dončić goes #3 → #7.
+
+Rule 4 doesn't apply: no pure offensive rebounder leads, and the creators move by about half a point a game, not three.

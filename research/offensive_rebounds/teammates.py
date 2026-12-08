@@ -2,7 +2,7 @@
 
 Each teammate is compared with himself: offensive rebounds per chance in games the rebounder plays
 and in games he misses. A game is {"id", "season", "misses": {team: reboundable misses},
-"opp_drb": {team: the opponent's defensive rebounds}, "players": {pid: (team, minutes, orb)}};
+"opp_drb": {team: the opponent's defensive rebounds}, "opp": {team: the opponent}, "players": {pid: (team, minutes, orb)}};
 players with 0 minutes are left out. simulate() makes the same records, with a known answer.
 
 python -m research.offensive_rebounds.teammates sim    (the simulation; writes out/simulation.json)
@@ -78,10 +78,23 @@ def pool(games, e, size=POOL, min_missed=MIN_MISSED):
     return out
 
 
+def defensive_rates(games):
+    """Each team's defensive rebound rate over its season: its defensive rebounds over its opponents'
+    reboundable misses. The opponent guard uses these, not the game's own rate, which moves with
+    the pooled player's absence."""
+    sums = defaultdict(lambda: [0, 0])
+    for g in games:
+        for team, opponent in g["opp"].items():
+            sums[(g["season"], opponent)][0] += g["opp_drb"][team]
+            sums[(g["season"], opponent)][1] += g["misses"][team]
+    return {k: d / m for k, (d, m) in sums.items()}
+
+
 def pieces(games, e, chosen):
     """Per game, what the estimate needs: for each pooled player's stint, each teammate's chances and
     offensive rebounds, with the pooled player's own excess. Grouped by (season, team) for resampling."""
     by_id = {g["id"]: g for g in games}
+    rates = defensive_rates(games)
     out = []  # one entry per (pooled player, stint): {"with": [...], "without": [...]}
     for pid, parts in chosen:
         for season, team, with_ids, without_ids in parts:
@@ -95,15 +108,15 @@ def pieces(games, e, chosen):
                     c = chances(g)
                     mates = {k: (c[k], o) for k, (t, _, o) in g["players"].items() if t == team and k != pid}
                     own = g["players"][pid][2] - e * c[pid] if pid in g["players"] else 0.0
-                    opp = (g["opp_drb"][team], g["misses"][team])
+                    opp = (rates[(season, g["opp"][team])], 1)
                     rows[label].append((mates, own, opp))
             out.append(rows)
     return out
 
 
 def estimate(parts):
-    """s = 1 − taken / excess, as a ratio of sums over the pool, and the opponents' defensive rebound
-    rate in with-games and without-games."""
+    """s = 1 − taken / excess, as a ratio of sums over the pool, and the opponents' average season
+    defensive rebound rate in with-games and without-games."""
     taken = excess = 0.0
     opp = {"with": [0, 0], "without": [0, 0]}
     for rows in parts:
@@ -180,7 +193,8 @@ def simulate(rng, s_true, strong_backup, teams=30, games_per_team=82):
         order = list(range(teams))
         rng.shuffle(order)
         for a, b in zip(order[::2], order[1::2]):
-            record = {"id": f"g{n:03d}-{a:02d}-{b:02d}", "season": 0, "misses": {}, "opp_drb": {}, "players": {}}
+            record = {"id": f"g{n:03d}-{a:02d}-{b:02d}", "season": 0, "misses": {}, "opp_drb": {}, "opp": {a: b, b: a},
+                      "players": {}}
             for t in (a, b):
                 star_out = n in missing[t]
                 starter_minutes = {pos: set(rng.sample(range(48), rng.randint(30, 38))) for pos in range(5)}
@@ -279,9 +293,11 @@ def read_game(game_id, pbp_html, box_html):
     tables = [t for t in soup.find_all("table") if (t.get("id") or "").endswith("-game-basic")]
     if len(tables) != 2:
         raise ValueError(f"{game_id}: {len(tables)} box score tables")
-    record = {"id": game_id, "season": season(game_id), "misses": {}, "opp_drb": {}, "players": {}}
-    for side, table in zip(("away", "home"), tables):
+    record = {"id": game_id, "season": season(game_id), "misses": {}, "opp_drb": {}, "opp": {}, "players": {}}
+    abbr = [t["id"].split("-")[1] for t in tables]
+    for side, table, opponent in zip(("away", "home"), tables, reversed(abbr)):
         team = table["id"].split("-")[1]
+        record["opp"][team] = opponent
         record["misses"][team] = orb[side] + drb[other[side]]
         record["opp_drb"][team] = drb[other[side]]
         for row in table.select("tbody tr"):
