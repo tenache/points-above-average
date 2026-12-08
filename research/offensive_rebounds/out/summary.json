@@ -1,0 +1,681 @@
+{
+ "simulation": 3000,
+ "all": {
+  "orb_play": {
+   "games": 1566,
+   "orb_plays": 43371,
+   "ppp_orb": [
+    1.0505,
+    1.0402,
+    1.0617
+   ],
+   "baseline": [
+    0.9925,
+    0.9874,
+    0.9974
+   ],
+   "extra_orb": [
+    0.058,
+    0.0468,
+    0.0701
+   ]
+  },
+  "counts": {
+   "orb plays": 48335,
+   "page: player": 35977,
+   "page: team": 20464,
+   "player: orb": 35975,
+   "player: unknown": 2,
+   "team: none": 8075,
+   "team: orb": 12360,
+   "team: unknown": 29
+  }
+ },
+ "2025-26": {
+  "orb_play": {
+   "games": 1230,
+   "orb_plays": 33681,
+   "ppp_orb": [
+    1.0591,
+    1.0475,
+    1.0714
+   ],
+   "baseline": [
+    0.9955,
+    0.9901,
+    1.0009
+   ],
+   "extra_orb": [
+    0.0635,
+    0.0508,
+    0.0769
+   ]
+  },
+  "counts": {
+   "orb plays": 37589,
+   "page: player": 27989,
+   "page: team": 15921,
+   "player: orb": 27988,
+   "player: unknown": 1,
+   "team: none": 6294,
+   "team: orb": 9601,
+   "team: unknown": 26
+  }
+ },
+ "2026-27": {
+  "orb_play": {
+   "games": 336,
+   "orb_plays": 9690,
+   "ppp_orb": [
+    1.0207,
+    0.9974,
+    1.0425
+   ],
+   "baseline": [
+    0.981,
+    0.9699,
+    0.9911
+   ],
+   "extra_orb": [
+    0.0398,
+    0.0149,
+    0.0638
+   ]
+  },
+  "counts": {
+   "orb plays": 10746,
+   "page: player": 7988,
+   "page: team": 4543,
+   "player: orb": 7987,
+   "player: unknown": 1,
+   "team: none": 1781,
+   "team: orb": 2759,
+   "team: unknown": 3
+  }
+ },
+ "effect": {
+  "games": 336,
+  "through": "20261206",
+  "league_today": 0.9854940506983964,
+  "league_new": 1.10229291235775,
+  "player_orbs": 7988,
+  "league_paa_sum": 0.0,
+  "qualified": 254,
+  "paa_pg": {
+   "top_15": [
+    {
+     "name": "Moussa Diabaté",
+     "before": 0.66,
+     "after": 5.43,
+     "rank_before": 95,
+     "rank_after": 1,
+     "orb_pg": 5.3
+    },
+    {
+     "name": "Walker Kessler",
+     "before": 1.53,
+     "after": 4.66,
+     "rank_before": 36,
+     "rank_after": 2,
+     "orb_pg": 4.0
+    },
+    {
+     "name": "Stephen Curry",
+     "before": 6.47,
+     "after": 4.38,
+     "rank_before": 1,
+     "rank_after": 3,
+     "orb_pg": 0.3
+    },
+    {
+     "name": "Jarrett Allen",
+     "before": 2.17,
+     "after": 4.22,
+     "rank_before": 15,
+     "rank_after": 4,
+     "orb_pg": 3.0
+    },
+    {
+     "name": "Victor Wembanyama",
+     "before": 4.45,
+     "after": 4.13,
+     "rank_before": 2,
+     "rank_after": 5,
+     "orb_pg": 2.5
+    },
+    {
+     "name": "Jalen Smith",
+     "before": 2.33,
+     "after": 4.04,
+     "rank_before": 11,
+     "rank_after": 6,
+     "orb_pg": 2.8
+    },
+    {
+     "name": "Donovan Clingan",
+     "before": 1.0,
+     "after": 3.98,
+     "rank_before": 64,
+     "rank_after": 7,
+     "orb_pg": 3.8
+    },
+    {
+     "name": "Giannis Antetokounmpo",
+     "before": 3.41,
+     "after": 3.9,
+     "rank_before": 5,
+     "rank_after": 8,
+     "orb_pg": 3.1
+    },
+    {
+     "name": "Zion Williamson",
+     "before": 3.56,
+     "after": 3.77,
+     "rank_before": 4,
+     "rank_after": 9,
+     "orb_pg": 2.2
+    },
+    {
+     "name": "Domantas Sabonis",
+     "before": 0.47,
+     "after": 3.54,
+     "rank_before": 109,
+     "rank_after": 10,
+     "orb_pg": 4.3
+    },
+    {
+     "name": "Wendell Carter Jr.",
+     "before": 1.46,
+     "after": 3.07,
+     "rank_before": 38,
+     "rank_after": 11,
+     "orb_pg": 2.6
+    },
+    {
+     "name": "Mo Bamba",
+     "before": 1.53,
+     "after": 3.02,
+     "rank_before": 37,
+     "rank_after": 12,
+     "orb_pg": 2.0
+    },
+    {
+     "name": "Day'Ron Sharpe",
+     "before": 0.3,
+     "after": 3.0,
+     "rank_before": 122,
+     "rank_after": 13,
+     "orb_pg": 3.4
+    },
+    {
+     "name": "Joan Beringer",
+     "before": 0.68,
+     "after": 2.96,
+     "rank_before": 93,
+     "rank_after": 14,
+     "orb_pg": 2.6
+    },
+    {
+     "name": "Amen Thompson",
+     "before": 1.77,
+     "after": 2.93,
+     "rank_before": 27,
+     "rank_after": 15,
+     "orb_pg": 2.6
+    }
+   ],
+   "risers": [
+    {
+     "name": "Moussa Diabaté",
+     "before": 0.66,
+     "after": 5.43,
+     "rank_before": 95,
+     "rank_after": 1,
+     "orb_pg": 5.3
+    },
+    {
+     "name": "Walker Kessler",
+     "before": 1.53,
+     "after": 4.66,
+     "rank_before": 36,
+     "rank_after": 2,
+     "orb_pg": 4.0
+    },
+    {
+     "name": "Domantas Sabonis",
+     "before": 0.47,
+     "after": 3.54,
+     "rank_before": 109,
+     "rank_after": 10,
+     "orb_pg": 4.3
+    },
+    {
+     "name": "Donovan Clingan",
+     "before": 1.0,
+     "after": 3.98,
+     "rank_before": 64,
+     "rank_after": 7,
+     "orb_pg": 3.8
+    },
+    {
+     "name": "Ivica Zubac",
+     "before": -0.33,
+     "after": 2.43,
+     "rank_before": 169,
+     "rank_after": 26,
+     "orb_pg": 3.6
+    },
+    {
+     "name": "Day'Ron Sharpe",
+     "before": 0.3,
+     "after": 3.0,
+     "rank_before": 122,
+     "rank_after": 13,
+     "orb_pg": 3.4
+    },
+    {
+     "name": "Aday Mara",
+     "before": 0.45,
+     "after": 2.91,
+     "rank_before": 110,
+     "rank_after": 18,
+     "orb_pg": 3.3
+    },
+    {
+     "name": "Rudy Gobert",
+     "before": -1.19,
+     "after": 1.17,
+     "rank_before": 222,
+     "rank_after": 57,
+     "orb_pg": 3.2
+    },
+    {
+     "name": "Dyson Daniels",
+     "before": -0.87,
+     "after": 1.45,
+     "rank_before": 207,
+     "rank_after": 48,
+     "orb_pg": 3.2
+    },
+    {
+     "name": "Joan Beringer",
+     "before": 0.68,
+     "after": 2.96,
+     "rank_before": 93,
+     "rank_after": 14,
+     "orb_pg": 2.6
+    }
+   ],
+   "fallers": [
+    {
+     "name": "Luka Dončić",
+     "before": 1.41,
+     "after": -2.11,
+     "rank_before": 41,
+     "rank_after": 222,
+     "orb_pg": 0.4
+    },
+    {
+     "name": "Anthony Edwards",
+     "before": 1.26,
+     "after": -1.9,
+     "rank_before": 49,
+     "rank_after": 218,
+     "orb_pg": 0.5
+    },
+    {
+     "name": "Darius Acuff Jr.",
+     "before": -3.0,
+     "after": -5.89,
+     "rank_before": 248,
+     "rank_after": 254,
+     "orb_pg": 0.3
+    },
+    {
+     "name": "Shai Gilgeous-Alexander",
+     "before": 1.73,
+     "after": -0.97,
+     "rank_before": 29,
+     "rank_after": 188,
+     "orb_pg": 0.7
+    },
+    {
+     "name": "Jalen Brunson",
+     "before": -0.04,
+     "after": -2.37,
+     "rank_before": 147,
+     "rank_after": 232,
+     "orb_pg": 0.6
+    },
+    {
+     "name": "Cade Cunningham",
+     "before": -0.44,
+     "after": -2.65,
+     "rank_before": 176,
+     "rank_after": 238,
+     "orb_pg": 0.5
+    },
+    {
+     "name": "Donovan Mitchell",
+     "before": 1.08,
+     "after": -1.13,
+     "rank_before": 58,
+     "rank_after": 192,
+     "orb_pg": 0.5
+    },
+    {
+     "name": "Tyrese Maxey",
+     "before": 1.87,
+     "after": -0.23,
+     "rank_before": 22,
+     "rank_after": 140,
+     "orb_pg": 0.5
+    },
+    {
+     "name": "Jayson Tatum",
+     "before": -0.7,
+     "after": -2.8,
+     "rank_before": 189,
+     "rank_after": 240,
+     "orb_pg": 0.9
+    },
+    {
+     "name": "Stephen Curry",
+     "before": 6.47,
+     "after": 4.38,
+     "rank_before": 1,
+     "rank_after": 3,
+     "orb_pg": 0.3
+    }
+   ]
+  },
+  "paa_ast_pg": {
+   "top_15": [
+    {
+     "name": "Moussa Diabaté",
+     "before": 0.49,
+     "after": 5.27,
+     "rank_before": 93,
+     "rank_after": 1,
+     "orb_pg": 5.3
+    },
+    {
+     "name": "Domantas Sabonis",
+     "before": 0.98,
+     "after": 4.05,
+     "rank_before": 54,
+     "rank_after": 2,
+     "orb_pg": 4.3
+    },
+    {
+     "name": "Stephen Curry",
+     "before": 6.1,
+     "after": 4.01,
+     "rank_before": 1,
+     "rank_after": 3,
+     "orb_pg": 0.3
+    },
+    {
+     "name": "Walker Kessler",
+     "before": 0.6,
+     "after": 3.73,
+     "rank_before": 85,
+     "rank_after": 4,
+     "orb_pg": 4.0
+    },
+    {
+     "name": "Alperen Şengün",
+     "before": 2.67,
+     "after": 3.72,
+     "rank_before": 9,
+     "rank_after": 5,
+     "orb_pg": 3.1
+    },
+    {
+     "name": "Giannis Antetokounmpo",
+     "before": 3.15,
+     "after": 3.65,
+     "rank_before": 5,
+     "rank_after": 6,
+     "orb_pg": 3.1
+    },
+    {
+     "name": "Day'Ron Sharpe",
+     "before": 0.79,
+     "after": 3.49,
+     "rank_before": 69,
+     "rank_after": 7,
+     "orb_pg": 3.4
+    },
+    {
+     "name": "Donovan Clingan",
+     "before": 0.35,
+     "after": 3.34,
+     "rank_before": 108,
+     "rank_after": 8,
+     "orb_pg": 3.8
+    },
+    {
+     "name": "Jarrett Allen",
+     "before": 1.2,
+     "after": 3.24,
+     "rank_before": 46,
+     "rank_after": 9,
+     "orb_pg": 3.0
+    },
+    {
+     "name": "Jalen Smith",
+     "before": 1.47,
+     "after": 3.19,
+     "rank_before": 30,
+     "rank_after": 10,
+     "orb_pg": 2.8
+    },
+    {
+     "name": "Bam Adebayo",
+     "before": 1.84,
+     "after": 2.89,
+     "rank_before": 21,
+     "rank_after": 11,
+     "orb_pg": 2.8
+    },
+    {
+     "name": "Cam Spencer",
+     "before": 3.19,
+     "after": 2.76,
+     "rank_before": 4,
+     "rank_after": 12,
+     "orb_pg": 0.8
+    },
+    {
+     "name": "Joan Beringer",
+     "before": 0.44,
+     "after": 2.73,
+     "rank_before": 99,
+     "rank_after": 13,
+     "orb_pg": 2.6
+    },
+    {
+     "name": "Zion Williamson",
+     "before": 2.5,
+     "after": 2.71,
+     "rank_before": 10,
+     "rank_after": 14,
+     "orb_pg": 2.2
+    },
+    {
+     "name": "Dyson Daniels",
+     "before": 0.27,
+     "after": 2.59,
+     "rank_before": 118,
+     "rank_after": 15,
+     "orb_pg": 3.2
+    }
+   ],
+   "risers": [
+    {
+     "name": "Moussa Diabaté",
+     "before": 0.49,
+     "after": 5.27,
+     "rank_before": 93,
+     "rank_after": 1,
+     "orb_pg": 5.3
+    },
+    {
+     "name": "Walker Kessler",
+     "before": 0.6,
+     "after": 3.73,
+     "rank_before": 85,
+     "rank_after": 4,
+     "orb_pg": 4.0
+    },
+    {
+     "name": "Domantas Sabonis",
+     "before": 0.98,
+     "after": 4.05,
+     "rank_before": 54,
+     "rank_after": 2,
+     "orb_pg": 4.3
+    },
+    {
+     "name": "Donovan Clingan",
+     "before": 0.35,
+     "after": 3.34,
+     "rank_before": 108,
+     "rank_after": 8,
+     "orb_pg": 3.8
+    },
+    {
+     "name": "Ivica Zubac",
+     "before": -0.88,
+     "after": 1.87,
+     "rank_before": 214,
+     "rank_after": 28,
+     "orb_pg": 3.6
+    },
+    {
+     "name": "Day'Ron Sharpe",
+     "before": 0.79,
+     "after": 3.49,
+     "rank_before": 69,
+     "rank_after": 7,
+     "orb_pg": 3.4
+    },
+    {
+     "name": "Aday Mara",
+     "before": -0.08,
+     "after": 2.38,
+     "rank_before": 147,
+     "rank_after": 17,
+     "orb_pg": 3.3
+    },
+    {
+     "name": "Rudy Gobert",
+     "before": -1.33,
+     "after": 1.03,
+     "rank_before": 233,
+     "rank_after": 52,
+     "orb_pg": 3.2
+    },
+    {
+     "name": "Dyson Daniels",
+     "before": 0.27,
+     "after": 2.59,
+     "rank_before": 118,
+     "rank_after": 15,
+     "orb_pg": 3.2
+    },
+    {
+     "name": "Joan Beringer",
+     "before": 0.44,
+     "after": 2.73,
+     "rank_before": 99,
+     "rank_after": 13,
+     "orb_pg": 2.6
+    }
+   ],
+   "fallers": [
+    {
+     "name": "Luka Dončić",
+     "before": 3.44,
+     "after": -0.07,
+     "rank_before": 3,
+     "rank_after": 126,
+     "orb_pg": 0.4
+    },
+    {
+     "name": "Anthony Edwards",
+     "before": 0.58,
+     "after": -2.58,
+     "rank_before": 88,
+     "rank_after": 244,
+     "orb_pg": 0.5
+    },
+    {
+     "name": "Darius Acuff Jr.",
+     "before": -1.69,
+     "after": -4.58,
+     "rank_before": 240,
+     "rank_after": 251,
+     "orb_pg": 0.3
+    },
+    {
+     "name": "Shai Gilgeous-Alexander",
+     "before": 2.84,
+     "after": 0.14,
+     "rank_before": 6,
+     "rank_after": 106,
+     "orb_pg": 0.7
+    },
+    {
+     "name": "Jalen Brunson",
+     "before": 0.94,
+     "after": -1.39,
+     "rank_before": 57,
+     "rank_after": 219,
+     "orb_pg": 0.6
+    },
+    {
+     "name": "Cade Cunningham",
+     "before": 1.98,
+     "after": -0.24,
+     "rank_before": 17,
+     "rank_after": 139,
+     "orb_pg": 0.5
+    },
+    {
+     "name": "Donovan Mitchell",
+     "before": 1.91,
+     "after": -0.3,
+     "rank_before": 20,
+     "rank_after": 146,
+     "orb_pg": 0.5
+    },
+    {
+     "name": "Tyrese Maxey",
+     "before": 2.21,
+     "after": 0.12,
+     "rank_before": 13,
+     "rank_after": 110,
+     "orb_pg": 0.5
+    },
+    {
+     "name": "Jayson Tatum",
+     "before": 0.6,
+     "after": -1.49,
+     "rank_before": 86,
+     "rank_after": 223,
+     "orb_pg": 0.9
+    },
+    {
+     "name": "Stephen Curry",
+     "before": 6.1,
+     "after": 4.01,
+     "rank_before": 1,
+     "rank_after": 3,
+     "orb_pg": 0.3
+    }
+   ]
+  }
+ }
+}

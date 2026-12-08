@@ -1,0 +1,118 @@
+{
+ "games": 1566,
+ "e": 0.045780710181903786,
+ "pool": [
+  {
+   "id": "clingdo01",
+   "games_missed": 5,
+   "games_played": 100
+  },
+  {
+   "id": "diabamo01",
+   "games_missed": 12,
+   "games_played": 90
+  },
+  {
+   "id": "goberru01",
+   "games_missed": 5,
+   "games_played": 98
+  },
+  {
+   "id": "robinmi01",
+   "games_missed": 22,
+   "games_played": 77
+  },
+  {
+   "id": "durenja01",
+   "games_missed": 11,
+   "games_played": 72
+  },
+  {
+   "id": "drumman01",
+   "games_missed": 23,
+   "games_played": 82
+  },
+  {
+   "id": "wareke01",
+   "games_missed": 5,
+   "games_played": 101
+  },
+  {
+   "id": "quetane01",
+   "games_missed": 6,
+   "games_played": 98
+  },
+  {
+   "id": "townska01",
+   "games_missed": 8,
+   "games_played": 96
+  },
+  {
+   "id": "missiyv01",
+   "games_missed": 25,
+   "games_played": 77
+  },
+  {
+   "id": "zubaciv01",
+   "games_missed": 11,
+   "games_played": 65
+  },
+  {
+   "id": "kornelu01",
+   "games_missed": 13,
+   "games_played": 92
+  },
+  {
+   "id": "sengual01",
+   "games_missed": 11,
+   "games_played": 93
+  },
+  {
+   "id": "kalkbry01",
+   "games_missed": 14,
+   "games_played": 88
+  },
+  {
+   "id": "harteis01",
+   "games_missed": 33,
+   "games_played": 70
+  },
+  {
+   "id": "capelca01",
+   "games_missed": 20,
+   "games_played": 83
+  },
+  {
+   "id": "adamsst01",
+   "games_missed": 22,
+   "games_played": 40
+  },
+  {
+   "id": "landajo01",
+   "games_missed": 17,
+   "games_played": 78
+  },
+  {
+   "id": "garzalu01",
+   "games_missed": 13,
+   "games_played": 92
+  },
+  {
+   "id": "aytonde01",
+   "games_missed": 10,
+   "games_played": 94
+  }
+ ],
+ "s": 0.6446592643888438,
+ "taken": 1096.7354591020967,
+ "excess": 3086.4332433370014,
+ "opp_drb_with": 0.6923643059230447,
+ "opp_drb_without": 0.690527593081142,
+ "interval": [
+  0.4471245241221934,
+  0.855758265934898
+ ],
+ "opponent_gap": -0.0018367128419026768,
+ "opponent_adjustment_needed": false,
+ "decision": 0.4471245241221934
+}

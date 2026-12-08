@@ -60,10 +60,11 @@ def _play(rng, start):
 
 
 def game(rng):
-    """Events, the true possessions (team, start, period, seconds left, points) of one game, and its
-    true plays (#45: an offensive rebound, not the free-throw formality, starts a new play)."""
+    """Events, the true possessions (team, start, period, seconds left, points) of one game, its
+    true plays (#45: an offensive rebound, not the free-throw formality, starts a new play), and
+    whether each offensive rebound that starts a play is a player's (True) or the team's (#48)."""
     other = {"away": "home", "home": "away"}
-    events, truth, plays_truth = [], [], []
+    events, truth, plays_truth, orbs = [], [], [], []
 
     def add(points):
         truth[-1] = truth[-1][:4] + (truth[-1][4] + points,)
@@ -78,12 +79,15 @@ def game(rng):
             for index, (kind, detail) in enumerate(plays):
                 if kind == "formality":  # the page writes it as either team's rebound
                     events.append((period, left, other[team], "drb", None) if rng.random() < 0.3
-                                  else (period, left, team, "orb", None))
+                                  else (period, left, team, "orb", False))
                     continue
+                if kind == "orb":  # one in ten is the team's (off a defender); no draw, so the games stay the same
+                    detail = len(events) % 10 != 0
                 left = max(0.0, left - (0 if kind == "ft" else rng.uniform(2, 9)))
                 events.append((period, left, team, kind, detail))
                 if kind == "orb":
                     plays_truth.append((team, "orb", period, left, 0))
+                    orbs.append(detail)
                 add(detail if kind == "fg" else detail[0] if kind == "ft" else 0)
                 # Extras only after a miss mid-possession: after a make or the last play, they would be
                 # ambiguous on a real page too (an and-one, or the next possession).
@@ -118,24 +122,27 @@ def game(rng):
                     bonus = rng.random() < 0.8
                     events.append((period, left, other[team], "ft", (bonus, 1, 1, "flagrant")))
             team = other[team]
-    return events, truth, plays_truth
+    return events, truth, plays_truth, orbs
 
 
 def run(games=3000, seed=1, plays=False):
     rng = random.Random(seed)
     found, true = {}, {}
-    exact = 0
+    exact = orbs_exact = 0
     for _ in range(games):
-        events, truth, plays_truth = game(rng)
+        events, truth, plays_truth, orbs = game(rng)
         truth = plays_truth if plays else truth
-        got = possessions(events, plays=plays)
+        where = []
+        got = possessions(events, plays=plays, where=where)
         exact += [p for p in got if counted(p)] == [t for t in truth if counted(t)]
+        # Offensive rebounds that start a play, player's or team's, in order (#48).
+        orbs_exact += [e[4] for e, i in where if e[3] == "orb" and i is not None] == (orbs if plays else [])
         for source, store in ((got, found), (truth, true)):
             for p in source:
                 if counted(p):
                     n, pts = store.get(p[1], (0, 0))
                     store[p[1]] = (n + 1, pts + p[4])
-    result = {"games": games, "games_read_exactly": exact,
+    result = {"games": games, "games_read_exactly": exact, "offensive_rebounds_read_exactly": orbs_exact,
               "points_per_possession": {k: {"true": round(true[k][1] / true[k][0], 4),
                                              "found": round(found[k][1] / found[k][0], 4),
                                              "possessions": found[k][0]} for k in sorted(true)}}

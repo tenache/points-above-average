@@ -4,7 +4,8 @@ A game becomes a list of events, (period, seconds left, team, kind, detail):
   ("fg", (points if made else 0))          a field-goal attempt
   ("ft", (made, number, total, special))   a free throw; special is "technical", "flagrant",
                                            "clear path" or "" (an ordinary one)
-  ("drb", None) / ("orb", None)            a rebound
+  ("drb", None)                            a defensive rebound
+  ("orb", player)                          an offensive rebound; player is False for the team's (#48)
   ("to", steal)                            a turnover; steal is True for a live ball
 Teams are "away" and "home". simulate.py makes the same events, so the reader below is
 tested on games whose answer is known.
@@ -46,7 +47,7 @@ def events(pbp_html):
             elif text.startswith("Defensive rebound"):
                 out.append((period, left, team, "drb", None))
             elif text.startswith("Offensive rebound"):
-                out.append((period, left, team, "orb", None))
+                out.append((period, left, team, "orb", not text.startswith("Offensive rebound by Team")))
             # Foul rows never say "makes" or "misses"; the guard only keeps a player named "Makes" safe.
             elif (shot := FIELD_GOAL.search(text)) and " foul" not in text:
                 out.append((period, left, team, "fg", int(shot.group(2)) if shot.group(1) == "makes" else 0))
@@ -71,7 +72,8 @@ def possessions(game_events, plays=False, where=None):
     "orb"), except the formality after a missed non-last free throw.
 
     where, if given a list, gets (event, index of the play it belongs to) for every field goal,
-    free throw and turnover; the index is None when it belongs to none (#46's play-count check)."""
+    free throw and turnover; the index is None when it belongs to none (#46's play-count check).
+    Offensive rebounds get the index of the play they start, None when they start none (#48)."""
     other = {"away": "home", "home": "away"}
     out = []
     current = None  # [team, start, period, left, points]
@@ -143,8 +145,12 @@ def possessions(game_events, plays=False, where=None):
         elif kind == "orb":
             if team != current[0]:
                 hand_over(team, "unknown", period, left)
+                tag(event, len(out))
             elif plays and not rebound_formality:
                 hand_over(team, "orb", period, left)
+                tag(event, len(out))
+            else:
+                tag(event, None)
         elif kind == "to":
             tag(event, len(out) if team == current[0] else None)
             if team == current[0]:
