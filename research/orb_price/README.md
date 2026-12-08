@@ -27,6 +27,9 @@ Two questions, both answered here or "can't tell":
 - **Garbage time out:** misses in the 4th quarter or overtime with the margin above 20 points, from the page's score column at the miss.
 - **Y** = 1 if a player of the shooting team gets the offensive rebound; 0 for a team offensive rebound or any defensive rebound. Team offensive rebounds count as chances with Y = 0, as in the page's e.
 - **Bigs:** C or PF on Basketball-Reference's season totals page, for that season (positions come from outside the data). The 2025-26 totals page is fetched once for this.
+  - A traded player has one row per team plus a total row: his position is the total row's.
+  - A combined position (say "C-PF") counts by its first.
+  - A player with no row counts with the rest; how many there are is reported.
 
 ## Method
 
@@ -34,20 +37,22 @@ Two questions, both answered here or "can't tell":
 
 **Rates.** A player's excess rate in a half, x_i = (his offensive rebounds − e·his chances) / his chances, where his chances are his team's units with him on the floor in that half and e is the league's player offensive rebounds per unit. A player with no chances in a half counts as average (0) there. For the opponent, the same with defensive rebounds: z_i is a defender's defensive rebounds minus the league's rate per unit, per opponent unit with him on the floor.
 
+These rates count units on the floor, without garbage time or the excluded quarters. The page's excess counts minutes × the team's misses per minute over every game. So the slope prices one excess and the page multiplies another, a gap of the same kind as shot mix. The chance-weighted correlation between the two per-player excesses is reported.
+
 **The slope.** For each unit, x = the sum of x_i over the shooting team's five, and z = the sum of z_i over the defending five. Within team-season (fixed effects: every sum below is demeaned within team-season), by two-stage least squares:
 - regressors: x and z from the same half as the unit;
 - instruments: x and z from the other half;
 - both directions (units in half B with rates from A as instruments, and the reverse) pooled in one estimate.
 
-**s** = the coefficient on x. The other half's rates carry none of the unit's own boards, which removes the mechanical link (a player's boards are in both Y and his own rate), and the instrument corrects the noise in the rates. The team-season effects take out how hard a team crashes, so the slope comes from swaps within a team: him against whoever else plays. Because e is the same for every player and there are always five on the floor, e cancels within team-season.
+**s** = the coefficient on x. The other half's rates carry none of the unit's own boards, which removes the mechanical link (a player's boards are in both Y and his own rate), and the instrument corrects the noise in the rates. The team-season effects take out how hard a team crashes, so the slope comes from swaps within a team: him against whoever else plays. Because e is the same for every player and there are always five on the floor, e cancels within team-season, for x as a whole.
 
 **Interval.** 1,000 bootstrap reps. Each rep resamples games with replacement within each half, recomputes every player's rates from the resampled games, and recomputes the slope. Both teams' units in a game move together. The 95% interval is the 2.5th and 97.5th percentiles.
 
 **Weak-instrument guard.** The within-team reliability of x, cov(x same half, x other half) / var(x other half), pooled over both directions. Reported for x, and for the bigs' and the rest's parts below.
 
-**One-s test.** x is split into the bigs' part (the sum over the five who are bigs) and the rest's part. The same 2SLS with both parts (and z) as regressors, and their other-half versions as instruments, gives s_big and s_rest. One s fits if the bootstrap 95% interval of s_big − s_rest lies within ±δ.
+**One-s test.** x is split into the bigs' part (the sum over the five who are bigs) and the rest's part. The same 2SLS with both parts (and z) as regressors, and their other-half versions as instruments, gives s_big and s_rest. One s fits if the bootstrap 95% interval of s_big − s_rest lies within ±δ. Both parts are sums of excess rates, never raw rates: the number of bigs on the floor changes from lineup to lineup, so e doesn't cancel in the split, and raw rates would leave out a term e·(s_big − s_rest)·(bigs on the floor) that biases both slopes exactly when they differ.
 
-**δ** is Thomas's call, made after the simulation and before the real run, with the test's power in the simulation next to it. My recommendation will be the smallest δ that qualifies (decision rule, step 3).
+**δ** is Thomas's call, made after the simulation and before the real run, with the test's power in the simulation next to it. My recommendation will be the smallest δ that qualifies (decision rule, step 4).
 
 **Shot mix (sensitivity, not used).** The primary estimate leaves the kind of miss out, so the slope and the page price the same raw excess. As a check, the miss type goes in as a covariate (free throw; three; two at the rim or within 4 ft; two from 5–14 ft; two from 15 ft or more; two with no distance), with each player's expectation by type (e per type × his chances of that type). A gap above 0.1 between the two estimates gets a line here and, if s goes on the page, in *How it works*.
 
@@ -67,21 +72,36 @@ Made-up data at the real size: two seasons, one of 1,230 games and one of 336 (a
 
 **Worlds.**
 - **One s (pass/fail):** each player on the floor shifts his teammates' rates by −(1 − s)·(ability − e) in total, spread in proportion to their rates, every rate kept within [0, 1]. A below-average guard gives to his teammates. The team's chance is then 5e + s·Σ(ability − e). Six worlds: s = 0, 0.5 and 1, each with normal backups and with strong backup centers.
-- **s varies (report only):**
+- **s varies (the estimator isn't graded here; its gap from the truth is reported):**
   - only the star takes (#49's world): each team's best rebounder takes with s = 0.5, and nobody else takes or gives;
-  - bigs take, the rest don't: bigs (PF and C) take with s = 0.5, spread in proportion to their teammates' rates, so mostly from another big when there is one; guards and wings take and give nothing (s = 1 for them).
+  - bigs take, the rest don't: bigs (PF and C) take with s = 0.5, spread in proportion to their teammates' rates, so mostly from another big when there is one; guards and wings take and give nothing (s = 1 for them). This is the world the one-s test has to catch (decision rule, step 4).
+  - bigs take only from bigs: with s = 0.5, a big takes only from the other bigs on the floor, so a lone big takes nothing; guards and wings take and give nothing. Likely the real mechanism, and one the bigs-against-the-rest test can't see, since a player's s depends on who else is on the floor, not on his group. It shows what one s on the page costs there.
 
 **The truth** in each made-up dataset is the best single s: s_true = Σ w_i·g_i·x_i / Σ w_i·x_i², a weighted slope through the origin, with w_i = player i's chances. x_i is his expected excess rate as measured (after his teammates' takes), and g_i is the expected change in his team's offensive rebounds per chance with an average player in his place (rate e, taking and giving nothing), computed exactly from the probabilities, with no draws.
 
-**Runs.** 100 datasets per one-s world and 50 per report-only world, each with the bootstrap (200 reps in the simulation for time; 1,000 on the real data). The game-level cross-check runs on the same datasets.
+**Group truths.** The same formula within each group gives the bigs' truth and the rest's. They needn't be equal even in a one-s world (measured x is after teammates' takes, and guards give to bigs), and if the one-s test fails there, they tell bias from noise.
+
+**Pilot first: the one-s test's power.** Before the rest is built, the s = 0.5 one-s world runs on 10 datasets, measuring only the width of the test's interval for s_big − s_rest. With the estimate centred on 0, passing ±δ in 80% of datasets needs an interval at most about 1.2·δ wide: 0.36 for δ = 0.3. If the median width is above 0.36, no δ can qualify, and **Thomas chooses**, before anything else is built or any real data runs:
+- "can't tell", and the page keeps the boards column; or
+- more seasons. Each is about 1,230 more games to fetch, play-by-play and box score, at the site's polite rate. The simulation then grows to the same size.
+
+**Runs.** 100 datasets per one-s world and 50 per report-only world, each with the bootstrap (200 reps in the simulation for time; 1,000 on the real data). These counts are confirmed after timing one dataset; a change gets a dated note. The game-level cross-check runs on the same datasets.
+
+**The whole decision rule runs on every dataset,** not only the estimator, at each candidate δ. Per world:
+- the share of datasets ending in each branch: weak instrument, one s fails, s = 1 (rule 1), the lower end, "can't tell";
+- the s that would go on the page, next to the truth. The lower-end rule is cautious by design: in the s = 1 worlds, an interval usually wider than 0.5 puts the lower end, well below 1, on the page. That cost is shown before δ is picked;
+- the reliability of x, next to the guard's 0.3.
+
+**Speed.** Units with the same game, offensive five and defensive five are collapsed into cells (n units, ΣY). x, z and their instruments are constant inside a cell, so the 2SLS weighted by n is exactly the unit-level one. The bootstrap re-sums per-game, per-player counts instead of re-reading units.
 
 ## Decision rule
 
 **Before the real run:**
-1. **Lineups** passed their own check (#54).
-2. **The estimator, in every one-s world:** the mean estimate within 0.05 of the mean truth, and the 95% interval covering the dataset's truth in at least 90% of datasets. If it fails: "can't tell". The report-only worlds give the gap between the estimate and their truth.
-3. **The one-s test:** its pass rate at δ = 0.1, 0.2 and 0.3 in every world. A δ qualifies if the test passes in at least 80% of datasets in every one-s world and fails in at least half of the "bigs take, the rest don't" datasets. If no δ qualifies, the test is too weak at the real size: "can't tell".
-4. **Thomas picks δ.**
+1. **Lineups** passed their own check (#54), with the 33 game-quarters left out as decided in #57. (`research/lineups/out/check.json` says `"passes": false`, because "exactly five" fails in 17 games with page errors.)
+2. **The pilot** (above): if no δ can qualify, Thomas chooses between "can't tell" and more seasons.
+3. **The estimator, in every one-s world:** the mean estimate within 0.05 of the mean truth, and the 95% interval covering the dataset's truth in at least 90% of datasets. If it fails: "can't tell". The report-only worlds give the gap between the estimate and their truth.
+4. **The one-s test:** its pass rate at δ = 0.1, 0.2 and 0.3 in every world. A δ qualifies if the test passes in at least 80% of datasets in every one-s world and fails in at least half of the "bigs take, the rest don't" datasets. If no δ qualifies, the test is too weak at the real size: "can't tell".
+5. **Thomas picks δ,** seeing for each candidate the pass rates and what goes on the page in each world.
 
 A bug the simulation finds gets fixed. A change of method gets a dated note in this README before the simulation reruns, and the simulation still runs before any real data.
 
