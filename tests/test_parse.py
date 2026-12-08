@@ -380,3 +380,18 @@ def test_a_formality_written_as_the_other_team_s_defensive_rebound_is_no_chance(
         (1, "4:00.0", "away", "Defensive rebound by Team"),
     ]), "202611220HHH")
     assert g["misses"] == {"AAA": 0, "HHH": 0}
+
+
+def test_a_page_that_reopens_a_period_for_a_late_row_keeps_the_real_periods():
+    # 202601080CHO: after "Start of 2nd quarter", a q1 header with one late first-quarter row, then q2 again.
+    html = pbp_page([
+        (1, "11:00.0", "away", f"{player(A)} misses 2-pt jump shot from 8 ft"),
+        (2, "11:30.0", "away", f"{player(A)} misses 2-pt jump shot from 8 ft"),
+    ])
+    late = ('<tr class="thead" id="q1"><th colspan="6">1 Q</th></tr>'
+            '<tr><td>0:00.0</td><td>Instant Replay (Request: Ruling Stands)</td><td>&nbsp;</td><td>0-0</td>'
+            '<td>&nbsp;</td><td>&nbsp;</td></tr><tr class="thead" id="q2"><th colspan="6">2 Q</th></tr>')
+    html = html.replace('<tr class="thead"><th>Time</th>', late + '<tr class="thead"><th>Time</th>', 2)
+    html = html.replace(late, "", 1)  # only after the second quarter's header
+    assert html.count('id="q1"') == 2 and html.count('id="q2"') == 2
+    assert parse.game(html, "202611220HHH")["periods"] == 2

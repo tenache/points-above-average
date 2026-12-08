@@ -101,7 +101,7 @@ def game(pbp_html, game_id):
     # is a dead-ball formality: the ball stays with the shooters, so it's no chance to rebound.
     misses = {away: 0, home: 0}
     after_missed_ft = False
-    period = 0
+    period = periods = 0
     unparsed = []
     shots = []
 
@@ -115,9 +115,12 @@ def game(pbp_html, game_id):
 
     for row in table.find_all("tr"):
         if "thead" in (row.get("class") or []):
-            # Each period opens with a header row that has an id (q1, q2...); column headers don't.
-            if row.get("id"):
-                period += 1
+            # Each period opens with a header row whose id has its number (q1... q5 for the first
+            # overtime); column headers have none. It's read, not counted: a page can reopen a period
+            # for a late row (an instant replay logged after the next quarter started, #55).
+            if (row.get("id") or "").startswith("q") and int(row["id"][1:]) != period:
+                period = int(row["id"][1:])
+                periods = max(periods, period)
                 made_by = and_one = None
             continue
         cells = row.find_all("td")
@@ -239,7 +242,7 @@ def game(pbp_html, game_id):
             raise ValueError(f"{game_id}: plays add up to {counted[away]}-{counted[home]}, "
                              f"the final score is {scores[0]}-{scores[1]}")
     return {"id": game_id, "away": away, "home": home, "players": players, "shots": shots, "unparsed": unparsed,
-            "misses": misses, "periods": period}
+            "misses": misses, "periods": periods}
 
 
 def _shot(shooter, value, made, text, cell):
