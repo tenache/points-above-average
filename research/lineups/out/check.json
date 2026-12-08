@@ -3,6 +3,140 @@
  "player_quarters": 116799,
  "within": 116699,
  "share_within": 0.9991438282862011,
+ "excluded_quarters": [
+  [
+   "202510240DAL",
+   4
+  ],
+  [
+   "202510240HOU",
+   2
+  ],
+  [
+   "202510300MIL",
+   4
+  ],
+  [
+   "202511250WAS",
+   2
+  ],
+  [
+   "202511300UTA",
+   3
+  ],
+  [
+   "202512180CHO",
+   1
+  ],
+  [
+   "202512270CHI",
+   4
+  ],
+  [
+   "202601020WAS",
+   4
+  ],
+  [
+   "202601130HOU",
+   2
+  ],
+  [
+   "202601140IND",
+   2
+  ],
+  [
+   "202601170DAL",
+   3
+  ],
+  [
+   "202601170DET",
+   4
+  ],
+  [
+   "202602110GSW",
+   2
+  ],
+  [
+   "202604010MIA",
+   4
+  ],
+  [
+   "202604030MEM",
+   1
+  ],
+  [
+   "202604030MEM",
+   2
+  ],
+  [
+   "202604030MEM",
+   3
+  ],
+  [
+   "202604030MEM",
+   4
+  ],
+  [
+   "202610220OKC",
+   1
+  ],
+  [
+   "202610220OKC",
+   2
+  ],
+  [
+   "202610220OKC",
+   3
+  ],
+  [
+   "202610220OKC",
+   4
+  ],
+  [
+   "202610230SAS",
+   1
+  ],
+  [
+   "202610240DAL",
+   1
+  ],
+  [
+   "202610240DAL",
+   2
+  ],
+  [
+   "202610300TOR",
+   4
+  ],
+  [
+   "202611010IND",
+   4
+  ],
+  [
+   "202611010ORL",
+   4
+  ],
+  [
+   "202611150PHI",
+   4
+  ],
+  [
+   "202611160MIN",
+   2
+  ],
+  [
+   "202611180DAL",
+   4
+  ],
+  [
+   "202611300CHO",
+   2
+  ],
+  [
+   "202611300CHO",
+   4
+  ]
+ ],
  "tolerance_seconds": 30,
  "passes": false,
  "problems_by_kind": {
@@ -365,15 +499,15 @@
    "game": "202510300MIL",
    "team": "MIL",
    "period": 4,
-   "player": "rolliry01",
-   "gap": 51
+   "player": "trentga02",
+   "gap": -51
   },
   {
    "game": "202510300MIL",
    "team": "MIL",
    "period": 4,
-   "player": "trentga02",
-   "gap": -51
+   "player": "rolliry01",
+   "gap": 51
   },
   {
    "game": "202511250WAS",
@@ -407,8 +541,22 @@
    "game": "202512180CHO",
    "team": "CHO",
    "period": 1,
+   "player": "simpskj01",
+   "gap": 151
+  },
+  {
+   "game": "202512180CHO",
+   "team": "CHO",
+   "period": 1,
    "player": "millebr02",
    "gap": -580
+  },
+  {
+   "game": "202512180CHO",
+   "team": "CHO",
+   "period": 1,
+   "player": "ballla01",
+   "gap": -720
   },
   {
    "game": "202512180CHO",
@@ -421,28 +569,7 @@
    "game": "202512180CHO",
    "team": "CHO",
    "period": 1,
-   "player": "simpskj01",
-   "gap": 151
-  },
-  {
-   "game": "202512180CHO",
-   "team": "CHO",
-   "period": 1,
    "player": "knuepko01",
-   "gap": -720
-  },
-  {
-   "game": "202512180CHO",
-   "team": "CHO",
-   "period": 1,
-   "player": "ballla01",
-   "gap": -720
-  },
-  {
-   "game": "202512180CHO",
-   "team": "ATL",
-   "period": 1,
-   "player": "daniedy01",
    "gap": -720
   },
   {
@@ -456,15 +583,22 @@
    "game": "202512180CHO",
    "team": "ATL",
    "period": 1,
-   "player": "youngtr01",
+   "player": "alexani01",
    "gap": 151
   },
   {
    "game": "202512180CHO",
    "team": "ATL",
    "period": 1,
-   "player": "alexani01",
+   "player": "gueyemo02",
    "gap": 151
+  },
+  {
+   "game": "202512180CHO",
+   "team": "ATL",
+   "period": 1,
+   "player": "daniedy01",
+   "gap": -720
   },
   {
    "game": "202512180CHO",
@@ -477,7 +611,7 @@
    "game": "202512180CHO",
    "team": "ATL",
    "period": 1,
-   "player": "gueyemo02",
+   "player": "youngtr01",
    "gap": 151
   },
   {
@@ -512,36 +646,8 @@
    "game": "202601170DAL",
    "team": "DAL",
    "period": 3,
-   "player": "hardyja02",
-   "gap": 242
-  },
-  {
-   "game": "202601170DAL",
-   "team": "DAL",
-   "period": 3,
-   "player": "thompkl01",
-   "gap": 242
-  },
-  {
-   "game": "202601170DAL",
-   "team": "DAL",
-   "period": 3,
-   "player": "nembhry01",
-   "gap": 242
-  },
-  {
-   "game": "202601170DAL",
-   "team": "DAL",
-   "period": 3,
-   "player": "chrisma02",
+   "player": "martica02",
    "gap": -720
-  },
-  {
-   "game": "202601170DAL",
-   "team": "DAL",
-   "period": 3,
-   "player": "cissemo01",
-   "gap": 242
   },
   {
    "game": "202601170DAL",
@@ -561,6 +667,20 @@
    "game": "202601170DAL",
    "team": "DAL",
    "period": 3,
+   "player": "cissemo01",
+   "gap": 242
+  },
+  {
+   "game": "202601170DAL",
+   "team": "DAL",
+   "period": 3,
+   "player": "nembhry01",
+   "gap": 242
+  },
+  {
+   "game": "202601170DAL",
+   "team": "DAL",
+   "period": 3,
    "player": "poweldw01",
    "gap": -720
   },
@@ -568,8 +688,22 @@
    "game": "202601170DAL",
    "team": "DAL",
    "period": 3,
-   "player": "martica02",
+   "player": "thompkl01",
+   "gap": 242
+  },
+  {
+   "game": "202601170DAL",
+   "team": "DAL",
+   "period": 3,
+   "player": "chrisma02",
    "gap": -720
+  },
+  {
+   "game": "202601170DAL",
+   "team": "DAL",
+   "period": 3,
+   "player": "hardyja02",
+   "gap": 242
   },
   {
    "game": "202601170DET",
@@ -609,6 +743,13 @@
   {
    "game": "202604030MEM",
    "team": "MEM",
+   "period": 4,
+   "player": "okanito01",
+   "gap": 508
+  },
+  {
+   "game": "202604030MEM",
+   "team": "MEM",
    "period": 2,
    "player": "okanito01",
    "gap": 361
@@ -621,11 +762,11 @@
    "gap": 377
   },
   {
-   "game": "202604030MEM",
-   "team": "MEM",
+   "game": "202610220OKC",
+   "team": "DEN",
    "period": 4,
-   "player": "okanito01",
-   "gap": 508
+   "player": "diallal01",
+   "gap": 103
   },
   {
    "game": "202610220OKC",
@@ -635,11 +776,25 @@
    "gap": 173
   },
   {
-   "game": "202610220OKC",
-   "team": "DEN",
-   "period": 4,
-   "player": "diallal01",
-   "gap": 103
+   "game": "202610230SAS",
+   "team": "HOU",
+   "period": 1,
+   "player": "sengual01",
+   "gap": 41
+  },
+  {
+   "game": "202610230SAS",
+   "team": "HOU",
+   "period": 1,
+   "player": "adamsst01",
+   "gap": -41
+  },
+  {
+   "game": "202610230SAS",
+   "team": "SAS",
+   "period": 1,
+   "player": "bryanca01",
+   "gap": 110
   },
   {
    "game": "202610230SAS",
@@ -659,8 +814,8 @@
    "game": "202610230SAS",
    "team": "SAS",
    "period": 1,
-   "player": "bryanca01",
-   "gap": 110
+   "player": "vassede01",
+   "gap": -118
   },
   {
    "game": "202610230SAS",
@@ -670,87 +825,10 @@
    "gap": -78
   },
   {
-   "game": "202610230SAS",
-   "team": "SAS",
-   "period": 1,
-   "player": "vassede01",
-   "gap": -118
-  },
-  {
-   "game": "202610230SAS",
-   "team": "HOU",
-   "period": 1,
-   "player": "sengual01",
-   "gap": 41
-  },
-  {
-   "game": "202610230SAS",
-   "team": "HOU",
-   "period": 1,
-   "player": "adamsst01",
-   "gap": -41
-  },
-  {
-   "game": "202610240DAL",
-   "team": "DAL",
-   "period": 1,
-   "player": "johnsmo01",
-   "gap": -125
-  },
-  {
-   "game": "202610240DAL",
-   "team": "DAL",
-   "period": 1,
-   "player": "washipj01",
-   "gap": -104
-  },
-  {
-   "game": "202610240DAL",
-   "team": "DAL",
-   "period": 1,
-   "player": "chrisma02",
-   "gap": -125
-  },
-  {
-   "game": "202610240DAL",
-   "team": "DAL",
-   "period": 1,
-   "player": "delarse01",
-   "gap": -125
-  },
-  {
-   "game": "202610240DAL",
-   "team": "DAL",
-   "period": 1,
-   "player": "marshna01",
-   "gap": -125
-  },
-  {
-   "game": "202610240DAL",
-   "team": "SAS",
-   "period": 2,
-   "player": "kornelu01",
-   "gap": 74
-  },
-  {
-   "game": "202610240DAL",
-   "team": "SAS",
-   "period": 2,
-   "player": "barneha02",
-   "gap": 74
-  },
-  {
    "game": "202610240DAL",
    "team": "SAS",
    "period": 2,
    "player": "johnske04",
-   "gap": 125
-  },
-  {
-   "game": "202610240DAL",
-   "team": "SAS",
-   "period": 2,
-   "player": "champju02",
    "gap": 125
   },
   {
@@ -764,22 +842,29 @@
    "game": "202610240DAL",
    "team": "SAS",
    "period": 2,
-   "player": "foxde01",
+   "player": "barneha02",
+   "gap": 74
+  },
+  {
+   "game": "202610240DAL",
+   "team": "SAS",
+   "period": 2,
+   "player": "kornelu01",
+   "gap": 74
+  },
+  {
+   "game": "202610240DAL",
+   "team": "SAS",
+   "period": 2,
+   "player": "champju02",
    "gap": 125
   },
   {
    "game": "202610240DAL",
    "team": "SAS",
-   "period": 1,
-   "player": "kornelu01",
-   "gap": -74
-  },
-  {
-   "game": "202610240DAL",
-   "team": "SAS",
-   "period": 1,
-   "player": "barneha02",
-   "gap": 646
+   "period": 2,
+   "player": "foxde01",
+   "gap": 125
   },
   {
    "game": "202610240DAL",
@@ -792,8 +877,8 @@
    "game": "202610240DAL",
    "team": "SAS",
    "period": 1,
-   "player": "champju02",
-   "gap": -125
+   "player": "wembavi01",
+   "gap": -51
   },
   {
    "game": "202610240DAL",
@@ -806,8 +891,22 @@
    "game": "202610240DAL",
    "team": "SAS",
    "period": 1,
-   "player": "wembavi01",
-   "gap": -51
+   "player": "barneha02",
+   "gap": 646
+  },
+  {
+   "game": "202610240DAL",
+   "team": "SAS",
+   "period": 1,
+   "player": "kornelu01",
+   "gap": -74
+  },
+  {
+   "game": "202610240DAL",
+   "team": "SAS",
+   "period": 1,
+   "player": "champju02",
+   "gap": -125
   },
   {
    "game": "202610240DAL",
@@ -820,7 +919,21 @@
    "game": "202610240DAL",
    "team": "DAL",
    "period": 2,
+   "player": "washipj01",
+   "gap": 125
+  },
+  {
+   "game": "202610240DAL",
+   "team": "DAL",
+   "period": 2,
    "player": "chrisma02",
+   "gap": 125
+  },
+  {
+   "game": "202610240DAL",
+   "team": "DAL",
+   "period": 2,
+   "player": "marshna01",
    "gap": 125
   },
   {
@@ -840,16 +953,37 @@
   {
    "game": "202610240DAL",
    "team": "DAL",
-   "period": 2,
-   "player": "marshna01",
-   "gap": 125
+   "period": 1,
+   "player": "washipj01",
+   "gap": -104
   },
   {
    "game": "202610240DAL",
    "team": "DAL",
-   "period": 2,
-   "player": "washipj01",
-   "gap": 125
+   "period": 1,
+   "player": "marshna01",
+   "gap": -125
+  },
+  {
+   "game": "202610240DAL",
+   "team": "DAL",
+   "period": 1,
+   "player": "johnsmo01",
+   "gap": -125
+  },
+  {
+   "game": "202610240DAL",
+   "team": "DAL",
+   "period": 1,
+   "player": "delarse01",
+   "gap": -125
+  },
+  {
+   "game": "202610240DAL",
+   "team": "DAL",
+   "period": 1,
+   "player": "chrisma02",
+   "gap": -125
   },
   {
    "game": "202610300TOR",
@@ -888,80 +1022,10 @@
   },
   {
    "game": "202611300CHO",
-   "team": "CHO",
-   "period": 2,
-   "player": "reidna01",
-   "gap": -239
-  },
-  {
-   "game": "202611300CHO",
-   "team": "CHO",
-   "period": 2,
-   "player": "jamessi01",
-   "gap": -295
-  },
-  {
-   "game": "202611300CHO",
-   "team": "CHO",
-   "period": 2,
-   "player": "millebr02",
-   "gap": -522
-  },
-  {
-   "game": "202611300CHO",
-   "team": "CHO",
-   "period": 2,
-   "player": "kalkbry01",
-   "gap": -318
-  },
-  {
-   "game": "202611300CHO",
-   "team": "CHO",
-   "period": 2,
-   "player": "diabamo01",
-   "gap": 318
-  },
-  {
-   "game": "202611300CHO",
-   "team": "CHO",
-   "period": 2,
-   "player": "whiteco01",
-   "gap": 334
-  },
-  {
-   "game": "202611300CHO",
-   "team": "CHO",
-   "period": 2,
-   "player": "willigr01",
-   "gap": 426
-  },
-  {
-   "game": "202611300CHO",
-   "team": "CHO",
-   "period": 2,
-   "player": "anderch02",
-   "gap": 386
-  },
-  {
-   "game": "202611300CHO",
-   "team": "CHO",
-   "period": 2,
-   "player": "allengr01",
-   "gap": 391
-  },
-  {
-   "game": "202611300CHO",
-   "team": "CHO",
-   "period": 2,
-   "player": "salauti01",
-   "gap": -481
-  },
-  {
-   "game": "202611300CHO",
    "team": "WAS",
-   "period": 4,
-   "player": "rileywi01",
-   "gap": 697
+   "period": 2,
+   "player": "dybanaj01",
+   "gap": 159
   },
   {
    "game": "202611300CHO",
@@ -969,27 +1033,6 @@
    "period": 2,
    "player": "aytonde01",
    "gap": 561
-  },
-  {
-   "game": "202611300CHO",
-   "team": "WAS",
-   "period": 2,
-   "player": "sarral01",
-   "gap": 391
-  },
-  {
-   "game": "202611300CHO",
-   "team": "WAS",
-   "period": 2,
-   "player": "middlkh01",
-   "gap": 391
-  },
-  {
-   "game": "202611300CHO",
-   "team": "WAS",
-   "period": 2,
-   "player": "coulibi01",
-   "gap": 329
   },
   {
    "game": "202611300CHO",
@@ -1009,8 +1052,29 @@
    "game": "202611300CHO",
    "team": "WAS",
    "period": 2,
+   "player": "coulibi01",
+   "gap": 329
+  },
+  {
+   "game": "202611300CHO",
+   "team": "WAS",
+   "period": 2,
+   "player": "middlkh01",
+   "gap": 391
+  },
+  {
+   "game": "202611300CHO",
+   "team": "WAS",
+   "period": 2,
    "player": "rileywi01",
    "gap": -267
+  },
+  {
+   "game": "202611300CHO",
+   "team": "WAS",
+   "period": 2,
+   "player": "johnstr03",
+   "gap": -469
   },
   {
    "game": "202611300CHO",
@@ -1023,15 +1087,85 @@
    "game": "202611300CHO",
    "team": "WAS",
    "period": 2,
-   "player": "dybanaj01",
-   "gap": 159
+   "player": "sarral01",
+   "gap": 391
   },
   {
    "game": "202611300CHO",
    "team": "WAS",
+   "period": 4,
+   "player": "rileywi01",
+   "gap": 697
+  },
+  {
+   "game": "202611300CHO",
+   "team": "CHO",
    "period": 2,
-   "player": "johnstr03",
-   "gap": -469
+   "player": "jamessi01",
+   "gap": -295
+  },
+  {
+   "game": "202611300CHO",
+   "team": "CHO",
+   "period": 2,
+   "player": "willigr01",
+   "gap": 426
+  },
+  {
+   "game": "202611300CHO",
+   "team": "CHO",
+   "period": 2,
+   "player": "kalkbry01",
+   "gap": -318
+  },
+  {
+   "game": "202611300CHO",
+   "team": "CHO",
+   "period": 2,
+   "player": "anderch02",
+   "gap": 386
+  },
+  {
+   "game": "202611300CHO",
+   "team": "CHO",
+   "period": 2,
+   "player": "reidna01",
+   "gap": -239
+  },
+  {
+   "game": "202611300CHO",
+   "team": "CHO",
+   "period": 2,
+   "player": "allengr01",
+   "gap": 391
+  },
+  {
+   "game": "202611300CHO",
+   "team": "CHO",
+   "period": 2,
+   "player": "millebr02",
+   "gap": -522
+  },
+  {
+   "game": "202611300CHO",
+   "team": "CHO",
+   "period": 2,
+   "player": "salauti01",
+   "gap": -481
+  },
+  {
+   "game": "202611300CHO",
+   "team": "CHO",
+   "period": 2,
+   "player": "diabamo01",
+   "gap": 318
+  },
+  {
+   "game": "202611300CHO",
+   "team": "CHO",
+   "period": 2,
+   "player": "whiteco01",
+   "gap": 334
   }
  ]
 }

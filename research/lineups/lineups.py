@@ -168,7 +168,11 @@ def run():
         problems += [{"game": game_id, **x} for x in p]
         games += 1
     total = within + len(misses)
+    # What #52 leaves out (#57 review): every game-quarter, for both teams, with a problem or a
+    # player-quarter beyond the tolerance. Each quarter is rebuilt from its own table, so the rest stay.
+    excluded = sorted({(x["game"], x["period"]) for x in problems + misses})
     return {"games": games, "player_quarters": total, "within": within, "share_within": within / total,
+            "excluded_quarters": [list(q) for q in excluded],
             "tolerance_seconds": TOLERANCE, "passes": within / total >= SHARE and not problems,
             "problems_by_kind": Counter(p["problem"] for p in problems),
             "games_with_problems": len({p["game"] for p in problems}),
@@ -181,6 +185,7 @@ if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     result = run()
     (OUT / "check.json").write_text(json.dumps(result, indent=1, ensure_ascii=False), encoding="utf-8")
-    print(json.dumps({k: v for k, v in result.items() if k not in ("problems", "misses")}, indent=1))
+    print(json.dumps({k: v for k, v in result.items() if k not in ("problems", "misses", "excluded_quarters")}, indent=1))
+    print("game-quarters left out:", len(result["excluded_quarters"]))
     print("first problems:", result["problems"][:5])
     print("first misses:", result["misses"][:5])

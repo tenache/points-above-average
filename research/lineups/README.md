@@ -21,7 +21,7 @@
 ## Results
 
 **First run: it failed.** 98.95% of 117,255 player-quarters were within 30 s, and 39 games had problems. Two causes, both in the code:
-1. **Periods were counted, not read.** Periods came from counting header rows. 23 pages reopen a finished period for a late row (an instant replay at 0:00, a technical at 12:00), which repeats its header and pushed every later row into the wrong period.
+1. **Periods were counted, not read.** Periods came from counting header rows. 23 pages reopen a finished period for a late row, which repeats its header and pushed every later row into the wrong period. The late rows: 20 instant replays, 3 technical fouls, and 2 plays (202611070POR).
    - Now the period is read from the header's id. In a reopened period only its 0:00 rows stay there: 202611070POR has two 3rd-quarter plays under a repeated q2 header.
    - The page's parser had the same bug (#55, PR #56).
    - So did the research reader. It's fixed here too: across the 23 pages, the only change is one possession's start in 202611070POR, from "period" to "unknown". Both kinds are left out of every comparison in #43, #46 and #48, so their saved results don't move.
@@ -34,4 +34,4 @@
   - 202610220OKC: a Denver player is subbed out three times, but has no seconds in the box score's quarters.
   - 202611180DAL: three 4th-quarter substitutions are stamped 24:00.
 
-**Decision** (proposed here, before #52's pre-registration). The misses are explained: they're errors in Basketball-Reference's pages, not in the method. #52 leaves out the 17 games with problems and says so; their ids are in `out/check.json`. The lineups are used everywhere else.
+**Decision** (proposed here before #52's pre-registration, and changed in review from whole games to quarters). The misses are explained: they're errors in Basketball-Reference's pages, not in the method. #52 leaves out every game-quarter, for both teams, with a problem or a player-quarter beyond the 30 s already fixed: 33 game-quarters in 25 games (about 0.5% of all quarters), listed in `out/check.json` as `excluded_quarters`. Each quarter is rebuilt from its own table, so a bad quarter says nothing about the rest of the game, and no second threshold is picked after the run. The lineups are used everywhere else.
