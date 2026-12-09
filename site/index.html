@@ -497,11 +497,10 @@ function renderLeaders(d) {
   const ast = { label: "With ast / g", sort: "paa_ast_pg", cell: (r) => `<span class="${cls(r.paa_ast_pg)}">${fmt.signed2(r.paa_ast_pg)}</span>`, title: "PAA per game with assist credit: plus his share of the baskets he assisted, minus his passers' share of his assisted baskets (see How it works)" };
   const otherRanks = !d.assist ? [] : ["paa", "ast", ...(hasOrb ? ["orb"] : [])].filter((m) => m !== MODE()).map((m) => RANKS[m])
     .map((x) => ({ label: x.head, left: true, sort: x.field, dir: "asc", cell: (r) => `<span class="team">${r[x.field] ?? "—"}</span>`, title: `Rank by ${x.label}` }));
-  const main = !d.assist ? [paa] : AST ? [ast, paa] : [paa, ast];
   // Offensive rebounds above average (#51): in rebounds, next to PAA but not added to it.
   const orb = d.orb_per_chance == null ? [] : [{ label: "OReb+ / g", sort: "orb_above_pg",
     cell: (r) => r.orb_above_pg == null ? "—" : `<span class="${cls(r.orb_above_pg)}">${fmt.signed1(r.orb_above_pg)}</span>`,
-    title: "Offensive rebounds per game above what an average player gets with his chances (his minutes × his team's missed shots per minute). In rebounds; the column before it turns them into points (see How it works)" }];
+    title: "Offensive rebounds per game above what an average player gets with his chances (his minutes × his team's missed shots per minute). In rebounds; the column after it turns them into points (see How it works)" }];
   // The third column (#59): PAA with assists plus the league's points per play for each of those boards.
   const third = d.orb_per_chance == null || !d.assist ? [] : [{ label: "With ast + OReb / g", sort: "paa_ast_orb_pg",
     cell: (r) => r.paa_ast_orb_pg == null ? "—" : `<span class="${cls(r.paa_ast_orb_pg)}">${fmt.signed2(r.paa_ast_orb_pg)}</span>`,
@@ -509,13 +508,17 @@ function renderLeaders(d) {
   const state = sortable("leaders-table", [
     ...otherRanks,
     { label: "Player", left: true, cell: playerLink, sort: "name" },
-    // The main number comes right after the name: with ast + OReb, the third column moves first.
-    ...(ORB ? [...third, ...main] : [...main, ...third]),
+    // A fixed order, each count before the number it adds (Thomas, #65): points, PAA, assists, PAA with
+    // assists, offensive rebounds, OReb+, then the third column. The first rank column says which one ranks.
+    { label: "Pts / g", sort: "ppg", cell: (r) => fmt.one(r.ppg) },
+    paa,
+    ...(d.assist ? [{ label: "Ast / g", sort: "ast_pg", cell: (r) => r.ast_pg == null ? "—" : fmt.one(r.ast_pg), title: "Assists per game, from the play-by-play" }, ast] : []),
+    ...(orb.length ? [{ label: "OReb / g", sort: "orb_pg", cell: (r) => r.orb_pg == null ? "—" : fmt.one(r.orb_pg), title: "Offensive rebounds per game" }] : []),
     ...orb,
+    ...third,
     { label: "PAA / play", sort: "paa_pp", cell: (r) => `<span class="${cls(r.paa_pp)}">${fmt.signed(r.paa_pp)}</span>`, title: "His PAA over his plays" },
     { label: "Pts / play", sort: "ppp", cell: (r) => fmt.three(r.ppp) },
     { label: "Total PAA", sort: "paa", cell: (r) => `<span class="${cls(r.paa)}">${fmt.signed1(r.paa)}</span>`, title: "Points minus league average × plays, minus the steals' extra" },
-    { label: "Pts / g", sort: "ppg", cell: (r) => fmt.one(r.ppg) },
     { label: "Plays / g", sort: "plays_pg", cell: (r) => fmt.one(r.plays_pg), title: "Shots, trips to the line and turnovers per game" },
     { label: "TO / g", sort: "tov_pg", cell: (r) => fmt.one(r.tov_pg), title: "Turnovers per game" },
     { label: "Games", sort: "gp", cell: (r) => `${r.gp} <span class="team">of ${r.team_gp}</span>`, title: "Games he played, of his team's games" },
