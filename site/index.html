@@ -89,7 +89,7 @@ input[type="search"], input[type="date"], select {
   border: 1px solid var(--border); border-radius: 8px; padding: 6px 8px;
 }
 input[type="search"] { width: 200px; max-width: 100%; }
-.seg { display: inline-flex; gap: 4px; }
+.seg { display: inline-flex; flex-wrap: wrap; gap: 4px; }
 .seg a { text-decoration: none; }
 .league { margin: 4px 0 12px; }
 .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
@@ -150,8 +150,9 @@ footer a { color: inherit; }
     <a href="./?league=euroleague" data-league="euroleague">EuroLeague</a>
   </div>
   <div class="seg league" id="assist-toggle" role="group" aria-label="Main number" hidden>
-    <a href="./" data-assists="0">Without assists</a>
-    <a href="./?assists=1" data-assists="1">With assists</a>
+    <a href="./" data-mode="paa">Without assists</a>
+    <a href="./?assists=1" data-mode="ast">With assists</a>
+    <a href="./?assists=1&amp;orb=1" data-mode="orb" hidden>With ast + OReb</a>
   </div>
   <p class="lede">How many more points a player scores per game than an average <span class="league-name">NBA</span> player would on the same plays. <span id="attempt-line">A play is a shot, one trip to the free-throw line, or a turnover.</span> <span id="season-line"></span></p>
 
@@ -287,8 +288,13 @@ const EURO = PARAMS.get("league") === "euroleague";
 // data says the split exists; every column stays either way, only rankings and tiles follow it.
 const WANT_AST = PARAMS.get("assists") === "1";
 let AST = false;
+// With ast + OReb (?assists=1&orb=1, NBA only): the third column ranks the leaderboard and the top tile.
+// It exists only per season (chances come from season minutes), so games stay on PAA with assists.
+const WANT_ORB = WANT_AST && PARAMS.get("orb") === "1";
+let ORB = false;
+const MODE = () => ORB ? "orb" : AST ? "ast" : "paa";
 // The keys of the main number: per game (season), in one game, and in one game as shown.
-const MAIN = () => AST ? { pg: "paa_ast_pg", game: "paa_ast", game1: "paa_ast1", q: "qualified_ast" }
+const MAIN = () => AST ? { pg: ORB ? "paa_ast_orb_pg" : "paa_ast_pg", game: "paa_ast", game1: "paa_ast1", q: "qualified_ast" }
   : { pg: "paa_pg", game: "paa", game1: "paa1", q: "qualified" };
 const playerUrl = (id) => EURO ? `https://www.basketball-reference.com/international/players/${esc(encodeURIComponent(id))}.html` : `${BBREF}${esc(id[0])}/${esc(id)}.html`;
 const fmt = {
@@ -432,7 +438,7 @@ function nightLabel(iso, best) {
 
 function renderHeader(d) {
   const k = MAIN();
-  const leader = d.players.filter((r) => r.qualified).sort((a, b) => b[k.pg] - a[k.pg])[0];
+  const leader = d.players.filter((r) => r.qualified && r[k.pg] != null).sort((a, b) => b[k.pg] - a[k.pg])[0];
   const top = d.last_night && nightRows(d.nights[d.last_night])[0];
   const night = top && top[k.game] > 0 ? top : null;
   const best = seasonGames(d)[0];
@@ -441,12 +447,16 @@ function renderHeader(d) {
   // With assists, a game's tile also gives his assists that night, a number everyone reads at a glance.
   const astCount = (r) => AST && r.ast != null ? `, ${plural(r.ast, "assist")}` : "";
   // And the leader's tile his points, plays and assists a game.
+  // With ast + OReb, his offensive rebounds a game too, and how many above average.
   const perGame = (r) => AST && r.ast_pg != null
-    ? `. Per game: ${r.ppg.toFixed(1)} points on ${r.plays_pg.toFixed(1)} plays, ${r.ast_pg.toFixed(1)} assists` : "";
+    ? `. Per game: ${r.ppg.toFixed(1)} points on ${r.plays_pg.toFixed(1)} plays, ${r.ast_pg.toFixed(1)} assists` +
+      (ORB ? `, ${r.orb_pg.toFixed(1)} offensive rebounds (${fmt.signed1(r.orb_above_pg)} above average)` : "") : "";
+  const leaderNote = (r) => ORB ? ` with assists and offensive rebounds (with assists ${fmt.signed2(r.paa_ast_pg)}, PAA ${fmt.signed2(r.paa_pg)})`
+    : AST ? ` with assists (PAA ${fmt.signed2(r.paa_pg)})` : ` (${fmt.signed(r.paa_pp)} per play)`;
   $("season-line").textContent = `${d.season} season, ${d.games} games so far.`;
   $("tiles").innerHTML = [
     ["League average", `${fmt.three(d.league_ppp)}<div class="note">points per play</div>`],
-    ["Top of the league", leader ? `${esc(leader.name)} <span class="${cls(leader[k.pg])}">${fmt.signed2(leader[k.pg])}</span><div class="note">a game${AST ? ` with assists (PAA ${fmt.signed2(leader.paa_pg)})` : ` (${fmt.signed(leader.paa_pp)} per play)`}, ${plural(leader.gp, "game")} of his team's ${leader.team_gp}${perGame(leader)}</div>` : "—"],
+    ["Top of the league", leader ? `${esc(leader.name)} <span class="${cls(leader[k.pg])}">${fmt.signed2(leader[k.pg])}</span><div class="note">a game${leaderNote(leader)}, ${plural(leader.gp, "game")} of his team's ${leader.team_gp}${perGame(leader)}</div>` : "—"],
     [nightLabel(d.last_night, true), night ? `${esc(night.name)} <span class="${cls(night[k.game])}">${fmt.signed1(night[k.game])}</span><div class="note">points above average${AST ? " with assists" : ""}: ${night.pts} points on ${playsText(night.plays)} (${fmt.signed(night.paa_pp)} per play${astNote(night, "paa")})${astCount(night)}</div>` : "—"],
     ["Best game this season", best && best[k.game] > 0 ? `${esc(best.name || best.id)} <span class="${cls(best[k.game])}">${fmt.signed1(best[k.game])}</span><div class="note">points above average${AST ? " with assists" : ""}: ${best.pts} points on ${playsText(best.plays)}${astCount(best)}${astNote(best, "paa")}, vs ${esc(best.opp)} on ${shortDate(best.date)}</div>` : "—"],
   ].map(([label, value]) => `<div class="tile"><div class="label">${label}</div><div class="value" style="font-size:${label === "League average" ? 24 : 18}px">${value}</div></div>`).join("");
@@ -464,20 +474,29 @@ function renderHeader(d) {
     : "";
 }
 
+// The leaderboard's ranks, one per main number; the page's mode picks the first column, the others sit next to it.
+const RANKS = {
+  paa: { key: "paa_pg", field: "rank_paa", head: "# PAA", name: "PAA", label: "PAA per game" },
+  ast: { key: "paa_ast_pg", field: "rank_ast", head: "# ast", name: "PAA with assists", label: "PAA per game with assists" },
+  orb: { key: "paa_ast_orb_pg", field: "rank_orb", head: "# OReb", name: "PAA with assists and offensive rebounds", label: "PAA per game with assists and offensive rebounds" },
+};
+
 function renderLeaders(d) {
   const k = MAIN();
+  const hasOrb = !!d.assist && d.orb_per_chance != null;
   $("leaders-note").textContent = `Players with at least ${d.min_pts_per_team_game} points per team game (his points over his team's games this season). ` +
-    (d.assist ? `Ranked by ${AST ? "PAA with assists" : "PAA"}; the other rank is next to it. ` : "") + "Click a column to sort.";
+    (d.assist ? `Ranked by ${RANKS[MODE()].name}; the other ${hasOrb ? "ranks are" : "rank is"} next to it. ` : "") + "Click a column to sort.";
   const search = $("leaders-search");
   const qualified = ranked(d.players.filter((r) => r.qualified), "paa_pg", fmt.signed2, "rank_paa");
   if (d.assist) ranked(qualified, "paa_ast_pg", fmt.signed2, "rank_ast");
-  // The first column is the main rank; the other rank sits right next to it.
-  qualified.forEach((r) => { r.rank = AST ? r.rank_ast : r.rank_paa; });
+  // A player without minutes on the season page has no third number, so no rank by it.
+  if (hasOrb) ranked(qualified.filter((r) => r.paa_ast_orb_pg != null), "paa_ast_orb_pg", fmt.signed2, "rank_orb");
+  // The first column is the main rank; the other ranks sit right next to it.
+  qualified.forEach((r) => { r.rank = r[RANKS[MODE()].field] ?? "—"; });
   const paa = { label: "PAA / g", sort: "paa_pg", cell: (r) => `<span class="${cls(r.paa_pg)}">${fmt.signed2(r.paa_pg)}</span>`, title: "Points above average per game: his total PAA over the games he played" };
   const ast = { label: "With ast / g", sort: "paa_ast_pg", cell: (r) => `<span class="${cls(r.paa_ast_pg)}">${fmt.signed2(r.paa_ast_pg)}</span>`, title: "PAA per game with assist credit: plus his share of the baskets he assisted, minus his passers' share of his assisted baskets (see How it works)" };
-  const otherRank = AST
-    ? { label: "# PAA", left: true, sort: "rank_paa", dir: "asc", cell: (r) => `<span class="team">${r.rank_paa}</span>`, title: "Rank by PAA per game" }
-    : { label: "# ast", left: true, sort: "rank_ast", dir: "asc", cell: (r) => `<span class="team">${r.rank_ast}</span>`, title: "Rank by PAA per game with assists" };
+  const otherRanks = !d.assist ? [] : ["paa", "ast", ...(hasOrb ? ["orb"] : [])].filter((m) => m !== MODE()).map((m) => RANKS[m])
+    .map((x) => ({ label: x.head, left: true, sort: x.field, dir: "asc", cell: (r) => `<span class="team">${r[x.field] ?? "—"}</span>`, title: `Rank by ${x.label}` }));
   const main = !d.assist ? [paa] : AST ? [ast, paa] : [paa, ast];
   // Offensive rebounds above average (#51): in rebounds, next to PAA but not added to it.
   const orb = d.orb_per_chance == null ? [] : [{ label: "OReb+ / g", sort: "orb_above_pg",
@@ -488,10 +507,10 @@ function renderLeaders(d) {
     cell: (r) => r.paa_ast_orb_pg == null ? "—" : `<span class="${cls(r.paa_ast_orb_pg)}">${fmt.signed2(r.paa_ast_orb_pg)}</span>`,
     title: "PAA per game with assists, plus the league average per play for each offensive rebound above average, every one counted as his own (see How it works)" }];
   const state = sortable("leaders-table", [
-    ...(d.assist ? [otherRank] : []),
+    ...otherRanks,
     { label: "Player", left: true, cell: playerLink, sort: "name" },
-    ...main,
-    ...third,
+    // The main number comes right after the name: with ast + OReb, the third column moves first.
+    ...(ORB ? [...third, ...main] : [...main, ...third]),
     ...orb,
     { label: "PAA / play", sort: "paa_pp", cell: (r) => `<span class="${cls(r.paa_pp)}">${fmt.signed(r.paa_pp)}</span>`, title: "His PAA over his plays" },
     { label: "Pts / play", sort: "ppp", cell: (r) => fmt.three(r.ppp) },
@@ -501,8 +520,8 @@ function renderLeaders(d) {
     { label: "TO / g", sort: "tov_pg", cell: (r) => fmt.one(r.tov_pg), title: "Turnovers per game" },
     { label: "Games", sort: "gp", cell: (r) => `${r.gp} <span class="team">of ${r.team_gp}</span>`, title: "Games he played, of his team's games" },
   ], () => qualified.filter((r) => matches(r, norm(search.value.trim()))),
-  { key: k.pg, dir: "desc", page: 25, more: "leaders-more", rankLabel: AST ? "PAA per game with assists" : "PAA per game",
-    rankHead: !d.assist ? "#" : AST ? "# ast" : "# PAA",
+  { key: k.pg, dir: "desc", page: 25, more: "leaders-more", rankLabel: RANKS[MODE()].label,
+    rankHead: !d.assist ? "#" : RANKS[MODE()].head,
     onSort: () => sync(document.querySelector("#leaders .seg"), state, k.pg) });
   search.addEventListener("input", state.render);
   segmented(document.querySelector("#leaders .seg"), state, k.pg);
@@ -772,25 +791,30 @@ function drawScatter() {
   if (pickedDot()) showTip(pickedDot());
 }
 
-// Switching league or view keeps the open tab and the assists choice (also in a new tab: the links carry them).
-function pageUrl(league, assists) {
+// Switching league or view keeps the open tab and the main-number choice (also in a new tab: the links carry them).
+function pageUrl(league, mode) {
   const q = new URLSearchParams();
   if (league === "euroleague") q.set("league", "euroleague");
-  if (assists) q.set("assists", "1");
+  if (mode !== "paa") q.set("assists", "1");
+  if (mode === "orb") q.set("orb", "1");
   return "./" + (q.toString() ? "?" + q : "") + location.hash;
 }
 function leagueLinks() {
-  document.querySelectorAll(".league a[data-league]").forEach((a) => { a.href = pageUrl(a.dataset.league, WANT_AST); });
-  document.querySelectorAll("#assist-toggle a").forEach((a) => { a.href = pageUrl("nba", a.dataset.assists === "1"); });
+  const wanted = WANT_ORB ? "orb" : WANT_AST ? "ast" : "paa";
+  document.querySelectorAll(".league a[data-league]").forEach((a) => { a.href = pageUrl(a.dataset.league, wanted); });
+  document.querySelectorAll("#assist-toggle a").forEach((a) => { a.href = pageUrl("nba", a.dataset.mode); });
 }
 
 // The toggle shows only when the data has the assist split (NBA); without it the page is as before.
 function setupAssistToggle(d) {
   AST = !EURO && !!d.assist && WANT_AST;
+  // The third button needs the offensive-rebound numbers too.
+  ORB = AST && d.orb_per_chance != null && WANT_ORB;
   if (EURO || !d.assist) return;
   $("assist-toggle").hidden = false;
+  if (d.orb_per_chance != null) document.querySelector('#assist-toggle a[data-mode="orb"]').hidden = false;
   document.querySelectorAll("#assist-toggle a").forEach((a) => {
-    if ((a.dataset.assists === "1") === AST) a.setAttribute("aria-current", "page");
+    if (a.dataset.mode === MODE()) a.setAttribute("aria-current", "page");
   });
   // Added here rather than hidden in the markup: Safari shows hidden options anyway.
   $("sy").querySelector('option[value="paa_pg"]').insertAdjacentHTML("afterend", '<option value="paa_ast_pg">PAA per game with assists (vs the league)</option>');
@@ -831,6 +855,7 @@ function renderAssist(d) {
     `longer twos ${pct(z.long.f)} and threes ${pct(z.three.f)}, from NBA.com's catch-and-shoot against pull-up shooting, each player compared with himself ` +
     `(copied by hand: ${esc(copied)}). A miss costs the shooter as before, and the passer nothing. ` +
     `<b>Without assists / With assists</b> at the top picks which of the two ranks the page (the leaderboard, the tiles, last night and best games); both numbers and both ranks stay on the leaderboard. ` +
+    (d.orb_per_chance != null ? `<b>With ast + OReb</b> ranks the leaderboard and the top tile by the third column (see below); games have no such number, so last night, best games and their tiles stay on PAA with assists. ` : "") +
     `With assists, the tiles also give his assists, counted from Basketball-Reference's play-by-play (every made basket it says he assisted), so a player's count may differ slightly from the box score (over the season they match NBA.com's team totals within 0.1%). ` +
     `With assists, a game is listed when his points plus his passes' share reach ${d.min_night_pts}. ` +
     `A game's PAA with assists uses this season's current shares, so unlike PAA it can move a little when they're worked out again.`;
