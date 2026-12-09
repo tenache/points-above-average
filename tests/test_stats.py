@@ -201,6 +201,18 @@ def test_a_night_row_carries_his_offensive_rebounds_when_the_game_counts_them():
     assert "orb" not in rows["2026-11-01"]["rows"][0]
 
 
+def test_true_shooting_on_the_season_and_on_a_night():
+    # 20 points on 10 FGA and 5 FTA: 20 / (2 × (10 + 0.44 × 5)) = 20 / 24.4.
+    lines = {"a": line("AAA", 20, 12, fta=5), "h": line("HHH", 0, 0)}
+    lines["a"]["fga"] = 10
+    games = [game("202611010HHH", "AAA", "HHH", lines)]
+    night = {r["id"]: r for r in stats.nights(games)["2026-11-01"]["rows"]}
+    assert night["a"]["ts"] == pytest.approx(20 / 24.4)
+    season = {r["id"]: r for r in stats.season(games)[1]}
+    assert season["a"]["ts"] == pytest.approx(20 / 24.4)
+    assert stats.true_shooting({"pts": 0, "fga": 0, "fta": 0}) is None
+
+
 def test_a_night_is_ordered_by_the_game_s_points_above_average():
     # League 1.0 that night. Volume: 20 on 10 (+10, rate +1.0). Efficient: 6 on 2 (+4, rate +2.0).
     rows = stats.nights([game("202611010HHH", "AAA", "HHH", {"vol": line("AAA", 20, 10), "eff": line("AAA", 6, 2),
