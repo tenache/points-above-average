@@ -344,6 +344,8 @@ def nights(games, names=None, min_pts=NIGHT_MIN_PTS, shares=None):
                              "tov": p.get("tov", 0), "stl_tov": p.get("stl_tov", 0), "plays": n,
                              "ppp": p["pts"] / n, "paa_pp": paa / n, "paa": paa,
                              "qualified": p["pts"] >= min_pts})
+                if "orb" in p:
+                    rows[-1]["orb"] = p["orb"]
                 if credit is not None:
                     got, given = credit.get(pid, (0.0, 0.0))
                     rows[-1].update(ast_pts=got, paa_ast=rows[-1]["paa"] + got - given,

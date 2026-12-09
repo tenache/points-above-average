@@ -191,6 +191,16 @@ def test_a_night_row_carries_the_game_s_points_above_average():
     assert row["paa"] == 12 - 1.5 * 6
 
 
+def test_a_night_row_carries_his_offensive_rebounds_when_the_game_counts_them():
+    rows = stats.nights([game("202611010HHH", "AAA", "HHH", {"a": line("AAA", 12, 6, orb=3), "h": line("HHH", 6, 6)})])
+    by_id = {r["id"]: r for r in rows["2026-11-01"]["rows"]}
+    assert (by_id["a"]["orb"], by_id["h"]["orb"]) == (3, 0)
+    # Box scores without them (EuroLeague) leave the field out rather than show a false 0.
+    bare = {k: v for k, v in line("AAA", 12, 6).items() if k != "orb"}
+    rows = stats.nights([game("202611010HHH", "AAA", "HHH", {"a": bare})])
+    assert "orb" not in rows["2026-11-01"]["rows"][0]
+
+
 def test_a_night_is_ordered_by_the_game_s_points_above_average():
     # League 1.0 that night. Volume: 20 on 10 (+10, rate +1.0). Efficient: 6 on 2 (+4, rate +2.0).
     rows = stats.nights([game("202611010HHH", "AAA", "HHH", {"vol": line("AAA", 20, 10), "eff": line("AAA", 6, 2),
