@@ -256,7 +256,7 @@ footer a { color: inherit; }
   <section id="about" role="tabpanel" aria-labelledby="tab-about">
     <div class="card">
       <h2>How it works</h2>
-      <p><b>PAA per game</b>, the leaderboard's main number (or PAA with assists per game, with the toggle on NBA), is the running total (points − league average × plays, and a little more for each steal he gave up) over the games he played. It rewards volume and efficiency together: a great shooter who shoots a lot piles it up, a star who shoots a lot at a below-average rate, or loses the ball a lot, goes negative. Last night's <b>PAA</b> is the same number for one game.</p>
+      <p><b>PAA per game</b>, the leaderboard's main number (or PAA with assists, or with assists and offensive rebounds, per game, with the buttons on NBA), is the running total (points − league average × plays, and a little more for each steal he gave up) over the games he played. It rewards volume and efficiency together: a great shooter who shoots a lot piles it up, a star who shoots a lot at a below-average rate, or loses the ball a lot, goes negative. Last night's <b>PAA</b> is the same number for one game.</p>
       <p><b>PAA per play</b> = his PAA over his plays. Positive is better than average. If the league scores 1 point per play, a made 2 is +1, a made 2 followed by a miss is 0, and a turnover is −1.</p>
       <p id="about-attempt"><b>A play</b> ends with a field-goal attempt, a trip to the free-throw line or a turnover; an offensive rebound starts a new one, so every shot is its own play. Two or three free throws in a trip are one play, so 2 of 2 from the line is worth the same as a made 2. An and-one is one play (the free throw adds a point to the shot). Technical and flagrant free throws are left out, points included. Team turnovers (shot clock, 8 seconds) belong to no player and are left out.</p>
       <p id="about-turnover"><b>A turnover</b> costs the league average, like a miss. <b>A steal</b> costs <span class="steal-extra">0.18</span> points more: the other team's next play scores that much more after a steal than after a dead ball, a defensive rebound or a basket (measured on every play since 2025-26, <a href="https://github.com/tenache/points-above-average/tree/main/research/plays">research</a>).</p>
@@ -450,7 +450,7 @@ function renderHeader(d) {
   // With ast + OReb, his offensive rebounds a game too, and how many above average.
   const perGame = (r) => AST && r.ast_pg != null
     ? `. Per game: ${r.ppg.toFixed(1)} points on ${r.plays_pg.toFixed(1)} plays, ${r.ast_pg.toFixed(1)} assists` +
-      (ORB ? `, ${r.orb_pg.toFixed(1)} offensive rebounds (${fmt.signed1(r.orb_above_pg)} above average)` : "") : "";
+      (ORB && r.orb_pg != null ? `, ${r.orb_pg.toFixed(1)} offensive rebounds (${fmt.signed1(r.orb_above_pg)} vs average)` : "") : "";
   const leaderNote = (r) => ORB ? ` with assists and offensive rebounds (with assists ${fmt.signed2(r.paa_ast_pg)}, PAA ${fmt.signed2(r.paa_pg)})`
     : AST ? ` with assists (PAA ${fmt.signed2(r.paa_pg)})` : ` (${fmt.signed(r.paa_pp)} per play)`;
   $("season-line").textContent = `${d.season} season, ${d.games} games so far.`;
@@ -656,6 +656,7 @@ const AXES = {
   paa_pp: { label: "PAA per play", fmt: fmt.signed },
   paa_pg: { label: "PAA per game", fmt: fmt.signed2 },
   paa_ast_pg: { label: "PAA per game with assists", fmt: fmt.signed2 },
+  paa_ast_orb_pg: { label: "PAA per game with assists and offensive rebounds", fmt: fmt.signed2 },
   diff: { label: "Versus teammates", fmt: fmt.signed },
 };
 
@@ -684,7 +685,8 @@ function scatterRows() {
     return DATA.teammates.filter((r) => all || r.qualified).map((r) => ({
       ...r, x: xk === "ppg" ? r.ppg : r.plays / r.gp, y: r.diff, key: r.id + r.team }));
   }
-  return DATA.players.filter((r) => all || r.qualified).map((r) => ({ ...r, x: r[xk], y: r[yk], key: r.id }));
+  // A player without a number on an axis has no dot (the third number needs his season minutes).
+  return DATA.players.filter((r) => (all || r.qualified) && r[xk] != null && r[yk] != null).map((r) => ({ ...r, x: r[xk], y: r[yk], key: r.id }));
 }
 
 function drawScatter() {
@@ -748,7 +750,7 @@ function drawScatter() {
     if (!r) return;
     tip.innerHTML = `<b>${esc(r.name)} <span>${esc(r.team)}</span></b>` +
       `${AXES[yk].label}: <b style="display:inline" class="${cls(r.y)}">${AXES[yk].fmt(r.y)}</b><br>` +
-      `<span>${AXES[xk].label}: ${AXES[xk].fmt(r.x)} · ${yk === "paa_pg" || yk === "paa_ast_pg" ? `${fmt.signed(r.paa_pp)} PAA/play` : `${fmt.three(r.ppp)} ${yk === "diff" ? "net " : ""}pts/play`} · ${plural(r.gp, "game")}</span>`;
+      `<span>${AXES[xk].label}: ${AXES[xk].fmt(r.x)} · ${["paa_pg", "paa_ast_pg", "paa_ast_orb_pg"].includes(yk) ? `${fmt.signed(r.paa_pp)} PAA/play` : `${fmt.three(r.ppp)} ${yk === "diff" ? "net " : ""}pts/play`} · ${plural(r.gp, "game")}</span>`;
     tip.style.display = "block";
     const scale = svg.getBoundingClientRect().width / width;
     const cx = +circle.getAttribute("cx") * scale, cy = +circle.getAttribute("cy") * scale;
@@ -818,7 +820,8 @@ function setupAssistToggle(d) {
   });
   // Added here rather than hidden in the markup: Safari shows hidden options anyway.
   $("sy").querySelector('option[value="paa_pg"]').insertAdjacentHTML("afterend", '<option value="paa_ast_pg">PAA per game with assists (vs the league)</option>');
-  if (AST) $("sy").value = "paa_ast_pg";
+  if (d.orb_per_chance != null) $("sy").querySelector('option[value="paa_ast_pg"]').insertAdjacentHTML("afterend", '<option value="paa_ast_orb_pg">PAA per game with assists and offensive rebounds (vs the league)</option>');
+  if (AST) $("sy").value = ORB ? "paa_ast_orb_pg" : "paa_ast_pg";
   leagueLinks();
 }
 
@@ -854,7 +857,7 @@ function renderAssist(d) {
     `This season and last: at the rim (0–3 ft) ${pct(z.rim.f)}, short twos (4–9 ft) ${pct(z.short.f)}, from Basketball-Reference's play-by-play; ` +
     `longer twos ${pct(z.long.f)} and threes ${pct(z.three.f)}, from NBA.com's catch-and-shoot against pull-up shooting, each player compared with himself ` +
     `(copied by hand: ${esc(copied)}). A miss costs the shooter as before, and the passer nothing. ` +
-    `<b>Without assists / With assists</b> at the top picks which of the two ranks the page (the leaderboard, the tiles, last night and best games); both numbers and both ranks stay on the leaderboard. ` +
+    `<b>Without assists / With assists</b> at the top picks which number ranks the page (the leaderboard, the tiles, last night and best games); every number and its rank stay on the leaderboard. ` +
     (d.orb_per_chance != null ? `<b>With ast + OReb</b> ranks the leaderboard and the top tile by the third column (see below); games have no such number, so last night, best games and their tiles stay on PAA with assists. ` : "") +
     `With assists, the tiles also give his assists, counted from Basketball-Reference's play-by-play (every made basket it says he assisted), so a player's count may differ slightly from the box score (over the season they match NBA.com's team totals within 0.1%). ` +
     `With assists, a game is listed when his points plus his passes' share reach ${d.min_night_pts}. ` +
