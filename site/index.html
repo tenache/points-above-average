@@ -101,14 +101,14 @@ th button:hover { color: var(--ink); }
 th[aria-sort="descending"]::after { content: " ↓"; }
 th[aria-sort="ascending"]::after { content: " ↑"; }
 /* The column the table is sorted by (at first, the one that ranks it) stands out, wherever it sits. */
-th[aria-sort] button { font-weight: 700; }
+th[aria-sort], th[aria-sort] button { font-weight: 700; }
 td.l, th.l { text-align: left; }
 td.rank { color: var(--muted); width: 2.5em; }
 td { font-variant-numeric: tabular-nums; }
 td a { color: inherit; text-decoration: none; }
 td a:hover { text-decoration: underline; }
 .team { color: var(--muted); font-size: 12px; margin-left: 4px; }
-/* Best games: the opponent on a second line, and on narrow phones the name wraps too, so PAA stays in view. */
+/* Best games: the opponent on a second line, and on narrow phones the name wraps too, so more columns stay in view. */
 .team.opp { display: block; margin-left: 0; }
 @media (max-width: 400px) { #games-table td:nth-child(2) { white-space: normal; min-width: 110px; } }
 .pos { color: var(--above-text); font-weight: 600; }
@@ -643,8 +643,10 @@ function renderNights(d) {
     }
     return out;
   }
-  function table(id, rows) {
-    $(id).innerHTML = `<thead><tr><th class="l">#</th>${cols.map((c) => `<th class="${c.left ? "l" : ""}"${c.title ? ` title="${esc(c.title)}"` : ""}>${c.label}</th>`).join("")}</tr></thead><tbody>` +
+  // The column that ranks the table is marked, as in Best games: best high to low, worst low to high.
+  const ranking = AST ? ast : paa;
+  function table(id, rows, dir) {
+    $(id).innerHTML = `<thead><tr><th class="l">#</th>${cols.map((c) => `<th class="${c.left ? "l" : ""}"${c === ranking ? ` aria-sort="${dir}"` : ""}${c.title ? ` title="${esc(c.title)}"` : ""}>${c.label}</th>`).join("")}</tr></thead><tbody>` +
       (rows.length ? rows.map((r) => `<tr><td class="rank l">${r.rank}</td>${cols.map((c) => `<td class="${c.left ? "l" : ""}">${c.cell(r)}</td>`).join("")}</tr>`).join("")
         : `<tr><td colspan="${cols.length + 1}" class="empty l">Nobody.</td></tr>`) + "</tbody>";
   }
@@ -656,8 +658,8 @@ function renderNights(d) {
     $("night-note").textContent = night
       ? `Players with at least ${d.min_night_pts} points in the game${AST ? " (counting his passes' credit)" : ""}, ranked by points above average${AST ? " with assists" : ""} in that game, against the league average through that night (${fmt.three(night.league_ppp)} points per play).`
       : "";
-    table("night-best", top(rows.filter((r) => r[k.game] > 0)));
-    table("night-worst", top(rows.filter((r) => r[k.game] < 0).sort((a, b) => a[k.game] - b[k.game] || (a.name || a.id).localeCompare(b.name || b.id))));
+    table("night-best", top(rows.filter((r) => r[k.game] > 0)), "descending");
+    table("night-worst", top(rows.filter((r) => r[k.game] < 0).sort((a, b) => a[k.game] - b[k.game] || (a.name || a.id).localeCompare(b.name || b.id))), "ascending");
     const i = dates.indexOf(date);
     $("night-prev").disabled = i >= dates.length - 1;
     $("night-next").disabled = i <= 0;
