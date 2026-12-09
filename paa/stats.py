@@ -46,6 +46,16 @@ def stint_team_games(games):
 STEAL_EXTRA = 0.18
 
 
+# True shooting, the usual way: points over 2 × (FGA + 0.44 × FTA). Free throws the team hands to
+# anyone (technicals and the like) are left out of his points and his FTA alike, as everywhere here.
+TS_FTA = 0.44
+
+
+def true_shooting(p):
+    shots = p.get("fga", 0) + TS_FTA * p.get("fta", 0)
+    return p["pts"] / (2 * shots) if shots else None
+
+
 def plays(p):
     return p["att"] + p.get("tov", 0)
 
@@ -231,11 +241,14 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None,
     for g in sorted(games, key=lambda g: g["id"]):
         for pid, p in g["players"].items():
             row = rows.setdefault(pid, {"id": pid, "name": names.get(pid) or p["name"], "team": p["team"],
-                                        "gp": 0, "pts": 0, "att": 0, "tov": 0, "stl_tov": 0, "orb": 0})
+                                        "gp": 0, "pts": 0, "att": 0, "fga": 0, "fta": 0,
+                                        "tov": 0, "stl_tov": 0, "orb": 0})
             row["team"] = p["team"]  # the latest team, for traded players
             row["gp"] += 1
             row["pts"] += p["pts"]
             row["att"] += p["att"]
+            row["fga"] += p.get("fga", 0)
+            row["fta"] += p.get("fta", 0)
             row["tov"] += p.get("tov", 0)
             row["stl_tov"] += p.get("stl_tov", 0)
             row["orb"] += p.get("orb", 0)
@@ -245,6 +258,7 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None,
         if not row["plays"]:
             continue
         row["ppg"] = row["pts"] / row["gp"]
+        row["ts"] = true_shooting(row)
         row["plays_pg"] = row["plays"] / row["gp"]
         row["tov_pg"] = row["tov"] / row["gp"]
         row["ppp"] = row["pts"] / row["plays"]
@@ -342,7 +356,7 @@ def nights(games, names=None, min_pts=NIGHT_MIN_PTS, shares=None):
                 rows.append({"id": pid, "name": names.get(pid) or p["name"], "team": p["team"],
                              "opp": opponent, "game": g["id"], "pts": p["pts"], "att": p["att"],
                              "tov": p.get("tov", 0), "stl_tov": p.get("stl_tov", 0), "plays": n,
-                             "ppp": p["pts"] / n, "paa_pp": paa / n, "paa": paa,
+                             "ppp": p["pts"] / n, "paa_pp": paa / n, "paa": paa, "ts": true_shooting(p),
                              "qualified": p["pts"] >= min_pts})
                 if "orb" in p:
                     rows[-1]["orb"] = p["orb"]
