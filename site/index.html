@@ -298,6 +298,10 @@ const MODE = () => ORB ? "orb" : AST ? "ast" : "paa";
 // The keys of the main number: per game (season), in one game, and in one game as shown.
 const MAIN = () => AST ? { pg: ORB ? "paa_ast_orb_pg" : "paa_ast_pg", game: "paa_ast", game1: "paa_ast1", q: "qualified_ast" }
   : { pg: "paa_pg", game: "paa", game1: "paa1", q: "qualified" };
+// True shooting's tooltip. NBA lines leave out the free throws the team hands to anyone, as PAA does;
+// EuroLeague box scores can't tell them apart, so there it's the official number.
+const TS_TITLE = "True shooting: points over 2 × (FGA + 0.44 × FTA)" + (EURO ? ", from the box score"
+  : ". Free throws the team hands to anyone (technicals, flagrants) are left out of both, as in PAA, so it can differ a little from the official TS%");
 const playerUrl = (id) => EURO ? `https://www.basketball-reference.com/international/players/${esc(encodeURIComponent(id))}.html` : `${BBREF}${esc(id[0])}/${esc(id)}.html`;
 const fmt = {
   signed: (v) => signedFixed(v, 3),
@@ -514,7 +518,7 @@ function renderLeaders(d) {
     // A fixed order, each count before the number it adds (Thomas, #65): points, TS%, PAA, assists, PAA with
     // assists, offensive rebounds, OReb+, then the third column. The first rank column says which one ranks.
     { label: "Pts / g", sort: "ppg", cell: (r) => fmt.one(r.ppg) },
-    { label: "TS%", sort: "ts", cell: (r) => fmt.pct(r.ts), title: "True shooting: points over 2 × (FGA + 0.44 × FTA). Free throws the team hands to anyone (technicals) are left out, as in PAA" },
+    { label: "TS%", sort: "ts", cell: (r) => fmt.pct(r.ts), title: TS_TITLE },
     paa,
     ...(d.assist ? [{ label: "Ast / g", sort: "ast_pg", cell: (r) => r.ast_pg == null ? "—" : fmt.one(r.ast_pg), title: "Assists per game, from the play-by-play" }, ast] : []),
     ...(orb.length ? [{ label: "OReb / g", sort: "orb_pg", cell: (r) => r.orb_pg == null ? "—" : fmt.one(r.orb_pg), title: "Offensive rebounds per game, from the play-by-play" }] : []),
@@ -573,7 +577,7 @@ function renderGames(d) {
     ...(!d.assist ? [paa] : AST ? [ast, paa] : [paa, ast]),
     { label: "PAA / play", sort: "paa_pp", cell: (r) => `<span class="${cls(r.paa_pp)}">${fmt.signed(r.paa_pp)}</span>`, title: "His PAA in the game over his plays, against the league through that night" },
     { label: "Pts", sort: "pts", cell: (r) => r.pts },
-    { label: "TS%", sort: "ts", cell: (r) => fmt.pct(r.ts), title: "True shooting: points over 2 × (FGA + 0.44 × FTA). Free throws the team hands to anyone (technicals) are left out, as in PAA" },
+    { label: "TS%", sort: "ts", cell: (r) => fmt.pct(r.ts), title: TS_TITLE },
     { label: "Plays", sort: "plays", cell: (r) => fmt.att(r.plays), title: "Shots, trips to the line and turnovers" },
     { label: "TO", sort: "tov", cell: (r) => r.tov, title: "Turnovers" },
     { label: "Date", left: true, sort: "date", dir: "desc", cell: (r) => esc(shortDate(r.date)) },
@@ -618,7 +622,7 @@ function renderNights(d) {
     ...(!d.assist ? [paa] : AST ? [ast, paa] : [paa, ast]),
     { label: "PAA / play", cell: (r) => `<span class="${cls(r.paa_pp)}">${fmt.signed(r.paa_pp)}</span>`, title: "His PAA in the game over his plays" },
     { label: "Pts", cell: (r) => r.pts },
-    { label: "TS%", cell: (r) => fmt.pct(r.ts), title: "True shooting: points over 2 × (FGA + 0.44 × FTA). Free throws the team hands to anyone (technicals) are left out, as in PAA" },
+    { label: "TS%", cell: (r) => fmt.pct(r.ts), title: TS_TITLE },
     { label: "Plays", cell: (r) => fmt.att(r.plays), title: "Shots, trips to the line and turnovers" },
     { label: "TO", cell: (r) => r.tov, title: "Turnovers" },
   ];
