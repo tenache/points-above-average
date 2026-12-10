@@ -453,17 +453,15 @@ function renderHeader(d) {
   const astNote = (r, key) => AST ? `, PAA ${fmt.signed1(r[key])}` : "";
   // A game's tile also gives his assists and offensive rebounds that night, numbers everyone reads at a glance.
   const astCount = (r) => (r.ast != null ? `, ${plural(r.ast, "assist")}` : "") + (r.orb != null ? `, ${plural(r.orb, "offensive rebound")}` : "");
-  // And the leader's tile his points, plays, assists and offensive rebounds a game.
+  // The leader's tile says only his points, plays, assists and offensive rebounds a game (#72).
   // With ast + OReb, also how many offensive rebounds above average.
-  const perGame = (r) => r.ast_pg != null
-    ? `. Per game: ${r.ppg.toFixed(1)} points on ${r.plays_pg.toFixed(1)} plays, ${r.ast_pg.toFixed(1)} assists` +
-      (r.orb_pg != null ? `, ${r.orb_pg.toFixed(1)} offensive rebounds${ORB ? ` (${fmt.signed1(r.orb_above_pg)} vs average)` : ""}` : "") : "";
-  const leaderNote = (r) => ORB ? ` with assists and offensive rebounds (with assists ${fmt.signed2(r.paa_ast_pg)}, PAA ${fmt.signed2(r.paa_pg)})`
-    : AST ? ` with assists (PAA ${fmt.signed2(r.paa_pg)})` : ` (${fmt.signed(r.paa_pp)} per play)`;
+  const perGame = (r) => `Per game: ${r.ppg.toFixed(1)} points on ${r.plays_pg.toFixed(1)} plays` +
+    (r.ast_pg != null ? `, ${r.ast_pg.toFixed(1)} assists` : "") +
+    (r.orb_pg != null ? `, ${r.orb_pg.toFixed(1)} offensive rebounds${ORB ? ` (${fmt.signed1(r.orb_above_pg)} vs average)` : ""}` : "") + ".";
   $("season-line").textContent = `${d.season} season, ${d.games} games so far.`;
   $("tiles").innerHTML = [
     ["League average", `${fmt.three(d.league_ppp)}<div class="note">points per play</div>`],
-    ["Top of the league", leader ? `${esc(leader.name)} <span class="${cls(leader[k.pg])}">${fmt.signed2(leader[k.pg])}</span><div class="note">a game${leaderNote(leader)}, ${plural(leader.gp, "game")} of his team's ${leader.team_gp}${perGame(leader)}</div>` : "—"],
+    ["Top of the league", leader ? `${esc(leader.name)} <span class="${cls(leader[k.pg])}">${fmt.signed2(leader[k.pg])}</span><div class="note">${perGame(leader)}</div>` : "—"],
     [nightLabel(d.last_night, true), night ? `${esc(night.name)} <span class="${cls(night[k.game])}">${fmt.signed1(night[k.game])}</span><div class="note">points above average${AST ? " with assists" : ""}: ${night.pts} points on ${playsText(night.plays)} (${fmt.signed(night.paa_pp)} per play${astNote(night, "paa")})${astCount(night)}</div>` : "—"],
     ["Best game this season", best && best[k.game] > 0 ? `${esc(best.name || best.id)} <span class="${cls(best[k.game])}">${fmt.signed1(best[k.game])}</span><div class="note">points above average${AST ? " with assists" : ""}: ${best.pts} points on ${playsText(best.plays)}${astNote(best, "paa")}${astCount(best)}, vs ${esc(best.opp)} on ${shortDate(best.date)}</div>` : "—"],
   ].map(([label, value]) => `<div class="tile"><div class="label">${label}</div><div class="value" style="font-size:${label === "League average" ? 24 : 18}px">${value}</div></div>`).join("");
