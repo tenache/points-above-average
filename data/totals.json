@@ -98,18 +98,18 @@
   "tov": 12
  },
  "alexani01": {
-  "fga": 365,
-  "fta": 90,
-  "g": 22,
-  "mp": 692,
+  "fga": 381,
+  "fta": 100,
+  "g": 23,
+  "mp": 728,
   "mp_team": {
-   "ATL": 692
+   "ATL": 728
   },
   "name": "Nickeil Alexander-Walker",
   "orb": 25,
-  "pts": 448,
+  "pts": 468,
   "team": "ATL",
-  "tov": 38
+  "tov": 40
  },
  "allengr01": {
   "fga": 160,
@@ -378,12 +378,12 @@
   "tov": 3
  },
  "barneha02": {
-  "fga": 83,
-  "fta": 27,
-  "g": 21,
-  "mp": 293,
+  "fga": 86,
+  "fta": 29,
+  "g": 22,
+  "mp": 305,
   "mp_team": {
-   "SAS": 293
+   "SAS": 305
   },
   "name": "Harrison Barnes",
   "orb": 16,
@@ -826,15 +826,15 @@
   "tov": 48
  },
  "bryanca01": {
-  "fga": 87,
+  "fga": 88,
   "fta": 8,
-  "g": 23,
-  "mp": 304,
+  "g": 24,
+  "mp": 321,
   "mp_team": {
-   "SAS": 304
+   "SAS": 321
   },
   "name": "Carter Bryant",
-  "orb": 14,
+  "orb": 15,
   "pts": 91,
   "team": "SAS",
   "tov": 9
@@ -1078,16 +1078,16 @@
   "tov": 1
  },
  "castlst01": {
-  "fga": 328,
-  "fta": 68,
-  "g": 23,
-  "mp": 712,
+  "fga": 340,
+  "fta": 79,
+  "g": 24,
+  "mp": 744,
   "mp_team": {
-   "SAS": 712
+   "SAS": 744
   },
   "name": "Stephon Castle",
   "orb": 30,
-  "pts": 402,
+  "pts": 422,
   "team": "SAS",
   "tov": 58
  },
@@ -1120,16 +1120,16 @@
   "tov": 0
  },
  "champju02": {
-  "fga": 199,
+  "fga": 209,
   "fta": 26,
-  "g": 24,
-  "mp": 661,
+  "g": 25,
+  "mp": 693,
   "mp_team": {
-   "SAS": 661
+   "SAS": 693
   },
   "name": "Julian Champagnie",
-  "orb": 15,
-  "pts": 264,
+  "orb": 16,
+  "pts": 270,
   "team": "SAS",
   "tov": 21
  },
@@ -1388,18 +1388,18 @@
   "tov": 14
  },
  "cowarce01": {
-  "fga": 278,
+  "fga": 295,
   "fta": 58,
-  "g": 23,
-  "mp": 665,
+  "g": 24,
+  "mp": 699,
   "mp_team": {
-   "MEM": 665
+   "MEM": 699
   },
   "name": "Cedric Coward",
-  "orb": 36,
-  "pts": 358,
+  "orb": 38,
+  "pts": 375,
   "team": "MEM",
-  "tov": 47
+  "tov": 50
  },
  "crawfis01": {
   "fga": 20,
@@ -1472,18 +1472,18 @@
   "tov": 3
  },
  "daniedy01": {
-  "fga": 186,
-  "fta": 33,
-  "g": 22,
-  "mp": 713,
+  "fga": 196,
+  "fta": 36,
+  "g": 23,
+  "mp": 749,
   "mp_team": {
-   "ATL": 713
+   "ATL": 749
   },
   "name": "Dyson Daniels",
-  "orb": 71,
-  "pts": 214,
+  "orb": 74,
+  "pts": 225,
   "team": "ATL",
-  "tov": 32
+  "tov": 36
  },
  "dasiltr01": {
   "fga": 205,
@@ -1836,18 +1836,18 @@
   "tov": 33
  },
  "edeyza01": {
-  "fga": 102,
-  "fta": 38,
-  "g": 18,
-  "mp": 360,
+  "fga": 108,
+  "fta": 40,
+  "g": 19,
+  "mp": 379,
   "mp_team": {
-   "MEM": 360
+   "MEM": 379
   },
   "name": "Zach Edey",
-  "orb": 43,
-  "pts": 155,
+  "orb": 49,
+  "pts": 160,
   "team": "MEM",
-  "tov": 22
+  "tov": 24
  },
  "edgecvj01": {
   "fga": 275,
@@ -1892,16 +1892,16 @@
   "tov": 4
  },
  "ejiofzu01": {
-  "fga": 60,
-  "fta": 18,
-  "g": 16,
-  "mp": 220,
+  "fga": 62,
+  "fta": 20,
+  "g": 17,
+  "mp": 231,
   "mp_team": {
-   "ATL": 220
+   "ATL": 231
   },
   "name": "Zuby Ejiofor",
-  "orb": 26,
-  "pts": 78,
+  "orb": 27,
+  "pts": 79,
   "team": "ATL",
   "tov": 9
  },
@@ -2046,18 +2046,18 @@
   "tov": 65
  },
  "flemiki01": {
-  "fga": 116,
-  "fta": 21,
-  "g": 18,
-  "mp": 417,
+  "fga": 121,
+  "fta": 23,
+  "g": 19,
+  "mp": 442,
   "mp_team": {
-   "ATL": 417
+   "ATL": 442
   },
   "name": "Kingston Flemings",
   "orb": 15,
-  "pts": 126,
+  "pts": 131,
   "team": "ATL",
-  "tov": 37
+  "tov": 39
  },
  "flemira01": {
   "fga": 13,
@@ -2088,18 +2088,18 @@
   "tov": 6
  },
  "foxde01": {
-  "fga": 193,
-  "fta": 84,
-  "g": 21,
-  "mp": 620,
+  "fga": 201,
+  "fta": 88,
+  "g": 22,
+  "mp": 652,
   "mp_team": {
-   "SAS": 620
+   "SAS": 652
   },
   "name": "De'Aaron Fox",
-  "orb": 11,
-  "pts": 267,
+  "orb": 12,
+  "pts": 280,
   "team": "SAS",
-  "tov": 52
+  "tov": 54
  },
  "gaffoda01": {
   "fga": 125,
@@ -2186,18 +2186,18 @@
   "tov": 61
  },
  "georgpa01": {
-  "fga": 292,
-  "fta": 56,
-  "g": 19,
-  "mp": 576,
+  "fga": 307,
+  "fta": 58,
+  "g": 20,
+  "mp": 610,
   "mp_team": {
-   "BOS": 576
+   "BOS": 610
   },
   "name": "Paul George",
   "orb": 17,
-  "pts": 363,
+  "pts": 372,
   "team": "BOS",
-  "tov": 51
+  "tov": 53
  },
  "giddejo01": {
   "fga": 194,
@@ -2284,16 +2284,16 @@
   "tov": 27
  },
  "gonzahu01": {
-  "fga": 76,
-  "fta": 17,
-  "g": 23,
-  "mp": 321,
+  "fga": 79,
+  "fta": 21,
+  "g": 24,
+  "mp": 332,
   "mp_team": {
-   "BOS": 321
+   "BOS": 332
   },
   "name": "Hugo González",
   "orb": 20,
-  "pts": 88,
+  "pts": 99,
   "team": "BOS",
   "tov": 18
  },
@@ -2537,16 +2537,16 @@
   "tov": 11
  },
  "harpedy01": {
-  "fga": 279,
-  "fta": 64,
-  "g": 19,
-  "mp": 593,
+  "fga": 282,
+  "fta": 65,
+  "g": 20,
+  "mp": 600,
   "mp_team": {
-   "SAS": 593
+   "SAS": 600
   },
   "name": "Dylan Harper",
-  "orb": 20,
-  "pts": 373,
+  "orb": 21,
+  "pts": 378,
   "team": "SAS",
   "tov": 32
  },
@@ -2593,16 +2593,16 @@
   "tov": 27
  },
  "hausesa01": {
-  "fga": 145,
+  "fga": 150,
   "fta": 4,
-  "g": 23,
-  "mp": 481,
+  "g": 24,
+  "mp": 494,
   "mp_team": {
-   "BOS": 481
+   "BOS": 494
   },
   "name": "Sam Hauser",
   "orb": 12,
-  "pts": 180,
+  "pts": 183,
   "team": "BOS",
   "tov": 3
  },
@@ -2649,18 +2649,18 @@
   "tov": 43
  },
  "hendrta01": {
-  "fga": 107,
-  "fta": 40,
-  "g": 19,
-  "mp": 334,
+  "fga": 117,
+  "fta": 42,
+  "g": 20,
+  "mp": 362,
   "mp_team": {
-   "MEM": 334
+   "MEM": 362
   },
   "name": "Taylor Hendricks",
-  "orb": 15,
-  "pts": 163,
+  "orb": 17,
+  "pts": 173,
   "team": "MEM",
-  "tov": 18
+  "tov": 19
  },
  "herroty01": {
   "fga": 361,
@@ -3167,30 +3167,30 @@
   "tov": 14
  },
  "johnsja05": {
-  "fga": 305,
-  "fta": 107,
-  "g": 19,
-  "mp": 648,
+  "fga": 319,
+  "fta": 110,
+  "g": 20,
+  "mp": 685,
   "mp_team": {
-   "ATL": 648
+   "ATL": 685
   },
   "name": "Jalen Johnson",
-  "orb": 31,
-  "pts": 396,
+  "orb": 34,
+  "pts": 410,
   "team": "ATL",
-  "tov": 63
+  "tov": 68
  },
  "johnske04": {
-  "fga": 161,
-  "fta": 59,
-  "g": 24,
-  "mp": 566,
+  "fga": 169,
+  "fta": 61,
+  "g": 25,
+  "mp": 583,
   "mp_team": {
-   "SAS": 566
+   "SAS": 583
   },
   "name": "Keldon Johnson",
   "orb": 46,
-  "pts": 202,
+  "pts": 208,
   "team": "SAS",
   "tov": 28
  },
@@ -3251,18 +3251,18 @@
   "tov": 74
  },
  "jonesda06": {
-  "fga": 10,
+  "fga": 11,
   "fta": 2,
-  "g": 6,
-  "mp": 20,
+  "g": 7,
+  "mp": 21,
   "mp_team": {
-   "SAS": 20
+   "SAS": 21
   },
   "name": "David Jones García",
-  "orb": 0,
+  "orb": 1,
   "pts": 6,
   "team": "SAS",
-  "tov": 1
+  "tov": 2
  },
  "jonesde02": {
   "fga": 155,
@@ -3447,16 +3447,16 @@
   "tov": 36
  },
  "kispeco01": {
-  "fga": 93,
-  "fta": 11,
-  "g": 15,
-  "mp": 203,
+  "fga": 101,
+  "fta": 13,
+  "g": 16,
+  "mp": 227,
   "mp_team": {
-   "ATL": 203
+   "ATL": 227
   },
   "name": "Corey Kispert",
-  "orb": 10,
-  "pts": 135,
+  "orb": 13,
+  "pts": 146,
   "team": "ATL",
   "tov": 10
  },
@@ -3980,12 +3980,12 @@
   "tov": 2
  },
  "mashaja01": {
-  "fga": 18,
+  "fga": 19,
   "fta": 4,
-  "g": 13,
-  "mp": 145,
+  "g": 14,
+  "mp": 156,
   "mp_team": {
-   "MEM": 145
+   "MEM": 156
   },
   "name": "Jahmai Mashack",
   "orb": 6,
@@ -4120,16 +4120,16 @@
   "tov": 7
  },
  "mclaujo01": {
-  "fga": 42,
+  "fga": 45,
   "fta": 6,
-  "g": 16,
-  "mp": 169,
+  "g": 17,
+  "mp": 180,
   "mp_team": {
-   "SAS": 169
+   "SAS": 180
   },
   "name": "Jordan McLaughlin",
-  "orb": 11,
-  "pts": 41,
+  "orb": 12,
+  "pts": 49,
   "team": "SAS",
   "tov": 5
  },
@@ -4470,18 +4470,18 @@
   "tov": 19
  },
  "murrakr01": {
-  "fga": 78,
+  "fga": 82,
   "fta": 9,
-  "g": 20,
-  "mp": 348,
+  "g": 21,
+  "mp": 371,
   "mp_team": {
-   "MEM": 348
+   "MEM": 371
   },
   "name": "Kris Murray",
-  "orb": 21,
-  "pts": 81,
+  "orb": 22,
+  "pts": 86,
   "team": "MEM",
-  "tov": 7
+  "tov": 8
  },
  "mykhasv01": {
   "fga": 127,
@@ -4666,18 +4666,18 @@
   "tov": 22
  },
  "okongon01": {
-  "fga": 237,
+  "fga": 252,
   "fta": 49,
-  "g": 22,
-  "mp": 680,
+  "g": 23,
+  "mp": 717,
   "mp_team": {
-   "ATL": 680
+   "ATL": 717
   },
   "name": "Onyeka Okongwu",
-  "orb": 43,
-  "pts": 298,
+  "orb": 47,
+  "pts": 317,
   "team": "ATL",
-  "tov": 31
+  "tov": 35
  },
  "okorieb01": {
   "fga": 12,
@@ -4862,18 +4862,18 @@
   "tov": 5
  },
  "pippesc02": {
-  "fga": 26,
-  "fta": 10,
-  "g": 5,
-  "mp": 80,
+  "fga": 35,
+  "fta": 11,
+  "g": 6,
+  "mp": 98,
   "mp_team": {
-   "MEM": 80
+   "MEM": 98
   },
   "name": "Scotty Pippen Jr.",
-  "orb": 6,
-  "pts": 32,
+  "orb": 7,
+  "pts": 43,
   "team": "MEM",
-  "tov": 10
+  "tov": 11
  },
  "plowdda01": {
   "fga": 40,
@@ -5004,10 +5004,10 @@
  "postqu01": {
   "fga": 55,
   "fta": 9,
-  "g": 15,
-  "mp": 161,
+  "g": 16,
+  "mp": 163,
   "mp_team": {
-   "MEM": 161
+   "MEM": 163
   },
   "name": "Quinten Post",
   "orb": 11,
@@ -5072,18 +5072,18 @@
   "tov": 0
  },
  "pritcpa01": {
-  "fga": 262,
+  "fga": 281,
   "fta": 44,
-  "g": 23,
-  "mp": 646,
+  "g": 24,
+  "mp": 679,
   "mp_team": {
-   "BOS": 646
+   "BOS": 679
   },
   "name": "Payton Pritchard",
-  "orb": 20,
-  "pts": 309,
+  "orb": 21,
+  "pts": 329,
   "team": "BOS",
-  "tov": 33
+  "tov": 35
  },
  "proctty01": {
   "fga": 145,
@@ -5100,16 +5100,16 @@
   "tov": 15
  },
  "prospol01": {
-  "fga": 69,
-  "fta": 26,
-  "g": 17,
-  "mp": 208,
+  "fga": 76,
+  "fta": 28,
+  "g": 18,
+  "mp": 220,
   "mp_team": {
-   "MEM": 208
+   "MEM": 220
   },
   "name": "Olivier-Maxence Prosper",
   "orb": 14,
-  "pts": 89,
+  "pts": 97,
   "team": "MEM",
   "tov": 10
  },
@@ -5142,18 +5142,18 @@
   "tov": 57
  },
  "quetane01": {
-  "fga": 150,
-  "fta": 70,
-  "g": 22,
-  "mp": 516,
+  "fga": 153,
+  "fta": 72,
+  "g": 23,
+  "mp": 542,
   "mp_team": {
-   "BOS": 516
+   "BOS": 542
   },
   "name": "Neemias Queta",
-  "orb": 60,
-  "pts": 234,
+  "orb": 61,
+  "pts": 242,
   "team": "BOS",
-  "tov": 43
+  "tov": 45
  },
  "quickim01": {
   "fga": 272,
@@ -5226,18 +5226,18 @@
   "tov": 54
  },
  "reedjta01": {
-  "fga": 17,
+  "fga": 20,
   "fta": 10,
-  "g": 13,
-  "mp": 90,
+  "g": 14,
+  "mp": 101,
   "mp_team": {
-   "SAS": 90
+   "SAS": 101
   },
   "name": "Tarris Reed Jr.",
-  "orb": 17,
+  "orb": 19,
   "pts": 25,
   "team": "SAS",
-  "tov": 9
+  "tov": 11
  },
  "reedpa01": {
   "fga": 172,
@@ -5366,18 +5366,18 @@
   "tov": 16
  },
  "robinmi01": {
-  "fga": 55,
-  "fta": 31,
-  "g": 17,
-  "mp": 306,
+  "fga": 58,
+  "fta": 35,
+  "g": 18,
+  "mp": 327,
   "mp_team": {
-   "BOS": 306
+   "BOS": 327
   },
   "name": "Mitchell Robinson",
-  "orb": 38,
-  "pts": 83,
+  "orb": 42,
+  "pts": 90,
   "team": "BOS",
-  "tov": 14
+  "tov": 15
  },
  "rolliry01": {
   "fga": 242,
@@ -5506,18 +5506,18 @@
   "tov": 8
  },
  "scheiba01": {
-  "fga": 116,
+  "fga": 118,
   "fta": 18,
-  "g": 23,
-  "mp": 427,
+  "g": 24,
+  "mp": 446,
   "mp_team": {
-   "BOS": 427
+   "BOS": 446
   },
   "name": "Baylor Scheierman",
   "orb": 28,
-  "pts": 138,
+  "pts": 140,
   "team": "BOS",
-  "tov": 21
+  "tov": 22
  },
  "schrode01": {
   "fga": 94,
@@ -5744,18 +5744,18 @@
   "tov": 15
  },
  "smallja01": {
-  "fga": 114,
-  "fta": 26,
-  "g": 16,
-  "mp": 306,
+  "fga": 119,
+  "fta": 28,
+  "g": 17,
+  "mp": 317,
   "mp_team": {
-   "MEM": 306
+   "MEM": 317
   },
   "name": "Javon Small",
-  "orb": 11,
-  "pts": 132,
+  "orb": 12,
+  "pts": 137,
   "team": "MEM",
-  "tov": 19
+  "tov": 20
  },
  "smartma01": {
   "fga": 102,
@@ -5856,18 +5856,18 @@
   "tov": 5
  },
  "spencca01": {
-  "fga": 200,
-  "fta": 48,
-  "g": 24,
-  "mp": 576,
+  "fga": 213,
+  "fta": 52,
+  "g": 25,
+  "mp": 613,
   "mp_team": {
-   "MEM": 576
+   "MEM": 613
   },
   "name": "Cam Spencer",
-  "orb": 18,
-  "pts": 306,
+  "orb": 19,
+  "pts": 321,
   "team": "MEM",
-  "tov": 39
+  "tov": 40
  },
  "spencpa01": {
   "fga": 6,
@@ -5898,18 +5898,18 @@
   "tov": 4
  },
  "stewais01": {
-  "fga": 139,
-  "fta": 29,
-  "g": 18,
-  "mp": 336,
+  "fga": 145,
+  "fta": 33,
+  "g": 19,
+  "mp": 356,
   "mp_team": {
-   "MEM": 336
+   "MEM": 356
   },
   "name": "Isaiah Stewart",
   "orb": 30,
-  "pts": 190,
+  "pts": 198,
   "team": "MEM",
-  "tov": 19
+  "tov": 21
  },
  "stirtbe01": {
   "fga": 143,
@@ -5996,18 +5996,18 @@
   "tov": 3
  },
  "tatumja01": {
-  "fga": 418,
-  "fta": 164,
-  "g": 21,
-  "mp": 730,
+  "fga": 435,
+  "fta": 171,
+  "g": 22,
+  "mp": 766,
   "mp_team": {
-   "BOS": 730
+   "BOS": 766
   },
   "name": "Jayson Tatum",
-  "orb": 19,
-  "pts": 546,
+  "orb": 20,
+  "pts": 579,
   "team": "BOS",
-  "tov": 69
+  "tov": 73
  },
  "terryda01": {
   "fga": 3,
@@ -6304,18 +6304,18 @@
   "tov": 19
  },
  "vassede01": {
-  "fga": 218,
-  "fta": 47,
-  "g": 22,
-  "mp": 677,
+  "fga": 229,
+  "fta": 48,
+  "g": 23,
+  "mp": 712,
   "mp_team": {
-   "SAS": 677
+   "SAS": 712
   },
   "name": "Devin Vassell",
-  "orb": 11,
-  "pts": 257,
+  "orb": 12,
+  "pts": 273,
   "team": "SAS",
-  "tov": 16
+  "tov": 19
  },
  "vincega01": {
   "fga": 28,
@@ -6444,16 +6444,16 @@
   "tov": 3
  },
  "walshjo01": {
-  "fga": 91,
+  "fga": 94,
   "fta": 10,
-  "g": 21,
-  "mp": 312,
+  "g": 22,
+  "mp": 325,
   "mp_team": {
-   "BOS": 312
+   "BOS": 325
   },
   "name": "Jordan Walsh",
   "orb": 21,
-  "pts": 110,
+  "pts": 112,
   "team": "BOS",
   "tov": 8
  },
@@ -6528,32 +6528,32 @@
   "tov": 32
  },
  "wellsja01": {
-  "fga": 184,
+  "fga": 197,
   "fta": 38,
-  "g": 24,
-  "mp": 628,
+  "g": 25,
+  "mp": 654,
   "mp_team": {
-   "MEM": 628
+   "MEM": 654
   },
   "name": "Jaylen Wells",
-  "orb": 18,
-  "pts": 265,
+  "orb": 19,
+  "pts": 272,
   "team": "MEM",
-  "tov": 13
+  "tov": 15
  },
  "wembavi01": {
-  "fga": 471,
-  "fta": 172,
-  "g": 22,
-  "mp": 687,
+  "fga": 495,
+  "fta": 183,
+  "g": 23,
+  "mp": 721,
   "mp_team": {
-   "SAS": 687
+   "SAS": 721
   },
   "name": "Victor Wembanyama",
-  "orb": 56,
-  "pts": 691,
+  "orb": 60,
+  "pts": 726,
   "team": "SAS",
-  "tov": 47
+  "tov": 51
  },
  "weslebl01": {
   "fga": 4,
@@ -6584,16 +6584,16 @@
   "tov": 36
  },
  "whitede01": {
-  "fga": 247,
-  "fta": 33,
-  "g": 22,
-  "mp": 658,
+  "fga": 259,
+  "fta": 39,
+  "g": 23,
+  "mp": 690,
   "mp_team": {
-   "BOS": 658
+   "BOS": 690
   },
   "name": "Derrick White",
   "orb": 22,
-  "pts": 279,
+  "pts": 295,
   "team": "BOS",
   "tov": 35
  },
@@ -6612,16 +6612,16 @@
   "tov": 2
  },
  "wiggiaa01": {
-  "fga": 257,
+  "fga": 275,
   "fta": 19,
-  "g": 22,
-  "mp": 559,
+  "g": 23,
+  "mp": 593,
   "mp_team": {
-   "ATL": 559
+   "ATL": 593
   },
   "name": "Aaron Wiggins",
   "orb": 13,
-  "pts": 308,
+  "pts": 324,
   "team": "ATL",
   "tov": 33
  },
