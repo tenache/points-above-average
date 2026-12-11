@@ -1,0 +1,219 @@
+{
+ "away": "real-madrid",
+ "home": "paris-basket",
+ "id": "20261210-paris-basket",
+ "missing": {},
+ "players": {
+  "alize-johnson-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Alize Johnson",
+   "pts": 2,
+   "team": "paris-basket",
+   "tov": 3
+  },
+  "allan-dokossi-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Allan Dokossi",
+   "pts": 5,
+   "team": "paris-basket",
+   "tov": 2
+  },
+  "andres-feliz-1": {
+   "att": 19.64,
+   "fga": 17,
+   "fta": 6,
+   "name": "Andrés Feliz",
+   "pts": 8,
+   "team": "real-madrid",
+   "tov": 2
+  },
+  "chuma-okeke-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Chuma Okeke",
+   "pts": 2,
+   "team": "real-madrid",
+   "tov": 1
+  },
+  "damian-jones-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Damian Jones",
+   "pts": 0,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "facu-campazzo-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Facu Campazzo",
+   "pts": 4,
+   "team": "real-madrid",
+   "tov": 1
+  },
+  "frank-ntilikina-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Frank Ntilikina",
+   "pts": 12,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "gabriele-procida-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Gabriele Procida",
+   "pts": 19,
+   "team": "real-madrid",
+   "tov": 2
+  },
+  "jaime-pradilla-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Jaime Pradilla",
+   "pts": 6,
+   "team": "real-madrid",
+   "tov": 3
+  },
+  "jared-rhoden-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Jared Rhoden",
+   "pts": 6,
+   "team": "paris-basket",
+   "tov": 3
+  },
+  "jeremy-morgan-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 3,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "joel-ayayi-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Joel Ayayi",
+   "pts": 5,
+   "team": "paris-basket",
+   "tov": 1
+  },
+  "leopold-cavaliere-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Leopold Cavaliere",
+   "pts": 0,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "mouhamed-faye-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Mouhamed Faye",
+   "pts": 4,
+   "team": "paris-basket",
+   "tov": 3
+  },
+  "nadir-hifi-1": {
+   "att": 22.28,
+   "fga": 17,
+   "fta": 12,
+   "name": "Nadir Hifi",
+   "pts": 25,
+   "team": "paris-basket",
+   "tov": 2
+  },
+  "nick-smith-jr-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Nick Smith Jr.",
+   "pts": 3,
+   "team": "real-madrid",
+   "tov": 1
+  },
+  "olivier-sarr-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Olivier Sarr",
+   "pts": 1,
+   "team": "real-madrid",
+   "tov": 1
+  },
+  "sebastian-herrera-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Sebastian Herrera",
+   "pts": 5,
+   "team": "paris-basket",
+   "tov": 1
+  },
+  "sergio-llull-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Sergio Llull",
+   "pts": 3,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "terry-tarpey-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Terry Tarpey",
+   "pts": 4,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "theo-maledon-1": {
+   "att": 17.2,
+   "fga": 15,
+   "fta": 5,
+   "name": "Theo Maledon",
+   "pts": 23,
+   "team": "real-madrid",
+   "tov": 5
+  },
+  "tj-warren-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "T.J. Warren",
+   "pts": 9,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "walter-tavares-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Edy Tavares",
+   "pts": 6,
+   "team": "real-madrid",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "paris-basket": "Paris",
+  "real-madrid": "Real Madrid"
+ }
+}

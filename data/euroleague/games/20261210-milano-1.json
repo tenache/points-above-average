@@ -1,0 +1,210 @@
+{
+ "away": "bayern-muenchen",
+ "home": "milano",
+ "id": "20261210-milano-1",
+ "missing": {},
+ "players": {
+  "andreas-obst-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Andreas Obst",
+   "pts": 6,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "austin-wiley-1": {
+   "att": 7.2,
+   "fga": 5,
+   "fta": 5,
+   "name": "Austin Wiley",
+   "pts": 9,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "darius-thompson-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Darius Thompson",
+   "pts": 2,
+   "team": "milano",
+   "tov": 2
+  },
+  "devon-hall-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Devon Hall",
+   "pts": 7,
+   "team": "milano",
+   "tov": 1
+  },
+  "duane-washington-jr-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Duane Washington Jr.",
+   "pts": 17,
+   "team": "bayern-muenchen",
+   "tov": 5
+  },
+  "garrison-mathews-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Garrison Mathews",
+   "pts": 4,
+   "team": "milano",
+   "tov": 0
+  },
+  "giampaolo-ricci-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Giampaolo Ricci",
+   "pts": 11,
+   "team": "milano",
+   "tov": 2
+  },
+  "jason-burnell-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Jason Burnell",
+   "pts": 4,
+   "team": "milano",
+   "tov": 1
+  },
+  "johannes-thiemann-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Johannes Thiemann",
+   "pts": 2,
+   "team": "bayern-muenchen",
+   "tov": 4
+  },
+  "johannes-voigtmann-1": {
+   "att": 1.44,
+   "fga": 1,
+   "fta": 1,
+   "name": "Johannes Voigtmann",
+   "pts": 2,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "justinian-jessup-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Justinian Jessup",
+   "pts": 2,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "justus-hollatz-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Justus Hollatz",
+   "pts": 0,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "leandro-bolmaro-1": {
+   "att": 17.76,
+   "fga": 16,
+   "fta": 4,
+   "name": "Leandro Bolmaro",
+   "pts": 17,
+   "team": "milano",
+   "tov": 1
+  },
+  "marko-guduric-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Marko Gudurić",
+   "pts": 4,
+   "team": "milano",
+   "tov": 0
+  },
+  "moses-wright-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Moses Wright",
+   "pts": 20,
+   "team": "milano",
+   "tov": 0
+  },
+  "niels-giffey-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Niels Giffey",
+   "pts": 7,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "oscar-da-silva-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Oscar Da Silva",
+   "pts": 5,
+   "team": "bayern-muenchen",
+   "tov": 2
+  },
+  "ousmane-diop-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Ousmane Diop",
+   "pts": 12,
+   "team": "milano",
+   "tov": 0
+  },
+  "rj-cole-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "R.J. Cole",
+   "pts": 0,
+   "team": "milano",
+   "tov": 1
+  },
+  "rokas-jokubaitis-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Rokas Jokubaitis",
+   "pts": 7,
+   "team": "bayern-muenchen",
+   "tov": 3
+  },
+  "stefano-tonut-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Stefano Tonut",
+   "pts": 0,
+   "team": "milano",
+   "tov": 0
+  },
+  "vladimir-lucic-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Vladimir Lucic",
+   "pts": 9,
+   "team": "bayern-muenchen",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "milano": "Milano"
+ }
+}

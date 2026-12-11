@@ -1,0 +1,198 @@
+{
+ "away": "anadolu-efes",
+ "home": "ulker-fenerbahce",
+ "id": "20261210-ulker-fenerbahce",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 8,
+   "fta": 3,
+   "pts": 14
+  }
+ },
+ "players": {
+  "bruno-fernando-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Bruno Fernando",
+   "pts": 2,
+   "team": "anadolu-efes",
+   "tov": 3
+  },
+  "cameron-payne-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Cameron Payne",
+   "pts": 14,
+   "team": "anadolu-efes",
+   "tov": 3
+  },
+  "collin-malcolm-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Collin Malcolm",
+   "pts": 12,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "dwight-powell-1": {
+   "att": 2.76,
+   "fga": 1,
+   "fta": 4,
+   "name": "Dwight Powell",
+   "pts": 0,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "erkan-yilmaz-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Erkan Yilmaz",
+   "pts": 0,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "george-papagiannis-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Georgios Papagiannis",
+   "pts": 3,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "johnny-juzang-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Johnny Juzang",
+   "pts": 6,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "jordan-loyd-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Jordan Loyd",
+   "pts": 12,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "kai-jones-1": {
+   "att": 3.44,
+   "fga": 3,
+   "fta": 1,
+   "name": "Kai Jones",
+   "pts": 6,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "marcus-bingham-jr-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Marcus Bingham Jr.",
+   "pts": 5,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "matthew-strazel-1": {
+   "att": 14.88,
+   "fga": 14,
+   "fta": 2,
+   "name": "Matthew Strazel",
+   "pts": 10,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "pj-dozier-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "PJ Dozier",
+   "pts": 0,
+   "team": "anadolu-efes",
+   "tov": 2
+  },
+  "santiago-yusta-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Santiago Yusta",
+   "pts": 6,
+   "team": "anadolu-efes",
+   "tov": 3
+  },
+  "sertac-sanli-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Sertac Sanli",
+   "pts": 13,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "shane-larkin-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Shane Larkin",
+   "pts": 5,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "shavon-shields-1": {
+   "att": 10.52,
+   "fga": 7,
+   "fta": 8,
+   "name": "Shavon Shields",
+   "pts": 14,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "talen-horton-tucker-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Talen Horton-Tucker",
+   "pts": 11,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "trent-forrest-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Trent Forrest",
+   "pts": 4,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "wade-baldwin-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Wade Baldwin",
+   "pts": 14,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "will-clyburn-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Will Clyburn",
+   "pts": 14,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "away": "vitoria",
+ "home": "zalgiris",
+ "id": "20261210-zalgiris",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "A.J. Lawson",
+   "pts": 10,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "arnas-butkevicius-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Arnas Butkevicius",
+   "pts": 2,
+   "team": "zalgiris",
+   "tov": 0
+  },
+  "azuolas-tubelis-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Azuolas Tubelis",
+   "pts": 16,
+   "team": "zalgiris",
+   "tov": 1
+  },
+  "carsen-edwards-1": {
+   "att": 14.0,
+   "fga": 14,
+   "fta": 0,
+   "name": "Carsen Edwards",
+   "pts": 10,
+   "team": "zalgiris",
+   "tov": 2
+  },
+  "chris-duarte-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Chris Duarte",
+   "pts": 14,
+   "team": "vitoria",
+   "tov": 4
+  },
+  "dj-stewart-jr-1": {
+   "att": 13.0,
+   "fga": 13,
+   "fta": 0,
+   "name": "D.J. Stewart Jr.",
+   "pts": 17,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "dustin-sleva-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Dustin Sleva",
+   "pts": 9,
+   "team": "zalgiris",
+   "tov": 0
+  },
+  "edgaras-ulanovas-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Edgaras Ulanovas",
+   "pts": 3,
+   "team": "zalgiris",
+   "tov": 0
+  },
+  "jonas-valanciunas-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Jonas Valančiūnas",
+   "pts": 13,
+   "team": "zalgiris",
+   "tov": 2
+  },
+  "keenan-evans-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Keenan Evans",
+   "pts": 4,
+   "team": "zalgiris",
+   "tov": 1
+  },
+  "kenan-kamenjas-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Kenan Kamenjas",
+   "pts": 8,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "kobi-simmons-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Kobi Simmons",
+   "pts": 17,
+   "team": "vitoria",
+   "tov": 4
+  },
+  "marcio-santos-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Marcio Santos",
+   "pts": 4,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "marek-blazevic-1": {
+   "att": 1.76,
+   "fga": 0,
+   "fta": 4,
+   "name": "Marek Blazevic",
+   "pts": 3,
+   "team": "zalgiris",
+   "tov": 0
+  },
+  "marius-grigonis-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Marius Grigonis",
+   "pts": 9,
+   "team": "zalgiris",
+   "tov": 1
+  },
+  "matteo-spagnolo-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Matteo Spagnolo",
+   "pts": 0,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "nigel-williams-goss-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Nigel Williams-Goss",
+   "pts": 0,
+   "team": "zalgiris",
+   "tov": 1
+  },
+  "rolands-smits-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Rolands Šmits",
+   "pts": 0,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "saben-lee-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Saben Lee",
+   "pts": 11,
+   "team": "zalgiris",
+   "tov": 1
+  },
+  "stefan-joksimovic-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Stefan Joksimovic",
+   "pts": 13,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "sterling-brown-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Sterling Brown",
+   "pts": 13,
+   "team": "zalgiris",
+   "tov": 0
+  },
+  "tadas-sedekerskis-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Tadas Sedekerskis",
+   "pts": 2,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "zacharie-perrin-1": {
+   "att": 12.96,
+   "fga": 9,
+   "fta": 9,
+   "name": "Zacharie Perrin",
+   "pts": 22,
+   "team": "vitoria",
+   "tov": 3
+  }
+ },
+ "teams": {
+  "vitoria": "Baskonia",
+  "zalgiris": "Žalgiris"
+ }
+}

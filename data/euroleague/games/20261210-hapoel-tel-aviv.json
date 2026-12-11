@@ -1,0 +1,219 @@
+{
+ "away": "villeurbanne",
+ "home": "hapoel-tel-aviv",
+ "id": "20261210-hapoel-tel-aviv",
+ "missing": {},
+ "players": {
+  "amir-coffey-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Amir Coffey",
+   "pts": 15,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "antonio-blakeney-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Antonio Blakeney",
+   "pts": 15,
+   "team": "hapoel-tel-aviv",
+   "tov": 1
+  },
+  "bodian-massa-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Bodian Massa",
+   "pts": 5,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "both-gach-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Both Gach",
+   "pts": 6,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "daniel-oturu-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Daniel Oturu",
+   "pts": 17,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "david-lighty-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 5,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "edwin-jackson-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Edwin Jackson",
+   "pts": 5,
+   "team": "villeurbanne",
+   "tov": 2
+  },
+  "elijah-bryant-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Elijah Bryant",
+   "pts": 7,
+   "team": "hapoel-tel-aviv",
+   "tov": 1
+  },
+  "eugene-german-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Eugene German",
+   "pts": 4,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "hugo-besson-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Hugo Besson",
+   "pts": 7,
+   "team": "villeurbanne",
+   "tov": 4
+  },
+  "ishmail-wainright-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Ishmail Wainright",
+   "pts": 11,
+   "team": "hapoel-tel-aviv",
+   "tov": 1
+  },
+  "jacob-toppin-1": {
+   "att": 4.2,
+   "fga": 2,
+   "fta": 5,
+   "name": "Jacob Toppin",
+   "pts": 6,
+   "team": "hapoel-tel-aviv",
+   "tov": 1
+  },
+  "joel-bolomboy-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Joel Bolomboy",
+   "pts": 7,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "khadeen-carrington-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Khadeen Carrington",
+   "pts": 3,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 8,
+   "team": "villeurbanne",
+   "tov": 2
+  },
+  "mathis-dossou-yovo-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Mathis Dossou-Yovo",
+   "pts": 10,
+   "team": "villeurbanne",
+   "tov": 2
+  },
+  "nate-sestina-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Nate Sestina",
+   "pts": 3,
+   "team": "villeurbanne",
+   "tov": 1
+  },
+  "tai-odiase-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Tai Odiase",
+   "pts": 7,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "tomas-satoransky-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Tomas Satoransky",
+   "pts": 4,
+   "team": "hapoel-tel-aviv",
+   "tov": 1
+  },
+  "tremont-waters-1": {
+   "att": 9.64,
+   "fga": 7,
+   "fta": 6,
+   "name": "Tremont Waters",
+   "pts": 8,
+   "team": "villeurbanne",
+   "tov": 2
+  },
+  "tyty-washington-jr-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Tyty Washington Jr.",
+   "pts": 12,
+   "team": "villeurbanne",
+   "tov": 1
+  },
+  "yohan-bassoumba-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Yohan Bassoumba",
+   "pts": 5,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "zach-leday-1": {
+   "att": 16.96,
+   "fga": 13,
+   "fta": 9,
+   "name": "Zach LeDay",
+   "pts": 21,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "hapoel-tel-aviv": "Hapoel",
+  "villeurbanne": "ASVEL"
+ }
+}

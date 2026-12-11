@@ -1,0 +1,210 @@
+{
+ "away": "red-star",
+ "home": "valencia",
+ "id": "20261210-valencia",
+ "missing": {},
+ "players": {
+  "alvaro-cardenas-torre-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 6,
+   "team": "valencia",
+   "tov": 2
+  },
+  "armoni-brooks-1": {
+   "att": 14.44,
+   "fga": 14,
+   "fta": 1,
+   "name": "Armoni Brooks",
+   "pts": 16,
+   "team": "valencia",
+   "tov": 0
+  },
+  "chima-moneke-1": {
+   "att": 13.08,
+   "fga": 10,
+   "fta": 7,
+   "name": "Chima Moneke",
+   "pts": 17,
+   "team": "red-star",
+   "tov": 1
+  },
+  "chris-jones-2": {
+   "att": 10.2,
+   "fga": 8,
+   "fta": 5,
+   "name": "Chris Jones",
+   "pts": 16,
+   "team": "red-star",
+   "tov": 2
+  },
+  "christian-koloko-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Christian Koloko",
+   "pts": 8,
+   "team": "red-star",
+   "tov": 1
+  },
+  "dejan-davidovac-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Dejan Davidovac",
+   "pts": 4,
+   "team": "red-star",
+   "tov": 0
+  },
+  "dylan-osetkowski-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Dylan Osetkowski",
+   "pts": 3,
+   "team": "valencia",
+   "tov": 1
+  },
+  "ebuka-izundu-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Ebuka Izundu",
+   "pts": 4,
+   "team": "red-star",
+   "tov": 0
+  },
+  "jasiel-rivero-1": {
+   "att": 10.52,
+   "fga": 7,
+   "fta": 8,
+   "name": "Jasiel Rivero",
+   "pts": 18,
+   "team": "valencia",
+   "tov": 1
+  },
+  "johnathan-motley-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Johnathan Motley",
+   "pts": 5,
+   "team": "red-star",
+   "tov": 0
+  },
+  "jordan-nwora-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Jordan Nwora",
+   "pts": 19,
+   "team": "red-star",
+   "tov": 3
+  },
+  "josep-puerto-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Josep Puerto",
+   "pts": 0,
+   "team": "valencia",
+   "tov": 0
+  },
+  "kameron-taylor-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Kameron Taylor",
+   "pts": 18,
+   "team": "valencia",
+   "tov": 2
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 8,
+   "team": "valencia",
+   "tov": 2
+  },
+  "neal-sako-1": {
+   "att": 2.76,
+   "fga": 1,
+   "fta": 4,
+   "name": "Neal Sako",
+   "pts": 2,
+   "team": "valencia",
+   "tov": 0
+  },
+  "nick-weiler-babb-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 9,
+   "team": "red-star",
+   "tov": 1
+  },
+  "nikola-mirotic-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Nikola Mirotic",
+   "pts": 9,
+   "team": "valencia",
+   "tov": 1
+  },
+  "ognjen-dobric-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Ognjen Dobrić",
+   "pts": 4,
+   "team": "red-star",
+   "tov": 0
+  },
+  "omari-moore-1": {
+   "att": 2.76,
+   "fga": 1,
+   "fta": 4,
+   "name": "Omari Moore",
+   "pts": 5,
+   "team": "valencia",
+   "tov": 0
+  },
+  "semi-ojeleye-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Semi Ojeleye",
+   "pts": 12,
+   "team": "red-star",
+   "tov": 1
+  },
+  "tj-shorts-1": {
+   "att": 21.2,
+   "fga": 19,
+   "fta": 5,
+   "name": "TJ Shorts",
+   "pts": 19,
+   "team": "valencia",
+   "tov": 1
+  },
+  "tyson-carter-1": {
+   "att": 14.32,
+   "fga": 13,
+   "fta": 3,
+   "name": "Tyson Carter",
+   "pts": 19,
+   "team": "red-star",
+   "tov": 2
+  }
+ },
+ "teams": {
+  "red-star": "Red Star",
+  "valencia": "Valencia"
+ }
+}
