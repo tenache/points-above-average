@@ -1,0 +1,228 @@
+{
+ "away": "besiktas",
+ "home": "dubai",
+ "id": "20261211-dubai",
+ "missing": {},
+ "players": {
+  "ante-zizic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Ante Zizic",
+   "pts": 2,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "anthony-brown-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Anthony Brown",
+   "pts": 8,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "conor-morgan-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Conor Morgan",
+   "pts": 8,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "daquan-jeffries-1": {
+   "att": 12.44,
+   "fga": 12,
+   "fta": 1,
+   "name": "DaQuan Jeffries",
+   "pts": 16,
+   "team": "besiktas",
+   "tov": 2
+  },
+  "david-dejulius-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "David DeJulius",
+   "pts": 13,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "devon-dotson-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Devon Dotson",
+   "pts": 6,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "dwayne-bacon-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Dwayne Bacon",
+   "pts": 15,
+   "team": "dubai",
+   "tov": 1
+  },
+  "dzanan-musa-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Dzanan Musa",
+   "pts": 15,
+   "team": "dubai",
+   "tov": 1
+  },
+  "elie-okobo-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Élie Okobo",
+   "pts": 13,
+   "team": "dubai",
+   "tov": 0
+  },
+  "eugene-omoruyi-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Eugene Omoruyi",
+   "pts": 0,
+   "team": "besiktas",
+   "tov": 3
+  },
+  "filip-petrusev-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Filip Petrušev",
+   "pts": 11,
+   "team": "dubai",
+   "tov": 1
+  },
+  "furkan-korkmaz-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Furkan Korkmaz",
+   "pts": 0,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "jaron-blossomgame-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Jaron Blossomgame",
+   "pts": 11,
+   "team": "dubai",
+   "tov": 1
+  },
+  "jaylen-nowell-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Jaylen Nowell",
+   "pts": 8,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "kosta-kondic-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Kosta Kondic",
+   "pts": 2,
+   "team": "dubai",
+   "tov": 0
+  },
+  "lonnie-walker-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Lonnie Walker",
+   "pts": 2,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "mady-sissoko-1": {
+   "att": 10.2,
+   "fga": 8,
+   "fta": 5,
+   "name": "Mady Sissoko",
+   "pts": 9,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "mamadi-diakite-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Mamadi Diakite",
+   "pts": 2,
+   "team": "dubai",
+   "tov": 0
+  },
+  "marcelo-huertas-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Marcelinho Huertas",
+   "pts": 0,
+   "team": "dubai",
+   "tov": 1
+  },
+  "mckinley-wright-iv-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "McKinley Wright IV",
+   "pts": 8,
+   "team": "dubai",
+   "tov": 1
+  },
+  "mfiondu-kabengele-1": {
+   "att": 6.640000000000001,
+   "fga": 4,
+   "fta": 6,
+   "name": "Mfiondu Kabengele",
+   "pts": 12,
+   "team": "dubai",
+   "tov": 1
+  },
+  "scottie-wilbekin-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Scottie Wilbekin",
+   "pts": 10,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "thomas-walkup-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Thomas Walkup",
+   "pts": 3,
+   "team": "dubai",
+   "tov": 1
+  },
+  "tornike-shengelia-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Tornike Shengelia",
+   "pts": 11,
+   "team": "dubai",
+   "tov": 2
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "dubai": "Dubai"
+ }
+}

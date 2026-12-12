@@ -1,0 +1,198 @@
+{
+ "away": "barcelona",
+ "home": "partizan",
+ "id": "20261211-partizan",
+ "missing": {
+  "barcelona": {
+   "fga": 5,
+   "fta": 0,
+   "pts": 7
+  }
+ },
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Alessandro Pajola",
+   "pts": 11,
+   "team": "partizan",
+   "tov": 1
+  },
+  "arijan-lakic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 0,
+   "team": "partizan",
+   "tov": 0
+  },
+  "carlik-jones-1": {
+   "att": 16.64,
+   "fga": 14,
+   "fta": 6,
+   "name": "Carlik Jones",
+   "pts": 20,
+   "team": "partizan",
+   "tov": 0
+  },
+  "chris-silva-obame-correia-silva-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Chris Silva Obame Correia Silva",
+   "pts": 0,
+   "team": "partizan",
+   "tov": 0
+  },
+  "ethan-thompson-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Ethan Thompson",
+   "pts": 13,
+   "team": "partizan",
+   "tov": 0
+  },
+  "joel-parra-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Joel Parra",
+   "pts": 7,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "justin-minaya-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Justin Minaya",
+   "pts": 8,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "justin-robinson-3": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Justin Robinson",
+   "pts": 16,
+   "team": "barcelona",
+   "tov": 5
+  },
+  "kevarrius-hayes-1": {
+   "att": 8.64,
+   "fga": 6,
+   "fta": 6,
+   "name": "Kevarrius Hayes",
+   "pts": 11,
+   "team": "partizan",
+   "tov": 0
+  },
+  "kyle-allman-jr-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Kyle Allman Jr.",
+   "pts": 10,
+   "team": "partizan",
+   "tov": 2
+  },
+  "nikola-tanaskovic-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Nikola Tanaskovic",
+   "pts": 2,
+   "team": "partizan",
+   "tov": 0
+  },
+  "olek-balcerowski-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Olek Balcerowski",
+   "pts": 6,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "olivier-nkamhoua-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "Olivier Nkamhoua",
+   "pts": 13,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "robert-franks-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Robert Franks",
+   "pts": 8,
+   "team": "partizan",
+   "tov": 2
+  },
+  "stanley-umude-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Stanley Umude",
+   "pts": 0,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "tonye-jekiri-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Tonye Jekiri",
+   "pts": 3,
+   "team": "partizan",
+   "tov": 2
+  },
+  "tosan-evbuomwan-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Tosan Evbuomwan",
+   "pts": 9,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "tyrese-martin-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 7,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "umoja-gibson-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Umoja Gibson",
+   "pts": 3,
+   "team": "barcelona",
+   "tov": 4
+  },
+  "vanja-marinkovic-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Vanja Marinković",
+   "pts": 5,
+   "team": "partizan",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "partizan": "Partizan"
+ }
+}

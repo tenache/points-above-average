@@ -1,0 +1,216 @@
+{
+ "away": "olympiakos",
+ "home": "panathinaikos",
+ "id": "20261211-panathinaikos",
+ "missing": {
+  "olympiakos": {
+   "fga": 7,
+   "fta": 2,
+   "pts": 5
+  }
+ },
+ "players": {
+  "brancou-badio-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 5,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "bryant-dunston-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Bryant Dunston",
+   "pts": 6,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Codi Miller-McIntyre",
+   "pts": 0,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "donta-hall-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Donta Hall",
+   "pts": 8,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "evan-fournier-1": {
+   "att": 18.08,
+   "fga": 15,
+   "fta": 7,
+   "name": "Evan Fournier",
+   "pts": 21,
+   "team": "olympiakos",
+   "tov": 5
+  },
+  "guerschon-yabusele-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Guerschon Yabusele",
+   "pts": 13,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "isaac-bonga-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Isaac Bonga",
+   "pts": 16,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "jerian-grant-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jerian Grant",
+   "pts": 0,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "juan-hernangomez-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Juancho Hernangómez",
+   "pts": 2,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "kendrick-nunn-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Kendrick Nunn",
+   "pts": 10,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "kostas-papanikolaou-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Kostas Papanikolaou",
+   "pts": 0,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "kostas-sloukas-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Kostas Sloukas",
+   "pts": 8,
+   "team": "panathinaikos",
+   "tov": 3
+  },
+  "mathias-lessort-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Mathias Lessort",
+   "pts": 8,
+   "team": "panathinaikos",
+   "tov": 3
+  },
+  "mbaye-ndiaye-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Mbaye Ndiaye",
+   "pts": 14,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "moustapha-fall-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Moustapha Fall",
+   "pts": 0,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "nigel-hayes-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Nigel Hayes",
+   "pts": 4,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "nikola-milutinov-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Nikola Milutinov",
+   "pts": 0,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "nikos-rogavopoulos-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Nikos Rogkavopoulos",
+   "pts": 3,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "omiros-netzipoglou-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Omiros Netzipoglou",
+   "pts": 2,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "sylvain-francisco-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Sylvain Francisco",
+   "pts": 14,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "tyrique-jones-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Tyrique Jones",
+   "pts": 7,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "tyson-ward-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Tyson Ward",
+   "pts": 13,
+   "team": "olympiakos",
+   "tov": 5
+  }
+ },
+ "teams": {
+  "olympiakos": "Olympiacos",
+  "panathinaikos": "Panathinaikos"
+ }
+}
