@@ -1,0 +1,210 @@
+{
+ "away": "hapoel-tel-aviv",
+ "home": "ulker-fenerbahce",
+ "id": "20261215-ulker-fenerbahce",
+ "missing": {},
+ "players": {
+  "amir-coffey-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Amir Coffey",
+   "pts": 2,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "antonio-blakeney-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Antonio Blakeney",
+   "pts": 11,
+   "team": "hapoel-tel-aviv",
+   "tov": 1
+  },
+  "daniel-oturu-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Daniel Oturu",
+   "pts": 14,
+   "team": "hapoel-tel-aviv",
+   "tov": 3
+  },
+  "dwight-powell-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Dwight Powell",
+   "pts": 2,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "elijah-bryant-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Elijah Bryant",
+   "pts": 13,
+   "team": "hapoel-tel-aviv",
+   "tov": 6
+  },
+  "eugene-german-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Eugene German",
+   "pts": 0,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "ishmail-wainright-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Ishmail Wainright",
+   "pts": 6,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "jacob-toppin-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Jacob Toppin",
+   "pts": 0,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "johnny-juzang-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Johnny Juzang",
+   "pts": 5,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "khadeen-carrington-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Khadeen Carrington",
+   "pts": 3,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "marcus-bingham-jr-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Marcus Bingham Jr.",
+   "pts": 2,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "sertac-sanli-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Sertac Sanli",
+   "pts": 7,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "shane-larkin-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Shane Larkin",
+   "pts": 9,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "shavon-shields-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Shavon Shields",
+   "pts": 14,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "tai-odiase-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Tai Odiase",
+   "pts": 2,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "talen-horton-tucker-1": {
+   "att": 14.88,
+   "fga": 14,
+   "fta": 2,
+   "name": "Talen Horton-Tucker",
+   "pts": 6,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "tomas-satoransky-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Tomas Satoransky",
+   "pts": 2,
+   "team": "hapoel-tel-aviv",
+   "tov": 2
+  },
+  "tomer-ginat-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Tomer Ginat",
+   "pts": 2,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "trent-forrest-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Trent Forrest",
+   "pts": 6,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "wade-baldwin-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Wade Baldwin",
+   "pts": 12,
+   "team": "ulker-fenerbahce",
+   "tov": 4
+  },
+  "will-clyburn-1": {
+   "att": 15.64,
+   "fga": 13,
+   "fta": 6,
+   "name": "Will Clyburn",
+   "pts": 12,
+   "team": "ulker-fenerbahce",
+   "tov": 2
+  },
+  "zach-leday-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Zach LeDay",
+   "pts": 10,
+   "team": "hapoel-tel-aviv",
+   "tov": 2
+  }
+ },
+ "teams": {
+  "hapoel-tel-aviv": "Hapoel",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "away": "olympiakos",
+ "home": "paris-basket",
+ "id": "20261215-paris-basket",
+ "missing": {
+  "olympiakos": {
+   "fga": 7,
+   "fta": 0,
+   "pts": 7
+  }
+ },
+ "players": {
+  "alize-johnson-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Alize Johnson",
+   "pts": 2,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "allan-dokossi-1": {
+   "att": 5.2,
+   "fga": 3,
+   "fta": 5,
+   "name": "Allan Dokossi",
+   "pts": 7,
+   "team": "paris-basket",
+   "tov": 3
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Codi Miller-McIntyre",
+   "pts": 8,
+   "team": "olympiakos",
+   "tov": 5
+  },
+  "daulton-hommes-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Daulton Hommes",
+   "pts": 3,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "donta-hall-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Donta Hall",
+   "pts": 1,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "evan-fournier-1": {
+   "att": 17.64,
+   "fga": 15,
+   "fta": 6,
+   "name": "Evan Fournier",
+   "pts": 22,
+   "team": "olympiakos",
+   "tov": 2
+  },
+  "frank-ntilikina-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Frank Ntilikina",
+   "pts": 6,
+   "team": "paris-basket",
+   "tov": 1
+  },
+  "jeremy-morgan-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 3,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "joel-ayayi-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Joel Ayayi",
+   "pts": 0,
+   "team": "paris-basket",
+   "tov": 4
+  },
+  "kostas-papanikolaou-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Kostas Papanikolaou",
+   "pts": 0,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "leopold-cavaliere-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Leopold Cavaliere",
+   "pts": 0,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "mbaye-ndiaye-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Mbaye Ndiaye",
+   "pts": 8,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "mouhamed-faye-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Mouhamed Faye",
+   "pts": 8,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "nadir-hifi-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Nadir Hifi",
+   "pts": 13,
+   "team": "paris-basket",
+   "tov": 3
+  },
+  "nikola-milutinov-1": {
+   "att": 6.640000000000001,
+   "fga": 4,
+   "fta": 6,
+   "name": "Nikola Milutinov",
+   "pts": 7,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "omiros-netzipoglou-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Omiros Netzipoglou",
+   "pts": 0,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "sebastian-herrera-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Sebastian Herrera",
+   "pts": 10,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "terry-tarpey-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Terry Tarpey",
+   "pts": 5,
+   "team": "paris-basket",
+   "tov": 1
+  },
+  "tj-warren-1": {
+   "att": 13.0,
+   "fga": 13,
+   "fta": 0,
+   "name": "T.J. Warren",
+   "pts": 7,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "tyrique-jones-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Tyrique Jones",
+   "pts": 8,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "tyson-ward-1": {
+   "att": 11.64,
+   "fga": 9,
+   "fta": 6,
+   "name": "Tyson Ward",
+   "pts": 10,
+   "team": "olympiakos",
+   "tov": 1
+  }
+ },
+ "teams": {
+  "olympiakos": "Olympiacos",
+  "paris-basket": "Paris"
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "away": "villeurbanne",
+ "home": "virtus-bologna",
+ "id": "20261215-virtus-bologna",
+ "missing": {},
+ "players": {
+  "aliou-diarra-1": {
+   "att": 4.640000000000001,
+   "fga": 2,
+   "fta": 6,
+   "name": "Aliou Diarra",
+   "pts": 8,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "awudu-abass-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Awudu Abass",
+   "pts": 9,
+   "team": "virtus-bologna",
+   "tov": 1
+  },
+  "bobi-klintman-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Bobi Klintman",
+   "pts": 0,
+   "team": "virtus-bologna",
+   "tov": 1
+  },
+  "bodian-massa-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Bodian Massa",
+   "pts": 0,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "both-gach-1": {
+   "att": 13.08,
+   "fga": 10,
+   "fta": 7,
+   "name": "Both Gach",
+   "pts": 15,
+   "team": "villeurbanne",
+   "tov": 3
+  },
+  "daniel-hackett-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Daniel Hackett",
+   "pts": 10,
+   "team": "virtus-bologna",
+   "tov": 1
+  },
+  "david-lighty-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 0,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "derrick-alston-jr-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Derrick Alston Jr",
+   "pts": 4,
+   "team": "virtus-bologna",
+   "tov": 2
+  },
+  "hugo-besson-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Hugo Besson",
+   "pts": 13,
+   "team": "villeurbanne",
+   "tov": 1
+  },
+  "joel-bolomboy-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Joel Bolomboy",
+   "pts": 4,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "kessler-edwards-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Kessler Edwards",
+   "pts": 13,
+   "team": "virtus-bologna",
+   "tov": 1
+  },
+  "kevin-kokila-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kevin Kokila",
+   "pts": 0,
+   "team": "virtus-bologna",
+   "tov": 1
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 6,
+   "team": "villeurbanne",
+   "tov": 2
+  },
+  "marcus-carr-1": {
+   "att": 10.52,
+   "fga": 7,
+   "fta": 8,
+   "name": "Marcus Carr",
+   "pts": 16,
+   "team": "virtus-bologna",
+   "tov": 3
+  },
+  "mathis-dossou-yovo-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Mathis Dossou-Yovo",
+   "pts": 3,
+   "team": "villeurbanne",
+   "tov": 1
+  },
+  "mouhamet-diouf-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Mouhamet Diouf",
+   "pts": 2,
+   "team": "virtus-bologna",
+   "tov": 4
+  },
+  "nate-sestina-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Nate Sestina",
+   "pts": 12,
+   "team": "villeurbanne",
+   "tov": 2
+  },
+  "rasheed-bello-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Rasheed Bello",
+   "pts": 6,
+   "team": "virtus-bologna",
+   "tov": 3
+  },
+  "tremont-waters-1": {
+   "att": 16.2,
+   "fga": 14,
+   "fta": 5,
+   "name": "Tremont Waters",
+   "pts": 12,
+   "team": "villeurbanne",
+   "tov": 3
+  },
+  "trent-frazier-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Trent Frazier",
+   "pts": 4,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "tyty-washington-jr-1": {
+   "att": 15.32,
+   "fga": 14,
+   "fta": 3,
+   "name": "Tyty Washington Jr.",
+   "pts": 18,
+   "team": "villeurbanne",
+   "tov": 1
+  },
+  "wendell-moore-jr-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Wendell Moore Jr",
+   "pts": 24,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "yohan-bassoumba-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Yohan Bassoumba",
+   "pts": 0,
+   "team": "villeurbanne",
+   "tov": 1
+  }
+ },
+ "teams": {
+  "villeurbanne": "ASVEL",
+  "virtus-bologna": "Virtus"
+ }
+}

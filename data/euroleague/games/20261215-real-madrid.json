@@ -1,0 +1,219 @@
+{
+ "away": "bayern-muenchen",
+ "home": "real-madrid",
+ "id": "20261215-real-madrid",
+ "missing": {},
+ "players": {
+  "alberto-abalde-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Alberto Abalde",
+   "pts": 6,
+   "team": "real-madrid",
+   "tov": 1
+  },
+  "andreas-obst-1": {
+   "att": 14.88,
+   "fga": 14,
+   "fta": 2,
+   "name": "Andreas Obst",
+   "pts": 22,
+   "team": "bayern-muenchen",
+   "tov": 3
+  },
+  "andres-feliz-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Andrés Feliz",
+   "pts": 6,
+   "team": "real-madrid",
+   "tov": 2
+  },
+  "austin-wiley-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Austin Wiley",
+   "pts": 5,
+   "team": "bayern-muenchen",
+   "tov": 2
+  },
+  "damian-jones-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Damian Jones",
+   "pts": 10,
+   "team": "real-madrid",
+   "tov": 1
+  },
+  "duane-washington-jr-1": {
+   "att": 13.64,
+   "fga": 11,
+   "fta": 6,
+   "name": "Duane Washington Jr.",
+   "pts": 20,
+   "team": "bayern-muenchen",
+   "tov": 4
+  },
+  "eli-ndiaye-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Eli Ndiaye",
+   "pts": 0,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "facu-campazzo-1": {
+   "att": 14.08,
+   "fga": 11,
+   "fta": 7,
+   "name": "Facu Campazzo",
+   "pts": 18,
+   "team": "real-madrid",
+   "tov": 2
+  },
+  "jaime-pradilla-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jaime Pradilla",
+   "pts": 0,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "johannes-thiemann-1": {
+   "att": 13.64,
+   "fga": 11,
+   "fta": 6,
+   "name": "Johannes Thiemann",
+   "pts": 22,
+   "team": "bayern-muenchen",
+   "tov": 2
+  },
+  "johannes-voigtmann-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Johannes Voigtmann",
+   "pts": 0,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "justinian-jessup-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Justinian Jessup",
+   "pts": 11,
+   "team": "bayern-muenchen",
+   "tov": 2
+  },
+  "justus-hollatz-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Justus Hollatz",
+   "pts": 3,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "mikael-jantunen-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Mikael Jantunen",
+   "pts": 9,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "miles-norris-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Miles Norris",
+   "pts": 3,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "nick-smith-jr-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Nick Smith Jr.",
+   "pts": 0,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "oscar-da-silva-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Oscar Da Silva",
+   "pts": 0,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "rokas-jokubaitis-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Rokas Jokubaitis",
+   "pts": 11,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "sergio-llull-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Sergio Llull",
+   "pts": 4,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "theo-maledon-1": {
+   "att": 19.72,
+   "fga": 14,
+   "fta": 13,
+   "name": "Theo Maledon",
+   "pts": 29,
+   "team": "real-madrid",
+   "tov": 2
+  },
+  "timothe-luwawu-cabarrot-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Timothe Luwawu-Cabarrot",
+   "pts": 11,
+   "team": "real-madrid",
+   "tov": 1
+  },
+  "tobias-brahe-jensen-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Tobias Jensen",
+   "pts": 3,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "walter-tavares-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Edy Tavares",
+   "pts": 6,
+   "team": "real-madrid",
+   "tov": 3
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "real-madrid": "Real Madrid"
+ }
+}

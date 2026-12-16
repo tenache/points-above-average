@@ -1,0 +1,207 @@
+{
+ "away": "partizan",
+ "home": "anadolu-efes",
+ "id": "20270311-anadolu-efes",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 9,
+   "fta": 4,
+   "pts": 17
+  }
+ },
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 5,
+   "team": "partizan",
+   "tov": 2
+  },
+  "bruno-fernando-1": {
+   "att": 11.52,
+   "fga": 8,
+   "fta": 8,
+   "name": "Bruno Fernando",
+   "pts": 18,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "cameron-payne-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Cameron Payne",
+   "pts": 11,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "carlik-jones-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Carlik Jones",
+   "pts": 10,
+   "team": "partizan",
+   "tov": 2
+  },
+  "chris-silva-obame-correia-silva-1": {
+   "att": 6.96,
+   "fga": 3,
+   "fta": 9,
+   "name": "Chris Silva Obame Correia Silva",
+   "pts": 11,
+   "team": "partizan",
+   "tov": 2
+  },
+  "darius-karutasu-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Darius Karutasu",
+   "pts": 0,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "derek-willis-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Derek Willis",
+   "pts": 9,
+   "team": "partizan",
+   "tov": 1
+  },
+  "erkan-yilmaz-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Erkan Yilmaz",
+   "pts": 0,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "ethan-thompson-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Ethan Thompson",
+   "pts": 2,
+   "team": "partizan",
+   "tov": 1
+  },
+  "george-papagiannis-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Georgios Papagiannis",
+   "pts": 8,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "jordan-loyd-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Jordan Loyd",
+   "pts": 13,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "kai-jones-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 0,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "kevarrius-hayes-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Kevarrius Hayes",
+   "pts": 10,
+   "team": "partizan",
+   "tov": 0
+  },
+  "kyle-allman-jr-1": {
+   "att": 10.2,
+   "fga": 8,
+   "fta": 5,
+   "name": "Kyle Allman Jr.",
+   "pts": 13,
+   "team": "partizan",
+   "tov": 0
+  },
+  "lamar-stevens-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Lamar Stevens",
+   "pts": 4,
+   "team": "partizan",
+   "tov": 0
+  },
+  "matthew-strazel-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Matthew Strazel",
+   "pts": 9,
+   "team": "anadolu-efes",
+   "tov": 2
+  },
+  "nikola-tanaskovic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Nikola Tanaskovic",
+   "pts": 2,
+   "team": "partizan",
+   "tov": 0
+  },
+  "pj-dozier-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "PJ Dozier",
+   "pts": 6,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "santiago-yusta-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Santiago Yusta",
+   "pts": 7,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "tonye-jekiri-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Tonye Jekiri",
+   "pts": 0,
+   "team": "partizan",
+   "tov": 0
+  },
+  "vanja-marinkovic-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Vanja Marinković",
+   "pts": 10,
+   "team": "partizan",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "partizan": "Partizan"
+ }
+}

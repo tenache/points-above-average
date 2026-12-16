@@ -1,0 +1,219 @@
+{
+ "away": "dubai",
+ "home": "valencia",
+ "id": "20261215-valencia",
+ "missing": {},
+ "players": {
+  "alvaro-cardenas-torre-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 8,
+   "team": "valencia",
+   "tov": 1
+  },
+  "armoni-brooks-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Armoni Brooks",
+   "pts": 10,
+   "team": "valencia",
+   "tov": 4
+  },
+  "davis-bertans-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Dāvis Bertāns",
+   "pts": 9,
+   "team": "dubai",
+   "tov": 0
+  },
+  "dwayne-bacon-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Dwayne Bacon",
+   "pts": 11,
+   "team": "dubai",
+   "tov": 3
+  },
+  "dylan-osetkowski-1": {
+   "att": 4.32,
+   "fga": 3,
+   "fta": 3,
+   "name": "Dylan Osetkowski",
+   "pts": 3,
+   "team": "valencia",
+   "tov": 0
+  },
+  "dzanan-musa-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Dzanan Musa",
+   "pts": 10,
+   "team": "dubai",
+   "tov": 3
+  },
+  "elie-okobo-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Élie Okobo",
+   "pts": 7,
+   "team": "dubai",
+   "tov": 1
+  },
+  "filip-petrusev-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Filip Petrušev",
+   "pts": 5,
+   "team": "dubai",
+   "tov": 2
+  },
+  "gonzalo-corbolan-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Gonzalo Corbolan",
+   "pts": 10,
+   "team": "valencia",
+   "tov": 1
+  },
+  "jaron-blossomgame-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Jaron Blossomgame",
+   "pts": 2,
+   "team": "dubai",
+   "tov": 0
+  },
+  "jasiel-rivero-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Jasiel Rivero",
+   "pts": 12,
+   "team": "valencia",
+   "tov": 2
+  },
+  "josep-puerto-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Josep Puerto",
+   "pts": 2,
+   "team": "valencia",
+   "tov": 0
+  },
+  "kameron-taylor-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Kameron Taylor",
+   "pts": 11,
+   "team": "valencia",
+   "tov": 1
+  },
+  "kosta-kondic-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Kosta Kondic",
+   "pts": 2,
+   "team": "dubai",
+   "tov": 1
+  },
+  "mamadi-diakite-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Mamadi Diakite",
+   "pts": 2,
+   "team": "dubai",
+   "tov": 2
+  },
+  "marcelo-huertas-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Marcelinho Huertas",
+   "pts": 9,
+   "team": "dubai",
+   "tov": 1
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 8,
+   "team": "valencia",
+   "tov": 0
+  },
+  "mfiondu-kabengele-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Mfiondu Kabengele",
+   "pts": 8,
+   "team": "dubai",
+   "tov": 2
+  },
+  "neal-sako-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Neal Sako",
+   "pts": 5,
+   "team": "valencia",
+   "tov": 0
+  },
+  "nikola-mirotic-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Nikola Mirotic",
+   "pts": 9,
+   "team": "valencia",
+   "tov": 1
+  },
+  "thomas-walkup-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Thomas Walkup",
+   "pts": 0,
+   "team": "dubai",
+   "tov": 0
+  },
+  "tj-shorts-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "TJ Shorts",
+   "pts": 16,
+   "team": "valencia",
+   "tov": 1
+  },
+  "tornike-shengelia-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Tornike Shengelia",
+   "pts": 12,
+   "team": "dubai",
+   "tov": 3
+  }
+ },
+ "teams": {
+  "dubai": "Dubai",
+  "valencia": "Valencia"
+ }
+}
