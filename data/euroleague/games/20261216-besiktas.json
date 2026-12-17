@@ -1,0 +1,201 @@
+{
+ "away": "milano",
+ "home": "besiktas",
+ "id": "20261216-besiktas",
+ "missing": {},
+ "players": {
+  "alec-peters-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Alec Peters",
+   "pts": 0,
+   "team": "milano",
+   "tov": 0
+  },
+  "anthony-brown-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Anthony Brown",
+   "pts": 0,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "conor-morgan-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Conor Morgan",
+   "pts": 14,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "daquan-jeffries-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "DaQuan Jeffries",
+   "pts": 12,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "darius-thompson-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Darius Thompson",
+   "pts": 14,
+   "team": "milano",
+   "tov": 1
+  },
+  "david-dejulius-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "David DeJulius",
+   "pts": 16,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "devon-dotson-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Devon Dotson",
+   "pts": 0,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "devon-hall-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Devon Hall",
+   "pts": 15,
+   "team": "milano",
+   "tov": 1
+  },
+  "eugene-omoruyi-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Eugene Omoruyi",
+   "pts": 1,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "furkan-korkmaz-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Furkan Korkmaz",
+   "pts": 5,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "garrison-mathews-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Garrison Mathews",
+   "pts": 0,
+   "team": "milano",
+   "tov": 1
+  },
+  "giampaolo-ricci-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Giampaolo Ricci",
+   "pts": 5,
+   "team": "milano",
+   "tov": 1
+  },
+  "jason-burnell-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jason Burnell",
+   "pts": 2,
+   "team": "milano",
+   "tov": 0
+  },
+  "jaylen-nowell-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Jaylen Nowell",
+   "pts": 7,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "leandro-bolmaro-1": {
+   "att": 12.44,
+   "fga": 12,
+   "fta": 1,
+   "name": "Leandro Bolmaro",
+   "pts": 13,
+   "team": "milano",
+   "tov": 2
+  },
+  "mady-sissoko-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Mady Sissoko",
+   "pts": 2,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "moses-wright-1": {
+   "att": 14.88,
+   "fga": 14,
+   "fta": 2,
+   "name": "Moses Wright",
+   "pts": 22,
+   "team": "milano",
+   "tov": 1
+  },
+  "ousmane-diop-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Ousmane Diop",
+   "pts": 2,
+   "team": "milano",
+   "tov": 1
+  },
+  "rj-cole-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "R.J. Cole",
+   "pts": 11,
+   "team": "milano",
+   "tov": 2
+  },
+  "scottie-wilbekin-1": {
+   "att": 17.88,
+   "fga": 17,
+   "fta": 2,
+   "name": "Scottie Wilbekin",
+   "pts": 20,
+   "team": "besiktas",
+   "tov": 4
+  },
+  "stefano-tonut-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Stefano Tonut",
+   "pts": 0,
+   "team": "milano",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "milano": "Milano"
+ }
+}

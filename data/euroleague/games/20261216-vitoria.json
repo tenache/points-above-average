@@ -1,0 +1,216 @@
+{
+ "away": "barcelona",
+ "home": "vitoria",
+ "id": "20261216-vitoria",
+ "missing": {
+  "barcelona": {
+   "fga": 8,
+   "fta": 0,
+   "pts": 2
+  }
+ },
+ "players": {
+  "abdrahamane-kone-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Abdrahamane Kone",
+   "pts": 0,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "agustin-ubal-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Agustin Ubal",
+   "pts": 6,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "aj-lawson-1": {
+   "att": 7.2,
+   "fga": 5,
+   "fta": 5,
+   "name": "A.J. Lawson",
+   "pts": 8,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "chris-duarte-1": {
+   "att": 13.52,
+   "fga": 10,
+   "fta": 8,
+   "name": "Chris Duarte",
+   "pts": 18,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "dario-brizuela-1": {
+   "att": 8.2,
+   "fga": 6,
+   "fta": 5,
+   "name": "Darío Brizuela",
+   "pts": 8,
+   "team": "barcelona",
+   "tov": 2
+  },
+  "dj-stewart-jr-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "D.J. Stewart Jr.",
+   "pts": 4,
+   "team": "vitoria",
+   "tov": 2
+  },
+  "joel-parra-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Joel Parra",
+   "pts": 18,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "justin-robinson-3": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Justin Robinson",
+   "pts": 9,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "kenan-kamenjas-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Kenan Kamenjas",
+   "pts": 6,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "kobi-simmons-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Kobi Simmons",
+   "pts": 13,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "matteo-spagnolo-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Matteo Spagnolo",
+   "pts": 5,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "olek-balcerowski-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Olek Balcerowski",
+   "pts": 6,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "olivier-nkamhoua-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Olivier Nkamhoua",
+   "pts": 6,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "rodions-kurucs-1": {
+   "att": 3.44,
+   "fga": 3,
+   "fta": 1,
+   "name": "Rodions Kurucs",
+   "pts": 4,
+   "team": "vitoria",
+   "tov": 3
+  },
+  "rolands-smits-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Rolands Šmits",
+   "pts": 0,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "stanley-umude-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Stanley Umude",
+   "pts": 0,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "stefan-joksimovic-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Stefan Joksimovic",
+   "pts": 10,
+   "team": "vitoria",
+   "tov": 3
+  },
+  "tadas-sedekerskis-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Tadas Sedekerskis",
+   "pts": 6,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "tosan-evbuomwan-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Tosan Evbuomwan",
+   "pts": 3,
+   "team": "barcelona",
+   "tov": 3
+  },
+  "tyrese-martin-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 10,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "umoja-gibson-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Umoja Gibson",
+   "pts": 4,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "zacharie-perrin-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Zacharie Perrin",
+   "pts": 4,
+   "team": "vitoria",
+   "tov": 1
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "vitoria": "Baskonia"
+ }
+}

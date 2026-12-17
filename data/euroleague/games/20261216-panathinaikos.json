@@ -1,0 +1,219 @@
+{
+ "away": "red-star",
+ "home": "panathinaikos",
+ "id": "20261216-panathinaikos",
+ "missing": {},
+ "players": {
+  "brancou-badio-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 5,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "chima-moneke-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Chima Moneke",
+   "pts": 2,
+   "team": "red-star",
+   "tov": 1
+  },
+  "chris-jones-2": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Chris Jones",
+   "pts": 25,
+   "team": "red-star",
+   "tov": 3
+  },
+  "christian-koloko-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Christian Koloko",
+   "pts": 4,
+   "team": "red-star",
+   "tov": 1
+  },
+  "david-kramer-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "David Krämer",
+   "pts": 8,
+   "team": "red-star",
+   "tov": 1
+  },
+  "dejan-davidovac-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Dejan Davidovac",
+   "pts": 3,
+   "team": "red-star",
+   "tov": 0
+  },
+  "ebuka-izundu-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Ebuka Izundu",
+   "pts": 10,
+   "team": "red-star",
+   "tov": 0
+  },
+  "guerschon-yabusele-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Guerschon Yabusele",
+   "pts": 14,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "isaac-bonga-1": {
+   "att": 2.44,
+   "fga": 2,
+   "fta": 1,
+   "name": "Isaac Bonga",
+   "pts": 1,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "jerian-grant-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Jerian Grant",
+   "pts": 0,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "johnathan-motley-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Johnathan Motley",
+   "pts": 2,
+   "team": "red-star",
+   "tov": 1
+  },
+  "jordan-nwora-1": {
+   "att": 10.08,
+   "fga": 7,
+   "fta": 7,
+   "name": "Jordan Nwora",
+   "pts": 15,
+   "team": "red-star",
+   "tov": 3
+  },
+  "juan-hernangomez-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Juancho Hernangómez",
+   "pts": 5,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "kendrick-nunn-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Kendrick Nunn",
+   "pts": 9,
+   "team": "panathinaikos",
+   "tov": 3
+  },
+  "kostas-sloukas-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Kostas Sloukas",
+   "pts": 2,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "mathias-lessort-1": {
+   "att": 9.08,
+   "fga": 6,
+   "fta": 7,
+   "name": "Mathias Lessort",
+   "pts": 18,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "moustapha-fall-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Moustapha Fall",
+   "pts": 0,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "nick-weiler-babb-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 10,
+   "team": "red-star",
+   "tov": 2
+  },
+  "nigel-hayes-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Nigel Hayes",
+   "pts": 14,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "nikos-rogavopoulos-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Nikos Rogkavopoulos",
+   "pts": 7,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "ognjen-dobric-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Ognjen Dobrić",
+   "pts": 8,
+   "team": "red-star",
+   "tov": 0
+  },
+  "sylvain-francisco-1": {
+   "att": 14.52,
+   "fga": 11,
+   "fta": 8,
+   "name": "Sylvain Francisco",
+   "pts": 16,
+   "team": "panathinaikos",
+   "tov": 4
+  },
+  "tyson-carter-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Tyson Carter",
+   "pts": 16,
+   "team": "red-star",
+   "tov": 2
+  }
+ },
+ "teams": {
+  "panathinaikos": "Panathinaikos",
+  "red-star": "Red Star"
+ }
+}
