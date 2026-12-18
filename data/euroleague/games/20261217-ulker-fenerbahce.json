@@ -1,0 +1,210 @@
+{
+ "away": "maccabi-tel-aviv",
+ "home": "ulker-fenerbahce",
+ "id": "20261217-ulker-fenerbahce",
+ "missing": {},
+ "players": {
+  "armando-bacot-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Armando Bacot",
+   "pts": 1,
+   "team": "maccabi-tel-aviv",
+   "tov": 1
+  },
+  "bonzie-colson-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Bonzie Colson",
+   "pts": 2,
+   "team": "maccabi-tel-aviv",
+   "tov": 0
+  },
+  "dwight-powell-1": {
+   "att": 1.76,
+   "fga": 0,
+   "fta": 4,
+   "name": "Dwight Powell",
+   "pts": 3,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "ignas-sargiunas-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Ignas Sargiunas",
+   "pts": 11,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "jaylen-hoard-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "Jaylen Hoard",
+   "pts": 10,
+   "team": "maccabi-tel-aviv",
+   "tov": 0
+  },
+  "jimmy-clark-iii-1": {
+   "att": 13.76,
+   "fga": 12,
+   "fta": 4,
+   "name": "Jimmy Clark III",
+   "pts": 13,
+   "team": "maccabi-tel-aviv",
+   "tov": 3
+  },
+  "john-dibartolomeo-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "John DiBartolomeo",
+   "pts": 0,
+   "team": "maccabi-tel-aviv",
+   "tov": 0
+  },
+  "johnny-juzang-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Johnny Juzang",
+   "pts": 3,
+   "team": "ulker-fenerbahce",
+   "tov": 2
+  },
+  "keaton-wallace-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Keaton Wallace",
+   "pts": 8,
+   "team": "maccabi-tel-aviv",
+   "tov": 0
+  },
+  "marcus-bingham-jr-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Marcus Bingham Jr.",
+   "pts": 8,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "onuralp-bitim-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Onuralp Bitim",
+   "pts": 0,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "oshea-brissett-1": {
+   "att": 13.64,
+   "fga": 11,
+   "fta": 6,
+   "name": "Oshea Brissett",
+   "pts": 19,
+   "team": "maccabi-tel-aviv",
+   "tov": 0
+  },
+  "roman-sorkin-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Roman Sorkin",
+   "pts": 12,
+   "team": "maccabi-tel-aviv",
+   "tov": 0
+  },
+  "sertac-sanli-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Sertac Sanli",
+   "pts": 2,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "shane-larkin-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Shane Larkin",
+   "pts": 8,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "shavon-shields-1": {
+   "att": 13.76,
+   "fga": 12,
+   "fta": 4,
+   "name": "Shavon Shields",
+   "pts": 22,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "talen-horton-tucker-1": {
+   "att": 19.64,
+   "fga": 17,
+   "fta": 6,
+   "name": "Talen Horton-Tucker",
+   "pts": 28,
+   "team": "ulker-fenerbahce",
+   "tov": 3
+  },
+  "tj-leaf-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "T.J. Leaf",
+   "pts": 5,
+   "team": "maccabi-tel-aviv",
+   "tov": 2
+  },
+  "trent-forrest-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Trent Forrest",
+   "pts": 0,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "will-clyburn-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Will Clyburn",
+   "pts": 13,
+   "team": "ulker-fenerbahce",
+   "tov": 2
+  },
+  "will-rayman-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Will Rayman",
+   "pts": 0,
+   "team": "maccabi-tel-aviv",
+   "tov": 1
+  },
+  "yam-madar-1": {
+   "att": 9.64,
+   "fga": 7,
+   "fta": 6,
+   "name": "Yam Madar",
+   "pts": 15,
+   "team": "maccabi-tel-aviv",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "maccabi-tel-aviv": "Maccabi",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

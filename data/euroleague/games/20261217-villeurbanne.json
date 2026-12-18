@@ -1,0 +1,201 @@
+{
+ "away": "dubai",
+ "home": "villeurbanne",
+ "id": "20261217-villeurbanne",
+ "missing": {},
+ "players": {
+  "bodian-massa-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Bodian Massa",
+   "pts": 2,
+   "team": "villeurbanne",
+   "tov": 2
+  },
+  "both-gach-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Both Gach",
+   "pts": 13,
+   "team": "villeurbanne",
+   "tov": 1
+  },
+  "david-lighty-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "David Lighty",
+   "pts": 2,
+   "team": "villeurbanne",
+   "tov": 2
+  },
+  "davis-bertans-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Dāvis Bertāns",
+   "pts": 0,
+   "team": "dubai",
+   "tov": 0
+  },
+  "dwayne-bacon-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Dwayne Bacon",
+   "pts": 5,
+   "team": "dubai",
+   "tov": 0
+  },
+  "dzanan-musa-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Dzanan Musa",
+   "pts": 14,
+   "team": "dubai",
+   "tov": 2
+  },
+  "elie-okobo-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Élie Okobo",
+   "pts": 17,
+   "team": "dubai",
+   "tov": 2
+  },
+  "filip-petrusev-1": {
+   "att": 13.2,
+   "fga": 11,
+   "fta": 5,
+   "name": "Filip Petrušev",
+   "pts": 21,
+   "team": "dubai",
+   "tov": 0
+  },
+  "hugo-besson-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Hugo Besson",
+   "pts": 13,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "jaron-blossomgame-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Jaron Blossomgame",
+   "pts": 17,
+   "team": "dubai",
+   "tov": 2
+  },
+  "joel-bolomboy-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Joel Bolomboy",
+   "pts": 12,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "kosta-kondic-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Kosta Kondic",
+   "pts": 0,
+   "team": "dubai",
+   "tov": 1
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 0,
+   "team": "villeurbanne",
+   "tov": 3
+  },
+  "marcelo-huertas-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Marcelinho Huertas",
+   "pts": 4,
+   "team": "dubai",
+   "tov": 1
+  },
+  "mfiondu-kabengele-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Mfiondu Kabengele",
+   "pts": 6,
+   "team": "dubai",
+   "tov": 0
+  },
+  "nate-sestina-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Nate Sestina",
+   "pts": 14,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "thomas-walkup-1": {
+   "att": 4.640000000000001,
+   "fga": 2,
+   "fta": 6,
+   "name": "Thomas Walkup",
+   "pts": 6,
+   "team": "dubai",
+   "tov": 1
+  },
+  "tornike-shengelia-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Tornike Shengelia",
+   "pts": 11,
+   "team": "dubai",
+   "tov": 1
+  },
+  "tremont-waters-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Tremont Waters",
+   "pts": 16,
+   "team": "villeurbanne",
+   "tov": 3
+  },
+  "tyty-washington-jr-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Tyty Washington Jr.",
+   "pts": 13,
+   "team": "villeurbanne",
+   "tov": 2
+  },
+  "yohan-bassoumba-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Yohan Bassoumba",
+   "pts": 0,
+   "team": "villeurbanne",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "dubai": "Dubai",
+  "villeurbanne": "ASVEL"
+ }
+}
