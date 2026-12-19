@@ -1,0 +1,207 @@
+{
+ "away": "partizan",
+ "home": "olympiakos",
+ "id": "20261218-olympiakos",
+ "missing": {
+  "olympiakos": {
+   "fga": 9,
+   "fta": 3,
+   "pts": 11
+  }
+ },
+ "players": {
+  "aleksandar-vezenkov-1": {
+   "att": 14.2,
+   "fga": 12,
+   "fta": 5,
+   "name": "Aleksandar Vezenkov",
+   "pts": 18,
+   "team": "olympiakos",
+   "tov": 2
+  },
+  "alessandro-pajola-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 3,
+   "team": "partizan",
+   "tov": 1
+  },
+  "arijan-lakic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 0,
+   "team": "partizan",
+   "tov": 0
+  },
+  "carlik-jones-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Carlik Jones",
+   "pts": 10,
+   "team": "partizan",
+   "tov": 3
+  },
+  "chris-silva-obame-correia-silva-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Chris Silva Obame Correia Silva",
+   "pts": 2,
+   "team": "partizan",
+   "tov": 0
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Codi Miller-McIntyre",
+   "pts": 2,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "derek-willis-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Derek Willis",
+   "pts": 1,
+   "team": "partizan",
+   "tov": 0
+  },
+  "donta-hall-1": {
+   "att": 1.76,
+   "fga": 0,
+   "fta": 4,
+   "name": "Donta Hall",
+   "pts": 2,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "ethan-thompson-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Ethan Thompson",
+   "pts": 8,
+   "team": "partizan",
+   "tov": 0
+  },
+  "evan-fournier-1": {
+   "att": 19.32,
+   "fga": 18,
+   "fta": 3,
+   "name": "Evan Fournier",
+   "pts": 19,
+   "team": "olympiakos",
+   "tov": 4
+  },
+  "kevarrius-hayes-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Kevarrius Hayes",
+   "pts": 13,
+   "team": "partizan",
+   "tov": 0
+  },
+  "kyle-allman-jr-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Kyle Allman Jr.",
+   "pts": 9,
+   "team": "partizan",
+   "tov": 1
+  },
+  "lamar-stevens-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Lamar Stevens",
+   "pts": 14,
+   "team": "partizan",
+   "tov": 2
+  },
+  "mbaye-ndiaye-1": {
+   "att": 7.2,
+   "fga": 5,
+   "fta": 5,
+   "name": "Mbaye Ndiaye",
+   "pts": 6,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "nikola-milutinov-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Nikola Milutinov",
+   "pts": 3,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "robert-franks-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Robert Franks",
+   "pts": 6,
+   "team": "partizan",
+   "tov": 1
+  },
+  "shaquielle-mckissic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Shaquielle McKissic",
+   "pts": 0,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "tonye-jekiri-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Tonye Jekiri",
+   "pts": 2,
+   "team": "partizan",
+   "tov": 0
+  },
+  "tyrique-jones-1": {
+   "att": 8.52,
+   "fga": 5,
+   "fta": 8,
+   "name": "Tyrique Jones",
+   "pts": 13,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "tyson-ward-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Tyson Ward",
+   "pts": 6,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "vanja-marinkovic-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Vanja Marinković",
+   "pts": 3,
+   "team": "partizan",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "olympiakos": "Olympiacos",
+  "partizan": "Partizan"
+ }
+}

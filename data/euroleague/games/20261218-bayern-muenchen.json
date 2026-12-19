@@ -1,0 +1,219 @@
+{
+ "away": "panathinaikos",
+ "home": "bayern-muenchen",
+ "id": "20261218-bayern-muenchen",
+ "missing": {},
+ "players": {
+  "andreas-obst-1": {
+   "att": 12.44,
+   "fga": 12,
+   "fta": 1,
+   "name": "Andreas Obst",
+   "pts": 11,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "austin-wiley-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Austin Wiley",
+   "pts": 6,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "brancou-badio-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Brancou Badio",
+   "pts": 4,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "dimitrios-moraitis-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Dimitris Moraitis",
+   "pts": 0,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "duane-washington-jr-1": {
+   "att": 20.64,
+   "fga": 18,
+   "fta": 6,
+   "name": "Duane Washington Jr.",
+   "pts": 23,
+   "team": "bayern-muenchen",
+   "tov": 3
+  },
+  "guerschon-yabusele-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Guerschon Yabusele",
+   "pts": 6,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "isaac-bonga-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Isaac Bonga",
+   "pts": 15,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "jerian-grant-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Jerian Grant",
+   "pts": 9,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "johannes-thiemann-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Johannes Thiemann",
+   "pts": 7,
+   "team": "bayern-muenchen",
+   "tov": 2
+  },
+  "johannes-voigtmann-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Johannes Voigtmann",
+   "pts": 5,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "juan-hernangomez-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Juancho Hernangómez",
+   "pts": 5,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "justinian-jessup-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Justinian Jessup",
+   "pts": 8,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "justus-hollatz-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Justus Hollatz",
+   "pts": 2,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "kendrick-nunn-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Kendrick Nunn",
+   "pts": 12,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "kostas-sloukas-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kostas Sloukas",
+   "pts": 0,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "mathias-lessort-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Mathias Lessort",
+   "pts": 10,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "miles-norris-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Miles Norris",
+   "pts": 0,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "moustapha-fall-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Moustapha Fall",
+   "pts": 0,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "nikos-rogavopoulos-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Nikos Rogkavopoulos",
+   "pts": 7,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "oscar-da-silva-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Oscar Da Silva",
+   "pts": 4,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "rokas-jokubaitis-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Rokas Jokubaitis",
+   "pts": 0,
+   "team": "bayern-muenchen",
+   "tov": 2
+  },
+  "sylvain-francisco-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Sylvain Francisco",
+   "pts": 17,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "vladimir-lucic-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Vladimir Lucic",
+   "pts": 4,
+   "team": "bayern-muenchen",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "panathinaikos": "Panathinaikos"
+ }
+}

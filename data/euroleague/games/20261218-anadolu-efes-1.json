@@ -1,0 +1,189 @@
+{
+ "away": "milano",
+ "home": "anadolu-efes",
+ "id": "20261218-anadolu-efes-1",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 9,
+   "fta": 2,
+   "pts": 12
+  }
+ },
+ "players": {
+  "alec-peters-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Alec Peters",
+   "pts": 4,
+   "team": "milano",
+   "tov": 0
+  },
+  "bruno-fernando-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Bruno Fernando",
+   "pts": 10,
+   "team": "anadolu-efes",
+   "tov": 2
+  },
+  "cameron-payne-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Cameron Payne",
+   "pts": 0,
+   "team": "anadolu-efes",
+   "tov": 2
+  },
+  "darius-thompson-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Darius Thompson",
+   "pts": 5,
+   "team": "milano",
+   "tov": 1
+  },
+  "devon-hall-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Devon Hall",
+   "pts": 8,
+   "team": "milano",
+   "tov": 4
+  },
+  "erkan-yilmaz-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Erkan Yilmaz",
+   "pts": 2,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "garrison-mathews-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Garrison Mathews",
+   "pts": 3,
+   "team": "milano",
+   "tov": 0
+  },
+  "george-papagiannis-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Georgios Papagiannis",
+   "pts": 2,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "giampaolo-ricci-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Giampaolo Ricci",
+   "pts": 8,
+   "team": "milano",
+   "tov": 1
+  },
+  "jason-burnell-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Jason Burnell",
+   "pts": 8,
+   "team": "milano",
+   "tov": 2
+  },
+  "jordan-loyd-1": {
+   "att": 10.64,
+   "fga": 8,
+   "fta": 6,
+   "name": "Jordan Loyd",
+   "pts": 9,
+   "team": "anadolu-efes",
+   "tov": 2
+  },
+  "kai-jones-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 8,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "leandro-bolmaro-1": {
+   "att": 15.0,
+   "fga": 15,
+   "fta": 0,
+   "name": "Leandro Bolmaro",
+   "pts": 12,
+   "team": "milano",
+   "tov": 1
+  },
+  "matthew-strazel-1": {
+   "att": 13.08,
+   "fga": 10,
+   "fta": 7,
+   "name": "Matthew Strazel",
+   "pts": 16,
+   "team": "anadolu-efes",
+   "tov": 2
+  },
+  "moses-wright-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Moses Wright",
+   "pts": 14,
+   "team": "milano",
+   "tov": 3
+  },
+  "ousmane-diop-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Ousmane Diop",
+   "pts": 2,
+   "team": "milano",
+   "tov": 0
+  },
+  "pj-dozier-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "PJ Dozier",
+   "pts": 10,
+   "team": "anadolu-efes",
+   "tov": 3
+  },
+  "rj-cole-1": {
+   "att": 7.640000000000001,
+   "fga": 5,
+   "fta": 6,
+   "name": "R.J. Cole",
+   "pts": 13,
+   "team": "milano",
+   "tov": 1
+  },
+  "santiago-yusta-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Santiago Yusta",
+   "pts": 3,
+   "team": "anadolu-efes",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "milano": "Milano"
+ }
+}

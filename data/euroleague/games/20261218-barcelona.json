@@ -1,0 +1,225 @@
+{
+ "away": "virtus-bologna",
+ "home": "barcelona",
+ "id": "20261218-barcelona",
+ "missing": {
+  "barcelona": {
+   "fga": 12,
+   "fta": 0,
+   "pts": 17
+  }
+ },
+ "players": {
+  "aliou-diarra-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Aliou Diarra",
+   "pts": 17,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "awudu-abass-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Awudu Abass",
+   "pts": 8,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "bobi-klintman-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Bobi Klintman",
+   "pts": 8,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "dain-dainja-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Dain Dainja",
+   "pts": 0,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "dario-brizuela-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Darío Brizuela",
+   "pts": 0,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "derrick-alston-jr-1": {
+   "att": 3.3200000000000003,
+   "fga": 2,
+   "fta": 3,
+   "name": "Derrick Alston Jr",
+   "pts": 3,
+   "team": "virtus-bologna",
+   "tov": 1
+  },
+  "joel-parra-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Joel Parra",
+   "pts": 7,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "justin-robinson-3": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Justin Robinson",
+   "pts": 3,
+   "team": "barcelona",
+   "tov": 3
+  },
+  "kessler-edwards-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Kessler Edwards",
+   "pts": 9,
+   "team": "virtus-bologna",
+   "tov": 1
+  },
+  "kevin-kokila-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Kevin Kokila",
+   "pts": 2,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "kevin-punter-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Kevin Punter",
+   "pts": 5,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "marcus-carr-1": {
+   "att": 15.2,
+   "fga": 13,
+   "fta": 5,
+   "name": "Marcus Carr",
+   "pts": 21,
+   "team": "virtus-bologna",
+   "tov": 2
+  },
+  "mouhamet-diouf-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Mouhamet Diouf",
+   "pts": 5,
+   "team": "virtus-bologna",
+   "tov": 2
+  },
+  "olek-balcerowski-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Olek Balcerowski",
+   "pts": 20,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "olivier-nkamhoua-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Olivier Nkamhoua",
+   "pts": 9,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "rasheed-bello-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Rasheed Bello",
+   "pts": 11,
+   "team": "virtus-bologna",
+   "tov": 2
+  },
+  "stanley-umude-1": {
+   "att": 1.76,
+   "fga": 0,
+   "fta": 4,
+   "name": "Stanley Umude",
+   "pts": 2,
+   "team": "barcelona",
+   "tov": 2
+  },
+  "tommaso-baldasso-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Tommaso Baldasso",
+   "pts": 6,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "tosan-evbuomwan-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Tosan Evbuomwan",
+   "pts": 2,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "trent-frazier-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Trent Frazier",
+   "pts": 5,
+   "team": "virtus-bologna",
+   "tov": 2
+  },
+  "tyrese-martin-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 11,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "umoja-gibson-1": {
+   "att": 11.44,
+   "fga": 11,
+   "fta": 1,
+   "name": "Umoja Gibson",
+   "pts": 21,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "wendell-moore-jr-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Wendell Moore Jr",
+   "pts": 11,
+   "team": "virtus-bologna",
+   "tov": 3
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "virtus-bologna": "Virtus"
+ }
+}

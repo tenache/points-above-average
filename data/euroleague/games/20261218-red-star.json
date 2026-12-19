@@ -1,0 +1,192 @@
+{
+ "away": "besiktas",
+ "home": "red-star",
+ "id": "20261218-red-star",
+ "missing": {},
+ "players": {
+  "andrej-bjelic-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Andrej Bjelic",
+   "pts": 7,
+   "team": "red-star",
+   "tov": 2
+  },
+  "anthony-brown-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Anthony Brown",
+   "pts": 8,
+   "team": "besiktas",
+   "tov": 2
+  },
+  "chima-moneke-1": {
+   "att": 9.96,
+   "fga": 6,
+   "fta": 9,
+   "name": "Chima Moneke",
+   "pts": 9,
+   "team": "red-star",
+   "tov": 1
+  },
+  "chris-jones-2": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Chris Jones",
+   "pts": 19,
+   "team": "red-star",
+   "tov": 2
+  },
+  "christian-koloko-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Christian Koloko",
+   "pts": 3,
+   "team": "red-star",
+   "tov": 0
+  },
+  "conor-morgan-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Conor Morgan",
+   "pts": 6,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "daquan-jeffries-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "DaQuan Jeffries",
+   "pts": 7,
+   "team": "besiktas",
+   "tov": 2
+  },
+  "david-dejulius-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "David DeJulius",
+   "pts": 12,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "david-kramer-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "David Krämer",
+   "pts": 17,
+   "team": "red-star",
+   "tov": 1
+  },
+  "dejan-davidovac-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Dejan Davidovac",
+   "pts": 12,
+   "team": "red-star",
+   "tov": 1
+  },
+  "ebuka-izundu-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Ebuka Izundu",
+   "pts": 6,
+   "team": "red-star",
+   "tov": 0
+  },
+  "eugene-omoruyi-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Eugene Omoruyi",
+   "pts": 3,
+   "team": "besiktas",
+   "tov": 4
+  },
+  "furkan-korkmaz-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Furkan Korkmaz",
+   "pts": 14,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "jaylen-nowell-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Jaylen Nowell",
+   "pts": 7,
+   "team": "besiktas",
+   "tov": 2
+  },
+  "johnathan-motley-1": {
+   "att": 10.08,
+   "fga": 7,
+   "fta": 7,
+   "name": "Johnathan Motley",
+   "pts": 12,
+   "team": "red-star",
+   "tov": 1
+  },
+  "mady-sissoko-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Mady Sissoko",
+   "pts": 2,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "nick-weiler-babb-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 6,
+   "team": "red-star",
+   "tov": 0
+  },
+  "ognjen-dobric-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Ognjen Dobrić",
+   "pts": 11,
+   "team": "red-star",
+   "tov": 0
+  },
+  "scottie-wilbekin-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Scottie Wilbekin",
+   "pts": 14,
+   "team": "besiktas",
+   "tov": 3
+  },
+  "tyson-carter-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Tyson Carter",
+   "pts": 11,
+   "team": "red-star",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "red-star": "Red Star"
+ }
+}

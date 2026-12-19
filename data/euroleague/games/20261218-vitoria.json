@@ -1,0 +1,228 @@
+{
+ "away": "paris-basket",
+ "home": "vitoria",
+ "id": "20261218-vitoria",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 10.2,
+   "fga": 8,
+   "fta": 5,
+   "name": "A.J. Lawson",
+   "pts": 17,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "alize-johnson-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Alize Johnson",
+   "pts": 4,
+   "team": "paris-basket",
+   "tov": 4
+  },
+  "allan-dokossi-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Allan Dokossi",
+   "pts": 12,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "chris-duarte-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Chris Duarte",
+   "pts": 12,
+   "team": "vitoria",
+   "tov": 3
+  },
+  "daulton-hommes-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Daulton Hommes",
+   "pts": 10,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "dj-stewart-jr-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "D.J. Stewart Jr.",
+   "pts": 4,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "frank-ntilikina-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Frank Ntilikina",
+   "pts": 14,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "jeremy-morgan-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 6,
+   "team": "paris-basket",
+   "tov": 2
+  },
+  "joel-ayayi-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Joel Ayayi",
+   "pts": 0,
+   "team": "paris-basket",
+   "tov": 1
+  },
+  "kenan-kamenjas-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kenan Kamenjas",
+   "pts": 2,
+   "team": "vitoria",
+   "tov": 2
+  },
+  "kenneth-faried-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Kenneth Faried",
+   "pts": 14,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "kobi-simmons-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Kobi Simmons",
+   "pts": 9,
+   "team": "vitoria",
+   "tov": 2
+  },
+  "leopold-cavaliere-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Leopold Cavaliere",
+   "pts": 6,
+   "team": "paris-basket",
+   "tov": 2
+  },
+  "marcio-santos-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Marcio Santos",
+   "pts": 0,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "matteo-spagnolo-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Matteo Spagnolo",
+   "pts": 6,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "mouhamed-faye-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Mouhamed Faye",
+   "pts": 4,
+   "team": "paris-basket",
+   "tov": 1
+  },
+  "nadir-hifi-1": {
+   "att": 16.76,
+   "fga": 15,
+   "fta": 4,
+   "name": "Nadir Hifi",
+   "pts": 16,
+   "team": "paris-basket",
+   "tov": 3
+  },
+  "rodions-kurucs-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Rodions Kurucs",
+   "pts": 4,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "rodrigue-beaubois-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Rodrigue Beaubois",
+   "pts": 11,
+   "team": "paris-basket",
+   "tov": 2
+  },
+  "rolands-smits-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Rolands Šmits",
+   "pts": 8,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "sebastian-herrera-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Sebastian Herrera",
+   "pts": 0,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "stefan-joksimovic-1": {
+   "att": 9.2,
+   "fga": 7,
+   "fta": 5,
+   "name": "Stefan Joksimovic",
+   "pts": 9,
+   "team": "vitoria",
+   "tov": 5
+  },
+  "tadas-sedekerskis-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Tadas Sedekerskis",
+   "pts": 15,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "terry-tarpey-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Terry Tarpey",
+   "pts": 0,
+   "team": "paris-basket",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "paris-basket": "Paris",
+  "vitoria": "Baskonia"
+ }
+}
