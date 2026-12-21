@@ -10,6 +10,7 @@
   "name": "Precious Achiuwa",
   "orb": 50,
   "pts": 232,
+  "stl": 23,
   "team": "SAC",
   "tov": 25
  },
@@ -24,6 +25,7 @@
   "name": "Darius Acuff Jr.",
   "orb": 8,
   "pts": 643,
+  "stl": 21,
   "team": "SAC",
   "tov": 87
  },
@@ -38,6 +40,7 @@
   "name": "Steven Adams",
   "orb": 29,
   "pts": 44,
+  "stl": 4,
   "team": "HOU",
   "tov": 8
  },
@@ -52,6 +55,7 @@
   "name": "Bam Adebayo",
   "orb": 62,
   "pts": 528,
+  "stl": 44,
   "team": "MIA",
   "tov": 41
  },
@@ -66,6 +70,7 @@
   "name": "Jonas Aidoo",
   "orb": 0,
   "pts": 0,
+  "stl": 0,
   "team": "UTA",
   "tov": 0
  },
@@ -80,6 +85,7 @@
   "name": "Jaden Akins",
   "orb": 0,
   "pts": 0,
+  "stl": 0,
   "team": "NYK",
   "tov": 0
  },
@@ -94,6 +100,7 @@
   "name": "Santi Aldama",
   "orb": 23,
   "pts": 133,
+  "stl": 9,
   "team": "DAL",
   "tov": 18
  },
@@ -108,6 +115,7 @@
   "name": "Nickeil Alexander-Walker",
   "orb": 30,
   "pts": 563,
+  "stl": 30,
   "team": "ATL",
   "tov": 49
  },
@@ -122,6 +130,7 @@
   "name": "Grayson Allen",
   "orb": 16,
   "pts": 328,
+  "stl": 25,
   "team": "CHO",
   "tov": 47
  },
@@ -136,6 +145,7 @@
   "name": "Jarrett Allen",
   "orb": 73,
   "pts": 320,
+  "stl": 17,
   "team": "CLE",
   "tov": 34
  },
@@ -150,6 +160,7 @@
   "name": "Jose Alvarado",
   "orb": 6,
   "pts": 84,
+  "stl": 6,
   "team": "NYK",
   "tov": 15
  },
@@ -164,6 +175,7 @@
   "name": "Nate Ament",
   "orb": 21,
   "pts": 176,
+  "stl": 10,
   "team": "MIL",
   "tov": 25
  },
@@ -178,6 +190,7 @@
   "name": "Christian Anderson Jr.",
   "orb": 20,
   "pts": 187,
+  "stl": 12,
   "team": "CHO",
   "tov": 35
  },
@@ -192,6 +205,7 @@
   "name": "Kyle Anderson",
   "orb": 7,
   "pts": 18,
+  "stl": 4,
   "team": "TOR",
   "tov": 5
  },
@@ -206,6 +220,7 @@
   "name": "Giannis Antetokounmpo",
   "orb": 85,
   "pts": 683,
+  "stl": 24,
   "team": "MIA",
   "tov": 79
  },
@@ -220,6 +235,7 @@
   "name": "OG Anunoby",
   "orb": 35,
   "pts": 359,
+  "stl": 28,
   "team": "NYK",
   "tov": 38
  },
@@ -234,6 +250,7 @@
   "name": "Zack Austin",
   "orb": 0,
   "pts": 11,
+  "stl": 1,
   "team": "CLE",
   "tov": 0
  },
@@ -248,6 +265,7 @@
   "name": "Deni Avdija",
   "orb": 32,
   "pts": 616,
+  "stl": 27,
   "team": "POR",
   "tov": 95
  },
@@ -262,6 +280,7 @@
   "name": "Tobe Awaka",
   "orb": 14,
   "pts": 8,
+  "stl": 1,
   "team": "CHI",
   "tov": 2
  },
@@ -276,6 +295,7 @@
   "name": "Deandre Ayton",
   "orb": 37,
   "pts": 85,
+  "stl": 3,
   "team": "WAS",
   "tov": 12
  },
@@ -290,6 +310,7 @@
   "name": "Marvin Bagley III",
   "orb": 42,
   "pts": 158,
+  "stl": 8,
   "team": "DEN",
   "tov": 8
  },
@@ -304,6 +325,7 @@
   "name": "Ace Bailey",
   "orb": 52,
   "pts": 412,
+  "stl": 31,
   "team": "UTA",
   "tov": 50
  },
@@ -318,6 +340,7 @@
   "name": "LaMelo Ball",
   "orb": 17,
   "pts": 408,
+  "stl": 32,
   "team": "MIN",
   "tov": 70
  },
@@ -332,6 +355,7 @@
   "name": "Mo Bamba",
   "orb": 34,
   "pts": 132,
+  "stl": 5,
   "team": "UTA",
   "tov": 14
  },
@@ -346,6 +370,7 @@
   "name": "Paolo Banchero",
   "orb": 1,
   "pts": 49,
+  "stl": 2,
   "team": "ORL",
   "tov": 8
  },
@@ -360,6 +385,7 @@
   "name": "Desmond Bane",
   "orb": 20,
   "pts": 488,
+  "stl": 26,
   "team": "ORL",
   "tov": 49
  },
@@ -374,6 +400,7 @@
   "name": "Dominick Barlow",
   "orb": 28,
   "pts": 89,
+  "stl": 8,
   "team": "PHI",
   "tov": 5
  },
@@ -388,6 +415,7 @@
   "name": "Harrison Barnes",
   "orb": 19,
   "pts": 114,
+  "stl": 2,
   "team": "SAS",
   "tov": 6
  },
@@ -402,6 +430,7 @@
   "name": "Scottie Barnes",
   "orb": 43,
   "pts": 561,
+  "stl": 31,
   "team": "TOR",
   "tov": 55
  },
@@ -416,6 +445,7 @@
   "name": "Brooks Barnhizer",
   "orb": 10,
   "pts": 27,
+  "stl": 4,
   "team": "OKC",
   "tov": 4
  },
@@ -430,6 +460,7 @@
   "name": "RJ Barrett",
   "orb": 26,
   "pts": 361,
+  "stl": 8,
   "team": "TOR",
   "tov": 37
  },
@@ -444,6 +475,7 @@
   "name": "Charles Bassey",
   "orb": 50,
   "pts": 233,
+  "stl": 11,
   "team": "GSW",
   "tov": 34
  },
@@ -458,6 +490,7 @@
   "name": "Jamison Battle",
   "orb": 22,
   "pts": 244,
+  "stl": 13,
   "team": "TOR",
   "tov": 13
  },
@@ -472,6 +505,7 @@
   "name": "Reece Beekman",
   "orb": 0,
   "pts": 0,
+  "stl": 0,
   "team": "WAS",
   "tov": 0
  },
@@ -486,6 +520,7 @@
   "name": "Joan Beringer",
   "orb": 64,
   "pts": 132,
+  "stl": 14,
   "team": "MIN",
   "tov": 17
  },
@@ -500,6 +535,7 @@
   "name": "Saddiq Bey",
   "orb": 30,
   "pts": 415,
+  "stl": 26,
   "team": "NOP",
   "tov": 23
  },
@@ -514,6 +550,7 @@
   "name": "Tyler Bilodeau",
   "orb": 1,
   "pts": 3,
+  "stl": 0,
   "team": "BRK",
   "tov": 1
  },
@@ -528,6 +565,7 @@
   "name": "Goga Bitadze",
   "orb": 53,
   "pts": 142,
+  "stl": 7,
   "team": "ORL",
   "tov": 20
  },
@@ -542,6 +580,7 @@
   "name": "Nate Bittle",
   "orb": 3,
   "pts": 5,
+  "stl": 1,
   "team": "TOR",
   "tov": 5
  },
@@ -556,6 +595,7 @@
   "name": "Anthony Black",
   "orb": 28,
   "pts": 301,
+  "stl": 37,
   "team": "ORL",
   "tov": 57
  },
@@ -570,6 +610,7 @@
   "name": "Leaky Black",
   "orb": 15,
   "pts": 84,
+  "stl": 29,
   "team": "SAC",
   "tov": 5
  },
@@ -584,6 +625,7 @@
   "name": "Bogdan Bogdanović",
   "orb": 4,
   "pts": 113,
+  "stl": 9,
   "team": "HOU",
   "tov": 15
  },
@@ -598,6 +640,7 @@
   "name": "Adem Bona",
   "orb": 32,
   "pts": 55,
+  "stl": 7,
   "team": "PHI",
   "tov": 10
  },
@@ -612,6 +655,7 @@
   "name": "Devin Booker",
   "orb": 18,
   "pts": 694,
+  "stl": 27,
   "team": "PHO",
   "tov": 69
  },
@@ -626,6 +670,7 @@
   "name": "Cameron Boozer",
   "orb": 31,
   "pts": 265,
+  "stl": 13,
   "team": "MEM",
   "tov": 49
  },
@@ -640,6 +685,7 @@
   "name": "Jamaree Bouyea",
   "orb": 0,
   "pts": 42,
+  "stl": 3,
   "team": "PHO",
   "tov": 7
  },
@@ -654,6 +700,7 @@
   "name": "Jaden Bradley",
   "orb": 1,
   "pts": 18,
+  "stl": 4,
   "team": "TOR",
   "tov": 7
  },
@@ -668,6 +715,7 @@
   "name": "Tony Bradley",
   "orb": 10,
   "pts": 18,
+  "stl": 1,
   "team": "UTA",
   "tov": 4
  },
@@ -682,6 +730,7 @@
   "name": "Christian Braun",
   "orb": 24,
   "pts": 319,
+  "stl": 41,
   "team": "DEN",
   "tov": 31
  },
@@ -696,6 +745,7 @@
   "name": "Trevon Brazile",
   "orb": 34,
   "pts": 153,
+  "stl": 11,
   "team": "DEN",
   "tov": 12
  },
@@ -710,6 +760,7 @@
   "name": "Mikal Bridges",
   "orb": 27,
   "pts": 312,
+  "stl": 29,
   "team": "NYK",
   "tov": 36
  },
@@ -724,6 +775,7 @@
   "name": "Miles Bridges",
   "orb": 34,
   "pts": 403,
+  "stl": 25,
   "team": "PHO",
   "tov": 29
  },
@@ -738,6 +790,7 @@
   "name": "Dillon Brooks",
   "orb": 28,
   "pts": 468,
+  "stl": 16,
   "team": "PHO",
   "tov": 46
  },
@@ -752,6 +805,7 @@
   "name": "Johni Broome",
   "orb": 6,
   "pts": 9,
+  "stl": 1,
   "team": "MIN",
   "tov": 4
  },
@@ -766,6 +820,7 @@
   "name": "Jaylen Brown",
   "orb": 24,
   "pts": 348,
+  "stl": 20,
   "team": "PHI",
   "tov": 37
  },
@@ -780,6 +835,7 @@
   "name": "Kobe Brown",
   "orb": 4,
   "pts": 34,
+  "stl": 1,
   "team": "IND",
   "tov": 3
  },
@@ -794,6 +850,7 @@
   "name": "Maliq Brown",
   "orb": 0,
   "pts": 0,
+  "stl": 0,
   "team": "SAS",
   "tov": 0
  },
@@ -808,6 +865,7 @@
   "name": "Mikel Brown Jr.",
   "orb": 4,
   "pts": 340,
+  "stl": 17,
   "team": "BRK",
   "tov": 48
  },
@@ -822,6 +880,7 @@
   "name": "Jalen Brunson",
   "orb": 15,
   "pts": 710,
+  "stl": 22,
   "team": "NYK",
   "tov": 60
  },
@@ -836,6 +895,7 @@
   "name": "Carter Bryant",
   "orb": 16,
   "pts": 115,
+  "stl": 11,
   "team": "SAS",
   "tov": 13
  },
@@ -850,6 +910,7 @@
   "name": "Thomas Bryant",
   "orb": 19,
   "pts": 137,
+  "stl": 5,
   "team": "CLE",
   "tov": 7
  },
@@ -864,6 +925,7 @@
   "name": "Kobe Bufkin",
   "orb": 0,
   "pts": 0,
+  "stl": 0,
   "team": "UTA",
   "tov": 0
  },
@@ -878,6 +940,7 @@
   "name": "Brayden Burries",
   "orb": 57,
   "pts": 358,
+  "stl": 31,
   "team": "MIL",
   "tov": 40
  },
@@ -892,6 +955,7 @@
   "name": "Matas Buzelis",
   "orb": 21,
   "pts": 443,
+  "stl": 12,
   "team": "CHI",
   "tov": 59
  },
@@ -906,6 +970,7 @@
   "name": "Jamal Cain",
   "orb": 8,
   "pts": 78,
+  "stl": 4,
   "team": "ORL",
   "tov": 15
  },
@@ -920,6 +985,7 @@
   "name": "Kentavious Caldwell-Pope",
   "orb": 16,
   "pts": 169,
+  "stl": 22,
   "team": "PHI",
   "tov": 16
  },
@@ -934,6 +1000,7 @@
   "name": "Toumani Camara",
   "orb": 33,
   "pts": 374,
+  "stl": 26,
   "team": "POR",
   "tov": 39
  },
@@ -948,6 +1015,7 @@
   "name": "Clint Capela",
   "orb": 21,
   "pts": 29,
+  "stl": 6,
   "team": "HOU",
   "tov": 6
  },
@@ -962,6 +1030,7 @@
   "name": "Dylan Cardwell",
   "orb": 27,
   "pts": 54,
+  "stl": 7,
   "team": "SAC",
   "tov": 15
  },
@@ -976,6 +1045,7 @@
   "name": "Branden Carlson",
   "orb": 7,
   "pts": 35,
+  "stl": 0,
   "team": "POR",
   "tov": 10
  },
@@ -990,6 +1060,7 @@
   "name": "Cameron Carr",
   "orb": 1,
   "pts": 24,
+  "stl": 1,
   "team": "LAL",
   "tov": 4
  },
@@ -1004,6 +1075,7 @@
   "name": "Bub Carrington",
   "orb": 8,
   "pts": 94,
+  "stl": 8,
   "team": "WAS",
   "tov": 13
  },
@@ -1018,6 +1090,7 @@
   "name": "Devin Carter",
   "orb": 2,
   "pts": 0,
+  "stl": 1,
   "team": "BOS",
   "tov": 4
  },
@@ -1032,6 +1105,7 @@
   "name": "Jevon Carter",
   "orb": 7,
   "pts": 98,
+  "stl": 14,
   "team": "ORL",
   "tov": 7
  },
@@ -1046,6 +1120,7 @@
   "name": "Wendell Carter Jr.",
   "orb": 63,
   "pts": 310,
+  "stl": 23,
   "team": "ORL",
   "tov": 38
  },
@@ -1060,6 +1135,7 @@
   "name": "Alex Caruso",
   "orb": 16,
   "pts": 177,
+  "stl": 24,
   "team": "OKC",
   "tov": 27
  },
@@ -1074,6 +1150,7 @@
   "name": "Colin Castleton",
   "orb": 3,
   "pts": 12,
+  "stl": 0,
   "team": "ORL",
   "tov": 1
  },
@@ -1088,6 +1165,7 @@
   "name": "Stephon Castle",
   "orb": 36,
   "pts": 498,
+  "stl": 33,
   "team": "SAS",
   "tov": 74
  },
@@ -1102,6 +1180,7 @@
   "name": "Chris Cenac Jr.",
   "orb": 6,
   "pts": 26,
+  "stl": 2,
   "team": "BOS",
   "tov": 7
  },
@@ -1116,6 +1195,7 @@
   "name": "Justin Champagnie",
   "orb": 6,
   "pts": 29,
+  "stl": 2,
   "team": "WAS",
   "tov": 0
  },
@@ -1130,6 +1210,7 @@
   "name": "Julian Champagnie",
   "orb": 22,
   "pts": 298,
+  "stl": 22,
   "team": "SAS",
   "tov": 21
  },
@@ -1144,6 +1225,7 @@
   "name": "Cam Christie",
   "orb": 2,
   "pts": 20,
+  "stl": 2,
   "team": "LAC",
   "tov": 4
  },
@@ -1158,6 +1240,7 @@
   "name": "Max Christie",
   "orb": 4,
   "pts": 139,
+  "stl": 9,
   "team": "DAL",
   "tov": 20
  },
@@ -1172,6 +1255,7 @@
   "name": "Moussa Cissé",
   "orb": 11,
   "pts": 20,
+  "stl": 1,
   "team": "DAL",
   "tov": 2
  },
@@ -1186,6 +1270,7 @@
   "name": "Sidy Cissoko",
   "orb": 34,
   "pts": 216,
+  "stl": 21,
   "team": "POR",
   "tov": 20
  },
@@ -1200,6 +1285,7 @@
   "name": "Jaylen Clark",
   "orb": 11,
   "pts": 64,
+  "stl": 12,
   "team": "MIN",
   "tov": 6
  },
@@ -1214,6 +1300,7 @@
   "name": "Jordan Clarkson",
   "orb": 11,
   "pts": 64,
+  "stl": 3,
   "team": "NYK",
   "tov": 4
  },
@@ -1228,6 +1315,7 @@
   "name": "Nic Claxton",
   "orb": 22,
   "pts": 144,
+  "stl": 9,
   "team": "CHI",
   "tov": 15
  },
@@ -1242,6 +1330,7 @@
   "name": "Walter Clayton",
   "orb": 8,
   "pts": 197,
+  "stl": 14,
   "team": "DAL",
   "tov": 37
  },
@@ -1257,6 +1346,7 @@
   "name": "Nique Clifford",
   "orb": 14,
   "pts": 77,
+  "stl": 8,
   "team": "OKC",
   "tov": 8
  },
@@ -1271,6 +1361,7 @@
   "name": "Donovan Clingan",
   "orb": 114,
   "pts": 308,
+  "stl": 15,
   "team": "POR",
   "tov": 37
  },
@@ -1285,6 +1376,7 @@
   "name": "Noah Clowney",
   "orb": 22,
   "pts": 225,
+  "stl": 10,
   "team": "BRK",
   "tov": 21
  },
@@ -1299,6 +1391,7 @@
   "name": "Isaiah Collier",
   "orb": 8,
   "pts": 130,
+  "stl": 6,
   "team": "UTA",
   "tov": 33
  },
@@ -1313,6 +1406,7 @@
   "name": "John Collins",
   "orb": 35,
   "pts": 334,
+  "stl": 19,
   "team": "DET",
   "tov": 41
  },
@@ -1327,6 +1421,7 @@
   "name": "Zach Collins",
   "orb": 12,
   "pts": 59,
+  "stl": 3,
   "team": "CHI",
   "tov": 9
  },
@@ -1341,6 +1436,7 @@
   "name": "Mike Conley",
   "orb": 3,
   "pts": 69,
+  "stl": 11,
   "team": "BOS",
   "tov": 8
  },
@@ -1355,6 +1451,7 @@
   "name": "Ryan Conwell",
   "orb": 18,
   "pts": 218,
+  "stl": 21,
   "team": "MIA",
   "tov": 26
  },
@@ -1370,6 +1467,7 @@
   "name": "Carson Cooper",
   "orb": 4,
   "pts": 10,
+  "stl": 1,
   "team": "LAL",
   "tov": 2
  },
@@ -1384,6 +1482,7 @@
   "name": "Bilal Coulibaly",
   "orb": 22,
   "pts": 174,
+  "stl": 25,
   "team": "WAS",
   "tov": 18
  },
@@ -1398,6 +1497,7 @@
   "name": "Cedric Coward",
   "orb": 42,
   "pts": 482,
+  "stl": 35,
   "team": "MEM",
   "tov": 63
  },
@@ -1412,6 +1512,7 @@
   "name": "Isaiah Crawford",
   "orb": 12,
   "pts": 31,
+  "stl": 2,
   "team": "HOU",
   "tov": 1
  },
@@ -1426,6 +1527,7 @@
   "name": "LJ Cryer",
   "orb": 3,
   "pts": 107,
+  "stl": 1,
   "team": "GSW",
   "tov": 4
  },
@@ -1440,6 +1542,7 @@
   "name": "Cade Cunningham",
   "orb": 8,
   "pts": 363,
+  "stl": 20,
   "team": "DET",
   "tov": 49
  },
@@ -1454,6 +1557,7 @@
   "name": "Stephen Curry",
   "orb": 7,
   "pts": 431,
+  "stl": 11,
   "team": "GSW",
   "tov": 27
  },
@@ -1468,6 +1572,7 @@
   "name": "Pacôme Dadiet",
   "orb": 4,
   "pts": 41,
+  "stl": 3,
   "team": "NYK",
   "tov": 3
  },
@@ -1482,6 +1587,7 @@
   "name": "Dyson Daniels",
   "orb": 90,
   "pts": 254,
+  "stl": 79,
   "team": "ATL",
   "tov": 40
  },
@@ -1496,6 +1602,7 @@
   "name": "Tristan Da Silva",
   "orb": 31,
   "pts": 354,
+  "stl": 10,
   "team": "ORL",
   "tov": 28
  },
@@ -1510,6 +1617,7 @@
   "name": "Anthony Davis",
   "orb": 77,
   "pts": 594,
+  "stl": 28,
   "team": "WAS",
   "tov": 45
  },
@@ -1524,6 +1632,7 @@
   "name": "Sergio de Larrea",
   "orb": 2,
   "pts": 21,
+  "stl": 0,
   "team": "DAL",
   "tov": 4
  },
@@ -1538,6 +1647,7 @@
   "name": "Egor Dëmin",
   "orb": 10,
   "pts": 217,
+  "stl": 18,
   "team": "BRK",
   "tov": 47
  },
@@ -1552,6 +1662,7 @@
   "name": "RayJ Dennis",
   "orb": 2,
   "pts": 30,
+  "stl": 3,
   "team": "ATL",
   "tov": 5
  },
@@ -1566,6 +1677,7 @@
   "name": "DeMar DeRozan",
   "orb": 6,
   "pts": 245,
+  "stl": 17,
   "team": "DEN",
   "tov": 25
  },
@@ -1580,6 +1692,7 @@
   "name": "Moussa Diabaté",
   "orb": 128,
   "pts": 243,
+  "stl": 27,
   "team": "CHO",
   "tov": 44
  },
@@ -1594,6 +1707,7 @@
   "name": "Alpha Diallo",
   "orb": 2,
   "pts": 12,
+  "stl": 2,
   "team": "DEN",
   "tov": 5
  },
@@ -1608,6 +1722,7 @@
   "name": "Malik Dia",
   "orb": 0,
   "pts": 4,
+  "stl": 0,
   "team": "NOP",
   "tov": 0
  },
@@ -1622,6 +1737,7 @@
   "name": "Mohamed Diawara",
   "orb": 7,
   "pts": 50,
+  "stl": 2,
   "team": "NYK",
   "tov": 7
  },
@@ -1636,6 +1752,7 @@
   "name": "Gradey Dick",
   "orb": 19,
   "pts": 124,
+  "stl": 10,
   "team": "LAC",
   "tov": 13
  },
@@ -1650,6 +1767,7 @@
   "name": "Ousmane Dieng",
   "orb": 11,
   "pts": 109,
+  "stl": 8,
   "team": "MIL",
   "tov": 14
  },
@@ -1664,6 +1782,7 @@
   "name": "Khalifa Diop",
   "orb": 1,
   "pts": 1,
+  "stl": 0,
   "team": "CLE",
   "tov": 1
  },
@@ -1678,6 +1797,7 @@
   "name": "Josh Dix",
   "orb": 8,
   "pts": 32,
+  "stl": 3,
   "team": "OKC",
   "tov": 2
  },
@@ -1692,6 +1812,7 @@
   "name": "Tre Donaldson",
   "orb": 0,
   "pts": 2,
+  "stl": 0,
   "team": "MIA",
   "tov": 2
  },
@@ -1706,6 +1827,7 @@
   "name": "Luka Dončić",
   "orb": 11,
   "pts": 837,
+  "stl": 41,
   "team": "LAL",
   "tov": 114
  },
@@ -1720,6 +1842,7 @@
   "name": "Luguentz Dort",
   "orb": 30,
   "pts": 238,
+  "stl": 32,
   "team": "ATL",
   "tov": 24
  },
@@ -1734,6 +1857,7 @@
   "name": "Ayo Dosunmu",
   "orb": 22,
   "pts": 536,
+  "stl": 37,
   "team": "MIN",
   "tov": 62
  },
@@ -1748,6 +1872,7 @@
   "name": "Andre Drummond",
   "orb": 50,
   "pts": 75,
+  "stl": 6,
   "team": "NYK",
   "tov": 19
  },
@@ -1763,6 +1888,7 @@
   "name": "Kris Dunn",
   "orb": 30,
   "pts": 158,
+  "stl": 42,
   "team": "DEN",
   "tov": 38
  },
@@ -1777,6 +1903,7 @@
   "name": "Ryan Dunn",
   "orb": 33,
   "pts": 112,
+  "stl": 13,
   "team": "PHO",
   "tov": 9
  },
@@ -1791,6 +1918,7 @@
   "name": "Kevin Durant",
   "orb": 6,
   "pts": 601,
+  "stl": 16,
   "team": "HOU",
   "tov": 69
  },
@@ -1805,6 +1933,7 @@
   "name": "Jalen Duren",
   "orb": 7,
   "pts": 37,
+  "stl": 2,
   "team": "DET",
   "tov": 4
  },
@@ -1819,6 +1948,7 @@
   "name": "AJ Dybantsa",
   "orb": 39,
   "pts": 411,
+  "stl": 22,
   "team": "WAS",
   "tov": 55
  },
@@ -1833,6 +1963,7 @@
   "name": "Tari Eason",
   "orb": 45,
   "pts": 298,
+  "stl": 27,
   "team": "HOU",
   "tov": 39
  },
@@ -1847,6 +1978,7 @@
   "name": "Zach Edey",
   "orb": 59,
   "pts": 204,
+  "stl": 8,
   "team": "MEM",
   "tov": 27
  },
@@ -1861,6 +1993,7 @@
   "name": "VJ Edgecombe",
   "orb": 37,
   "pts": 362,
+  "stl": 45,
   "team": "PHI",
   "tov": 35
  },
@@ -1875,6 +2008,7 @@
   "name": "Anthony Edwards",
   "orb": 2,
   "pts": 133,
+  "stl": 8,
   "team": "MIN",
   "tov": 14
  },
@@ -1889,6 +2023,7 @@
   "name": "Justin Edwards",
   "orb": 4,
   "pts": 40,
+  "stl": 4,
   "team": "PHI",
   "tov": 5
  },
@@ -1903,6 +2038,7 @@
   "name": "Zuby Ejiofor",
   "orb": 37,
   "pts": 116,
+  "stl": 8,
   "team": "ATL",
   "tov": 13
  },
@@ -1917,6 +2053,7 @@
   "name": "Keon Ellis",
   "orb": 10,
   "pts": 109,
+  "stl": 20,
   "team": "BRK",
   "tov": 14
  },
@@ -1931,6 +2068,7 @@
   "name": "Joel Embiid",
   "orb": 42,
   "pts": 422,
+  "stl": 23,
   "team": "PHI",
   "tov": 58
  },
@@ -1945,6 +2083,7 @@
   "name": "Tristan Enaruna",
   "orb": 1,
   "pts": 7,
+  "stl": 2,
   "team": "CLE",
   "tov": 0
  },
@@ -1959,6 +2098,7 @@
   "name": "Noa Essengue",
   "orb": 25,
   "pts": 146,
+  "stl": 15,
   "team": "CHI",
   "tov": 20
  },
@@ -1973,6 +2113,7 @@
   "name": "Isaiah Evans",
   "orb": 0,
   "pts": 4,
+  "stl": 0,
   "team": "MIN",
   "tov": 1
  },
@@ -1987,6 +2128,7 @@
   "name": "Tacko Fall",
   "orb": 4,
   "pts": 20,
+  "stl": 0,
   "team": "PHI",
   "tov": 7
  },
@@ -2001,6 +2143,7 @@
   "name": "Jeremiah Fears",
   "orb": 32,
   "pts": 434,
+  "stl": 34,
   "team": "NOP",
   "tov": 78
  },
@@ -2015,6 +2158,7 @@
   "name": "Kyle Filipowski",
   "orb": 15,
   "pts": 88,
+  "stl": 6,
   "team": "UTA",
   "tov": 18
  },
@@ -2029,6 +2173,7 @@
   "name": "Dorian Finney-Smith",
   "orb": 0,
   "pts": 5,
+  "stl": 3,
   "team": "ATL",
   "tov": 2
  },
@@ -2043,6 +2188,7 @@
   "name": "Cooper Flagg",
   "orb": 36,
   "pts": 692,
+  "stl": 57,
   "team": "DAL",
   "tov": 91
  },
@@ -2057,6 +2203,7 @@
   "name": "Kingston Flemings",
   "orb": 17,
   "pts": 196,
+  "stl": 16,
   "team": "ATL",
   "tov": 50
  },
@@ -2071,6 +2218,7 @@
   "name": "Rasheer Fleming",
   "orb": 6,
   "pts": 18,
+  "stl": 3,
   "team": "PHO",
   "tov": 5
  },
@@ -2085,6 +2233,7 @@
   "name": "Simone Fontecchio",
   "orb": 5,
   "pts": 56,
+  "stl": 1,
   "team": "MIA",
   "tov": 6
  },
@@ -2099,6 +2248,7 @@
   "name": "De'Aaron Fox",
   "orb": 12,
   "pts": 280,
+  "stl": 20,
   "team": "SAS",
   "tov": 54
  },
@@ -2113,6 +2263,7 @@
   "name": "Daniel Gafford",
   "orb": 63,
   "pts": 280,
+  "stl": 27,
   "team": "DAL",
   "tov": 36
  },
@@ -2127,6 +2278,7 @@
   "name": "Myron Gardner",
   "orb": 12,
   "pts": 60,
+  "stl": 3,
   "team": "MIA",
   "tov": 13
  },
@@ -2141,6 +2293,7 @@
   "name": "Darius Garland",
   "orb": 8,
   "pts": 509,
+  "stl": 19,
   "team": "LAC",
   "tov": 99
  },
@@ -2155,6 +2308,7 @@
   "name": "Luka Garza",
   "orb": 36,
   "pts": 150,
+  "stl": 6,
   "team": "BOS",
   "tov": 13
  },
@@ -2169,6 +2323,7 @@
   "name": "Keyonte George",
   "orb": 13,
   "pts": 572,
+  "stl": 26,
   "team": "UTA",
   "tov": 102
  },
@@ -2183,6 +2338,7 @@
   "name": "Kyshawn George",
   "orb": 20,
   "pts": 478,
+  "stl": 28,
   "team": "WAS",
   "tov": 75
  },
@@ -2197,6 +2353,7 @@
   "name": "Paul George",
   "orb": 17,
   "pts": 405,
+  "stl": 43,
   "team": "BOS",
   "tov": 58
  },
@@ -2211,6 +2368,7 @@
   "name": "Josh Giddey",
   "orb": 29,
   "pts": 271,
+  "stl": 13,
   "team": "CHI",
   "tov": 80
  },
@@ -2225,6 +2383,7 @@
   "name": "Shai Gilgeous-Alexander",
   "orb": 20,
   "pts": 799,
+  "stl": 23,
   "team": "OKC",
   "tov": 53
  },
@@ -2239,6 +2398,7 @@
   "name": "Anthony Gill",
   "orb": 4,
   "pts": 8,
+  "stl": 0,
   "team": "WAS",
   "tov": 2
  },
@@ -2253,6 +2413,7 @@
   "name": "Collin Gillespie",
   "orb": 22,
   "pts": 261,
+  "stl": 35,
   "team": "PHO",
   "tov": 42
  },
@@ -2267,6 +2428,7 @@
   "name": "Ja'Kobi Gillespie",
   "orb": 2,
   "pts": 28,
+  "stl": 7,
   "team": "SAS",
   "tov": 2
  },
@@ -2281,6 +2443,7 @@
   "name": "Rudy Gobert",
   "orb": 88,
   "pts": 238,
+  "stl": 16,
   "team": "MIN",
   "tov": 31
  },
@@ -2295,6 +2458,7 @@
   "name": "Hugo González",
   "orb": 29,
   "pts": 123,
+  "stl": 14,
   "team": "BOS",
   "tov": 21
  },
@@ -2309,6 +2473,7 @@
   "name": "Jordan Goodwin",
   "orb": 43,
   "pts": 174,
+  "stl": 26,
   "team": "PHO",
   "tov": 17
  },
@@ -2323,6 +2488,7 @@
   "name": "Aaron Gordon",
   "orb": 34,
   "pts": 230,
+  "stl": 19,
   "team": "DEN",
   "tov": 22
  },
@@ -2337,6 +2503,7 @@
   "name": "Jerami Grant",
   "orb": 11,
   "pts": 207,
+  "stl": 7,
   "team": "MEM",
   "tov": 20
  },
@@ -2351,6 +2518,7 @@
   "name": "Allen Graves",
   "orb": 54,
   "pts": 174,
+  "stl": 21,
   "team": "TOR",
   "tov": 8
  },
@@ -2365,6 +2533,7 @@
   "name": "A.J. Green",
   "orb": 8,
   "pts": 180,
+  "stl": 3,
   "team": "MIL",
   "tov": 15
  },
@@ -2379,6 +2548,7 @@
   "name": "Draymond Green",
   "orb": 26,
   "pts": 87,
+  "stl": 19,
   "team": "GSW",
   "tov": 56
  },
@@ -2393,6 +2563,7 @@
   "name": "Javonte Green",
   "orb": 13,
   "pts": 153,
+  "stl": 21,
   "team": "DET",
   "tov": 5
  },
@@ -2408,6 +2579,7 @@
   "name": "Jalen Green",
   "orb": 15,
   "pts": 358,
+  "stl": 25,
   "team": "NOP",
   "tov": 54
  },
@@ -2422,6 +2594,7 @@
   "name": "Josh Green",
   "orb": 12,
   "pts": 88,
+  "stl": 10,
   "team": "UTA",
   "tov": 10
  },
@@ -2436,6 +2609,7 @@
   "name": "Quentin Grimes",
   "orb": 21,
   "pts": 340,
+  "stl": 19,
   "team": "LAL",
   "tov": 45
  },
@@ -2451,6 +2625,7 @@
   "name": "Rui Hachimura",
   "orb": 18,
   "pts": 317,
+  "stl": 19,
   "team": "DEN",
   "tov": 28
  },
@@ -2465,6 +2640,7 @@
   "name": "Tyrese Haliburton",
   "orb": 2,
   "pts": 159,
+  "stl": 6,
   "team": "IND",
   "tov": 16
  },
@@ -2479,6 +2655,7 @@
   "name": "PJ Hall",
   "orb": 0,
   "pts": 0,
+  "stl": 0,
   "team": "CHO",
   "tov": 0
  },
@@ -2493,6 +2670,7 @@
   "name": "Tim Hardaway Jr.",
   "orb": 5,
   "pts": 67,
+  "stl": 3,
   "team": "MIA",
   "tov": 7
  },
@@ -2507,6 +2685,7 @@
   "name": "James Harden",
   "orb": 14,
   "pts": 493,
+  "stl": 24,
   "team": "CLE",
   "tov": 79
  },
@@ -2521,6 +2700,7 @@
   "name": "Jaden Hardy",
   "orb": 0,
   "pts": 11,
+  "stl": 2,
   "team": "LAL",
   "tov": 1
  },
@@ -2535,6 +2715,7 @@
   "name": "Elijah Harkless",
   "orb": 5,
   "pts": 38,
+  "stl": 8,
   "team": "DET",
   "tov": 11
  },
@@ -2549,6 +2730,7 @@
   "name": "Dylan Harper",
   "orb": 22,
   "pts": 420,
+  "stl": 19,
   "team": "SAS",
   "tov": 36
  },
@@ -2563,6 +2745,7 @@
   "name": "Ron Harper Jr.",
   "orb": 4,
   "pts": 58,
+  "stl": 6,
   "team": "BOS",
   "tov": 5
  },
@@ -2577,6 +2760,7 @@
   "name": "Tobias Harris",
   "orb": 4,
   "pts": 27,
+  "stl": 5,
   "team": "SAS",
   "tov": 6
  },
@@ -2591,6 +2775,7 @@
   "name": "Isaiah Hartenstein",
   "orb": 73,
   "pts": 198,
+  "stl": 24,
   "team": "OKC",
   "tov": 45
  },
@@ -2605,6 +2790,7 @@
   "name": "Josh Hart",
   "orb": 16,
   "pts": 185,
+  "stl": 30,
   "team": "NYK",
   "tov": 32
  },
@@ -2619,6 +2805,7 @@
   "name": "Sam Hauser",
   "orb": 15,
   "pts": 240,
+  "stl": 16,
   "team": "BOS",
   "tov": 5
  },
@@ -2633,6 +2820,7 @@
   "name": "Jordan Hawkins",
   "orb": 4,
   "pts": 113,
+  "stl": 8,
   "team": "CHI",
   "tov": 7
  },
@@ -2647,6 +2835,7 @@
   "name": "Jaxson Hayes",
   "orb": 48,
   "pts": 234,
+  "stl": 18,
   "team": "UTA",
   "tov": 33
  },
@@ -2661,6 +2850,7 @@
   "name": "Scoot Henderson",
   "orb": 15,
   "pts": 332,
+  "stl": 19,
   "team": "POR",
   "tov": 53
  },
@@ -2675,6 +2865,7 @@
   "name": "Taylor Hendricks",
   "orb": 22,
   "pts": 200,
+  "stl": 12,
   "team": "MEM",
   "tov": 19
  },
@@ -2689,6 +2880,7 @@
   "name": "Tyler Herro",
   "orb": 24,
   "pts": 544,
+  "stl": 22,
   "team": "MIL",
   "tov": 72
  },
@@ -2703,6 +2895,7 @@
   "name": "Mario Hezonja",
   "orb": 30,
   "pts": 183,
+  "stl": 10,
   "team": "CLE",
   "tov": 22
  },
@@ -2717,6 +2910,7 @@
   "name": "Buddy Hield",
   "orb": 20,
   "pts": 273,
+  "stl": 20,
   "team": "CHI",
   "tov": 30
  },
@@ -2731,6 +2925,7 @@
   "name": "Jrue Holiday",
   "orb": 26,
   "pts": 313,
+  "stl": 28,
   "team": "POR",
   "tov": 50
  },
@@ -2745,6 +2940,7 @@
   "name": "Ron Holland",
   "orb": 30,
   "pts": 156,
+  "stl": 17,
   "team": "DET",
   "tov": 15
  },
@@ -2759,6 +2955,7 @@
   "name": "DaRon Holmes",
   "orb": 0,
   "pts": 3,
+  "stl": 2,
   "team": "DEN",
   "tov": 1
  },
@@ -2773,6 +2970,7 @@
   "name": "Chet Holmgren",
   "orb": 14,
   "pts": 36,
+  "stl": 2,
   "team": "OKC",
   "tov": 5
  },
@@ -2787,6 +2985,7 @@
   "name": "Bryce Hopkins",
   "orb": 5,
   "pts": 40,
+  "stl": 2,
   "team": "DEN",
   "tov": 6
  },
@@ -2801,6 +3000,7 @@
   "name": "Al Horford",
   "orb": 12,
   "pts": 103,
+  "stl": 7,
   "team": "GSW",
   "tov": 12
  },
@@ -2815,6 +3015,7 @@
   "name": "Jett Howard",
   "orb": 0,
   "pts": 15,
+  "stl": 1,
   "team": "DAL",
   "tov": 3
  },
@@ -2829,6 +3030,7 @@
   "name": "Kevin Huerter",
   "orb": 10,
   "pts": 261,
+  "stl": 21,
   "team": "DET",
   "tov": 44
  },
@@ -2843,6 +3045,7 @@
   "name": "Jay Huff",
   "orb": 10,
   "pts": 144,
+  "stl": 2,
   "team": "IND",
   "tov": 12
  },
@@ -2857,6 +3060,7 @@
   "name": "De'Andre Hunter",
   "orb": 22,
   "pts": 355,
+  "stl": 15,
   "team": "SAC",
   "tov": 37
  },
@@ -2871,6 +3075,7 @@
   "name": "Bones Hyland",
   "orb": 13,
   "pts": 357,
+  "stl": 24,
   "team": "MIN",
   "tov": 40
  },
@@ -2885,6 +3090,7 @@
   "name": "Oso Ighodaro",
   "orb": 34,
   "pts": 140,
+  "stl": 18,
   "team": "PHO",
   "tov": 34
  },
@@ -2899,6 +3105,7 @@
   "name": "Graham Ike",
   "orb": 16,
   "pts": 59,
+  "stl": 5,
   "team": "GSW",
   "tov": 9
  },
@@ -2913,6 +3120,7 @@
   "name": "Brandon Ingram",
   "orb": 4,
   "pts": 167,
+  "stl": 8,
   "team": "LAC",
   "tov": 31
  },
@@ -2927,6 +3135,7 @@
   "name": "Harrison Ingram",
   "orb": 0,
   "pts": 0,
+  "stl": 0,
   "team": "UTA",
   "tov": 0
  },
@@ -2941,6 +3150,7 @@
   "name": "Kyrie Irving",
   "orb": 17,
   "pts": 388,
+  "stl": 20,
   "team": "DAL",
   "tov": 27
  },
@@ -2955,6 +3165,7 @@
   "name": "GG Jackson II",
   "orb": 8,
   "pts": 80,
+  "stl": 4,
   "team": "MEM",
   "tov": 13
  },
@@ -2969,6 +3180,7 @@
   "name": "Isaiah Jackson",
   "orb": 45,
   "pts": 185,
+  "stl": 26,
   "team": "LAC",
   "tov": 27
  },
@@ -2983,6 +3195,7 @@
   "name": "Jaren Jackson Jr.",
   "orb": 4,
   "pts": 107,
+  "stl": 6,
   "team": "UTA",
   "tov": 17
  },
@@ -2997,6 +3210,7 @@
   "name": "Quenton Jackson",
   "orb": 12,
   "pts": 191,
+  "stl": 32,
   "team": "IND",
   "tov": 26
  },
@@ -3011,6 +3225,7 @@
   "name": "Trayce Jackson-Davis",
   "orb": 15,
   "pts": 49,
+  "stl": 11,
   "team": "TOR",
   "tov": 3
  },
@@ -3025,6 +3240,7 @@
   "name": "Kasparas Jakučionis",
   "orb": 15,
   "pts": 165,
+  "stl": 14,
   "team": "MIL",
   "tov": 32
  },
@@ -3039,6 +3255,7 @@
   "name": "Bronny James",
   "orb": 0,
   "pts": 8,
+  "stl": 0,
   "team": "LAL",
   "tov": 2
  },
@@ -3053,6 +3270,7 @@
   "name": "LeBron James",
   "orb": 11,
   "pts": 389,
+  "stl": 23,
   "team": "PHI",
   "tov": 54
  },
@@ -3067,6 +3285,7 @@
   "name": "Sion James",
   "orb": 16,
   "pts": 117,
+  "stl": 14,
   "team": "CHO",
   "tov": 26
  },
@@ -3081,6 +3300,7 @@
   "name": "Jaime Jaquez Jr.",
   "orb": 35,
   "pts": 354,
+  "stl": 15,
   "team": "MIL",
   "tov": 42
  },
@@ -3095,6 +3315,7 @@
   "name": "Joshua Jefferson",
   "orb": 0,
   "pts": 0,
+  "stl": 0,
   "team": "BRK",
   "tov": 0
  },
@@ -3109,6 +3330,7 @@
   "name": "Daniss Jenkins",
   "orb": 26,
   "pts": 405,
+  "stl": 26,
   "team": "DET",
   "tov": 51
  },
@@ -3123,6 +3345,7 @@
   "name": "Ty Jerome",
   "orb": 13,
   "pts": 416,
+  "stl": 20,
   "team": "MEM",
   "tov": 48
  },
@@ -3137,6 +3360,7 @@
   "name": "Isaiah Joe",
   "orb": 4,
   "pts": 226,
+  "stl": 23,
   "team": "DET",
   "tov": 19
  },
@@ -3151,6 +3375,7 @@
   "name": "AJ Johnson",
   "orb": 1,
   "pts": 7,
+  "stl": 1,
   "team": "NOP",
   "tov": 2
  },
@@ -3165,6 +3390,7 @@
   "name": "Cameron Johnson",
   "orb": 19,
   "pts": 279,
+  "stl": 31,
   "team": "DEN",
   "tov": 28
  },
@@ -3179,6 +3405,7 @@
   "name": "Chaney Johnson",
   "orb": 15,
   "pts": 65,
+  "stl": 8,
   "team": "BRK",
   "tov": 15
  },
@@ -3193,6 +3420,7 @@
   "name": "Jalen Johnson",
   "orb": 34,
   "pts": 413,
+  "stl": 16,
   "team": "ATL",
   "tov": 69
  },
@@ -3207,6 +3435,7 @@
   "name": "Keldon Johnson",
   "orb": 46,
   "pts": 208,
+  "stl": 17,
   "team": "SAS",
   "tov": 28
  },
@@ -3221,6 +3450,7 @@
   "name": "Keshad Johnson",
   "orb": 1,
   "pts": 0,
+  "stl": 0,
   "team": "MIA",
   "tov": 1
  },
@@ -3235,6 +3465,7 @@
   "name": "Morez Johnson Jr.",
   "orb": 50,
   "pts": 176,
+  "stl": 18,
   "team": "DAL",
   "tov": 30
  },
@@ -3249,6 +3480,7 @@
   "name": "Tre Johnson",
   "orb": 16,
   "pts": 211,
+  "stl": 12,
   "team": "WAS",
   "tov": 20
  },
@@ -3263,6 +3495,7 @@
   "name": "Nikola Jokić",
   "orb": 50,
   "pts": 625,
+  "stl": 39,
   "team": "DEN",
   "tov": 99
  },
@@ -3277,6 +3510,7 @@
   "name": "David Jones García",
   "orb": 1,
   "pts": 6,
+  "stl": 2,
   "team": "SAS",
   "tov": 2
  },
@@ -3292,6 +3526,7 @@
   "name": "Derrick Jones Jr.",
   "orb": 38,
   "pts": 272,
+  "stl": 27,
   "team": "DEN",
   "tov": 28
  },
@@ -3306,6 +3541,7 @@
   "name": "Herbert Jones",
   "orb": 25,
   "pts": 161,
+  "stl": 36,
   "team": "NOP",
   "tov": 34
  },
@@ -3320,6 +3556,7 @@
   "name": "Isaac Jones",
   "orb": 3,
   "pts": 6,
+  "stl": 0,
   "team": "DET",
   "tov": 2
  },
@@ -3334,6 +3571,7 @@
   "name": "Spencer Jones",
   "orb": 4,
   "pts": 38,
+  "stl": 2,
   "team": "DEN",
   "tov": 7
  },
@@ -3348,6 +3586,7 @@
   "name": "Tre Jones",
   "orb": 21,
   "pts": 349,
+  "stl": 28,
   "team": "CHI",
   "tov": 40
  },
@@ -3362,6 +3601,7 @@
   "name": "Tyus Jones",
   "orb": 3,
   "pts": 36,
+  "stl": 7,
   "team": "DEN",
   "tov": 11
  },
@@ -3376,6 +3616,7 @@
   "name": "DeAndre Jordan",
   "orb": 7,
   "pts": 30,
+  "stl": 3,
   "team": "NOP",
   "tov": 3
  },
@@ -3390,6 +3631,7 @@
   "name": "Nikola Jović",
   "orb": 12,
   "pts": 91,
+  "stl": 5,
   "team": "MIA",
   "tov": 15
  },
@@ -3404,6 +3646,7 @@
   "name": "Ryan Kalkbrenner",
   "orb": 75,
   "pts": 126,
+  "stl": 10,
   "team": "CHO",
   "tov": 25
  },
@@ -3418,6 +3661,7 @@
   "name": "Alex Karaban",
   "orb": 8,
   "pts": 7,
+  "stl": 2,
   "team": "SAC",
   "tov": 6
  },
@@ -3432,6 +3676,7 @@
   "name": "Luke Kennard",
   "orb": 10,
   "pts": 153,
+  "stl": 6,
   "team": "PHO",
   "tov": 9
  },
@@ -3446,6 +3691,7 @@
   "name": "Jayson Kent",
   "orb": 10,
   "pts": 87,
+  "stl": 8,
   "team": "POR",
   "tov": 12
  },
@@ -3460,6 +3706,7 @@
   "name": "Walker Kessler",
   "orb": 106,
   "pts": 339,
+  "stl": 28,
   "team": "LAL",
   "tov": 44
  },
@@ -3474,6 +3721,7 @@
   "name": "Corey Kispert",
   "orb": 17,
   "pts": 194,
+  "stl": 3,
   "team": "ATL",
   "tov": 14
  },
@@ -3488,6 +3736,7 @@
   "name": "Dalton Knecht",
   "orb": 3,
   "pts": 23,
+  "stl": 0,
   "team": "NYK",
   "tov": 4
  },
@@ -3502,6 +3751,7 @@
   "name": "Kon Knueppel",
   "orb": 0,
   "pts": 3,
+  "stl": 0,
   "team": "CHO",
   "tov": 2
  },
@@ -3516,6 +3766,7 @@
   "name": "Tyler Kolek",
   "orb": 14,
   "pts": 89,
+  "stl": 10,
   "team": "NYK",
   "tov": 15
  },
@@ -3530,6 +3781,7 @@
   "name": "Yanic Konan Niederhäuser",
   "orb": 5,
   "pts": 25,
+  "stl": 2,
   "team": "LAC",
   "tov": 9
  },
@@ -3544,6 +3796,7 @@
   "name": "Luke Kornet",
   "orb": 45,
   "pts": 98,
+  "stl": 4,
   "team": "SAS",
   "tov": 7
  },
@@ -3558,6 +3811,7 @@
   "name": "Vít Krejčí",
   "orb": 2,
   "pts": 19,
+  "stl": 3,
   "team": "POR",
   "tov": 2
  },
@@ -3572,6 +3826,7 @@
   "name": "Jonathan Kuminga",
   "orb": 41,
   "pts": 403,
+  "stl": 25,
   "team": "MIN",
   "tov": 52
  },
@@ -3586,6 +3841,7 @@
   "name": "Kyle Kuzma",
   "orb": 25,
   "pts": 310,
+  "stl": 16,
   "team": "MIL",
   "tov": 37
  },
@@ -3600,6 +3856,7 @@
   "name": "Jock Landale",
   "orb": 27,
   "pts": 102,
+  "stl": 5,
   "team": "ATL",
   "tov": 16
  },
@@ -3614,6 +3871,7 @@
   "name": "Chaz Lanier",
   "orb": 3,
   "pts": 63,
+  "stl": 2,
   "team": "DET",
   "tov": 1
  },
@@ -3628,6 +3886,7 @@
   "name": "Jake LaRavia",
   "orb": 48,
   "pts": 188,
+  "stl": 35,
   "team": "LAL",
   "tov": 25
  },
@@ -3642,6 +3901,7 @@
   "name": "Pelle Larsson",
   "orb": 25,
   "pts": 251,
+  "stl": 26,
   "team": "MIA",
   "tov": 45
  },
@@ -3656,6 +3916,7 @@
   "name": "Zach LaVine",
   "orb": 9,
   "pts": 383,
+  "stl": 19,
   "team": "SAC",
   "tov": 43
  },
@@ -3670,6 +3931,7 @@
   "name": "Tobi Lawal",
   "orb": 7,
   "pts": 11,
+  "stl": 1,
   "team": "DAL",
   "tov": 0
  },
@@ -3684,6 +3946,7 @@
   "name": "Yaxel Lendeborg",
   "orb": 70,
   "pts": 501,
+  "stl": 26,
   "team": "GSW",
   "tov": 84
  },
@@ -3698,6 +3961,7 @@
   "name": "Kawhi Leonard",
   "orb": 5,
   "pts": 39,
+  "stl": 7,
   "team": "TOR",
   "tov": 4
  },
@@ -3712,6 +3976,7 @@
   "name": "Malevy Leons",
   "orb": 2,
   "pts": 17,
+  "stl": 4,
   "team": "GSW",
   "tov": 1
  },
@@ -3726,6 +3991,7 @@
   "name": "Caris LeVert",
   "orb": 8,
   "pts": 29,
+  "stl": 4,
   "team": "MIL",
   "tov": 3
  },
@@ -3740,6 +4006,7 @@
   "name": "Damian Lillard",
   "orb": 7,
   "pts": 376,
+  "stl": 13,
   "team": "POR",
   "tov": 38
  },
@@ -3754,6 +4021,7 @@
   "name": "Kevon Looney",
   "orb": 10,
   "pts": 12,
+  "stl": 0,
   "team": "LAL",
   "tov": 0
  },
@@ -3768,6 +4036,7 @@
   "name": "Brook Lopez",
   "orb": 30,
   "pts": 332,
+  "stl": 14,
   "team": "LAC",
   "tov": 30
  },
@@ -3782,6 +4051,7 @@
   "name": "Karim López",
   "orb": 2,
   "pts": 9,
+  "stl": 0,
   "team": "MEM",
   "tov": 0
  },
@@ -3796,6 +4066,7 @@
   "name": "Caleb Love",
   "orb": 1,
   "pts": 8,
+  "stl": 1,
   "team": "PHI",
   "tov": 3
  },
@@ -3811,6 +4082,7 @@
   "name": "Lawson Lovering",
   "orb": 4,
   "pts": 7,
+  "stl": 2,
   "team": "MEM",
   "tov": 7
  },
@@ -3825,6 +4097,7 @@
   "name": "Trey Lyles",
   "orb": 39,
   "pts": 216,
+  "stl": 13,
   "team": "MIN",
   "tov": 23
  },
@@ -3839,6 +4112,7 @@
   "name": "Khaman Maluach",
   "orb": 62,
   "pts": 219,
+  "stl": 11,
   "team": "PHO",
   "tov": 33
  },
@@ -3853,6 +4127,7 @@
   "name": "Sandro Mamukelashvili",
   "orb": 26,
   "pts": 228,
+  "stl": 19,
   "team": "LAL",
   "tov": 22
  },
@@ -3868,6 +4143,7 @@
   "name": "Terance Mann",
   "orb": 3,
   "pts": 14,
+  "stl": 6,
   "team": "NOP",
   "tov": 2
  },
@@ -3882,6 +4158,7 @@
   "name": "Tre Mann",
   "orb": 0,
   "pts": 12,
+  "stl": 5,
   "team": "WAS",
   "tov": 3
  },
@@ -3896,6 +4173,7 @@
   "name": "Chris Mañon",
   "orb": 1,
   "pts": 2,
+  "stl": 0,
   "team": "LAL",
   "tov": 0
  },
@@ -3910,6 +4188,7 @@
   "name": "Aday Mara",
   "orb": 73,
   "pts": 240,
+  "stl": 5,
   "team": "OKC",
   "tov": 35
  },
@@ -3924,6 +4203,7 @@
   "name": "Lauri Markkanen",
   "orb": 18,
   "pts": 220,
+  "stl": 9,
   "team": "UTA",
   "tov": 21
  },
@@ -3938,6 +4218,7 @@
   "name": "Bogoljub Markovic",
   "orb": 1,
   "pts": 2,
+  "stl": 0,
   "team": "MIL",
   "tov": 0
  },
@@ -3952,6 +4233,7 @@
   "name": "Naji Marshall",
   "orb": 20,
   "pts": 251,
+  "stl": 38,
   "team": "DAL",
   "tov": 37
  },
@@ -3966,6 +4248,7 @@
   "name": "Alijah Martin",
   "orb": 16,
   "pts": 126,
+  "stl": 11,
   "team": "TOR",
   "tov": 23
  },
@@ -3980,6 +4263,7 @@
   "name": "Caleb Martin",
   "orb": 19,
   "pts": 129,
+  "stl": 25,
   "team": "DAL",
   "tov": 14
  },
@@ -3994,6 +4278,7 @@
   "name": "Nick Martinelli",
   "orb": 5,
   "pts": 21,
+  "stl": 0,
   "team": "LAC",
   "tov": 3
  },
@@ -4008,6 +4293,7 @@
   "name": "Jahmai Mashack",
   "orb": 10,
   "pts": 21,
+  "stl": 13,
   "team": "MEM",
   "tov": 7
  },
@@ -4022,6 +4308,7 @@
   "name": "Bennedict Mathurin",
   "orb": 10,
   "pts": 66,
+  "stl": 4,
   "team": "NOP",
   "tov": 11
  },
@@ -4036,6 +4323,7 @@
   "name": "Karlo Matković",
   "orb": 18,
   "pts": 112,
+  "stl": 10,
   "team": "NOP",
   "tov": 20
  },
@@ -4050,6 +4338,7 @@
   "name": "Tyrese Maxey",
   "orb": 12,
   "pts": 662,
+  "stl": 32,
   "team": "PHI",
   "tov": 50
  },
@@ -4064,6 +4353,7 @@
   "name": "Miles McBride",
   "orb": 12,
   "pts": 140,
+  "stl": 14,
   "team": "NYK",
   "tov": 6
  },
@@ -4078,6 +4368,7 @@
   "name": "Jared McCain",
   "orb": 13,
   "pts": 403,
+  "stl": 22,
   "team": "OKC",
   "tov": 34
  },
@@ -4092,6 +4383,7 @@
   "name": "CJ McCollum",
   "orb": 10,
   "pts": 203,
+  "stl": 16,
   "team": "ATL",
   "tov": 26
  },
@@ -4106,6 +4398,7 @@
   "name": "T.J. McConnell",
   "orb": 6,
   "pts": 102,
+  "stl": 17,
   "team": "IND",
   "tov": 18
  },
@@ -4120,6 +4413,7 @@
   "name": "Jaden McDaniels",
   "orb": 52,
   "pts": 489,
+  "stl": 41,
   "team": "MIN",
   "tov": 67
  },
@@ -4134,6 +4428,7 @@
   "name": "Bryce McGowens",
   "orb": 4,
   "pts": 96,
+  "stl": 15,
   "team": "NOP",
   "tov": 8
  },
@@ -4148,6 +4443,7 @@
   "name": "Jordan McLaughlin",
   "orb": 16,
   "pts": 59,
+  "stl": 19,
   "team": "SAS",
   "tov": 9
  },
@@ -4162,6 +4458,7 @@
   "name": "Liam McNeeley",
   "orb": 3,
   "pts": 28,
+  "stl": 1,
   "team": "CHO",
   "tov": 5
  },
@@ -4176,6 +4473,7 @@
   "name": "De'Anthony Melton",
   "orb": 22,
   "pts": 240,
+  "stl": 37,
   "team": "GSW",
   "tov": 45
  },
@@ -4190,6 +4488,7 @@
   "name": "Sam Merrill",
   "orb": 18,
   "pts": 181,
+  "stl": 25,
   "team": "CLE",
   "tov": 11
  },
@@ -4204,6 +4503,7 @@
   "name": "Khris Middleton",
   "orb": 4,
   "pts": 73,
+  "stl": 11,
   "team": "WAS",
   "tov": 18
  },
@@ -4218,6 +4518,7 @@
   "name": "Baba Miller",
   "orb": 8,
   "pts": 87,
+  "stl": 8,
   "team": "LAC",
   "tov": 18
  },
@@ -4232,6 +4533,7 @@
   "name": "Brandon Miller",
   "orb": 33,
   "pts": 478,
+  "stl": 23,
   "team": "CHO",
   "tov": 59
  },
@@ -4246,6 +4548,7 @@
   "name": "Leonard Miller",
   "orb": 16,
   "pts": 93,
+  "stl": 7,
   "team": "CHI",
   "tov": 12
  },
@@ -4260,6 +4563,7 @@
   "name": "Riley Minix",
   "orb": 4,
   "pts": 12,
+  "stl": 0,
   "team": "CLE",
   "tov": 0
  },
@@ -4274,6 +4578,7 @@
   "name": "Josh Minott",
   "orb": 3,
   "pts": 37,
+  "stl": 8,
   "team": "BRK",
   "tov": 5
  },
@@ -4288,6 +4593,7 @@
   "name": "Yves Missi",
   "orb": 58,
   "pts": 91,
+  "stl": 8,
   "team": "NOP",
   "tov": 13
  },
@@ -4302,6 +4608,7 @@
   "name": "Ajay Mitchell",
   "orb": 17,
   "pts": 429,
+  "stl": 26,
   "team": "OKC",
   "tov": 42
  },
@@ -4316,6 +4623,7 @@
   "name": "Davion Mitchell",
   "orb": 15,
   "pts": 409,
+  "stl": 31,
   "team": "MIA",
   "tov": 71
  },
@@ -4330,6 +4638,7 @@
   "name": "Dillon Mitchell",
   "orb": 0,
   "pts": 2,
+  "stl": 0,
   "team": "BOS",
   "tov": 0
  },
@@ -4344,6 +4653,7 @@
   "name": "Donovan Mitchell",
   "orb": 14,
   "pts": 682,
+  "stl": 42,
   "team": "CLE",
   "tov": 75
  },
@@ -4358,6 +4668,7 @@
   "name": "Evan Mobley",
   "orb": 35,
   "pts": 278,
+  "stl": 9,
   "team": "CLE",
   "tov": 28
  },
@@ -4372,6 +4683,7 @@
   "name": "Jonathan Mogbo",
   "orb": 5,
   "pts": 15,
+  "stl": 4,
   "team": "SAC",
   "tov": 3
  },
@@ -4386,6 +4698,7 @@
   "name": "Malik Monk",
   "orb": 4,
   "pts": 170,
+  "stl": 12,
   "team": "SAC",
   "tov": 37
  },
@@ -4400,6 +4713,7 @@
   "name": "Alex Morales",
   "orb": 6,
   "pts": 17,
+  "stl": 3,
   "team": "ORL",
   "tov": 3
  },
@@ -4414,6 +4728,7 @@
   "name": "Ja Morant",
   "orb": 14,
   "pts": 244,
+  "stl": 14,
   "team": "POR",
   "tov": 40
  },
@@ -4429,6 +4744,7 @@
   "name": "Trey Murphy III",
   "orb": 18,
   "pts": 320,
+  "stl": 28,
   "team": "BRK",
   "tov": 32
  },
@@ -4443,6 +4759,7 @@
   "name": "Collin Murray-Boyles",
   "orb": 38,
   "pts": 217,
+  "stl": 32,
   "team": "TOR",
   "tov": 37
  },
@@ -4458,6 +4775,7 @@
   "name": "Dejounte Murray",
   "orb": 9,
   "pts": 168,
+  "stl": 17,
   "team": "PHO",
   "tov": 32
  },
@@ -4472,6 +4790,7 @@
   "name": "Jamal Murray",
   "orb": 11,
   "pts": 651,
+  "stl": 35,
   "team": "DEN",
   "tov": 60
  },
@@ -4486,6 +4805,7 @@
   "name": "Keegan Murray",
   "orb": 19,
   "pts": 183,
+  "stl": 15,
   "team": "SAC",
   "tov": 20
  },
@@ -4500,6 +4820,7 @@
   "name": "Kris Murray",
   "orb": 32,
   "pts": 105,
+  "stl": 25,
   "team": "MEM",
   "tov": 15
  },
@@ -4514,6 +4835,7 @@
   "name": "Svi Mykhailiuk",
   "orb": 11,
   "pts": 168,
+  "stl": 13,
   "team": "UTA",
   "tov": 21
  },
@@ -4528,6 +4850,7 @@
   "name": "Larry Nance Jr.",
   "orb": 17,
   "pts": 104,
+  "stl": 14,
   "team": "IND",
   "tov": 11
  },
@@ -4542,6 +4865,7 @@
   "name": "Pete Nance",
   "orb": 9,
   "pts": 73,
+  "stl": 4,
   "team": "MIL",
   "tov": 8
  },
@@ -4556,6 +4880,7 @@
   "name": "Grant Nelson",
   "orb": 21,
   "pts": 31,
+  "stl": 4,
   "team": "BRK",
   "tov": 6
  },
@@ -4570,6 +4895,7 @@
   "name": "Andrew Nembhard",
   "orb": 8,
   "pts": 302,
+  "stl": 19,
   "team": "IND",
   "tov": 57
  },
@@ -4584,6 +4910,7 @@
   "name": "Ryan Nembhard",
   "orb": 2,
   "pts": 47,
+  "stl": 6,
   "team": "DEN",
   "tov": 13
  },
@@ -4598,6 +4925,7 @@
   "name": "Aaron Nesmith",
   "orb": 18,
   "pts": 301,
+  "stl": 18,
   "team": "IND",
   "tov": 34
  },
@@ -4612,6 +4940,7 @@
   "name": "Asa Newell",
   "orb": 4,
   "pts": 18,
+  "stl": 1,
   "team": "ATL",
   "tov": 4
  },
@@ -4626,6 +4955,7 @@
   "name": "Georges Niang",
   "orb": 19,
   "pts": 170,
+  "stl": 11,
   "team": "GSW",
   "tov": 28
  },
@@ -4640,6 +4970,7 @@
   "name": "Tyler Nickel",
   "orb": 0,
   "pts": 5,
+  "stl": 0,
   "team": "NYK",
   "tov": 1
  },
@@ -4654,6 +4985,7 @@
   "name": "Zeke Nnaji",
   "orb": 2,
   "pts": 15,
+  "stl": 2,
   "team": "DEN",
   "tov": 1
  },
@@ -4668,6 +5000,7 @@
   "name": "Jusuf Nurkić",
   "orb": 12,
   "pts": 75,
+  "stl": 13,
   "team": "UTA",
   "tov": 33
  },
@@ -4682,6 +5015,7 @@
   "name": "Josh Okogie",
   "orb": 22,
   "pts": 107,
+  "stl": 24,
   "team": "UTA",
   "tov": 29
  },
@@ -4696,6 +5030,7 @@
   "name": "Onyeka Okongwu",
   "orb": 52,
   "pts": 383,
+  "stl": 23,
   "team": "ATL",
   "tov": 36
  },
@@ -4710,6 +5045,7 @@
   "name": "Ebuka Okorie",
   "orb": 0,
   "pts": 51,
+  "stl": 6,
   "team": "DET",
   "tov": 6
  },
@@ -4724,6 +5060,7 @@
   "name": "Isaac Okoro",
   "orb": 32,
   "pts": 225,
+  "stl": 25,
   "team": "CHI",
   "tov": 23
  },
@@ -4738,6 +5075,7 @@
   "name": "Felix Okpara",
   "orb": 0,
   "pts": 7,
+  "stl": 0,
   "team": "WAS",
   "tov": 0
  },
@@ -4752,6 +5090,7 @@
   "name": "Norchad Omier",
   "orb": 21,
   "pts": 39,
+  "stl": 5,
   "team": "CLE",
   "tov": 7
  },
@@ -4766,6 +5105,7 @@
   "name": "Royce O'Neale",
   "orb": 10,
   "pts": 89,
+  "stl": 9,
   "team": "CHO",
   "tov": 10
  },
@@ -4780,6 +5120,7 @@
   "name": "Kelly Oubre Jr.",
   "orb": 20,
   "pts": 335,
+  "stl": 24,
   "team": "IND",
   "tov": 20
  },
@@ -4794,6 +5135,7 @@
   "name": "Gary Payton II",
   "orb": 19,
   "pts": 122,
+  "stl": 20,
   "team": "GSW",
   "tov": 21
  },
@@ -4808,6 +5150,7 @@
   "name": "Koa Peat",
   "orb": 5,
   "pts": 37,
+  "stl": 0,
   "team": "PHO",
   "tov": 2
  },
@@ -4822,6 +5165,7 @@
   "name": "Micah Peavy",
   "orb": 23,
   "pts": 57,
+  "stl": 11,
   "team": "OKC",
   "tov": 5
  },
@@ -4836,6 +5180,7 @@
   "name": "Darryn Peterson",
   "orb": 30,
   "pts": 422,
+  "stl": 33,
   "team": "UTA",
   "tov": 55
  },
@@ -4850,6 +5195,7 @@
   "name": "Drew Peterson",
   "orb": 1,
   "pts": 2,
+  "stl": 0,
   "team": "CHI",
   "tov": 0
  },
@@ -4864,6 +5210,7 @@
   "name": "Labaron Philon Jr.",
   "orb": 2,
   "pts": 70,
+  "stl": 4,
   "team": "PHI",
   "tov": 10
  },
@@ -4878,6 +5225,7 @@
   "name": "Jalen Pickett",
   "orb": 1,
   "pts": 18,
+  "stl": 2,
   "team": "LAC",
   "tov": 2
  },
@@ -4892,6 +5240,7 @@
   "name": "Jaron Pierre Jr.",
   "orb": 7,
   "pts": 43,
+  "stl": 3,
   "team": "NOP",
   "tov": 5
  },
@@ -4906,6 +5255,7 @@
   "name": "Scotty Pippen Jr.",
   "orb": 7,
   "pts": 70,
+  "stl": 8,
   "team": "MEM",
   "tov": 17
  },
@@ -4920,6 +5270,7 @@
   "name": "Daeqwon Plowden",
   "orb": 7,
   "pts": 53,
+  "stl": 6,
   "team": "SAC",
   "tov": 4
  },
@@ -4934,6 +5285,7 @@
   "name": "Mason Plumlee",
   "orb": 1,
   "pts": 2,
+  "stl": 1,
   "team": "SAC",
   "tov": 3
  },
@@ -4948,6 +5300,7 @@
   "name": "Brandin Podziemski",
   "orb": 26,
   "pts": 416,
+  "stl": 26,
   "team": "GSW",
   "tov": 48
  },
@@ -4962,6 +5315,7 @@
   "name": "Jakob Poeltl",
   "orb": 65,
   "pts": 264,
+  "stl": 26,
   "team": "TOR",
   "tov": 36
  },
@@ -4977,6 +5331,7 @@
   "name": "Jordan Poole",
   "orb": 10,
   "pts": 269,
+  "stl": 15,
   "team": "BRK",
   "tov": 28
  },
@@ -4991,6 +5346,7 @@
   "name": "Craig Porter Jr.",
   "orb": 16,
   "pts": 40,
+  "stl": 9,
   "team": "CLE",
   "tov": 15
  },
@@ -5005,6 +5361,7 @@
   "name": "Kevin Porter Jr.",
   "orb": 10,
   "pts": 85,
+  "stl": 6,
   "team": "ORL",
   "tov": 15
  },
@@ -5020,6 +5377,7 @@
   "name": "Michael Porter Jr.",
   "orb": 17,
   "pts": 527,
+  "stl": 27,
   "team": "NOP",
   "tov": 51
  },
@@ -5034,6 +5392,7 @@
   "name": "Bobby Portis",
   "orb": 27,
   "pts": 198,
+  "stl": 18,
   "team": "MIA",
   "tov": 23
  },
@@ -5048,6 +5407,7 @@
   "name": "Quinten Post",
   "orb": 11,
   "pts": 59,
+  "stl": 5,
   "team": "MEM",
   "tov": 8
  },
@@ -5062,6 +5422,7 @@
   "name": "Micah Potter",
   "orb": 10,
   "pts": 45,
+  "stl": 3,
   "team": "POR",
   "tov": 8
  },
@@ -5076,6 +5437,7 @@
   "name": "Drake Powell",
   "orb": 1,
   "pts": 10,
+  "stl": 0,
   "team": "BRK",
   "tov": 3
  },
@@ -5090,6 +5452,7 @@
   "name": "Norman Powell",
   "orb": 6,
   "pts": 373,
+  "stl": 21,
   "team": "CHI",
   "tov": 37
  },
@@ -5104,6 +5467,7 @@
   "name": "Taurean Prince",
   "orb": 0,
   "pts": 6,
+  "stl": 2,
   "team": "DET",
   "tov": 0
  },
@@ -5118,6 +5482,7 @@
   "name": "Payton Pritchard",
   "orb": 22,
   "pts": 345,
+  "stl": 17,
   "team": "BOS",
   "tov": 37
  },
@@ -5132,6 +5497,7 @@
   "name": "Tyrese Proctor",
   "orb": 16,
   "pts": 185,
+  "stl": 8,
   "team": "CLE",
   "tov": 19
  },
@@ -5146,6 +5512,7 @@
   "name": "Olivier-Maxence Prosper",
   "orb": 14,
   "pts": 106,
+  "stl": 3,
   "team": "MEM",
   "tov": 10
  },
@@ -5160,6 +5527,7 @@
   "name": "Zyon Pullin",
   "orb": 4,
   "pts": 74,
+  "stl": 6,
   "team": "MIN",
   "tov": 4
  },
@@ -5174,6 +5542,7 @@
   "name": "Derik Queen",
   "orb": 45,
   "pts": 340,
+  "stl": 27,
   "team": "NOP",
   "tov": 67
  },
@@ -5188,6 +5557,7 @@
   "name": "Neemias Queta",
   "orb": 70,
   "pts": 279,
+  "stl": 11,
   "team": "BOS",
   "tov": 47
  },
@@ -5202,6 +5572,7 @@
   "name": "Immanuel Quickley",
   "orb": 18,
   "pts": 411,
+  "stl": 17,
   "team": "TOR",
   "tov": 36
  },
@@ -5216,6 +5587,7 @@
   "name": "Julius Randle",
   "orb": 42,
   "pts": 619,
+  "stl": 28,
   "team": "BRK",
   "tov": 99
  },
@@ -5230,6 +5602,7 @@
   "name": "Maxime Raynaud",
   "orb": 5,
   "pts": 53,
+  "stl": 1,
   "team": "SAC",
   "tov": 9
  },
@@ -5244,6 +5617,7 @@
   "name": "Duop Reath",
   "orb": 2,
   "pts": 21,
+  "stl": 0,
   "team": "PHO",
   "tov": 2
  },
@@ -5258,6 +5632,7 @@
   "name": "Austin Reaves",
   "orb": 15,
   "pts": 569,
+  "stl": 24,
   "team": "LAL",
   "tov": 71
  },
@@ -5272,6 +5647,7 @@
   "name": "Tarris Reed Jr.",
   "orb": 24,
   "pts": 39,
+  "stl": 3,
   "team": "SAS",
   "tov": 15
  },
@@ -5286,6 +5662,7 @@
   "name": "Paul Reed",
   "orb": 58,
   "pts": 237,
+  "stl": 28,
   "team": "DET",
   "tov": 31
  },
@@ -5300,6 +5677,7 @@
   "name": "Julian Reese",
   "orb": 3,
   "pts": 6,
+  "stl": 1,
   "team": "NOP",
   "tov": 1
  },
@@ -5314,6 +5692,7 @@
   "name": "Naz Reid",
   "orb": 34,
   "pts": 460,
+  "stl": 25,
   "team": "CHO",
   "tov": 75
  },
@@ -5328,6 +5707,7 @@
   "name": "Jase Richardson",
   "orb": 7,
   "pts": 79,
+  "stl": 11,
   "team": "ORL",
   "tov": 11
  },
@@ -5342,6 +5722,7 @@
   "name": "Nick Richards",
   "orb": 0,
   "pts": 17,
+  "stl": 1,
   "team": "MIA",
   "tov": 5
  },
@@ -5356,6 +5737,7 @@
   "name": "Will Richard",
   "orb": 30,
   "pts": 144,
+  "stl": 18,
   "team": "GSW",
   "tov": 16
  },
@@ -5370,6 +5752,7 @@
   "name": "Will Riley",
   "orb": 12,
   "pts": 110,
+  "stl": 8,
   "team": "WAS",
   "tov": 7
  },
@@ -5384,6 +5767,7 @@
   "name": "Zaccharie Risacher",
   "orb": 41,
   "pts": 250,
+  "stl": 28,
   "team": "DAL",
   "tov": 24
  },
@@ -5398,6 +5782,7 @@
   "name": "Duncan Robinson",
   "orb": 3,
   "pts": 308,
+  "stl": 22,
   "team": "DET",
   "tov": 21
  },
@@ -5412,6 +5797,7 @@
   "name": "Mitchell Robinson",
   "orb": 50,
   "pts": 110,
+  "stl": 15,
   "team": "BOS",
   "tov": 18
  },
@@ -5426,6 +5812,7 @@
   "name": "Ryan Rollins",
   "orb": 21,
   "pts": 322,
+  "stl": 32,
   "team": "MIL",
   "tov": 66
  },
@@ -5440,6 +5827,7 @@
   "name": "Rayan Rupert",
   "orb": 4,
   "pts": 12,
+  "stl": 2,
   "team": "PHI",
   "tov": 2
  },
@@ -5454,6 +5842,7 @@
   "name": "Cormac Ryan",
   "orb": 2,
   "pts": 13,
+  "stl": 1,
   "team": "MIL",
   "tov": 2
  },
@@ -5468,6 +5857,7 @@
   "name": "Domantas Sabonis",
   "orb": 107,
   "pts": 353,
+  "stl": 13,
   "team": "SAC",
   "tov": 77
  },
@@ -5482,6 +5872,7 @@
   "name": "Tidjane Salaün",
   "orb": 21,
   "pts": 125,
+  "stl": 11,
   "team": "CHO",
   "tov": 10
  },
@@ -5496,6 +5887,7 @@
   "name": "Kobe Sanders",
   "orb": 13,
   "pts": 161,
+  "stl": 18,
   "team": "LAC",
   "tov": 24
  },
@@ -5510,6 +5902,7 @@
   "name": "Gui Santos",
   "orb": 30,
   "pts": 204,
+  "stl": 13,
   "team": "GSW",
   "tov": 28
  },
@@ -5524,6 +5917,7 @@
   "name": "Ben Saraf",
   "orb": 0,
   "pts": 6,
+  "stl": 0,
   "team": "BRK",
   "tov": 1
  },
@@ -5538,6 +5932,7 @@
   "name": "Alex Sarr",
   "orb": 40,
   "pts": 281,
+  "stl": 18,
   "team": "WAS",
   "tov": 30
  },
@@ -5552,6 +5947,7 @@
   "name": "Marcus Sasser",
   "orb": 5,
   "pts": 61,
+  "stl": 2,
   "team": "DAL",
   "tov": 9
  },
@@ -5566,6 +5962,7 @@
   "name": "Baylor Scheierman",
   "orb": 34,
   "pts": 191,
+  "stl": 24,
   "team": "BOS",
   "tov": 30
  },
@@ -5580,6 +5977,7 @@
   "name": "Dennis Schröder",
   "orb": 7,
   "pts": 128,
+  "stl": 11,
   "team": "CHO",
   "tov": 34
  },
@@ -5594,6 +5992,7 @@
   "name": "Jaylin Sellers",
   "orb": 3,
   "pts": 48,
+  "stl": 7,
   "team": "CHI",
   "tov": 4
  },
@@ -5608,6 +6007,7 @@
   "name": "Alperen Şengün",
   "orb": 75,
   "pts": 555,
+  "stl": 22,
   "team": "HOU",
   "tov": 69
  },
@@ -5622,6 +6022,7 @@
   "name": "Brice Sensabaugh",
   "orb": 22,
   "pts": 360,
+  "stl": 16,
   "team": "UTA",
   "tov": 43
  },
@@ -5636,6 +6037,7 @@
   "name": "Collin Sexton",
   "orb": 19,
   "pts": 272,
+  "stl": 16,
   "team": "LAL",
   "tov": 41
  },
@@ -5650,6 +6052,7 @@
   "name": "Landry Shamet",
   "orb": 17,
   "pts": 313,
+  "stl": 17,
   "team": "NYK",
   "tov": 25
  },
@@ -5664,6 +6067,7 @@
   "name": "Terrence Shannon Jr.",
   "orb": 11,
   "pts": 300,
+  "stl": 12,
   "team": "MIN",
   "tov": 38
  },
@@ -5678,6 +6082,7 @@
   "name": "Day'Ron Sharpe",
   "orb": 107,
   "pts": 243,
+  "stl": 33,
   "team": "BRK",
   "tov": 44
  },
@@ -5692,6 +6097,7 @@
   "name": "Emanuel Sharp",
   "orb": 8,
   "pts": 138,
+  "stl": 21,
   "team": "SAC",
   "tov": 17
  },
@@ -5706,6 +6112,7 @@
   "name": "Jamal Shead",
   "orb": 10,
   "pts": 207,
+  "stl": 24,
   "team": "TOR",
   "tov": 45
  },
@@ -5720,6 +6127,7 @@
   "name": "Ben Sheppard",
   "orb": 1,
   "pts": 3,
+  "stl": 0,
   "team": "IND",
   "tov": 0
  },
@@ -5734,6 +6142,7 @@
   "name": "Reed Sheppard",
   "orb": 6,
   "pts": 230,
+  "stl": 31,
   "team": "HOU",
   "tov": 21
  },
@@ -5748,6 +6157,7 @@
   "name": "Pascal Siakam",
   "orb": 28,
   "pts": 570,
+  "stl": 22,
   "team": "IND",
   "tov": 43
  },
@@ -5762,6 +6172,7 @@
   "name": "Anfernee Simons",
   "orb": 9,
   "pts": 265,
+  "stl": 12,
   "team": "PHI",
   "tov": 14
  },
@@ -5776,6 +6187,7 @@
   "name": "Jericho Sims",
   "orb": 12,
   "pts": 19,
+  "stl": 3,
   "team": "MIL",
   "tov": 9
  },
@@ -5790,6 +6202,7 @@
   "name": "Jalen Slawson",
   "orb": 30,
   "pts": 111,
+  "stl": 21,
   "team": "IND",
   "tov": 17
  },
@@ -5804,6 +6217,7 @@
   "name": "Javon Small",
   "orb": 14,
   "pts": 188,
+  "stl": 10,
   "team": "MEM",
   "tov": 29
  },
@@ -5818,6 +6232,7 @@
   "name": "Marcus Smart",
   "orb": 13,
   "pts": 162,
+  "stl": 16,
   "team": "HOU",
   "tov": 43
  },
@@ -5832,6 +6247,7 @@
   "name": "Braden Smith",
   "orb": 3,
   "pts": 67,
+  "stl": 13,
   "team": "IND",
   "tov": 17
  },
@@ -5846,6 +6262,7 @@
   "name": "Dru Smith",
   "orb": 6,
   "pts": 28,
+  "stl": 12,
   "team": "MIA",
   "tov": 10
  },
@@ -5860,6 +6277,7 @@
   "name": "Jalen Smith",
   "orb": 59,
   "pts": 308,
+  "stl": 16,
   "team": "CHI",
   "tov": 34
  },
@@ -5874,6 +6292,7 @@
   "name": "Jabari Smith Jr.",
   "orb": 44,
   "pts": 431,
+  "stl": 17,
   "team": "HOU",
   "tov": 25
  },
@@ -5888,6 +6307,7 @@
   "name": "Malachi Smith",
   "orb": 3,
   "pts": 26,
+  "stl": 5,
   "team": "TOR",
   "tov": 1
  },
@@ -5902,6 +6322,7 @@
   "name": "Tolu Smith",
   "orb": 29,
   "pts": 53,
+  "stl": 3,
   "team": "DET",
   "tov": 10
  },
@@ -5916,6 +6337,7 @@
   "name": "Cam Spencer",
   "orb": 21,
   "pts": 403,
+  "stl": 29,
   "team": "MEM",
   "tov": 53
  },
@@ -5930,6 +6352,7 @@
   "name": "Pat Spencer",
   "orb": 2,
   "pts": 5,
+  "stl": 3,
   "team": "PHO",
   "tov": 4
  },
@@ -5944,6 +6367,7 @@
   "name": "Hannes Steinbach",
   "orb": 16,
   "pts": 30,
+  "stl": 1,
   "team": "CHO",
   "tov": 4
  },
@@ -5958,6 +6382,7 @@
   "name": "Isaiah Stewart",
   "orb": 40,
   "pts": 237,
+  "stl": 4,
   "team": "MEM",
   "tov": 27
  },
@@ -5972,6 +6397,7 @@
   "name": "Bennett Stirtz",
   "orb": 5,
   "pts": 233,
+  "stl": 22,
   "team": "OKC",
   "tov": 11
  },
@@ -5986,6 +6412,7 @@
   "name": "Julian Strawther",
   "orb": 4,
   "pts": 98,
+  "stl": 5,
   "team": "DEN",
   "tov": 12
  },
@@ -6000,6 +6427,7 @@
   "name": "Max Strus",
   "orb": 19,
   "pts": 146,
+  "stl": 14,
   "team": "LAC",
   "tov": 22
  },
@@ -6014,6 +6442,7 @@
   "name": "Jalen Suggs",
   "orb": 23,
   "pts": 245,
+  "stl": 26,
   "team": "ORL",
   "tov": 62
  },
@@ -6028,6 +6457,7 @@
   "name": "Dailyn Swain",
   "orb": 2,
   "pts": 31,
+  "stl": 4,
   "team": "CHI",
   "tov": 8
  },
@@ -6042,6 +6472,7 @@
   "name": "Jae'Sean Tate",
   "orb": 7,
   "pts": 10,
+  "stl": 2,
   "team": "HOU",
   "tov": 6
  },
@@ -6056,6 +6487,7 @@
   "name": "Jayson Tatum",
   "orb": 24,
   "pts": 686,
+  "stl": 26,
   "team": "BOS",
   "tov": 87
  },
@@ -6070,6 +6502,7 @@
   "name": "Dalen Terry",
   "orb": 0,
   "pts": 2,
+  "stl": 1,
   "team": "OKC",
   "tov": 2
  },
@@ -6084,6 +6517,7 @@
   "name": "Adou Thiero",
   "orb": 8,
   "pts": 30,
+  "stl": 7,
   "team": "LAL",
   "tov": 5
  },
@@ -6098,6 +6532,7 @@
   "name": "Cam Thomas",
   "orb": 2,
   "pts": 77,
+  "stl": 3,
   "team": "UTA",
   "tov": 3
  },
@@ -6112,6 +6547,7 @@
   "name": "Meleek Thomas",
   "orb": 21,
   "pts": 276,
+  "stl": 25,
   "team": "CLE",
   "tov": 26
  },
@@ -6126,6 +6562,7 @@
   "name": "Amen Thompson",
   "orb": 71,
   "pts": 462,
+  "stl": 24,
   "team": "HOU",
   "tov": 44
  },
@@ -6140,6 +6577,7 @@
   "name": "Ausar Thompson",
   "orb": 64,
   "pts": 297,
+  "stl": 38,
   "team": "DET",
   "tov": 59
  },
@@ -6154,6 +6592,7 @@
   "name": "Klay Thompson",
   "orb": 4,
   "pts": 370,
+  "stl": 9,
   "team": "MIA",
   "tov": 22
  },
@@ -6168,6 +6607,7 @@
   "name": "Bruce Thornton",
   "orb": 1,
   "pts": 37,
+  "stl": 1,
   "team": "HOU",
   "tov": 3
  },
@@ -6182,6 +6622,7 @@
   "name": "Matisse Thybulle",
   "orb": 16,
   "pts": 182,
+  "stl": 62,
   "team": "LAL",
   "tov": 27
  },
@@ -6196,6 +6637,7 @@
   "name": "Drew Timme",
   "orb": 0,
   "pts": 0,
+  "stl": 0,
   "team": "PHO",
   "tov": 0
  },
@@ -6210,6 +6652,7 @@
   "name": "John Tonje",
   "orb": 3,
   "pts": 19,
+  "stl": 0,
   "team": "POR",
   "tov": 1
  },
@@ -6224,6 +6667,7 @@
   "name": "Nikola Topić",
   "orb": 3,
   "pts": 33,
+  "stl": 3,
   "team": "OKC",
   "tov": 9
  },
@@ -6238,6 +6682,7 @@
   "name": "Obi Toppin",
   "orb": 15,
   "pts": 266,
+  "stl": 9,
   "team": "IND",
   "tov": 24
  },
@@ -6252,6 +6697,7 @@
   "name": "Karl-Anthony Towns",
   "orb": 79,
   "pts": 554,
+  "stl": 21,
   "team": "NYK",
   "tov": 74
  },
@@ -6266,6 +6712,7 @@
   "name": "Nolan Traoré",
   "orb": 6,
   "pts": 180,
+  "stl": 16,
   "team": "BRK",
   "tov": 20
  },
@@ -6280,6 +6727,7 @@
   "name": "Gary Trent Jr.",
   "orb": 3,
   "pts": 69,
+  "stl": 10,
   "team": "MIL",
   "tov": 4
  },
@@ -6294,6 +6742,7 @@
   "name": "Oscar Tshiebwe",
   "orb": 19,
   "pts": 31,
+  "stl": 3,
   "team": "HOU",
   "tov": 5
  },
@@ -6308,6 +6757,7 @@
   "name": "Myles Turner",
   "orb": 33,
   "pts": 150,
+  "stl": 10,
   "team": "MIL",
   "tov": 39
  },
@@ -6322,6 +6772,7 @@
   "name": "Jaylon Tyson",
   "orb": 12,
   "pts": 113,
+  "stl": 11,
   "team": "CLE",
   "tov": 25
  },
@@ -6336,6 +6787,7 @@
   "name": "Ernest Udeh Jr.",
   "orb": 0,
   "pts": 0,
+  "stl": 1,
   "team": "CLE",
   "tov": 1
  },
@@ -6350,6 +6802,7 @@
   "name": "John Ukomadu",
   "orb": 1,
   "pts": 1,
+  "stl": 0,
   "team": "WAS",
   "tov": 0
  },
@@ -6364,6 +6817,7 @@
   "name": "Jarred Vanderbilt",
   "orb": 26,
   "pts": 29,
+  "stl": 14,
   "team": "LAL",
   "tov": 10
  },
@@ -6378,6 +6832,7 @@
   "name": "Fred VanVleet",
   "orb": 7,
   "pts": 283,
+  "stl": 34,
   "team": "HOU",
   "tov": 22
  },
@@ -6392,6 +6847,7 @@
   "name": "Devin Vassell",
   "orb": 18,
   "pts": 322,
+  "stl": 46,
   "team": "SAS",
   "tov": 23
  },
@@ -6406,6 +6862,7 @@
   "name": "Gabe Vincent",
   "orb": 2,
   "pts": 38,
+  "stl": 6,
   "team": "SAC",
   "tov": 12
  },
@@ -6420,6 +6877,7 @@
   "name": "Nikola Vučević",
   "orb": 35,
   "pts": 102,
+  "stl": 4,
   "team": "ORL",
   "tov": 11
  },
@@ -6434,6 +6892,7 @@
   "name": "Dean Wade",
   "orb": 23,
   "pts": 73,
+  "stl": 17,
   "team": "PHI",
   "tov": 6
  },
@@ -6448,6 +6907,7 @@
   "name": "Keaton Wagler",
   "orb": 20,
   "pts": 298,
+  "stl": 17,
   "team": "LAC",
   "tov": 42
  },
@@ -6462,6 +6922,7 @@
   "name": "Franz Wagner",
   "orb": 31,
   "pts": 568,
+  "stl": 25,
   "team": "ORL",
   "tov": 84
  },
@@ -6476,6 +6937,7 @@
   "name": "Moritz Wagner",
   "orb": 14,
   "pts": 163,
+  "stl": 12,
   "team": "BRK",
   "tov": 21
  },
@@ -6490,6 +6952,7 @@
   "name": "Jabari Walker",
   "orb": 29,
   "pts": 131,
+  "stl": 8,
   "team": "PHI",
   "tov": 9
  },
@@ -6504,6 +6967,7 @@
   "name": "Jarace Walker",
   "orb": 19,
   "pts": 113,
+  "stl": 9,
   "team": "IND",
   "tov": 23
  },
@@ -6518,6 +6982,7 @@
   "name": "Cason Wallace",
   "orb": 1,
   "pts": 19,
+  "stl": 7,
   "team": "OKC",
   "tov": 3
  },
@@ -6532,6 +6997,7 @@
   "name": "Jordan Walsh",
   "orb": 23,
   "pts": 148,
+  "stl": 16,
   "team": "BOS",
   "tov": 11
  },
@@ -6546,6 +7012,7 @@
   "name": "Ja'Kobe Walter",
   "orb": 30,
   "pts": 305,
+  "stl": 30,
   "team": "TOR",
   "tov": 25
  },
@@ -6560,6 +7027,7 @@
   "name": "Kel'el Ware",
   "orb": 77,
   "pts": 321,
+  "stl": 22,
   "team": "MIL",
   "tov": 36
  },
@@ -6574,6 +7042,7 @@
   "name": "P.J. Washington",
   "orb": 34,
   "pts": 308,
+  "stl": 17,
   "team": "DAL",
   "tov": 34
  },
@@ -6588,6 +7057,7 @@
   "name": "Trendon Watford",
   "orb": 11,
   "pts": 88,
+  "stl": 10,
   "team": "NOP",
   "tov": 15
  },
@@ -6602,6 +7072,7 @@
   "name": "Peyton Watson",
   "orb": 25,
   "pts": 266,
+  "stl": 22,
   "team": "CLE",
   "tov": 39
  },
@@ -6616,6 +7087,7 @@
   "name": "Jaylen Wells",
   "orb": 24,
   "pts": 297,
+  "stl": 20,
   "team": "MEM",
   "tov": 19
  },
@@ -6630,6 +7102,7 @@
   "name": "Victor Wembanyama",
   "orb": 71,
   "pts": 865,
+  "stl": 37,
   "team": "SAS",
   "tov": 58
  },
@@ -6644,6 +7117,7 @@
   "name": "Blake Wesley",
   "orb": 2,
   "pts": 2,
+  "stl": 0,
   "team": "LAC",
   "tov": 0
  },
@@ -6658,6 +7132,7 @@
   "name": "Coby White",
   "orb": 11,
   "pts": 355,
+  "stl": 15,
   "team": "CHO",
   "tov": 51
  },
@@ -6672,6 +7147,7 @@
   "name": "Derrick White",
   "orb": 23,
   "pts": 351,
+  "stl": 31,
   "team": "BOS",
   "tov": 41
  },
@@ -6686,6 +7162,7 @@
   "name": "Cam Whitmore",
   "orb": 1,
   "pts": 18,
+  "stl": 1,
   "team": "DEN",
   "tov": 2
  },
@@ -6700,6 +7177,7 @@
   "name": "Aaron Wiggins",
   "orb": 13,
   "pts": 356,
+  "stl": 24,
   "team": "ATL",
   "tov": 41
  },
@@ -6714,6 +7192,7 @@
   "name": "Andrew Wiggins",
   "orb": 23,
   "pts": 220,
+  "stl": 19,
   "team": "MIA",
   "tov": 20
  },
@@ -6728,6 +7207,7 @@
   "name": "Amari Williams",
   "orb": 0,
   "pts": 0,
+  "stl": 0,
   "team": "BOS",
   "tov": 1
  },
@@ -6742,6 +7222,7 @@
   "name": "Brandon Williams",
   "orb": 12,
   "pts": 220,
+  "stl": 11,
   "team": "GSW",
   "tov": 25
  },
@@ -6756,6 +7237,7 @@
   "name": "Cody Williams",
   "orb": 2,
   "pts": 2,
+  "stl": 2,
   "team": "MIN",
   "tov": 4
  },
@@ -6770,6 +7252,7 @@
   "name": "Grant Williams",
   "orb": 10,
   "pts": 106,
+  "stl": 7,
   "team": "CHO",
   "tov": 8
  },
@@ -6784,6 +7267,7 @@
   "name": "Jalen Williams",
   "orb": 0,
   "pts": 41,
+  "stl": 4,
   "team": "OKC",
   "tov": 4
  },
@@ -6798,6 +7282,7 @@
   "name": "Jaylin Williams",
   "orb": 3,
   "pts": 33,
+  "stl": 5,
   "team": "OKC",
   "tov": 10
  },
@@ -6812,6 +7297,7 @@
   "name": "Kenrich Williams",
   "orb": 33,
   "pts": 229,
+  "stl": 20,
   "team": "OKC",
   "tov": 12
  },
@@ -6826,6 +7312,7 @@
   "name": "Patrick Williams",
   "orb": 17,
   "pts": 136,
+  "stl": 17,
   "team": "CHI",
   "tov": 24
  },
@@ -6840,6 +7327,7 @@
   "name": "Robert Williams",
   "orb": 57,
   "pts": 127,
+  "stl": 13,
   "team": "POR",
   "tov": 18
  },
@@ -6854,6 +7342,7 @@
   "name": "Zion Williamson",
   "orb": 59,
   "pts": 604,
+  "stl": 38,
   "team": "NOP",
   "tov": 59
  },
@@ -6868,6 +7357,7 @@
   "name": "Ziaire Williams",
   "orb": 16,
   "pts": 215,
+  "stl": 25,
   "team": "LAL",
   "tov": 16
  },
@@ -6882,6 +7372,7 @@
   "name": "Caleb Wilson",
   "orb": 17,
   "pts": 189,
+  "stl": 18,
   "team": "CHI",
   "tov": 27
  },
@@ -6896,6 +7387,7 @@
   "name": "Jalen Wilson",
   "orb": 1,
   "pts": 3,
+  "stl": 0,
   "team": "ATL",
   "tov": 0
  },
@@ -6910,6 +7402,7 @@
   "name": "James Wiseman",
   "orb": 28,
   "pts": 58,
+  "stl": 4,
   "team": "NYK",
   "tov": 16
  },
@@ -6924,6 +7417,7 @@
   "name": "Danny Wolf",
   "orb": 26,
   "pts": 206,
+  "stl": 7,
   "team": "BRK",
   "tov": 36
  },
@@ -6938,6 +7432,7 @@
   "name": "Yang Hansen",
   "orb": 7,
   "pts": 32,
+  "stl": 3,
   "team": "POR",
   "tov": 10
  },
@@ -6952,6 +7447,7 @@
   "name": "Chris Youngblood",
   "orb": 3,
   "pts": 44,
+  "stl": 3,
   "team": "POR",
   "tov": 9
  },
@@ -6966,6 +7462,7 @@
   "name": "Trae Young",
   "orb": 10,
   "pts": 485,
+  "stl": 32,
   "team": "WAS",
   "tov": 75
  },
@@ -6980,6 +7477,7 @@
   "name": "Rocco Zikarsky",
   "orb": 1,
   "pts": 0,
+  "stl": 0,
   "team": "MIN",
   "tov": 1
  },
@@ -6994,6 +7492,7 @@
   "name": "Ivica Zubac",
   "orb": 84,
   "pts": 260,
+  "stl": 3,
   "team": "IND",
   "tov": 38
  }
