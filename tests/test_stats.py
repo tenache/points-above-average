@@ -487,3 +487,94 @@ def test_no_third_column_without_assist_shares():
     games = [rebounding_game("202611010HHH", {"AAA": 50, "HHH": 30}, {"big": line("AAA", 4, 4, orb=6)})]
     _, rows = stats.season(games, totals={"big": {"mp_team": {"AAA": 30}}})
     assert "orb_above_pg" in rows[0] and "paa_ast_orb_pg" not in rows[0]
+
+
+def stealing_game(gid, players, periods=4):
+    g = game(gid, "AAA", "HHH", players)
+    g.update(misses={"AAA": 0, "HHH": 0}, periods=periods)
+    return g
+
+
+def test_steals_above_average_add_up_to_zero_and_use_the_opponents_plays():
+    # AAA's opponents had 6 + 6 = 12 shots and turnovers in 101 minutes (an overtime game, then a regular one),
+    # HHH's 14 + 4 = 18. Trips to the line can't be stolen: h's 2 trips and the turnover's play count 0 and 1.
+    games = [stealing_game("202611010HHH", {"thief": line("AAA", 4, 4), "guard": line("AAA", 10, 10),
+                                            "h": line("HHH", 6, 8, trips=2)}, periods=5),
+             stealing_game("202611030HHH", {"thief": line("AAA", 3, 3, tov=1), "h": line("HHH", 6, 6)})]
+    totals = {"thief": {"mp_team": {"AAA": 60}, "stl": 5, "g": 2}, "guard": {"mp_team": {"AAA": 30}, "stl": 0, "g": 1},
+              "h": {"mp_team": {"HHH": 90}, "stl": 1, "g": 2}, "traded": {"mp_team": {"AAA": 10, "HHH": 20}, "stl": 1, "g": 2}}
+    games[0]["players"]["h"]["fga"] = 6
+    rate = stats.opponent_plays_per_minute(games)
+    assert rate == pytest.approx({"AAA": 12 / 101, "HHH": 18 / 101})
+    e, chances = stats.steals(games, totals)
+    assert chances["traded"] == pytest.approx(10 * rate["AAA"] + 20 * rate["HHH"])
+    assert e == pytest.approx(7 / sum(chances.values()))
+    _, rows = stats.season(games, totals=totals)
+    by_id = {r["id"]: r for r in rows}
+    assert (by_id["thief"]["stl"], by_id["thief"]["stl_pg"]) == (5, 2.5)
+    assert by_id["thief"]["stl_above_pg"] == pytest.approx((5 - e * chances["thief"]) / 2)
+    assert by_id["guard"]["stl_above_pg"] < 0
+    # "traded" has no row (no plays), so the rows alone don't add up to 0, but with his part they do.
+    assert sum(r["stl_above_pg"] * r["gp"] for r in rows) + 1 - e * chances["traded"] == pytest.approx(0)
+
+
+def test_steals_per_game_use_the_totals_page_s_games():
+    # The page already has a game our saved games don't: 6 steals in 3 games, not in 2.
+    games = [stealing_game("202611010HHH", {"thief": line("AAA", 4, 4), "h": line("HHH", 6, 6)}),
+             stealing_game("202611030HHH", {"thief": line("AAA", 4, 4), "h": line("HHH", 6, 6)})]
+    totals = {"thief": {"mp_team": {"AAA": 90}, "stl": 6, "g": 3}, "h": {"mp_team": {"HHH": 60}, "stl": 0, "g": 2}}
+    e, chances = stats.steals(games, totals)
+    _, rows = stats.season(games, totals=totals)
+    thief = next(r for r in rows if r["id"] == "thief")
+    assert thief["gp"] == 2 and thief["stl_pg"] == 2
+    assert thief["stl_above_pg"] == pytest.approx((6 - e * chances["thief"]) / 3)
+
+
+def test_no_steals_when_nobody_on_the_totals_page_has_any():
+    games = [stealing_game("202611010HHH", {"thief": line("AAA", 4, 4), "h": line("HHH", 6, 6)})]
+    assert stats.steals(games, {"thief": {"mp_team": {"AAA": 30}, "stl": 0, "g": 1}}) is None
+
+
+def test_no_steals_without_them_on_the_totals_page_or_without_minutes():
+    games = [stealing_game("202611010HHH", {"thief": line("AAA", 4, 4), "new": line("AAA", 4, 4), "h": line("HHH", 6, 6)})]
+    assert stats.steals(games, {"thief": {"mp_team": {"AAA": 30}}}) is None  # fetched before steals were read
+    assert stats.steals(games, None) is None
+    assert stats.steals([game("202611010HHH", "AAA", "HHH", {"thief": line("AAA", 4, 4)})],
+                        {"thief": {"mp_team": {"AAA": 30}, "stl": 2}}) is None  # saved before periods were read
+    _, rows = stats.season(games, totals={"thief": {"mp_team": {"AAA": 30}, "stl": 2, "g": 1}})
+    by_id = {r["id"]: r for r in rows}
+    assert by_id["new"]["stl_above_pg"] is None and by_id["thief"]["stl_above_pg"] == pytest.approx(0)
+    assert "stl_above_pg" not in stats.season(games)[1][0]
+
+
+def test_the_fourth_column_adds_a_play_for_each_steal_above_average():
+    games = [stealing_game("202611010HHH", {
+        "thief": line("AAA", 4, 4, orb=1), "guard": line("AAA", 10, 10, orb=1), "new": line("AAA", 4, 4), "h": line("HHH", 6, 6)})]
+    games[0]["misses"] = {"AAA": 20, "HHH": 20}
+    totals = {"thief": {"mp_team": {"AAA": 30}, "stl": 3, "g": 1}, "guard": {"mp_team": {"AAA": 30}, "stl": 0, "g": 1},
+              "h": {"mp_team": {"HHH": 30}, "stl": 0, "g": 1}}
+    league, rows = stats.season(games, shares=SHARES, totals=totals)
+    e, chances = stats.steals(games, totals)
+    by_id = {r["id"]: r for r in rows}
+    for pid in ("thief", "guard"):
+        above = by_id[pid]["stl"] - e * chances[pid]
+        assert by_id[pid]["paa_ast_orb_stl_pg"] == pytest.approx(by_id[pid]["paa_ast_orb_pg"] + league * above)
+    # Same third number (same plays, same boards), but the thief beats an average player on steals and the guard doesn't.
+    assert by_id["thief"]["paa_ast_orb_pg"] == by_id["guard"]["paa_ast_orb_pg"]
+    assert by_id["thief"]["paa_ast_orb_stl_pg"] > by_id["thief"]["paa_ast_orb_pg"] > by_id["guard"]["paa_ast_orb_stl_pg"]
+    assert by_id["new"]["paa_ast_orb_stl_pg"] is None  # no minutes on the totals page
+
+
+def test_no_fourth_column_without_assist_shares():
+    games = [stealing_game("202611010HHH", {"thief": line("AAA", 4, 4), "h": line("HHH", 6, 6)})]
+    _, rows = stats.season(games, totals={"thief": {"mp_team": {"AAA": 30}, "stl": 2, "g": 1}, "h": {"mp_team": {"HHH": 30}, "stl": 0, "g": 1}})
+    assert "stl_above_pg" in rows[0] and "paa_ast_orb_stl_pg" not in rows[0]
+
+
+def test_check_compares_steals_once_every_game_has_them():
+    official = {"t": {"name": "T", "g": 2, "fga": 8, "fta": 0, "tov": 0, "pts": 8, "orb": 0, "stl": 1}}
+    both = [game("202611010HHH", "AAA", "HHH", {"t": line("AAA", 4, 4, stl=2)}),
+            game("202611030HHH", "AAA", "HHH", {"t": line("AAA", 4, 4, stl=1)})]
+    assert stats.check(both, official) == [{"id": "t", "name": "T", "diff": {"stl": 2}}]
+    old = {k: v for k, v in line("AAA", 4, 4).items() if k != "stl"}
+    assert stats.check([both[0], game("202611030HHH", "AAA", "HHH", {"t": old})], official) == []

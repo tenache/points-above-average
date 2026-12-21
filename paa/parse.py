@@ -68,8 +68,8 @@ def header_period(row):
 
 def new_player():
     return {"team": None, "pts": 0, "att": 0, "fga": 0, "fgm2": 0, "fgm3": 0,
-            "trips": 0, "fta": 0, "ftm": 0, "other_fta": 0, "other_ftm": 0, "tov": 0, "stl_tov": 0, "orb": 0,
-            "name": None}
+            "trips": 0, "fta": 0, "ftm": 0, "other_fta": 0, "other_ftm": 0, "tov": 0, "stl_tov": 0, "stl": 0,
+            "orb": 0, "name": None}
 
 
 def game(pbp_html, game_id):
@@ -173,10 +173,15 @@ def game(pbp_html, game_id):
                 made_by = None  # a foul drawn after this can't make an and-one; one already drawn stands
                 # "Turnover by <player> (bad pass; steal by <player>)": his turnover, in his team's column.
                 # A team turnover (shot clock, 8 seconds) names no player first and belongs to no one.
-                if lowered.startswith("turnover by"):
+                if lowered.startswith("turnover by") and not lowered.startswith("turnover by team"):
                     pid = vote(link, team, 1)
                     players[pid]["tov"] += 1
                     players[pid]["stl_tov"] += "steal by" in lowered
+                # The stealer (#74) plays for the other team; "steal by" can follow a team turnover too.
+                for stealer in cell.find_all("a", href=PLAYER_HREF):
+                    before = stealer.previous_sibling
+                    if isinstance(before, str) and before.rstrip().lower().endswith("steal by"):
+                        players[vote(stealer, home if team == away else away, 1)]["stl"] += 1
                 continue
             # Everyone else named first in a column plays for that team (a shooter, say), and so do
             # both players in a substitution.
@@ -270,7 +275,7 @@ def _shot(shooter, value, made, text, cell):
 
 
 def season_totals(totals_html):
-    """Names and official totals per player: {pid: {name, team, g, fga, fta, tov, pts, orb, mp, mp_team}}.
+    """Names and official totals per player: {pid: {name, team, g, fga, fta, tov, pts, orb, stl, mp, mp_team}}.
 
     Players traded mid-season have one row per team plus a combined row (2TM, 3TM...)
     listed first; the combined row is the one kept, with the latest team. mp_team splits his
@@ -309,4 +314,7 @@ def season_totals(totals_html):
                     "g": number("games"), "fga": number("fga"), "fta": number("fta"),
                     "tov": number("tov"), "pts": number("pts"), "orb": number("orb"), "mp": number("mp"),
                     "mp_team": {} if combined else {team: number("mp")}}
+        # Only when the page has the column (#74): a missing one would read as 0 steals for everyone.
+        if row.find(attrs={"data-stat": "stl"}) is not None:
+            out[pid]["stl"] = number("stl")
     return out

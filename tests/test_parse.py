@@ -225,7 +225,7 @@ def test_traded_players_keep_the_combined_row_and_the_latest_team():
                         (A, "Ann A", "NYK", 4, 40, 10, 50), (B, "Bo B", "MIA", 3, 9, 0, 8)])
     totals = parse.season_totals(html)
     assert totals[A] == {"name": "Ann A", "team": "NYK", "g": 10, "fga": 100, "fta": 20, "tov": 7, "pts": 120,
-                         "orb": 0, "mp": 0, "mp_team": {"BOS": 0, "NYK": 0}}
+                         "orb": 0, "stl": 0, "mp": 0, "mp_team": {"BOS": 0, "NYK": 0}}
     assert totals[B]["team"] == "MIA"
 
 
@@ -235,6 +235,12 @@ def test_minutes_are_split_by_team_for_traded_players():
     totals = parse.season_totals(html)
     assert (totals[A]["mp"], totals[A]["orb"], totals[A]["mp_team"]) == (300, 9, {"BOS": 180, "NYK": 120})
     assert totals[B]["mp_team"] == {"MIA": 40}
+
+
+def test_steals_are_read_from_the_combined_row():
+    html = totals_page([(A, "Ann A", "2TM", 10, 100, 20, 120, 7, 300, 9, 14), (A, "Ann A", "BOS", 6, 60, 10, 70, 4, 180, 5, 8),
+                        (A, "Ann A", "NYK", 4, 40, 10, 50, 3, 120, 4, 6)])
+    assert parse.season_totals(html)[A]["stl"] == 14
 
 
 def shots(plays, game_id="202611220HHH"):
@@ -312,6 +318,40 @@ def test_turnovers_are_his_and_steals_are_marked():
     assert (p[B]["tov"], p[B]["stl_tov"]) == (1, 1)
     assert (p[H]["tov"], p[H]["stl_tov"]) == (0, 0)  # the stealer isn't charged
     assert sum(x["tov"] for x in p.values()) == 3  # the team turnover belongs to no player
+
+
+def test_the_stealer_gets_the_steal_for_the_other_team():
+    p = counts([
+        (1, "11:00.0", "away", f"Turnover by {player(A)} (bad pass; steal by {player(H)})"),
+        (1, "10:00.0", "home", f"Turnover by {player(H)} (lost ball; steal by {player(B)})"),
+        (1, "9:00.0", "away", f"Turnover by {player(B)} (lost ball; steal by {player(H)})"),
+        (1, "8:00.0", "away", f"Turnover by {player(A)} (offensive foul)"),
+    ])
+    assert (p[H]["stl"], p[H]["team"], p[H]["stl_tov"], p[H]["tov"]) == (2, "HHH", 1, 1)
+    assert (p[B]["stl"], p[B]["team"]) == (1, "AAA")
+    assert p[A]["stl"] == 0
+    assert sum(x["stl"] for x in p.values()) == sum(x["stl_tov"] for x in p.values()) == 3
+
+
+def test_a_team_turnover_s_stealer_gets_only_the_steal():
+    p = counts([
+        (1, "11:00.0", "away", f"Turnover by Team (bad pass; steal by {player(H)})"),
+        (1, "10:00.0", "away", f"{player(A)} makes 2-pt layup at rim"),
+    ])
+    assert (p[H]["team"], p[H]["stl"], p[H]["tov"], p[H]["stl_tov"]) == ("HHH", 1, 0, 0)
+
+
+def test_a_totals_page_without_steals_has_none():
+    html = totals_page([(A, "Ann A", "BOS", 6, 60, 10, 70)]).replace('<td data-stat="stl">0</td>', "")
+    assert "stl" not in parse.season_totals(html)[A]
+
+
+def test_a_player_who_only_steals_played_for_the_defense():
+    p = counts([
+        (1, "11:00.0", "away", f"Turnover by {player(A)} (bad pass; steal by {player(H)})"),
+        (1, "10:00.0", "away", f"{player(A)} makes 2-pt layup at rim"),
+    ])
+    assert (p[H]["team"], p[H]["stl"], p[H]["att"]) == ("HHH", 1, 0)
 
 
 def test_offensive_rebounds_are_counted_and_every_live_miss_is_a_chance():
