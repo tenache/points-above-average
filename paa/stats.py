@@ -228,19 +228,23 @@ def offensive_rebounds(games, totals):
 # player who lost the ball (L, and STEAL_EXTRA more for a steal); the stealer gets nothing there. A
 # fourth column adds him at the plain value, as the third does offensive rebounds: L per steal above
 # average, every one counted as his own. L and not L + STEAL_EXTRA: the fast break's extra is already
-# in the points of whoever scores it. A player's chances are his minutes × the plays his team's
-# opponents ran per minute; e, the league's steals per chance, makes the column add up to 0.
-# Steals and minutes both come from the season totals page, so they're always of the same games.
+# in the points of whoever scores it. A player's chances are his minutes × the field-goal attempts and
+# turnovers his team's opponents had per minute (a trip to the line can't be stolen); e, the league's
+# steals per chance, makes the column add up to 0. Steals, minutes and the games they're divided by all
+# come from the season totals page, so they're of the same games; the PAA part is of our saved games.
+# A play is charged to the ball handler (L + STEAL_EXTRA) and credited to the stealer (L), as a missed
+# shot is to the shooter and its offensive rebound to the rebounder: above average, the league stays at 0.
 
 
 def opponent_plays_per_minute(games):
-    """{team: its opponents' plays per minute of its games}."""
+    """{team: its opponents' field-goal attempts and turnovers per minute of its games}: the plays that
+    could be stolen, without trips to the line."""
     against, minutes = defaultdict(int), defaultdict(int)
     for g in games:
         length = REGULATION_MINUTES + OVERTIME_MINUTES * max(g["periods"] - 4, 0)
         ran = defaultdict(int)
         for p in g["players"].values():
-            ran[p["team"]] += plays(p)
+            ran[p["team"]] += p.get("fga", 0) + p.get("tov", 0)
         for team, opponent in ((g["away"], g["home"]), (g["home"], g["away"])):
             against[team] += ran[opponent]
             minutes[team] += length
@@ -257,8 +261,8 @@ def steals(games, totals):
     chances = {pid: sum(mp * rate[team] for team, mp in t["mp_team"].items())
                for pid, t in totals.items()
                if "stl" in t and t.get("mp_team") and all(team in rate for team in t["mp_team"])}
-    total = sum(chances.values())
-    return (sum(totals[pid]["stl"] for pid in chances) / total, chances) if total else None
+    total, stolen = sum(chances.values()), sum(totals[pid]["stl"] for pid in chances)
+    return (stolen / total, chances) if total and stolen else None
 
 
 def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None, totals=None):
@@ -268,8 +272,8 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None,
     season totals, each row also has his offensive rebounds above average per game (None when his
     minutes aren't on the totals page), and with both, PAA with assists and offensive rebounds: plus L
     for each offensive rebound above average. Likewise his steals (from the totals page) and steals
-    above average per game, and the fourth number, PAA with assists, offensive rebounds and steals:
-    plus L for each steal above average as well."""
+    above average per game, and the fourth number per game, PAA with assists, offensive rebounds and
+    steals: plus L for each steal above average a game."""
     names = names or {}
     league = league_average(games)
     credit = assist_credit(games, shares) if shares else None
@@ -326,13 +330,15 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None,
         if thefts:
             e, chances = thefts
             c = chances.get(row["id"])
-            row["stl"] = None if c is None else totals[row["id"]]["stl"]
-            row["stl_pg"] = None if c is None else row["stl"] / row["gp"]
-            row["stl_above_pg"] = None if c is None else (row["stl"] - e * c) / row["gp"]
+            # Per game over the totals page's games, the same games as the steals and minutes: on a day
+            # when the page has a game our saved games don't yet, his gp is one short.
+            g = c is not None and totals[row["id"]].get("g")
+            row["stl"] = totals[row["id"]]["stl"] if g else None
+            row["stl_pg"] = row["stl"] / g if g else None
+            row["stl_above_pg"] = (row["stl"] - e * c) / g if g else None
             if rebounds and credit is not None:
-                fourth = None if c is None or row["paa_ast_orb"] is None else row["paa_ast_orb"] + league * (row["stl"] - e * c)
-                row["paa_ast_orb_stl"] = fourth
-                row["paa_ast_orb_stl_pg"] = None if fourth is None else fourth / row["gp"]
+                ok = g and row["paa_ast_orb_pg"] is not None
+                row["paa_ast_orb_stl_pg"] = row["paa_ast_orb_pg"] + league * row["stl_above_pg"] if ok else None
         out.append(row)
     out.sort(key=lambda r: -r["paa_pg"])
     return league, out

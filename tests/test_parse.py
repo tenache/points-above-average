@@ -333,6 +333,19 @@ def test_the_stealer_gets_the_steal_for_the_other_team():
     assert sum(x["stl"] for x in p.values()) == sum(x["stl_tov"] for x in p.values()) == 3
 
 
+def test_a_team_turnover_s_stealer_gets_only_the_steal():
+    p = counts([
+        (1, "11:00.0", "away", f"Turnover by Team (bad pass; steal by {player(H)})"),
+        (1, "10:00.0", "away", f"{player(A)} makes 2-pt layup at rim"),
+    ])
+    assert (p[H]["team"], p[H]["stl"], p[H]["tov"], p[H]["stl_tov"]) == ("HHH", 1, 0, 0)
+
+
+def test_a_totals_page_without_steals_has_none():
+    html = totals_page([(A, "Ann A", "BOS", 6, 60, 10, 70)]).replace('<td data-stat="stl">0</td>', "")
+    assert "stl" not in parse.season_totals(html)[A]
+
+
 def test_a_player_who_only_steals_played_for_the_defense():
     p = counts([
         (1, "11:00.0", "away", f"Turnover by {player(A)} (bad pass; steal by {player(H)})"),

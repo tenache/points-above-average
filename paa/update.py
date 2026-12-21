@@ -281,6 +281,10 @@ def build(log=print):
     if totals and not without_misses and rebounds is None:
         log("the saved season totals have no minutes (fetched before they were read): offensive rebounds are left off "
             "until the next fetch")
+    without_steals = sum(any("stl" not in p for p in g["players"].values()) for g in games)
+    if without_steals:
+        log(f"{without_steals} games have no stealers (parsed before they were read): the steals check is off until "
+            "they're parsed again (--reparse --fetch-missing --cache cache). The steals columns don't need them")
     thefts = stats.steals(games, totals)
     if totals and not without_misses and thefts is None:
         log("the saved season totals have no steals (fetched before they were read): steals are left off until the next fetch")

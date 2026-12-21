@@ -517,7 +517,7 @@ function renderLeaders(d) {
     { label: "Stl / g", sort: "stl_pg", cell: (r) => r.stl_pg == null ? "—" : fmt.one(r.stl_pg), title: "Steals per game, from Basketball-Reference's season totals" },
     { label: "Stl+ / g", sort: "stl_above_pg",
       cell: (r) => r.stl_above_pg == null ? "—" : `<span class="${cls(r.stl_above_pg)}">${fmt.signed1(r.stl_above_pg)}</span>`,
-      title: "Steals per game above what an average player gets with his chances (his minutes × the plays his team's opponents run per minute). In steals; the column after it turns them into points (see How it works)" }];
+      title: "Steals per game above what an average player gets with his chances (his minutes × the shots and turnovers his team's opponents have per minute). In steals; the column after it turns them into points (see How it works)" }];
   const fourth = !hasStl || !third.length ? [] : [{ label: "With ast + OReb + Stl / g", sort: "paa_ast_orb_stl_pg",
     cell: (r) => r.paa_ast_orb_stl_pg == null ? "—" : `<span class="${cls(r.paa_ast_orb_stl_pg)}">${fmt.signed2(r.paa_ast_orb_stl_pg)}</span>`,
     title: "With ast + OReb per game, plus the league average per play for each steal above average, every one counted as his own (see How it works)" }];
@@ -922,12 +922,12 @@ function renderStl(d) {
   if (d.stl_per_chance == null) return;
   const el = $("about-stl");
   el.innerHTML = `<b>Stl+ per game</b> is his steals minus what an average player would get with his chances, per game. ` +
-    `His chances are his minutes × the plays his team's opponents run per minute; steals and minutes come from Basketball-Reference's season totals, plays from its play-by-play. ` +
+    `His chances are his minutes × the shots and turnovers his team's opponents have per minute (a trip to the free-throw line can't be stolen); steals, minutes and games come from Basketball-Reference's season totals, the opponents' shots and turnovers from its play-by-play. ` +
     `The average is the league's steals per chance (${d.stl_per_chance.toFixed(4)} this season), so the whole league adds up to 0. ` +
     (d.assist && d.orb_per_chance != null
       ? `<b>With ast + OReb + Stl per game</b> turns it into points: With ast + OReb, plus the league average per play (${d.league_ppp.toFixed(3)}) for each steal above average, since a steal ends the other team's play with nothing. ` +
         `Not the steal's ${d.steal_extra} extra: the fast break it starts is already in the points of whoever scores it. ` +
-        `Turnovers were already in PAA (the player who loses the ball is charged); this gives the other side to the player who took it. ` +
+        `Turnovers were already in PAA (the player who loses the ball is charged); this gives the other side to the player who took it, so a steal now counts twice, charged to one player and credited to the other, as a missed shot is charged to the shooter and its offensive rebound credited to the rebounder. Counted above average, the whole league still adds up to 0. ` +
         `It counts every steal as his own, which is a simplification: some come from a teammate's deflection or a trap, and reaching for steals has costs it doesn't count (fouls, and a defense left open when the reach misses), so it's likely kind to players who gamble.`
       : `It's counted in steals, not points.`);
   el.hidden = false;

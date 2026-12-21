@@ -173,7 +173,7 @@ def game(pbp_html, game_id):
                 made_by = None  # a foul drawn after this can't make an and-one; one already drawn stands
                 # "Turnover by <player> (bad pass; steal by <player>)": his turnover, in his team's column.
                 # A team turnover (shot clock, 8 seconds) names no player first and belongs to no one.
-                if lowered.startswith("turnover by"):
+                if lowered.startswith("turnover by") and not lowered.startswith("turnover by team"):
                     pid = vote(link, team, 1)
                     players[pid]["tov"] += 1
                     players[pid]["stl_tov"] += "steal by" in lowered
@@ -312,7 +312,9 @@ def season_totals(totals_html):
             continue
         out[pid] = {"name": name_cell.find("a").get_text(strip=True), "team": team,
                     "g": number("games"), "fga": number("fga"), "fta": number("fta"),
-                    "tov": number("tov"), "pts": number("pts"), "orb": number("orb"), "stl": number("stl"),
-                    "mp": number("mp"),
+                    "tov": number("tov"), "pts": number("pts"), "orb": number("orb"), "mp": number("mp"),
                     "mp_team": {} if combined else {team: number("mp")}}
+        # Only when the page has the column (#74): a missing one would read as 0 steals for everyone.
+        if row.find(attrs={"data-stat": "stl"}) is not None:
+            out[pid]["stl"] = number("stl")
     return out
