@@ -281,6 +281,9 @@ def build(log=print):
     if totals and not without_misses and rebounds is None:
         log("the saved season totals have no minutes (fetched before they were read): offensive rebounds are left off "
             "until the next fetch")
+    thefts = stats.steals(games, totals)
+    if totals and not without_misses and thefts is None:
+        log("the saved season totals have no steals (fetched before they were read): steals are left off until the next fetch")
     assist = assist_split(games, log)
     league, season_rows = stats.season(games, names, shares=assist and assist["zones"], totals=totals)
     nights = stats.nights(games, names, shares=assist and assist["zones"])
@@ -305,6 +308,7 @@ def build(log=print):
         "check": {"players_checked": len(totals), "mismatches": problems},
         "assist": assist,
         "orb_per_chance": rebounds and rebounds[0],
+        "stl_per_chance": thefts and thefts[0],
     }
     SITE.mkdir(exist_ok=True)
     write_json(SITE / "data.json", rounded(page), ensure_ascii=False, separators=(",", ":"))

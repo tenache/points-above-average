@@ -267,6 +267,7 @@ footer a { color: inherit; }
       <p><b>Total PAA</b> is that running total for the whole season.</p>
       <p id="about-assist" hidden></p>
       <p id="about-orb" hidden></p>
+      <p id="about-stl" hidden></p>
       <p><b>Who's on the boards</b>: players with at least <span class="min-season">5</span> points per team game, his season points over the games his team has played. A good bench player qualifies, and a player who stops playing drops off: 45 points in game 1 stays on for <span id="stays-on">9</span> team games.</p>
       <p><b>Versus teammates</b> compares a player with the rest of his team in the games he played, so a player on a bad shooting team doesn't get punished for his teammates, and vice versa. Traded players get one row per team.</p>
       <p class="note" id="check-line"></p>
@@ -510,11 +511,22 @@ function renderLeaders(d) {
   const third = d.orb_per_chance == null || !d.assist ? [] : [{ label: "With ast + OReb / g", sort: "paa_ast_orb_pg",
     cell: (r) => r.paa_ast_orb_pg == null ? "—" : `<span class="${cls(r.paa_ast_orb_pg)}">${fmt.signed2(r.paa_ast_orb_pg)}</span>`,
     title: "PAA per game with assists, plus the league average per play for each offensive rebound above average, every one counted as his own (see How it works)" }];
+  // Steals (#74): raw, above average (in steals), then the fourth column, which adds them to the third.
+  const hasStl = d.stl_per_chance != null;
+  const stl = !hasStl ? [] : [
+    { label: "Stl / g", sort: "stl_pg", cell: (r) => r.stl_pg == null ? "—" : fmt.one(r.stl_pg), title: "Steals per game, from Basketball-Reference's season totals" },
+    { label: "Stl+ / g", sort: "stl_above_pg",
+      cell: (r) => r.stl_above_pg == null ? "—" : `<span class="${cls(r.stl_above_pg)}">${fmt.signed1(r.stl_above_pg)}</span>`,
+      title: "Steals per game above what an average player gets with his chances (his minutes × the plays his team's opponents run per minute). In steals; the column after it turns them into points (see How it works)" }];
+  const fourth = !hasStl || !third.length ? [] : [{ label: "With ast + OReb + Stl / g", sort: "paa_ast_orb_stl_pg",
+    cell: (r) => r.paa_ast_orb_stl_pg == null ? "—" : `<span class="${cls(r.paa_ast_orb_stl_pg)}">${fmt.signed2(r.paa_ast_orb_stl_pg)}</span>`,
+    title: "With ast + OReb per game, plus the league average per play for each steal above average, every one counted as his own (see How it works)" }];
   const state = sortable("leaders-table", [
     ...otherRanks,
     { label: "Player", left: true, cell: playerLink, sort: "name" },
     // A fixed order, each count before the number it adds (Thomas, #65): points, TS%, PAA, assists, PAA with
-    // assists, offensive rebounds, OReb+, then the third column. The first rank column says which one ranks.
+    // assists, offensive rebounds, OReb+, the third column, then steals, Stl+ and the fourth. The first rank
+    // column says which one ranks.
     { label: "Pts / g", sort: "ppg", cell: (r) => fmt.one(r.ppg) },
     { label: "TS%", sort: "ts", cell: (r) => fmt.pct(r.ts), title: TS_TITLE },
     paa,
@@ -522,6 +534,8 @@ function renderLeaders(d) {
     ...(orb.length ? [{ label: "OReb / g", sort: "orb_pg", cell: (r) => r.orb_pg == null ? "—" : fmt.one(r.orb_pg), title: "Offensive rebounds per game, from the play-by-play" }] : []),
     ...orb,
     ...third,
+    ...stl,
+    ...fourth,
     { label: "PAA / play", sort: "paa_pp", cell: (r) => `<span class="${cls(r.paa_pp)}">${fmt.signed(r.paa_pp)}</span>`, title: "His PAA over his plays" },
     { label: "Pts / play", sort: "ppp", cell: (r) => fmt.three(r.ppp) },
     { label: "Total PAA", sort: "paa", cell: (r) => `<span class="${cls(r.paa)}">${fmt.signed1(r.paa)}</span>`, title: "Points minus league average × plays, minus the steals' extra" },
@@ -676,6 +690,7 @@ const AXES = {
   paa_pg: { label: "PAA per game", fmt: fmt.signed2 },
   paa_ast_pg: { label: "PAA per game with assists", fmt: fmt.signed2 },
   paa_ast_orb_pg: { label: "PAA per game with assists and offensive rebounds", fmt: fmt.signed2 },
+  paa_ast_orb_stl_pg: { label: "PAA per game with assists, offensive rebounds and steals", fmt: fmt.signed2 },
   diff: { label: "Versus teammates", fmt: fmt.signed },
 };
 
@@ -769,7 +784,7 @@ function drawScatter() {
     if (!r) return;
     tip.innerHTML = `<b>${esc(r.name)} <span>${esc(r.team)}</span></b>` +
       `${AXES[yk].label}: <b style="display:inline" class="${cls(r.y)}">${AXES[yk].fmt(r.y)}</b><br>` +
-      `<span>${AXES[xk].label}: ${AXES[xk].fmt(r.x)} · ${["paa_pg", "paa_ast_pg", "paa_ast_orb_pg"].includes(yk) ? `${fmt.signed(r.paa_pp)} PAA/play` : `${fmt.three(r.ppp)} ${yk === "diff" ? "net " : ""}pts/play`} · ${plural(r.gp, "game")}</span>`;
+      `<span>${AXES[xk].label}: ${AXES[xk].fmt(r.x)} · ${["paa_pg", "paa_ast_pg", "paa_ast_orb_pg", "paa_ast_orb_stl_pg"].includes(yk) ? `${fmt.signed(r.paa_pp)} PAA/play` : `${fmt.three(r.ppp)} ${yk === "diff" ? "net " : ""}pts/play`} · ${plural(r.gp, "game")}</span>`;
     tip.style.display = "block";
     const scale = svg.getBoundingClientRect().width / width;
     const cx = +circle.getAttribute("cx") * scale, cy = +circle.getAttribute("cy") * scale;
@@ -840,6 +855,7 @@ function setupAssistToggle(d) {
   // Added here rather than hidden in the markup: Safari shows hidden options anyway.
   $("sy").querySelector('option[value="paa_pg"]').insertAdjacentHTML("afterend", '<option value="paa_ast_pg">PAA per game with assists (vs the league)</option>');
   if (d.orb_per_chance != null) $("sy").querySelector('option[value="paa_ast_pg"]').insertAdjacentHTML("afterend", '<option value="paa_ast_orb_pg">PAA per game with assists and offensive rebounds (vs the league)</option>');
+  if (d.orb_per_chance != null && d.stl_per_chance != null) $("sy").querySelector('option[value="paa_ast_orb_pg"]').insertAdjacentHTML("afterend", '<option value="paa_ast_orb_stl_pg">PAA per game with assists, offensive rebounds and steals (vs the league)</option>');
   if (AST) $("sy").value = ORB ? "paa_ast_orb_pg" : "paa_ast_pg";
   leagueLinks();
 }
@@ -901,6 +917,22 @@ function renderOrb(d) {
   el.hidden = false;
 }
 
+// Steals above average (#74, NBA only), and the fourth column, which adds them to the third in points.
+function renderStl(d) {
+  if (d.stl_per_chance == null) return;
+  const el = $("about-stl");
+  el.innerHTML = `<b>Stl+ per game</b> is his steals minus what an average player would get with his chances, per game. ` +
+    `His chances are his minutes × the plays his team's opponents run per minute; steals and minutes come from Basketball-Reference's season totals, plays from its play-by-play. ` +
+    `The average is the league's steals per chance (${d.stl_per_chance.toFixed(4)} this season), so the whole league adds up to 0. ` +
+    (d.assist && d.orb_per_chance != null
+      ? `<b>With ast + OReb + Stl per game</b> turns it into points: With ast + OReb, plus the league average per play (${d.league_ppp.toFixed(3)}) for each steal above average, since a steal ends the other team's play with nothing. ` +
+        `Not the steal's ${d.steal_extra} extra: the fast break it starts is already in the points of whoever scores it. ` +
+        `Turnovers were already in PAA (the player who loses the ball is charged); this gives the other side to the player who took it. ` +
+        `It counts every steal as his own, which is a simplification: some come from a teammate's deflection or a trap, and reaching for steals has costs it doesn't count (fouls, and a defense left open when the reach misses), so it's likely kind to players who gamble.`
+      : `It's counted in steals, not points.`);
+  el.hidden = false;
+}
+
 async function start() {
   setupLeague();
   setupTabs();
@@ -924,6 +956,7 @@ async function start() {
   setupAssistToggle(DATA);
   renderAssist(DATA);
   renderOrb(DATA);
+  renderStl(DATA);
   renderHeader(DATA);
   renderLeaders(DATA);
   renderGames(DATA);

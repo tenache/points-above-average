@@ -46,6 +46,16 @@ On 2026-12-04 that gave 22% at the rim, 19% on short twos, 6% on long twos and 1
 - **No split without last season.** A few weeks of one season fit badly, so the column isn't shown until last season's games are saved (`--past-season`) and a tracking copy exists. When a season ends, run `--past-season` for it before the next season's first build.
 - **Old copies are flagged** in the build log: last season's tracking copy if it was made before its last game, and this season's if it's more than 45 days older than the latest game (not once it's the season's final copy, all teams at 82 games).
 
+### Steals (NBA)
+
+PAA already charges every turnover to the player who lost the ball; the player who **made** the steal gets nothing there. Three leaderboard columns give him his side ([#74](https://github.com/tenache/points-above-average/issues/74)):
+
+- **Stl / g**: his steals per game.
+- **Stl+ / g** = (steals − e × chances) per game, in steals. Chances = his minutes with each team × that team's opponents' plays per minute (from the play-by-play); e = the league's steals per chance, so it adds up to 0 over the league. Steals and minutes both come from the season totals page, so they're always of the same games.
+- **With ast + OReb + Stl / g** = With ast + OReb + `L` × Stl+, per game: a steal ends the other team's play with nothing, worth a play at the league average. Not `L + 0.18`: the fast break's extra is already in the points of whoever scores it. Every steal above average counts as the stealer's own, as with offensive rebounds; some come from a teammate's deflection, and gambling for steals has costs that aren't counted (fouls, an open defense when the reach misses).
+
+Season table only, and not one of the main-number buttons: games have no minutes (see #71). The play-by-play's stealers are also saved per game line (`stl`, from games parsed after #74), for a per-game number later; the check compares them with the season totals once every game has them.
+
 ## What the page shows
 
 - **Without assists / With assists** (NBA): which number ranks the page, PAA or PAA with assists. It changes the leaderboard's order, the tiles, Last night, Best games and the scatter's default axis, never which columns are shown. The choice is in the address (`?assists=1`), so a link opens the same view.
@@ -66,7 +76,7 @@ Play-by-play from [Basketball-Reference](https://www.basketball-reference.com/),
 
 Each NBA game also keeps every field-goal attempt in `shots`, one string per shot, `shooter|value|made|distance|kind|passer`: value is 2 or 3 whether it went in or not (around 22–24 ft, distance alone can't tell a long two from a three), made is 1 or 0, distance is in feet (0 "at rim"), kind is the page's words (`jump shot`, `layup`, `dunk`, `hook shot`), and passer is the player in "(assist by …)", empty otherwise. Play-by-play only names a passer on makes. Team heaves at the end of a period ("Team misses heave shot") name no player, so they're in neither `shots` nor anyone's attempts. A stat that needs another split of the shots can read them from `data/` without fetching anything again.
 
-Each player's game line also has `tov` and `stl_tov`: his turnovers, and how many of them were steals. Games of 2023-24 and 2024-25 were saved before turnovers were read and don't have them; they're only used for the assist split, which doesn't need them.
+Each player's game line also has `tov` and `stl_tov`: his turnovers, and how many of them were steals; and `stl`, the steals he made (games parsed after #74). Games of 2023-24 and 2024-25 were saved before turnovers were read and don't have them; they're only used for the assist split, which doesn't need them.
 
 NBA.com's tracking tables (potential assists, catch-and-shoot and pull-up shooting) can't be fetched automatically, so a person copies them about once a month: [docs/nba-tracking-tables.md](docs/nba-tracking-tables.md).
 

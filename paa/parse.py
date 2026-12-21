@@ -68,8 +68,8 @@ def header_period(row):
 
 def new_player():
     return {"team": None, "pts": 0, "att": 0, "fga": 0, "fgm2": 0, "fgm3": 0,
-            "trips": 0, "fta": 0, "ftm": 0, "other_fta": 0, "other_ftm": 0, "tov": 0, "stl_tov": 0, "orb": 0,
-            "name": None}
+            "trips": 0, "fta": 0, "ftm": 0, "other_fta": 0, "other_ftm": 0, "tov": 0, "stl_tov": 0, "stl": 0,
+            "orb": 0, "name": None}
 
 
 def game(pbp_html, game_id):
@@ -177,6 +177,11 @@ def game(pbp_html, game_id):
                     pid = vote(link, team, 1)
                     players[pid]["tov"] += 1
                     players[pid]["stl_tov"] += "steal by" in lowered
+                # The stealer (#74) plays for the other team; "steal by" can follow a team turnover too.
+                for stealer in cell.find_all("a", href=PLAYER_HREF):
+                    before = stealer.previous_sibling
+                    if isinstance(before, str) and before.rstrip().lower().endswith("steal by"):
+                        players[vote(stealer, home if team == away else away, 1)]["stl"] += 1
                 continue
             # Everyone else named first in a column plays for that team (a shooter, say), and so do
             # both players in a substitution.
@@ -270,7 +275,7 @@ def _shot(shooter, value, made, text, cell):
 
 
 def season_totals(totals_html):
-    """Names and official totals per player: {pid: {name, team, g, fga, fta, tov, pts, orb, mp, mp_team}}.
+    """Names and official totals per player: {pid: {name, team, g, fga, fta, tov, pts, orb, stl, mp, mp_team}}.
 
     Players traded mid-season have one row per team plus a combined row (2TM, 3TM...)
     listed first; the combined row is the one kept, with the latest team. mp_team splits his
@@ -307,6 +312,7 @@ def season_totals(totals_html):
             continue
         out[pid] = {"name": name_cell.find("a").get_text(strip=True), "team": team,
                     "g": number("games"), "fga": number("fga"), "fta": number("fta"),
-                    "tov": number("tov"), "pts": number("pts"), "orb": number("orb"), "mp": number("mp"),
+                    "tov": number("tov"), "pts": number("pts"), "orb": number("orb"), "stl": number("stl"),
+                    "mp": number("mp"),
                     "mp_team": {} if combined else {team: number("mp")}}
     return out

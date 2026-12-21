@@ -224,18 +224,58 @@ def offensive_rebounds(games, totals):
     return (sum(orbs[pid] for pid in chances) / total, chances) if total else None
 
 
+# Steals above average (#74), the other side of a turnover. PAA already charges every turnover to the
+# player who lost the ball (L, and STEAL_EXTRA more for a steal); the stealer gets nothing there. A
+# fourth column adds him at the plain value, as the third does offensive rebounds: L per steal above
+# average, every one counted as his own. L and not L + STEAL_EXTRA: the fast break's extra is already
+# in the points of whoever scores it. A player's chances are his minutes × the plays his team's
+# opponents ran per minute; e, the league's steals per chance, makes the column add up to 0.
+# Steals and minutes both come from the season totals page, so they're always of the same games.
+
+
+def opponent_plays_per_minute(games):
+    """{team: its opponents' plays per minute of its games}."""
+    against, minutes = defaultdict(int), defaultdict(int)
+    for g in games:
+        length = REGULATION_MINUTES + OVERTIME_MINUTES * max(g["periods"] - 4, 0)
+        ran = defaultdict(int)
+        for p in g["players"].values():
+            ran[p["team"]] += plays(p)
+        for team, opponent in ((g["away"], g["home"]), (g["home"], g["away"])):
+            against[team] += ran[opponent]
+            minutes[team] += length
+    return {team: against[team] / minutes[team] for team in minutes}
+
+
+def steals(games, totals):
+    """(e, {player: his chances}): his minutes with each team, from the season totals page, × that team's
+    opponents' plays per minute. None without totals, without steals on them (fetched before they were
+    read), or if a game was saved before periods were read."""
+    if not totals or not games or any("periods" not in g for g in games):
+        return None
+    rate = opponent_plays_per_minute(games)
+    chances = {pid: sum(mp * rate[team] for team, mp in t["mp_team"].items())
+               for pid, t in totals.items()
+               if "stl" in t and t.get("mp_team") and all(team in rate for team in t["mp_team"])}
+    total = sum(chances.values())
+    return (sum(totals[pid]["stl"] for pid in chances) / total, chances) if total else None
+
+
 def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None, totals=None):
     """One row per player for the season, sorted by PAA per game (best first). With assist shares,
     each row also has PAA with assists: his PAA, plus what his passes earned, minus his passers' part
     of his assisted makes. A player with no plays gets no row, so his passes don't show. With the
     season totals, each row also has his offensive rebounds above average per game (None when his
     minutes aren't on the totals page), and with both, PAA with assists and offensive rebounds: plus L
-    for each offensive rebound above average."""
+    for each offensive rebound above average. Likewise his steals (from the totals page) and steals
+    above average per game, and the fourth number, PAA with assists, offensive rebounds and steals:
+    plus L for each steal above average as well."""
     names = names or {}
     league = league_average(games)
     credit = assist_credit(games, shares) if shares else None
     passes = assists(games) if shares else None
     rebounds = offensive_rebounds(games, totals)
+    thefts = steals(games, totals)
     played = stint_team_games(games)
     rows = {}
     for g in sorted(games, key=lambda g: g["id"]):
@@ -283,6 +323,16 @@ def season(games, names=None, min_pts=SEASON_MIN_PTS_PER_TEAM_GAME, shares=None,
             if credit is not None:
                 row["paa_ast_orb"] = None if c is None else row["paa_ast"] + league * (row["orb"] - e * c)
                 row["paa_ast_orb_pg"] = None if c is None else row["paa_ast_orb"] / row["gp"]
+        if thefts:
+            e, chances = thefts
+            c = chances.get(row["id"])
+            row["stl"] = None if c is None else totals[row["id"]]["stl"]
+            row["stl_pg"] = None if c is None else row["stl"] / row["gp"]
+            row["stl_above_pg"] = None if c is None else (row["stl"] - e * c) / row["gp"]
+            if rebounds and credit is not None:
+                fourth = None if c is None or row["paa_ast_orb"] is None else row["paa_ast_orb"] + league * (row["stl"] - e * c)
+                row["paa_ast_orb_stl"] = fourth
+                row["paa_ast_orb_stl_pg"] = None if fourth is None else fourth / row["gp"]
         out.append(row)
     out.sort(key=lambda r: -r["paa_pg"])
     return league, out
@@ -371,7 +421,9 @@ def nights(games, names=None, min_pts=NIGHT_MIN_PTS, shares=None):
 
 def check(games, totals):
     """Players whose parsed season totals differ from Basketball-Reference's own."""
-    mine = defaultdict(lambda: {"fga": 0, "fta": 0, "tov": 0, "pts": 0, "orb": 0, "g": 0})
+    mine = defaultdict(lambda: {"fga": 0, "fta": 0, "tov": 0, "pts": 0, "orb": 0, "stl": 0, "g": 0})
+    # Games saved before steals were read (#74) don't have them: steals are checked once every game does.
+    keys = ("g", "fga", "fta", "tov", "pts", "orb") + (("stl",) if all("stl" in p for g in games for p in g["players"].values()) else ())
     for g in games:
         for pid, p in g["players"].items():
             m = mine[pid]
@@ -381,12 +433,13 @@ def check(games, totals):
             m["tov"] += p.get("tov", 0)
             m["pts"] += p["pts"] + p["other_ftm"]
             m["orb"] += p.get("orb", 0)
+            m["stl"] += p.get("stl", 0)
     problems = []
     for pid, official in totals.items():
-        m = mine.get(pid, {"fga": 0, "fta": 0, "tov": 0, "pts": 0, "orb": 0, "g": 0})
+        m = mine.get(pid, {"fga": 0, "fta": 0, "tov": 0, "pts": 0, "orb": 0, "stl": 0, "g": 0})
         # Totals saved before turnovers (or offensive rebounds) were read don't have them: those are
         # checked from the next fetch.
-        diff = {k: m[k] - official[k] for k in ("g", "fga", "fta", "tov", "pts", "orb")
+        diff = {k: m[k] - official[k] for k in keys
                 if k in official and m[k] != official[k]}
         if diff:
             problems.append({"id": pid, "name": official["name"], "diff": diff})
