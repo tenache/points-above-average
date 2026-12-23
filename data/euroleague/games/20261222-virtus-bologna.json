@@ -1,0 +1,228 @@
+{
+ "away": "real-madrid",
+ "home": "virtus-bologna",
+ "id": "20261222-virtus-bologna",
+ "missing": {},
+ "players": {
+  "alberto-abalde-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Alberto Abalde",
+   "pts": 3,
+   "team": "real-madrid",
+   "tov": 1
+  },
+  "aliou-diarra-1": {
+   "att": 7.2,
+   "fga": 5,
+   "fta": 5,
+   "name": "Aliou Diarra",
+   "pts": 14,
+   "team": "virtus-bologna",
+   "tov": 2
+  },
+  "andres-feliz-1": {
+   "att": 13.76,
+   "fga": 12,
+   "fta": 4,
+   "name": "Andrés Feliz",
+   "pts": 13,
+   "team": "real-madrid",
+   "tov": 3
+  },
+  "awudu-abass-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Awudu Abass",
+   "pts": 5,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "bobi-klintman-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Bobi Klintman",
+   "pts": 9,
+   "team": "virtus-bologna",
+   "tov": 1
+  },
+  "chuma-okeke-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Chuma Okeke",
+   "pts": 0,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "damian-jones-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Damian Jones",
+   "pts": 3,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "daniel-hackett-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Daniel Hackett",
+   "pts": 2,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "eli-ndiaye-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Eli Ndiaye",
+   "pts": 3,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "facu-campazzo-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Facu Campazzo",
+   "pts": 0,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "gabriele-procida-1": {
+   "att": 10.96,
+   "fga": 7,
+   "fta": 9,
+   "name": "Gabriele Procida",
+   "pts": 23,
+   "team": "real-madrid",
+   "tov": 1
+  },
+  "jaime-pradilla-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Jaime Pradilla",
+   "pts": 6,
+   "team": "real-madrid",
+   "tov": 0
+  },
+  "kessler-edwards-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Kessler Edwards",
+   "pts": 7,
+   "team": "virtus-bologna",
+   "tov": 3
+  },
+  "kevin-kokila-1": {
+   "att": 2.44,
+   "fga": 2,
+   "fta": 1,
+   "name": "Kevin Kokila",
+   "pts": 5,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "marcus-carr-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Marcus Carr",
+   "pts": 16,
+   "team": "virtus-bologna",
+   "tov": 3
+  },
+  "mikael-jantunen-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Mikael Jantunen",
+   "pts": 16,
+   "team": "real-madrid",
+   "tov": 2
+  },
+  "mouhamet-diouf-1": {
+   "att": 8.76,
+   "fga": 7,
+   "fta": 4,
+   "name": "Mouhamet Diouf",
+   "pts": 9,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "rasheed-bello-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Rasheed Bello",
+   "pts": 8,
+   "team": "virtus-bologna",
+   "tov": 1
+  },
+  "sergio-llull-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Sergio Llull",
+   "pts": 8,
+   "team": "real-madrid",
+   "tov": 1
+  },
+  "theo-maledon-1": {
+   "att": 11.2,
+   "fga": 9,
+   "fta": 5,
+   "name": "Theo Maledon",
+   "pts": 18,
+   "team": "real-madrid",
+   "tov": 5
+  },
+  "tommaso-baldasso-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Tommaso Baldasso",
+   "pts": 5,
+   "team": "virtus-bologna",
+   "tov": 0
+  },
+  "trent-frazier-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Trent Frazier",
+   "pts": 19,
+   "team": "virtus-bologna",
+   "tov": 3
+  },
+  "walter-tavares-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Edy Tavares",
+   "pts": 12,
+   "team": "real-madrid",
+   "tov": 1
+  },
+  "wendell-moore-jr-1": {
+   "att": 11.44,
+   "fga": 11,
+   "fta": 1,
+   "name": "Wendell Moore Jr",
+   "pts": 14,
+   "team": "virtus-bologna",
+   "tov": 1
+  }
+ },
+ "teams": {
+  "real-madrid": "Real Madrid",
+  "virtus-bologna": "Virtus"
+ }
+}

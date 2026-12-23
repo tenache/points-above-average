@@ -1,0 +1,219 @@
+{
+ "away": "partizan",
+ "home": "hapoel-tel-aviv",
+ "id": "20261222-hapoel-tel-aviv",
+ "missing": {},
+ "players": {
+  "alessandro-pajola-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Alessandro Pajola",
+   "pts": 5,
+   "team": "partizan",
+   "tov": 0
+  },
+  "amir-coffey-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Amir Coffey",
+   "pts": 7,
+   "team": "hapoel-tel-aviv",
+   "tov": 3
+  },
+  "antonio-blakeney-1": {
+   "att": 11.64,
+   "fga": 9,
+   "fta": 6,
+   "name": "Antonio Blakeney",
+   "pts": 17,
+   "team": "hapoel-tel-aviv",
+   "tov": 1
+  },
+  "antonio-reeves-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Antonio Reeves",
+   "pts": 0,
+   "team": "partizan",
+   "tov": 1
+  },
+  "arijan-lakic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Arijan Lakić",
+   "pts": 0,
+   "team": "partizan",
+   "tov": 0
+  },
+  "carlik-jones-1": {
+   "att": 23.4,
+   "fga": 19,
+   "fta": 10,
+   "name": "Carlik Jones",
+   "pts": 33,
+   "team": "partizan",
+   "tov": 1
+  },
+  "daniel-oturu-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Daniel Oturu",
+   "pts": 18,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "derek-willis-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Derek Willis",
+   "pts": 6,
+   "team": "partizan",
+   "tov": 0
+  },
+  "elijah-bryant-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Elijah Bryant",
+   "pts": 17,
+   "team": "hapoel-tel-aviv",
+   "tov": 4
+  },
+  "ethan-thompson-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "Ethan Thompson",
+   "pts": 6,
+   "team": "partizan",
+   "tov": 2
+  },
+  "ishmail-wainright-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Ishmail Wainright",
+   "pts": 2,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "jacob-toppin-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jacob Toppin",
+   "pts": 4,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "kevarrius-hayes-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Kevarrius Hayes",
+   "pts": 11,
+   "team": "partizan",
+   "tov": 1
+  },
+  "khadeen-carrington-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Khadeen Carrington",
+   "pts": 0,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "kyle-allman-jr-1": {
+   "att": 14.4,
+   "fga": 10,
+   "fta": 10,
+   "name": "Kyle Allman Jr.",
+   "pts": 20,
+   "team": "partizan",
+   "tov": 2
+  },
+  "lamar-stevens-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Lamar Stevens",
+   "pts": 4,
+   "team": "partizan",
+   "tov": 3
+  },
+  "robert-franks-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Robert Franks",
+   "pts": 0,
+   "team": "partizan",
+   "tov": 1
+  },
+  "tai-odiase-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Tai Odiase",
+   "pts": 5,
+   "team": "hapoel-tel-aviv",
+   "tov": 1
+  },
+  "tomas-satoransky-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Tomas Satoransky",
+   "pts": 4,
+   "team": "hapoel-tel-aviv",
+   "tov": 2
+  },
+  "tomer-ginat-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Tomer Ginat",
+   "pts": 0,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "tonye-jekiri-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Tonye Jekiri",
+   "pts": 5,
+   "team": "partizan",
+   "tov": 2
+  },
+  "vasilije-micic-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Vasilije Micic",
+   "pts": 7,
+   "team": "hapoel-tel-aviv",
+   "tov": 2
+  },
+  "zach-leday-1": {
+   "att": 10.4,
+   "fga": 6,
+   "fta": 10,
+   "name": "Zach LeDay",
+   "pts": 20,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "hapoel-tel-aviv": "Hapoel",
+  "partizan": "Partizan"
+ }
+}

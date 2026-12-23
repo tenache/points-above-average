@@ -1,0 +1,210 @@
+{
+ "away": "ulker-fenerbahce",
+ "home": "besiktas",
+ "id": "20261222-besiktas",
+ "missing": {},
+ "players": {
+  "ante-zizic-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Ante Zizic",
+   "pts": 9,
+   "team": "besiktas",
+   "tov": 3
+  },
+  "anthony-brown-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Anthony Brown",
+   "pts": 3,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "conor-morgan-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Conor Morgan",
+   "pts": 0,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "daquan-jeffries-1": {
+   "att": 14.0,
+   "fga": 14,
+   "fta": 0,
+   "name": "DaQuan Jeffries",
+   "pts": 7,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "david-dejulius-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "David DeJulius",
+   "pts": 11,
+   "team": "besiktas",
+   "tov": 3
+  },
+  "devon-dotson-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Devon Dotson",
+   "pts": 0,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "dwight-powell-1": {
+   "att": 2.76,
+   "fga": 1,
+   "fta": 4,
+   "name": "Dwight Powell",
+   "pts": 6,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "eugene-omoruyi-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Eugene Omoruyi",
+   "pts": 8,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "furkan-korkmaz-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Furkan Korkmaz",
+   "pts": 6,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "ignas-sargiunas-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Ignas Sargiunas",
+   "pts": 13,
+   "team": "ulker-fenerbahce",
+   "tov": 3
+  },
+  "jaylen-nowell-1": {
+   "att": 12.2,
+   "fga": 10,
+   "fta": 5,
+   "name": "Jaylen Nowell",
+   "pts": 14,
+   "team": "besiktas",
+   "tov": 3
+  },
+  "johnny-juzang-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Johnny Juzang",
+   "pts": 16,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "marcus-bingham-jr-1": {
+   "att": 4.88,
+   "fga": 4,
+   "fta": 2,
+   "name": "Marcus Bingham Jr.",
+   "pts": 9,
+   "team": "ulker-fenerbahce",
+   "tov": 3
+  },
+  "melih-mahmutoglu-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Melih Mahmutoglu",
+   "pts": 3,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "onuralp-bitim-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Onuralp Bitim",
+   "pts": 3,
+   "team": "ulker-fenerbahce",
+   "tov": 2
+  },
+  "reggie-perry-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Reggie Perry",
+   "pts": 7,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "scottie-wilbekin-1": {
+   "att": 9.44,
+   "fga": 9,
+   "fta": 1,
+   "name": "Scottie Wilbekin",
+   "pts": 6,
+   "team": "besiktas",
+   "tov": 2
+  },
+  "shavon-shields-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Shavon Shields",
+   "pts": 10,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "talen-horton-tucker-1": {
+   "att": 10.32,
+   "fga": 9,
+   "fta": 3,
+   "name": "Talen Horton-Tucker",
+   "pts": 12,
+   "team": "ulker-fenerbahce",
+   "tov": 2
+  },
+  "trent-forrest-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Trent Forrest",
+   "pts": 0,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "wade-baldwin-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Wade Baldwin",
+   "pts": 7,
+   "team": "ulker-fenerbahce",
+   "tov": 3
+  },
+  "will-clyburn-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Will Clyburn",
+   "pts": 11,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "besiktas": "Beşiktaş",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}

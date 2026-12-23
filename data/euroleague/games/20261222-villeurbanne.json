@@ -1,0 +1,216 @@
+{
+ "away": "barcelona",
+ "home": "villeurbanne",
+ "id": "20261222-villeurbanne",
+ "missing": {
+  "barcelona": {
+   "fga": 2,
+   "fta": 0,
+   "pts": 0
+  }
+ },
+ "players": {
+  "agustin-ubal-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Agustin Ubal",
+   "pts": 12,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "bodian-massa-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Bodian Massa",
+   "pts": 4,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "both-gach-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Both Gach",
+   "pts": 12,
+   "team": "villeurbanne",
+   "tov": 2
+  },
+  "dain-dainja-1": {
+   "att": 12.76,
+   "fga": 11,
+   "fta": 4,
+   "name": "Dain Dainja",
+   "pts": 18,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "dario-brizuela-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Darío Brizuela",
+   "pts": 10,
+   "team": "barcelona",
+   "tov": 2
+  },
+  "hugo-besson-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Hugo Besson",
+   "pts": 5,
+   "team": "villeurbanne",
+   "tov": 1
+  },
+  "jae-crowder-1": {
+   "att": 15.76,
+   "fga": 14,
+   "fta": 4,
+   "name": "Jae Crowder",
+   "pts": 24,
+   "team": "villeurbanne",
+   "tov": 3
+  },
+  "joel-bolomboy-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Joel Bolomboy",
+   "pts": 12,
+   "team": "villeurbanne",
+   "tov": 1
+  },
+  "joel-parra-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Joel Parra",
+   "pts": 10,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "justin-robinson-3": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Justin Robinson",
+   "pts": 9,
+   "team": "barcelona",
+   "tov": 2
+  },
+  "kevin-punter-1": {
+   "att": 14.08,
+   "fga": 11,
+   "fta": 7,
+   "name": "Kevin Punter",
+   "pts": 17,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "marc-owen-fodzo-dada-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Marc-Owen Fodzo Dada",
+   "pts": 0,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "nate-sestina-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Nate Sestina",
+   "pts": 8,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "olek-balcerowski-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Olek Balcerowski",
+   "pts": 2,
+   "team": "barcelona",
+   "tov": 3
+  },
+  "patty-mills-1": {
+   "att": 13.44,
+   "fga": 13,
+   "fta": 1,
+   "name": "Patty Mills",
+   "pts": 14,
+   "team": "villeurbanne",
+   "tov": 1
+  },
+  "stanley-umude-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Stanley Umude",
+   "pts": 5,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "tosan-evbuomwan-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Tosan Evbuomwan",
+   "pts": 0,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "tremont-waters-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Tremont Waters",
+   "pts": 2,
+   "team": "villeurbanne",
+   "tov": 2
+  },
+  "tyrese-martin-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Tyrese Martin",
+   "pts": 0,
+   "team": "barcelona",
+   "tov": 1
+  },
+  "tyty-washington-jr-1": {
+   "att": 8.0,
+   "fga": 8,
+   "fta": 0,
+   "name": "Tyty Washington Jr.",
+   "pts": 4,
+   "team": "villeurbanne",
+   "tov": 0
+  },
+  "umoja-gibson-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Umoja Gibson",
+   "pts": 10,
+   "team": "barcelona",
+   "tov": 0
+  },
+  "yohan-bassoumba-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Yohan Bassoumba",
+   "pts": 0,
+   "team": "villeurbanne",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "barcelona": "Barcelona",
+  "villeurbanne": "ASVEL"
+ }
+}

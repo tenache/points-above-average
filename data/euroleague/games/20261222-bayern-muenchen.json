@@ -1,0 +1,207 @@
+{
+ "away": "olympiakos",
+ "home": "bayern-muenchen",
+ "id": "20261222-bayern-muenchen",
+ "missing": {
+  "olympiakos": {
+   "fga": 7,
+   "fta": 0,
+   "pts": 14
+  }
+ },
+ "players": {
+  "aleksandar-vezenkov-1": {
+   "att": 12.44,
+   "fga": 12,
+   "fta": 1,
+   "name": "Aleksandar Vezenkov",
+   "pts": 18,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "andreas-obst-1": {
+   "att": 8.32,
+   "fga": 7,
+   "fta": 3,
+   "name": "Andreas Obst",
+   "pts": 11,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "austin-wiley-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Austin Wiley",
+   "pts": 14,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "codi-miller-mcintyre-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Codi Miller-McIntyre",
+   "pts": 12,
+   "team": "olympiakos",
+   "tov": 2
+  },
+  "donta-hall-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Donta Hall",
+   "pts": 3,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "duane-washington-jr-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Duane Washington Jr.",
+   "pts": 5,
+   "team": "bayern-muenchen",
+   "tov": 3
+  },
+  "evan-fournier-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Evan Fournier",
+   "pts": 8,
+   "team": "olympiakos",
+   "tov": 2
+  },
+  "johannes-thiemann-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Johannes Thiemann",
+   "pts": 4,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "justinian-jessup-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Justinian Jessup",
+   "pts": 0,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "mbaye-ndiaye-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Mbaye Ndiaye",
+   "pts": 7,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "miles-norris-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Miles Norris",
+   "pts": 5,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "niels-giffey-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Niels Giffey",
+   "pts": 8,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "nikola-milutinov-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Nikola Milutinov",
+   "pts": 2,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "nikolaos-plotas-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Nikolaos Plotas",
+   "pts": 0,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "omiros-netzipoglou-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Omiros Netzipoglou",
+   "pts": 2,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "oscar-da-silva-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Oscar Da Silva",
+   "pts": 8,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "rokas-jokubaitis-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Rokas Jokubaitis",
+   "pts": 8,
+   "team": "bayern-muenchen",
+   "tov": 2
+  },
+  "shaquielle-mckissic-1": {
+   "att": 9.96,
+   "fga": 6,
+   "fta": 9,
+   "name": "Shaquielle McKissic",
+   "pts": 17,
+   "team": "olympiakos",
+   "tov": 0
+  },
+  "tobias-brahe-jensen-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Tobias Jensen",
+   "pts": 8,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "tyson-ward-1": {
+   "att": 6.76,
+   "fga": 5,
+   "fta": 4,
+   "name": "Tyson Ward",
+   "pts": 11,
+   "team": "olympiakos",
+   "tov": 1
+  },
+  "vladimir-lucic-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Vladimir Lucic",
+   "pts": 0,
+   "team": "bayern-muenchen",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "olympiakos": "Olympiacos"
+ }
+}
