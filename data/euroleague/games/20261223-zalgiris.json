@@ -1,0 +1,210 @@
+{
+ "away": "valencia",
+ "home": "zalgiris",
+ "id": "20261223-zalgiris",
+ "missing": {},
+ "players": {
+  "alvaro-cardenas-torre-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Alvaro Cardenas Torre",
+   "pts": 8,
+   "team": "valencia",
+   "tov": 2
+  },
+  "armoni-brooks-1": {
+   "att": 14.32,
+   "fga": 13,
+   "fta": 3,
+   "name": "Armoni Brooks",
+   "pts": 18,
+   "team": "valencia",
+   "tov": 1
+  },
+  "azuolas-tubelis-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Azuolas Tubelis",
+   "pts": 12,
+   "team": "zalgiris",
+   "tov": 3
+  },
+  "carsen-edwards-1": {
+   "att": 17.2,
+   "fga": 15,
+   "fta": 5,
+   "name": "Carsen Edwards",
+   "pts": 20,
+   "team": "zalgiris",
+   "tov": 3
+  },
+  "deividas-sirvydis-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Deividas Sirvydis",
+   "pts": 8,
+   "team": "zalgiris",
+   "tov": 1
+  },
+  "dustin-sleva-1": {
+   "att": 3.76,
+   "fga": 2,
+   "fta": 4,
+   "name": "Dustin Sleva",
+   "pts": 2,
+   "team": "zalgiris",
+   "tov": 0
+  },
+  "dylan-osetkowski-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Dylan Osetkowski",
+   "pts": 5,
+   "team": "valencia",
+   "tov": 1
+  },
+  "edgaras-ulanovas-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Edgaras Ulanovas",
+   "pts": 2,
+   "team": "zalgiris",
+   "tov": 1
+  },
+  "gonzalo-corbolan-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Gonzalo Corbolan",
+   "pts": 5,
+   "team": "valencia",
+   "tov": 0
+  },
+  "jasiel-rivero-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Jasiel Rivero",
+   "pts": 4,
+   "team": "valencia",
+   "tov": 1
+  },
+  "jonas-valanciunas-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Jonas Valančiūnas",
+   "pts": 15,
+   "team": "zalgiris",
+   "tov": 0
+  },
+  "kameron-taylor-1": {
+   "att": 12.88,
+   "fga": 12,
+   "fta": 2,
+   "name": "Kameron Taylor",
+   "pts": 20,
+   "team": "valencia",
+   "tov": 0
+  },
+  "keenan-evans-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Keenan Evans",
+   "pts": 6,
+   "team": "zalgiris",
+   "tov": 0
+  },
+  "marek-blazevic-1": {
+   "att": 5.640000000000001,
+   "fga": 3,
+   "fta": 6,
+   "name": "Marek Blazevic",
+   "pts": 8,
+   "team": "zalgiris",
+   "tov": 1
+  },
+  "mario-saint-supery-fernandez-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Mario Saint-Supery Fernandez",
+   "pts": 10,
+   "team": "valencia",
+   "tov": 1
+  },
+  "marius-grigonis-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Marius Grigonis",
+   "pts": 5,
+   "team": "zalgiris",
+   "tov": 2
+  },
+  "mouhamadou-gueye-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Mouhamadou Gueye",
+   "pts": 3,
+   "team": "valencia",
+   "tov": 1
+  },
+  "neal-sako-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Neal Sako",
+   "pts": 5,
+   "team": "valencia",
+   "tov": 1
+  },
+  "nigel-williams-goss-1": {
+   "att": 10.88,
+   "fga": 10,
+   "fta": 2,
+   "name": "Nigel Williams-Goss",
+   "pts": 3,
+   "team": "zalgiris",
+   "tov": 1
+  },
+  "nikola-mirotic-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Nikola Mirotic",
+   "pts": 3,
+   "team": "valencia",
+   "tov": 1
+  },
+  "sterling-brown-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Sterling Brown",
+   "pts": 8,
+   "team": "zalgiris",
+   "tov": 3
+  },
+  "tj-shorts-1": {
+   "att": 14.64,
+   "fga": 12,
+   "fta": 6,
+   "name": "TJ Shorts",
+   "pts": 15,
+   "team": "valencia",
+   "tov": 2
+  }
+ },
+ "teams": {
+  "valencia": "Valencia",
+  "zalgiris": "Žalgiris"
+ }
+}

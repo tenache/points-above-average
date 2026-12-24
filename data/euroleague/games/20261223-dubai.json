@@ -1,0 +1,210 @@
+{
+ "away": "panathinaikos",
+ "home": "dubai",
+ "id": "20261223-dubai",
+ "missing": {},
+ "players": {
+  "brancou-badio-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Brancou Badio",
+   "pts": 0,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "davis-bertans-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Dāvis Bertāns",
+   "pts": 3,
+   "team": "dubai",
+   "tov": 1
+  },
+  "dwayne-bacon-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Dwayne Bacon",
+   "pts": 3,
+   "team": "dubai",
+   "tov": 1
+  },
+  "dzanan-musa-1": {
+   "att": 8.44,
+   "fga": 8,
+   "fta": 1,
+   "name": "Dzanan Musa",
+   "pts": 9,
+   "team": "dubai",
+   "tov": 2
+  },
+  "elie-okobo-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "Élie Okobo",
+   "pts": 15,
+   "team": "dubai",
+   "tov": 1
+  },
+  "filip-petrusev-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Filip Petrušev",
+   "pts": 3,
+   "team": "dubai",
+   "tov": 0
+  },
+  "isaac-bonga-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Isaac Bonga",
+   "pts": 8,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "jaron-blossomgame-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Jaron Blossomgame",
+   "pts": 10,
+   "team": "dubai",
+   "tov": 0
+  },
+  "jerian-grant-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Jerian Grant",
+   "pts": 2,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "juan-hernangomez-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Juancho Hernangómez",
+   "pts": 6,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "kendrick-nunn-1": {
+   "att": 20.88,
+   "fga": 20,
+   "fta": 2,
+   "name": "Kendrick Nunn",
+   "pts": 22,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "konstantinos-mitoglou-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Dinos Mitoglou",
+   "pts": 0,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "kostas-sloukas-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Kostas Sloukas",
+   "pts": 2,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "marcelo-huertas-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Marcelinho Huertas",
+   "pts": 0,
+   "team": "dubai",
+   "tov": 1
+  },
+  "mathias-lessort-1": {
+   "att": 10.08,
+   "fga": 7,
+   "fta": 7,
+   "name": "Mathias Lessort",
+   "pts": 13,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "mfiondu-kabengele-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Mfiondu Kabengele",
+   "pts": 12,
+   "team": "dubai",
+   "tov": 2
+  },
+  "moustapha-fall-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Moustapha Fall",
+   "pts": 3,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "nemanja-dangubic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Nemanja Dangubic",
+   "pts": 0,
+   "team": "dubai",
+   "tov": 0
+  },
+  "nikos-rogavopoulos-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Nikos Rogkavopoulos",
+   "pts": 4,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "sylvain-francisco-1": {
+   "att": 12.08,
+   "fga": 9,
+   "fta": 7,
+   "name": "Sylvain Francisco",
+   "pts": 10,
+   "team": "panathinaikos",
+   "tov": 4
+  },
+  "thomas-walkup-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Thomas Walkup",
+   "pts": 9,
+   "team": "dubai",
+   "tov": 1
+  },
+  "tornike-shengelia-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Tornike Shengelia",
+   "pts": 9,
+   "team": "dubai",
+   "tov": 0
+  }
+ },
+ "teams": {
+  "dubai": "Dubai",
+  "panathinaikos": "Panathinaikos"
+ }
+}

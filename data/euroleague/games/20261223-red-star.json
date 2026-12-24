@@ -1,0 +1,210 @@
+{
+ "away": "vitoria",
+ "home": "red-star",
+ "id": "20261223-red-star",
+ "missing": {},
+ "players": {
+  "aj-lawson-1": {
+   "att": 10.76,
+   "fga": 9,
+   "fta": 4,
+   "name": "A.J. Lawson",
+   "pts": 7,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "chima-moneke-1": {
+   "att": 16.76,
+   "fga": 15,
+   "fta": 4,
+   "name": "Chima Moneke",
+   "pts": 21,
+   "team": "red-star",
+   "tov": 0
+  },
+  "chris-duarte-1": {
+   "att": 7.76,
+   "fga": 6,
+   "fta": 4,
+   "name": "Chris Duarte",
+   "pts": 10,
+   "team": "vitoria",
+   "tov": 5
+  },
+  "chris-jones-2": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Chris Jones",
+   "pts": 17,
+   "team": "red-star",
+   "tov": 1
+  },
+  "christian-koloko-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Christian Koloko",
+   "pts": 4,
+   "team": "red-star",
+   "tov": 0
+  },
+  "clement-frisch-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Clement Frisch",
+   "pts": 5,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "david-kramer-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "David Krämer",
+   "pts": 3,
+   "team": "red-star",
+   "tov": 1
+  },
+  "dejan-davidovac-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Dejan Davidovac",
+   "pts": 0,
+   "team": "red-star",
+   "tov": 0
+  },
+  "dj-stewart-jr-1": {
+   "att": 5.88,
+   "fga": 5,
+   "fta": 2,
+   "name": "D.J. Stewart Jr.",
+   "pts": 9,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "ebuka-izundu-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Ebuka Izundu",
+   "pts": 6,
+   "team": "red-star",
+   "tov": 1
+  },
+  "kenan-kamenjas-1": {
+   "att": 4.640000000000001,
+   "fga": 2,
+   "fta": 6,
+   "name": "Kenan Kamenjas",
+   "pts": 9,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "kenneth-faried-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Kenneth Faried",
+   "pts": 0,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "kobi-simmons-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Kobi Simmons",
+   "pts": 10,
+   "team": "vitoria",
+   "tov": 2
+  },
+  "matteo-spagnolo-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Matteo Spagnolo",
+   "pts": 3,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "nick-weiler-babb-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 2,
+   "team": "red-star",
+   "tov": 1
+  },
+  "ognjen-dobric-1": {
+   "att": 6.32,
+   "fga": 5,
+   "fta": 3,
+   "name": "Ognjen Dobrić",
+   "pts": 10,
+   "team": "red-star",
+   "tov": 1
+  },
+  "rodions-kurucs-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Rodions Kurucs",
+   "pts": 4,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "rolands-smits-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Rolands Šmits",
+   "pts": 6,
+   "team": "vitoria",
+   "tov": 0
+  },
+  "semi-ojeleye-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Semi Ojeleye",
+   "pts": 10,
+   "team": "red-star",
+   "tov": 0
+  },
+  "stefan-joksimovic-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Stefan Joksimovic",
+   "pts": 2,
+   "team": "vitoria",
+   "tov": 1
+  },
+  "tadas-sedekerskis-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Tadas Sedekerskis",
+   "pts": 8,
+   "team": "vitoria",
+   "tov": 3
+  },
+  "tyson-carter-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Tyson Carter",
+   "pts": 9,
+   "team": "red-star",
+   "tov": 3
+  }
+ },
+ "teams": {
+  "red-star": "Red Star",
+  "vitoria": "Baskonia"
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "away": "anadolu-efes",
+ "home": "maccabi-tel-aviv",
+ "id": "20261223-maccabi-tel-aviv",
+ "missing": {
+  "anadolu-efes": {
+   "fga": 9,
+   "fta": 5,
+   "pts": 13
+  }
+ },
+ "players": {
+  "armando-bacot-1": {
+   "att": 3.44,
+   "fga": 3,
+   "fta": 1,
+   "name": "Armando Bacot",
+   "pts": 6,
+   "team": "maccabi-tel-aviv",
+   "tov": 3
+  },
+  "bonzie-colson-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Bonzie Colson",
+   "pts": 11,
+   "team": "maccabi-tel-aviv",
+   "tov": 1
+  },
+  "bruno-fernando-1": {
+   "att": 9.32,
+   "fga": 8,
+   "fta": 3,
+   "name": "Bruno Fernando",
+   "pts": 14,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "cameron-payne-1": {
+   "att": 15.2,
+   "fga": 13,
+   "fta": 5,
+   "name": "Cameron Payne",
+   "pts": 24,
+   "team": "anadolu-efes",
+   "tov": 2
+  },
+  "erkan-yilmaz-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Erkan Yilmaz",
+   "pts": 2,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "george-papagiannis-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Georgios Papagiannis",
+   "pts": 0,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "gur-lavy-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Gur Lavy",
+   "pts": 0,
+   "team": "maccabi-tel-aviv",
+   "tov": 0
+  },
+  "jaylen-hoard-1": {
+   "att": 7.2,
+   "fga": 5,
+   "fta": 5,
+   "name": "Jaylen Hoard",
+   "pts": 13,
+   "team": "maccabi-tel-aviv",
+   "tov": 2
+  },
+  "jimmy-clark-iii-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Jimmy Clark III",
+   "pts": 22,
+   "team": "maccabi-tel-aviv",
+   "tov": 1
+  },
+  "john-dibartolomeo-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "John DiBartolomeo",
+   "pts": 3,
+   "team": "maccabi-tel-aviv",
+   "tov": 2
+  },
+  "jordan-loyd-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Jordan Loyd",
+   "pts": 10,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "kai-jones-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Kai Jones",
+   "pts": 2,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "kamar-baldwin-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Kamar Baldwin",
+   "pts": 24,
+   "team": "maccabi-tel-aviv",
+   "tov": 3
+  },
+  "keaton-wallace-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Keaton Wallace",
+   "pts": 8,
+   "team": "maccabi-tel-aviv",
+   "tov": 1
+  },
+  "matthew-strazel-1": {
+   "att": 4.640000000000001,
+   "fga": 2,
+   "fta": 6,
+   "name": "Matthew Strazel",
+   "pts": 8,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "oshea-brissett-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Oshea Brissett",
+   "pts": 8,
+   "team": "maccabi-tel-aviv",
+   "tov": 2
+  },
+  "pj-dozier-1": {
+   "att": 7.44,
+   "fga": 7,
+   "fta": 1,
+   "name": "PJ Dozier",
+   "pts": 6,
+   "team": "anadolu-efes",
+   "tov": 1
+  },
+  "santiago-yusta-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Santiago Yusta",
+   "pts": 15,
+   "team": "anadolu-efes",
+   "tov": 0
+  },
+  "shane-hunter-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Shane Hunter",
+   "pts": 6,
+   "team": "maccabi-tel-aviv",
+   "tov": 2
+  },
+  "tj-leaf-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "T.J. Leaf",
+   "pts": 2,
+   "team": "maccabi-tel-aviv",
+   "tov": 1
+  }
+ },
+ "teams": {
+  "anadolu-efes": "Efes",
+  "maccabi-tel-aviv": "Maccabi"
+ }
+}
