@@ -1,0 +1,219 @@
+{
+ "away": "maccabi-tel-aviv",
+ "home": "hapoel-tel-aviv",
+ "id": "20261229-hapoel-tel-aviv",
+ "missing": {},
+ "players": {
+  "amir-coffey-1": {
+   "att": 6.44,
+   "fga": 6,
+   "fta": 1,
+   "name": "Amir Coffey",
+   "pts": 7,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "antonio-blakeney-1": {
+   "att": 9.0,
+   "fga": 9,
+   "fta": 0,
+   "name": "Antonio Blakeney",
+   "pts": 11,
+   "team": "hapoel-tel-aviv",
+   "tov": 1
+  },
+  "armando-bacot-1": {
+   "att": 5.44,
+   "fga": 5,
+   "fta": 1,
+   "name": "Armando Bacot",
+   "pts": 8,
+   "team": "maccabi-tel-aviv",
+   "tov": 2
+  },
+  "bar-timor-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Bar Timor",
+   "pts": 0,
+   "team": "hapoel-tel-aviv",
+   "tov": 1
+  },
+  "bonzie-colson-1": {
+   "att": 11.88,
+   "fga": 11,
+   "fta": 2,
+   "name": "Bonzie Colson",
+   "pts": 14,
+   "team": "maccabi-tel-aviv",
+   "tov": 1
+  },
+  "daniel-oturu-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Daniel Oturu",
+   "pts": 4,
+   "team": "hapoel-tel-aviv",
+   "tov": 3
+  },
+  "elijah-bryant-1": {
+   "att": 16.52,
+   "fga": 13,
+   "fta": 8,
+   "name": "Elijah Bryant",
+   "pts": 26,
+   "team": "hapoel-tel-aviv",
+   "tov": 2
+  },
+  "gur-lavy-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Gur Lavy",
+   "pts": 2,
+   "team": "maccabi-tel-aviv",
+   "tov": 2
+  },
+  "ishmail-wainright-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Ishmail Wainright",
+   "pts": 2,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "jacob-toppin-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Jacob Toppin",
+   "pts": 1,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "jared-butler-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Jared Butler",
+   "pts": 7,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "jaylen-hoard-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jaylen Hoard",
+   "pts": 4,
+   "team": "maccabi-tel-aviv",
+   "tov": 0
+  },
+  "jimmy-clark-iii-1": {
+   "att": 19.84,
+   "fga": 15,
+   "fta": 11,
+   "name": "Jimmy Clark III",
+   "pts": 27,
+   "team": "maccabi-tel-aviv",
+   "tov": 2
+  },
+  "john-dibartolomeo-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "John DiBartolomeo",
+   "pts": 3,
+   "team": "maccabi-tel-aviv",
+   "tov": 0
+  },
+  "keaton-wallace-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Keaton Wallace",
+   "pts": 15,
+   "team": "maccabi-tel-aviv",
+   "tov": 2
+  },
+  "roman-sorkin-1": {
+   "att": 8.2,
+   "fga": 6,
+   "fta": 5,
+   "name": "Roman Sorkin",
+   "pts": 11,
+   "team": "maccabi-tel-aviv",
+   "tov": 1
+  },
+  "tai-odiase-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Tai Odiase",
+   "pts": 2,
+   "team": "hapoel-tel-aviv",
+   "tov": 2
+  },
+  "tj-leaf-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "T.J. Leaf",
+   "pts": 0,
+   "team": "maccabi-tel-aviv",
+   "tov": 0
+  },
+  "tomer-ginat-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Tomer Ginat",
+   "pts": 0,
+   "team": "hapoel-tel-aviv",
+   "tov": 0
+  },
+  "vasilije-micic-1": {
+   "att": 8.2,
+   "fga": 6,
+   "fta": 5,
+   "name": "Vasilije Micic",
+   "pts": 13,
+   "team": "hapoel-tel-aviv",
+   "tov": 3
+  },
+  "will-rayman-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Will Rayman",
+   "pts": 0,
+   "team": "maccabi-tel-aviv",
+   "tov": 2
+  },
+  "yam-madar-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Yam Madar",
+   "pts": 5,
+   "team": "maccabi-tel-aviv",
+   "tov": 2
+  },
+  "zach-leday-1": {
+   "att": 8.4,
+   "fga": 4,
+   "fta": 10,
+   "name": "Zach LeDay",
+   "pts": 18,
+   "team": "hapoel-tel-aviv",
+   "tov": 2
+  }
+ },
+ "teams": {
+  "hapoel-tel-aviv": "Hapoel",
+  "maccabi-tel-aviv": "Maccabi"
+ }
+}

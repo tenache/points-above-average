@@ -1,0 +1,192 @@
+{
+ "away": "panathinaikos",
+ "home": "ulker-fenerbahce",
+ "id": "20261229-ulker-fenerbahce",
+ "missing": {},
+ "players": {
+  "brancou-badio-1": {
+   "att": 11.76,
+   "fga": 10,
+   "fta": 4,
+   "name": "Brancou Badio",
+   "pts": 18,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "dwight-powell-1": {
+   "att": 4.76,
+   "fga": 3,
+   "fta": 4,
+   "name": "Dwight Powell",
+   "pts": 8,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "ignas-sargiunas-1": {
+   "att": 3.88,
+   "fga": 3,
+   "fta": 2,
+   "name": "Ignas Sargiunas",
+   "pts": 4,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "isaac-bonga-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Isaac Bonga",
+   "pts": 6,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "jerian-grant-1": {
+   "att": 6.2,
+   "fga": 4,
+   "fta": 5,
+   "name": "Jerian Grant",
+   "pts": 10,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "johnny-juzang-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Johnny Juzang",
+   "pts": 0,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "juan-hernangomez-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Juancho Hernangómez",
+   "pts": 4,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "kendrick-nunn-1": {
+   "att": 13.32,
+   "fga": 12,
+   "fta": 3,
+   "name": "Kendrick Nunn",
+   "pts": 10,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "kostas-sloukas-1": {
+   "att": 11.32,
+   "fga": 10,
+   "fta": 3,
+   "name": "Kostas Sloukas",
+   "pts": 13,
+   "team": "panathinaikos",
+   "tov": 0
+  },
+  "marcus-bingham-jr-1": {
+   "att": 4.44,
+   "fga": 4,
+   "fta": 1,
+   "name": "Marcus Bingham Jr.",
+   "pts": 9,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "mathias-lessort-1": {
+   "att": 6.640000000000001,
+   "fga": 4,
+   "fta": 6,
+   "name": "Mathias Lessort",
+   "pts": 7,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "moustapha-fall-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Moustapha Fall",
+   "pts": 0,
+   "team": "panathinaikos",
+   "tov": 1
+  },
+  "nikos-rogavopoulos-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Nikos Rogkavopoulos",
+   "pts": 4,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "onuralp-bitim-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Onuralp Bitim",
+   "pts": 5,
+   "team": "ulker-fenerbahce",
+   "tov": 0
+  },
+  "shavon-shields-1": {
+   "att": 9.64,
+   "fga": 7,
+   "fta": 6,
+   "name": "Shavon Shields",
+   "pts": 10,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "sylvain-francisco-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Sylvain Francisco",
+   "pts": 0,
+   "team": "panathinaikos",
+   "tov": 2
+  },
+  "talen-horton-tucker-1": {
+   "att": 9.88,
+   "fga": 9,
+   "fta": 2,
+   "name": "Talen Horton-Tucker",
+   "pts": 6,
+   "team": "ulker-fenerbahce",
+   "tov": 3
+  },
+  "trent-forrest-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Trent Forrest",
+   "pts": 6,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "wade-baldwin-1": {
+   "att": 12.0,
+   "fga": 12,
+   "fta": 0,
+   "name": "Wade Baldwin",
+   "pts": 13,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  },
+  "will-clyburn-1": {
+   "att": 12.96,
+   "fga": 9,
+   "fta": 9,
+   "name": "Will Clyburn",
+   "pts": 15,
+   "team": "ulker-fenerbahce",
+   "tov": 1
+  }
+ },
+ "teams": {
+  "panathinaikos": "Panathinaikos",
+  "ulker-fenerbahce": "Fenerbahçe"
+ }
+}
