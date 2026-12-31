@@ -1,0 +1,210 @@
+{
+ "away": "besiktas",
+ "home": "bayern-muenchen",
+ "id": "20261230-bayern-muenchen",
+ "missing": {},
+ "players": {
+  "andreas-obst-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "Andreas Obst",
+   "pts": 7,
+   "team": "bayern-muenchen",
+   "tov": 4
+  },
+  "ante-zizic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Ante Zizic",
+   "pts": 0,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "anthony-brown-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Anthony Brown",
+   "pts": 6,
+   "team": "besiktas",
+   "tov": 2
+  },
+  "austin-wiley-1": {
+   "att": 2.76,
+   "fga": 1,
+   "fta": 4,
+   "name": "Austin Wiley",
+   "pts": 3,
+   "team": "bayern-muenchen",
+   "tov": 2
+  },
+  "conor-morgan-1": {
+   "att": 8.88,
+   "fga": 8,
+   "fta": 2,
+   "name": "Conor Morgan",
+   "pts": 10,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "daquan-jeffries-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "DaQuan Jeffries",
+   "pts": 9,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "david-dejulius-1": {
+   "att": 10.0,
+   "fga": 10,
+   "fta": 0,
+   "name": "David DeJulius",
+   "pts": 13,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "devon-dotson-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Devon Dotson",
+   "pts": 3,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "duane-washington-jr-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Duane Washington Jr.",
+   "pts": 2,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "eugene-german-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Eugene German",
+   "pts": 0,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "eugene-omoruyi-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Eugene Omoruyi",
+   "pts": 4,
+   "team": "besiktas",
+   "tov": 1
+  },
+  "jaylen-nowell-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Jaylen Nowell",
+   "pts": 0,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "johannes-thiemann-1": {
+   "att": 15.96,
+   "fga": 12,
+   "fta": 9,
+   "name": "Johannes Thiemann",
+   "pts": 20,
+   "team": "bayern-muenchen",
+   "tov": 1
+  },
+  "justinian-jessup-1": {
+   "att": 6.0,
+   "fga": 6,
+   "fta": 0,
+   "name": "Justinian Jessup",
+   "pts": 5,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "justus-hollatz-1": {
+   "att": 3.0,
+   "fga": 3,
+   "fta": 0,
+   "name": "Justus Hollatz",
+   "pts": 4,
+   "team": "bayern-muenchen",
+   "tov": 2
+  },
+  "lonnie-walker-1": {
+   "att": 13.88,
+   "fga": 13,
+   "fta": 2,
+   "name": "Lonnie Walker",
+   "pts": 13,
+   "team": "besiktas",
+   "tov": 0
+  },
+  "miles-norris-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Miles Norris",
+   "pts": 0,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "oscar-da-silva-1": {
+   "att": 8.2,
+   "fga": 6,
+   "fta": 5,
+   "name": "Oscar Da Silva",
+   "pts": 9,
+   "team": "bayern-muenchen",
+   "tov": 2
+  },
+  "reggie-perry-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Reggie Perry",
+   "pts": 2,
+   "team": "besiktas",
+   "tov": 3
+  },
+  "rokas-jokubaitis-1": {
+   "att": 11.0,
+   "fga": 11,
+   "fta": 0,
+   "name": "Rokas Jokubaitis",
+   "pts": 12,
+   "team": "bayern-muenchen",
+   "tov": 0
+  },
+  "scottie-wilbekin-1": {
+   "att": 10.44,
+   "fga": 10,
+   "fta": 1,
+   "name": "Scottie Wilbekin",
+   "pts": 14,
+   "team": "besiktas",
+   "tov": 2
+  },
+  "vladimir-lucic-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Vladimir Lucic",
+   "pts": 10,
+   "team": "bayern-muenchen",
+   "tov": 2
+  }
+ },
+ "teams": {
+  "bayern-muenchen": "Bayern",
+  "besiktas": "Beşiktaş"
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "away": "red-star",
+ "home": "paris-basket",
+ "id": "20261230-paris-basket",
+ "missing": {},
+ "players": {
+  "allan-dokossi-1": {
+   "att": 1.0,
+   "fga": 1,
+   "fta": 0,
+   "name": "Allan Dokossi",
+   "pts": 2,
+   "team": "paris-basket",
+   "tov": 2
+  },
+  "andrej-bjelic-1": {
+   "att": 0.0,
+   "fga": 0,
+   "fta": 0,
+   "name": "Andrej Bjelic",
+   "pts": 0,
+   "team": "red-star",
+   "tov": 0
+  },
+  "chima-moneke-1": {
+   "att": 5.32,
+   "fga": 4,
+   "fta": 3,
+   "name": "Chima Moneke",
+   "pts": 6,
+   "team": "red-star",
+   "tov": 2
+  },
+  "chris-jones-2": {
+   "att": 14.44,
+   "fga": 14,
+   "fta": 1,
+   "name": "Chris Jones",
+   "pts": 14,
+   "team": "red-star",
+   "tov": 3
+  },
+  "christian-koloko-1": {
+   "att": 6.88,
+   "fga": 6,
+   "fta": 2,
+   "name": "Christian Koloko",
+   "pts": 6,
+   "team": "red-star",
+   "tov": 2
+  },
+  "daulton-hommes-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Daulton Hommes",
+   "pts": 3,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "david-kramer-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "David Krämer",
+   "pts": 4,
+   "team": "red-star",
+   "tov": 1
+  },
+  "dejan-davidovac-1": {
+   "att": 0.88,
+   "fga": 0,
+   "fta": 2,
+   "name": "Dejan Davidovac",
+   "pts": 1,
+   "team": "red-star",
+   "tov": 1
+  },
+  "ebuka-izundu-1": {
+   "att": 2.88,
+   "fga": 2,
+   "fta": 2,
+   "name": "Ebuka Izundu",
+   "pts": 5,
+   "team": "red-star",
+   "tov": 1
+  },
+  "frank-ntilikina-1": {
+   "att": 9.76,
+   "fga": 8,
+   "fta": 4,
+   "name": "Frank Ntilikina",
+   "pts": 9,
+   "team": "paris-basket",
+   "tov": 3
+  },
+  "jared-rhoden-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Jared Rhoden",
+   "pts": 2,
+   "team": "paris-basket",
+   "tov": 2
+  },
+  "jeremy-morgan-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Jeremy Morgan",
+   "pts": 6,
+   "team": "paris-basket",
+   "tov": 1
+  },
+  "joao-marcello-cardoso-pereira-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Joao Marcello Cardoso Pereira",
+   "pts": 6,
+   "team": "paris-basket",
+   "tov": 1
+  },
+  "johnathan-motley-1": {
+   "att": 1.44,
+   "fga": 1,
+   "fta": 1,
+   "name": "Johnathan Motley",
+   "pts": 3,
+   "team": "red-star",
+   "tov": 2
+  },
+  "leopold-cavaliere-1": {
+   "att": 7.32,
+   "fga": 6,
+   "fta": 3,
+   "name": "Leopold Cavaliere",
+   "pts": 13,
+   "team": "paris-basket",
+   "tov": 1
+  },
+  "mouhamed-faye-1": {
+   "att": 1.88,
+   "fga": 1,
+   "fta": 2,
+   "name": "Mouhamed Faye",
+   "pts": 3,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "nadir-hifi-1": {
+   "att": 16.88,
+   "fga": 16,
+   "fta": 2,
+   "name": "Nadir Hifi",
+   "pts": 14,
+   "team": "paris-basket",
+   "tov": 1
+  },
+  "nick-weiler-babb-1": {
+   "att": 4.0,
+   "fga": 4,
+   "fta": 0,
+   "name": "Nick Weiler-Babb",
+   "pts": 3,
+   "team": "red-star",
+   "tov": 2
+  },
+  "ognjen-dobric-1": {
+   "att": 7.88,
+   "fga": 7,
+   "fta": 2,
+   "name": "Ognjen Dobrić",
+   "pts": 13,
+   "team": "red-star",
+   "tov": 0
+  },
+  "rodrigue-beaubois-1": {
+   "att": 5.0,
+   "fga": 5,
+   "fta": 0,
+   "name": "Rodrigue Beaubois",
+   "pts": 4,
+   "team": "paris-basket",
+   "tov": 0
+  },
+  "sebastian-herrera-1": {
+   "att": 7.0,
+   "fga": 7,
+   "fta": 0,
+   "name": "Sebastian Herrera",
+   "pts": 11,
+   "team": "paris-basket",
+   "tov": 1
+  },
+  "semi-ojeleye-1": {
+   "att": 5.76,
+   "fga": 4,
+   "fta": 4,
+   "name": "Semi Ojeleye",
+   "pts": 8,
+   "team": "red-star",
+   "tov": 2
+  },
+  "terry-tarpey-1": {
+   "att": 2.0,
+   "fga": 2,
+   "fta": 0,
+   "name": "Terry Tarpey",
+   "pts": 0,
+   "team": "paris-basket",
+   "tov": 2
+  },
+  "tyson-carter-1": {
+   "att": 12.32,
+   "fga": 11,
+   "fta": 3,
+   "name": "Tyson Carter",
+   "pts": 17,
+   "team": "red-star",
+   "tov": 4
+  }
+ },
+ "teams": {
+  "paris-basket": "Paris",
+  "red-star": "Red Star"
+ }
+}
